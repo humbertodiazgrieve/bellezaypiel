@@ -2,38 +2,88 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import data from '../data/estudios.json';
+const categories = [
+  ['retinoides', 'Retinoides'],
+  ['niacinamida', 'Niacinamida'],
+  ['hidratacion', 'Hidratación'],
+  ['barrera', 'Barrera'],
+  ['peptidos', 'Péptidos'],
+  ['antioxidantes', 'Antioxidantes'],
+  ['azelaico', 'Ácido azelaico'],
+  ['fotoproteccion', 'Fotoprotección'],
+  ['exfoliacion', 'Exfoliación'],
+  ['rutina-combinada', 'Rutinas combinadas'],
+];
+const legacyTags = (title) => {
+  const text = title.toLowerCase();
+  return [
+    text.includes('retinol') || text.includes('bakuchiol') ? 'retinoides' : '',
+    text.includes('niacinamida') ? 'niacinamida' : '',
+    text.includes('hialur') ? 'hidratacion' : '',
+    text.includes('ceramid') ? 'barrera' : '',
+    text.includes('pept') || text.includes('kttks') ? 'peptidos' : '',
+    text.includes('vitamina c') ? 'antioxidantes' : '',
+    text.includes('glicol') ? 'exfoliacion' : '',
+  ].filter(Boolean);
+};
 ---
 
-<Layout title="Estudios — Bellezaypiel" description="Resúmenes de las publicaciones recientes sobre ingredientes, barrera cutánea y fotoprotección.">
-  <div style="background:var(--color-bg);min-height:100vh;">
+<Layout title="Estudios dermocosméticos — Bellezaypiel" description="Resúmenes claros y críticos de estudios clínicos sobre ingredientes y cuidado de la piel.">
+  <div class="studies-page">
     <Header active="estudios" />
 
-    <div style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
-      <div style="position:absolute;right:-90px;top:-120px;width:300px;height:300px;border-radius:50%;background:var(--color-accent2-200);opacity:.7;"></div>
-      <div style="position:relative;display:flex;gap:8px;font-size:13.5px;color:var(--color-neutral-700);margin-bottom:20px;">
-        <a href="/" style="color:var(--color-neutral-700);">Inicio</a><span>/</span><span style="font-weight:600;color:var(--color-text);">Estudios</span>
-      </div>
-      <h1 style="position:relative;font-family:var(--font-heading);font-size:52px;line-height:1.08;letter-spacing:-.028em;margin:0;max-width:20ch;">Estudios</h1>
-      <p style="position:relative;font-size:17px;line-height:1.7;color:#3a3733;margin:22px 0 0;max-width:58ch;">Cada mes leemos las publicaciones nuevas sobre dermatología cosmética y resumimos lo que cambia una rutina real. Si un estudio es pequeño, corto o está financiado por quien vende, lo decimos en la primera línea.</p>
-    </div>
+    <main>
+      <section class="intro">
+        <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><span aria-current="page">Estudios</span></nav>
+        <span class="eyebrow">Evidencia, en contexto</span>
+        <h1>Estudios dermocosméticos</h1>
+        <p>Leemos los estudios sobre ingredientes y tratamientos para explicar qué evaluaron, qué encontraron y hasta dónde llegan sus conclusiones. Las fichas distinguen los ensayos en personas de los estudios de laboratorio.</p>
+      </section>
 
-    <div style="padding:48px 56px 64px;max-width:1280px;margin:0 auto;display:flex;flex-direction:column;gap:2px;max-width:900px;">
-      {[
-        { tag: 'Revisión · 9 ensayos', title: 'Retinaldehído frente a retinol', desc: 'Eficacia comparable a 12 semanas con menos irritación declarada, siempre que la frecuencia suba de forma gradual. La diferencia real está en la adherencia: quien se irrita menos, no abandona.', meta: '2024 · 4 min' },
-        { tag: 'Ensayo clínico', title: 'Niacinamida al 4% y función barrera', desc: 'Mejora medible de la pérdida transepidérmica de agua en piel seca. Por encima del 5% el beneficio se aplana y solo sube la probabilidad de rojez.', meta: '2025 · 6 min' },
-        { tag: 'Evidencia preliminar', title: 'Filtros minerales y microbioma cutáneo', desc: 'Resultados in vitro prometedores, muestras pequeñas y ninguna réplica todavía. Lo seguimos, no lo recomendamos todavía.', meta: '2025 · 5 min' },
-        { tag: 'Metaanálisis', title: 'Colágeno oral y elasticidad', desc: 'Mejorías pequeñas pero significativas en elasticidad e hidratación. El problema: la mayoría de ensayos los financia quien vende el suplemento. Lectura con pinza.', meta: '2024 · 7 min' },
-        { tag: 'Ensayo clínico', title: 'Ácido azelaico al 10% en rosácea papulopustulosa', desc: 'Reducción de lesiones comparable a opciones de prescripción en casos leves, con mejor perfil de tolerancia. Lento pero constante.', meta: '2025 · 6 min' },
-      ].map((est) => (
-        <article style="padding:30px 0;border-bottom:1px solid var(--color-divider);">
-          <span style="display:inline-flex;align-items:center;font-size:11px;letter-spacing:.02em;padding:3px 10px;border-radius:calc(var(--radius-md)*.75);background:var(--color-accent-100);color:var(--color-accent-800);">{est.tag}</span>
-          <h2 style="font-family:var(--font-heading);font-size:27px;line-height:1.2;margin:12px 0 10px;">{est.title}</h2>
-          <p style="font-size:16px;line-height:1.7;color:#3a3733;margin:0 0 10px;max-width:62ch;">{est.desc}</p>
-          <span style="font-size:13px;color:var(--color-neutral-700);">Publicado en {est.meta}</span>
-        </article>
-      ))}
-    </div>
+      <section class="study-list" aria-label="Estudios resumidos">
+        <div class="study-filters" aria-label="Filtrar estudios"><button class="active" data-filter="all" type="button">Todos</button>{categories.map(([slug, label]) => <button data-filter={slug} type="button">{label}</button>)}</div>
+        {data.estudios.map((study, index) => (
+          <article class="study-row" data-tags={(study.tags?.length ? study.tags : legacyTags(study.title)).join(' ')}>
+            <span class="study-number">{String(index + 1).padStart(2, '0')}</span>
+            <div class="study-copy">
+              <span class="study-kind">{study.method[0]?.value}</span>
+              <h2><a href={`/estudios/${study.slug}/`}>{study.title}</a></h2>
+              <p>{study.description}</p>
+            </div>
+            <a class="read-link" href={`/estudios/${study.slug}/`} aria-label={`Leer el resumen: ${study.title}`}>Leer estudio <span aria-hidden="true">↗</span></a>
+          </article>
+        ))}
+      </section>
+    </main>
 
     <Footer />
   </div>
 </Layout>
+
+<style>
+  .studies-page{min-height:100vh;background:var(--color-bg)}
+  .intro{position:relative;max-width:1280px;margin:0 auto;padding:54px 56px 48px;overflow:hidden}
+  .intro:after{content:'';position:absolute;right:3%;top:-135px;width:330px;height:330px;border-radius:50%;background:var(--color-accent2-200);opacity:.72;z-index:0}
+  .intro>*{position:relative;z-index:1}
+  .breadcrumb{display:flex;gap:9px;margin-bottom:38px;font-size:13px;color:var(--color-neutral-700)}
+  .breadcrumb a{color:inherit}
+  .eyebrow,.study-kind{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-800)}
+  h1{max-width:16ch;margin:14px 0 18px;font-size:clamp(40px,6vw,62px);line-height:1.04}
+  .intro>p{max-width:62ch;margin:0;color:#3a3733;font-size:17px;line-height:1.75}
+  .study-list{max-width:1040px;margin:0 auto;padding:4px 56px 70px}
+  .study-filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.study-filters button{border:1px solid var(--color-divider);background:transparent;color:var(--color-text);border-radius:999px;padding:8px 13px;cursor:pointer;font:600 13px var(--font-body)}.study-filters button.active{background:var(--color-accent);color:var(--color-bg);border-color:var(--color-accent)}
+  .study-row{display:grid;grid-template-columns:54px 1fr auto;gap:22px;align-items:start;padding:26px 0 28px;border-bottom:1px solid var(--color-divider)}
+  .study-number{font-family:var(--font-heading);font-size:23px;color:var(--color-accent);padding-top:4px}
+  .study-kind{letter-spacing:.065em;color:var(--color-neutral-700)}
+  .study-copy h2{font-size:25px;line-height:1.22;margin:8px 0}
+  .study-copy h2 a{color:var(--color-text)}
+  .study-copy h2 a:hover{color:var(--color-accent-700)}
+  .study-copy p{max-width:68ch;margin:0;color:#4a463f;font-size:15.5px;line-height:1.65}
+  .read-link{white-space:nowrap;margin-top:27px;font-size:13.5px;font-weight:700;color:var(--color-accent-800)}
+  @media(max-width:700px){.intro{padding:34px 24px 34px}.breadcrumb{margin-bottom:30px}.intro:after{right:-180px;top:-150px}.study-list{padding:0 24px 48px}.study-row{grid-template-columns:38px 1fr;gap:14px}.study-number{font-size:19px}.read-link{grid-column:2;margin-top:0}.study-copy h2{font-size:22px}}
+</style>
+<script>
+  const buttons = [...document.querySelectorAll('.study-filters button')]; const rows = [...document.querySelectorAll('.study-row')];
+  buttons.forEach((button) => button.addEventListener('click', () => { buttons.forEach((b) => b.classList.remove('active')); button.classList.add('active'); const filter = button.dataset.filter; rows.forEach((row) => { row.hidden = filter !== 'all' && !row.dataset.tags?.includes(filter); }); }));
+</script>

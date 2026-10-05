@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "fechaRevision": "2026-10-04",
+  "criterio": "La relación con un ingrediente no demuestra resultados del producto comercial. Incluso un estudio comercial publicado requiere comprobar versión Perú y limitar las afirmaciones al desenlace medido. El estado de cada relación está en vinculos; ninguna relación declara suficiencia automática.",
+  "vinculos": [
+    {"producto": "skinceuticals-ce-ferulic", "estudio": "ce-ferulic-particulas-biomarcadores", "tipo": "directo", "estado": "publicado_verificar_version", "limite": "Modelo experimental en espalda durante cuatro días; biomarcadores, no arrugas faciales."},
+    {"producto": "skinceuticals-ce-ferulic", "estudio": "vitamina-c-fotodano", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra fórmula y dosis de vitamina C."},
+    {"producto": "skinceuticals-ce-ferulic", "estudio": "rutina-skinceuticals-laser-picosegundo", "tipo": "rutina", "estado": "publicado_no_atribuible", "limite": "Tres productos combinados después de láser."},
+    {"producto": "medik8-crystal-retinal-6", "estudio": "retinaldehido-dos-concentraciones-fotodano", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otras cremas con 0,05 % o 0,1 % retinal; Crystal Retinal 6 declara 0,06 %."},
+    {"producto": "skinbetter-alpharet-overnight-cream", "estudio": "alpharet-retinoide-fotoenvejecimiento", "tipo": "directo", "estado": "publicado_verificar_version", "limite": "Ensayo comercial de 12 semanas; comprobar versión y comparadores."},
+    {"producto": "skinbetter-alpharet-overnight-cream", "estudio": "acido-glicolico-5-fotoenvejecimiento", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Otra fórmula; requiere identificar ácido, concentración y pH en AlphaRet."},
+    {"producto": "skinceuticals-retinol-1-0", "estudio": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "0,5 % retinol de otra crema; producto declara 1 %."},
+    {"producto": "skinceuticals-retinol-1-0", "estudio": "retinol-estabilizado-01-fotodano", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra crema con 0,1 % retinol; producto declara 1 %."},
+    {"producto": "revision-skincare-retinol-1-percent", "estudio": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "0,5 % retinol de otra crema; producto declara 1 %."},
+    {"producto": "revision-skincare-retinol-1-percent", "estudio": "retinol-estabilizado-01-fotodano", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra crema con 0,1 % retinol; producto declara 1 %."},
+    {"producto": "dr-dennis-gross-advanced-retinol-ferulic", "estudio": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Retinol de otra crema; dosis del producto aún no confirmada."},
+    {"producto": "dr-dennis-gross-advanced-retinol-ferulic", "estudio": "retinol-estabilizado-01-fotodano", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Otra crema con 0,1 % retinol; dosis de este sérum sin confirmar."},
+    {"producto": "skinceuticals-triple-lipid-restore", "estudio": "ceramidas-barrera-cutanea", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra emulsión de lípidos."},
+    {"producto": "skinceuticals-triple-lipid-restore", "estudio": "rutina-skinceuticals-laser-picosegundo", "tipo": "rutina", "estado": "publicado_no_atribuible", "limite": "Tres productos combinados después de láser."},
+    {"producto": "skinceuticals-triple-lipid-restore", "estudio": "triple-lipid-barrera-envejecida", "tipo": "directo", "estado": "publicado_verificar_version", "limite": "Identifica Triple Lipid Restore 2:4:2; facial antes/después sin vehículo y pruebas de barrera en antebrazo con sitio sin tratar."},
+    {"producto": "obagi360-retinol-1-0", "estudio": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "0,5 % retinol de otra crema; producto declara 1 %."},
+    {"producto": "obagi360-retinol-1-0", "estudio": "retinol-estabilizado-01-fotodano", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra crema con 0,1 % retinol; producto declara 1 %."},
+    {"producto": "la-roche-posay-anthelios-uvmune-400-fluid", "estudio": "protector-solar-diario-envejecimiento", "tipo": "contexto", "estado": "publicado_general", "limite": "Hábito de uso diario; no prueba SPF del fluido."},
+    {"producto": "la-roche-posay-anthelios-uvmune-400-fluid", "estudio": "mexoryl-400-fotoprotector-china", "tipo": "formulacion_por_confirmar", "estado": "publicado_no_atribuible", "limite": "Protector chino con Mexoryl 400, sin control concurrente ni identidad confirmada con UVMune peruano."},
+    {"producto": "skinceuticals-physical-fusion-uv-defense", "estudio": "protector-solar-diario-envejecimiento", "tipo": "contexto", "estado": "publicado_general", "limite": "Hábito de uso diario; no prueba SPF ni UVA-PF del producto."},
+    {"producto": "beauty-of-joseon-relief-sun-rice-probiotics", "estudio": "protector-solar-diario-envejecimiento", "tipo": "contexto", "estado": "publicado_general", "limite": "Hábito de uso diario; no prueba SPF de Relief Sun."},
+    {"producto": "round-lab-birch-juice-moisturizing-sunscreen", "estudio": "protector-solar-diario-envejecimiento", "tipo": "contexto", "estado": "publicado_general", "limite": "Hábito de uso diario; no prueba SPF de Birch Juice."},
+    {"producto": "aestura-atobarrier-365-cream", "estudio": "aestura-atobarrier-posmicroneedling", "tipo": "directo", "estado": "publicado_verificar_version", "limite": "Posmicroneedling; diferencia activa/vehículo no significativa."},
+    {"producto": "aestura-atobarrier-365-cream", "estudio": "ceramidas-barrera-cutanea", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra emulsión lipídica."},
+    {"producto": "aestura-atobarrier-365-cream-mist", "estudio": "ceramidas-barrera-cutanea", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra emulsión; el ensayo de AESTURA Cream tampoco corresponde a Cream Mist."},
+    {"producto": "amorepacific-vintage-single-extract-essence", "estudio": "te-verde-quitosano-piel-facial", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Té verde encapsulado en quitosano; no reproduce la esencia."},
+    {"producto": "haruharu-wonder-black-rice-hyaluronic-toner", "estudio": "acido-hialuronico-nano", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Fórmula y peso molecular de HA diferentes o sin verificar."},
+    {"producto": "haruharu-wonder-black-rice-hyaluronic-toner", "estudio": "acido-hialuronico-multipeso", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Otra fórmula; estudio abierto sin control."},
+    {"producto": "dr-jart-ceramidin-cream", "estudio": "ceramidas-barrera-cutanea", "tipo": "ingrediente", "estado": "publicado_indirecto", "limite": "Otra emulsión lipídica."},
+    {"producto": "laneige-water-bank-blue-hyaluronic-cream", "estudio": "acido-hialuronico-nano", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Fórmula y peso molecular distintos o sin verificar."},
+    {"producto": "laneige-water-bank-blue-hyaluronic-cream", "estudio": "acido-hialuronico-multipeso", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Otra fórmula; estudio abierto sin control."},
+    {"producto": "isntree-hyaluronic-acid-water-essence", "estudio": "acido-hialuronico-nano", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Fórmula y peso molecular distintos o sin verificar."},
+    {"producto": "isntree-hyaluronic-acid-water-essence", "estudio": "acido-hialuronico-multipeso", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Otra fórmula; estudio abierto sin control."},
+    {"producto": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum", "estudio": "acido-hialuronico-nano", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Solo HA, otra fórmula; no avala efecto del azelaico."},
+    {"producto": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum", "estudio": "acido-hialuronico-multipeso", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Solo HA, otra fórmula y ensayo abierto; no avala azelaico."},
+    {"producto": "purito-seoul-wonder-releaf-centella-serum", "estudio": "centella-ceramida-trabajadores-batik", "tipo": "ingrediente", "estado": "publicado_condicionado", "limite": "Crema de centella o ceramida en manos y brazos de trabajadores; no sérum facial PURITO."},
+    {"producto": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum", "estudio": "azelaico-retinal-concentrado-imperfecciones", "tipo": "formulacion_distinta", "estado": "publicado_no_atribuible", "limite": "10 % azelaico junto a 0,1 % retinal; no aísla azelaico ni reproduce Anua."}
+  ],
+  "productos": [
+    {
+      "slug": "skinceuticals-ce-ferulic",
+      "directos": ["ce-ferulic-particulas-biomarcadores"],
+      "indirectos": ["vitamina-c-fotodano"],
+      "contextuales": ["rutina-skinceuticals-laser-picosegundo"],
+      "candidatosExternos": [
+      ],
+      "brecha": "Confirmar INCI y versión de Perú; no extrapolar biomarcadores en espalda a arrugas faciales.",
+      "estado": "directo_publicado_version_y_alcance_pendientes"
+    },
+    {
+      "slug": "medik8-crystal-retinal-6",
+      "directos": [],
+      "indirectos": ["retinaldehido-dos-concentraciones-fotodano"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo del producto exacto; comprobar concentración y sistema de liberación.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "skinbetter-alpharet-overnight-cream",
+      "directos": ["alpharet-retinoide-fotoenvejecimiento"],
+      "indirectos": ["acido-glicolico-5-fotoenvejecimiento"],
+      "candidatosExternos": [],
+      "brecha": "Verificar composición de la versión comercial; glicólico 5 % solo sirve como contexto condicionado a ácido/pH.",
+      "estado": "directo_publicado_version_y_alcance_pendientes"
+    },
+    {
+      "slug": "skinceuticals-retinol-1-0",
+      "directos": [],
+      "indirectos": ["bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "retinol-estabilizado-01-fotodano"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Retinol 1.0 y verificar vehículo y tolerancia; el estudio local usa 0,5 % retinol de otra crema.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "revision-skincare-retinol-1-percent",
+      "directos": [],
+      "indirectos": ["bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "retinol-estabilizado-01-fotodano"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Retinol Complete 1.0; verificar qué péptidos contiene y sus concentraciones antes de usar estudios de péptidos.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "dr-dennis-gross-advanced-retinol-ferulic",
+      "directos": [],
+      "indirectos": ["bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "retinol-estabilizado-01-fotodano"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo del sérum exacto; confirmar porcentaje de retinol y composición de ferúlico/vitamina C.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "skinceuticals-triple-lipid-restore",
+      "directos": ["triple-lipid-barrera-envejecida"],
+      "indirectos": ["ceramidas-barrera-cutanea"],
+      "contextuales": ["rutina-skinceuticals-laser-picosegundo"],
+      "candidatosExternos": [],
+      "brecha": "Confirmar versión peruana; no presentar mejoras faciales antes/después como diferencia frente a vehículo.",
+      "estado": "directo_publicado_version_y_alcance_pendientes"
+    },
+    {
+      "slug": "augustinus-bader-the-rich-cream",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo publicado de The Rich Cream con comparador; verificar INCI y composición cuantitativa del complejo TFC8.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "dr-barbara-sturm-face-cream-rich",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Face Cream Rich; verificar INCI y medidas de hidratación/TEWL frente a vehículo.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "skinceuticals-a-g-e-interrupter-advanced",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de la versión Advanced; corregir taxonomía de activos y verificar complejo anti glicación.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "la-roche-posay-anthelios-uvmune-400-fluid",
+      "directos": [],
+      "indirectos": [],
+      "contextuales": ["protector-solar-diario-envejecimiento", "mexoryl-400-fotoprotector-china"],
+      "candidatosExternos": [],
+      "brecha": "Obtener informe SPF/UVA y filtros de la versión vendida en Perú; verificar identidad con fórmula estudiada.",
+      "estado": "sin_directo_confirmado"
+    },
+    {
+      "slug": "skinceuticals-physical-fusion-uv-defense",
+      "directos": [],
+      "indirectos": [],
+      "contextuales": ["protector-solar-diario-envejecimiento"],
+      "candidatosExternos": [],
+      "brecha": "Obtener informe SPF/UVA del SKU exacto y verificar fórmula mineral/tono de la versión peruana.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "elizabeth-arden-prevage-anti-aging-daily-serum",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Prevage Anti-Aging Daily Serum 2.0, no de versión anterior; verificar idebenona y dosis.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "neostrata-triple-firming-neck-cream",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar estudio del producto en cuello; identificar AHA, pH, péptidos y medidas de firmeza antes de vincular E7-E10.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "obagi360-retinol-1-0",
+      "directos": [],
+      "indirectos": ["bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento", "retinol-estabilizado-01-fotodano"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Obagi 360 Retinol 1.0; retinol 0,5 % del estudio local no reproduce la dosis del producto.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "sulwhasoo-first-care-activating-serum-vi",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de First Care Activating Serum VI; distinguir versiones antiguas y confirmar mezcla botánica/INCI.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "sulwhasoo-timetreasure-renewing-serum",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar publicación primaria del nombre y generación exactos; verificar composición botánica y resultado clínico.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "amorepacific-vintage-single-extract-essence",
+      "directos": [],
+      "indirectos": ["te-verde-quitosano-piel-facial"],
+      "candidatosExternos": [],
+      "brecha": "Confirmar especie, extracción y concentración del té; buscar ensayo de la esencia comercial.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "aestura-atobarrier-365-cream",
+      "directos": ["aestura-atobarrier-posmicroneedling"],
+      "indirectos": ["ceramidas-barrera-cutanea"],
+      "candidatosExternos": [],
+      "brecha": "Confirmar versión peruana; comunicar diferencia no significativa entre brazos y límite posprocedimiento.",
+      "estado": "directo_publicado_version_y_alcance_pendientes"
+    },
+    {
+      "slug": "aestura-atobarrier-365-cream-mist",
+      "directos": [],
+      "indirectos": ["ceramidas-barrera-cutanea"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Cream Mist; el estudio de AESTURA Cream no es transferible a la bruma.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "beauty-of-joseon-relief-sun-rice-probiotics",
+      "directos": [],
+      "indirectos": [],
+      "contextuales": ["protector-solar-diario-envejecimiento"],
+      "candidatosExternos": [],
+      "brecha": "Obtener ensayo SPF/UVA del producto y fórmula/filtros del importador peruano.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "round-lab-birch-juice-moisturizing-sunscreen",
+      "directos": [],
+      "indirectos": [],
+      "contextuales": ["protector-solar-diario-envejecimiento"],
+      "candidatosExternos": [],
+      "brecha": "Obtener SPF/UVA y filtros/INCI del SKU peruano.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "haruharu-wonder-black-rice-hyaluronic-toner",
+      "directos": [],
+      "indirectos": ["acido-hialuronico-nano", "acido-hialuronico-multipeso"],
+      "candidatosExternos": [],
+      "brecha": "Confirmar INCI de versión sin fragancia y peso molecular de HA; buscar ensayo del tónico.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "dr-jart-ceramidin-cream",
+      "directos": [],
+      "indirectos": ["ceramidas-barrera-cutanea"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Ceramidin Skin Barrier Moisturizing Cream; confirmar perfil de ceramidas y versión actual.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "laneige-water-bank-blue-hyaluronic-cream",
+      "directos": [],
+      "indirectos": ["acido-hialuronico-nano", "acido-hialuronico-multipeso"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de Water Bank Blue Hyaluronic Acid Intensive Cream; caracterizar HA, dosis y vehículo.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "cosrx-the-6-peptide-skin-booster",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Verificar INCI/nombres y dosis de los seis péptidos antes de relacionar E7-E9; buscar ensayo clínico del tónico.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "medicube-age-r-booster-pro",
+      "directos": [],
+      "indirectos": [],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo del modelo AGE-R Booster Pro con parámetros, comparador, resultado y tolerancia; estudios de ingredientes no aplican.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "isntree-hyaluronic-acid-water-essence",
+      "directos": [],
+      "indirectos": ["acido-hialuronico-nano", "acido-hialuronico-multipeso"],
+      "candidatosExternos": [],
+      "brecha": "Confirmar INCI, pesos moleculares de HA y dosis; buscar ensayo de la esencia.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "purito-seoul-wonder-releaf-centella-serum",
+      "directos": [],
+      "indirectos": ["centella-ceramida-trabajadores-batik"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo del sérum Unscented y confirmar % de niacinamida y composición de centella.",
+      "estado": "sin_directo_identificado"
+    },
+    {
+      "slug": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum",
+      "directos": [],
+      "indirectos": ["acido-hialuronico-nano", "acido-hialuronico-multipeso"],
+      "contextuales": ["azelaico-retinal-concentrado-imperfecciones"],
+      "candidatosExternos": [],
+      "brecha": "Buscar ensayo de azelaico 10 % sin retinal y del sérum exacto; verificar pH y forma química.",
+      "estado": "sin_directo_identificado"
+    }
+  ]
+}

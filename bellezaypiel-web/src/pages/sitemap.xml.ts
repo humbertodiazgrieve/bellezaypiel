@@ -3,6 +3,8 @@ import ingredientes from '../data/ingredientes.json';
 import { categoriasDiario } from '../data/diario';
 import { coleccionesPilares } from '../data/pilares';
 import productos from '../data/productos-categorias.json';
+import estudios from '../data/estudios.json';
+import productosComerciales from '../data/productos.json';
 
 const SITE = 'https://bellezaypiel.com';
 
@@ -45,6 +47,17 @@ export const GET: APIRoute = () => {
   for (const p of productos.categorias) {
     urls.push(`/productos/${p.slug}/`);
   }
+
+  for (const estudio of estudios.estudios) {
+    urls.push(`/estudios/${estudio.slug}/`);
+  }
+
+  for (const producto of productosComerciales.productos) {
+    urls.push(`/productos/${producto.slug}/`);
+  }
+  urls.push('/productos-coreanos/');
+  urls.push('/comparador/');
+  urls.push('/inventario-productos/');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

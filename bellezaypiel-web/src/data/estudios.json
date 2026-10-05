@@ -1,0 +1,575 @@
+{
+  "estudios": [
+    {
+      "slug": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento",
+      "title": "Bakuchiol y retinol: comparación clínica en fotoenvejecimiento",
+      "description": "Un ensayo de 12 semanas comparó dos cremas de uso tópico en personas con signos de fotoenvejecimiento facial.",
+      "insight": "En este ensayo pequeño, ambos tratamientos mejoraron arrugas e hiperpigmentación sin diferencia estadística detectada entre ellos. El grupo que usó retinol comunicó más descamación y escozor.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Aleatorizado, doble ciego, grupos paralelos"
+        },
+        {
+          "label": "Participantes",
+          "value": "44 personas con fotoenvejecimiento facial"
+        },
+        {
+          "label": "Duración",
+          "value": "12 semanas"
+        }
+      ],
+      "findings": [
+        "Bakuchiol al 0,5 % dos veces al día y retinol al 0,5 % una vez al día redujeron significativamente el área superficial de las arrugas y la hiperpigmentación frente al inicio.",
+        "El estudio no encontró una diferencia estadísticamente significativa de eficacia entre los dos grupos.",
+        "Las personas asignadas a retinol informaron con mayor frecuencia descamación y escozor facial."
+      ],
+      "interpretation": "Los resultados respaldan al bakuchiol como una opción tópica prometedora para las personas que buscan mejorar signos visibles de fotoenvejecimiento y que podrían tener dificultades de tolerancia con retinol. El ensayo no demuestra que ambos activos sean equivalentes en todos los usos o a largo plazo.",
+      "limitations": "Muestra reducida y seguimiento de 12 semanas. La comparación fue entre pautas distintas (frecuencia de aplicación diferente); los resultados corresponden a las formulaciones estudiadas. La ausencia de diferencia estadística no prueba equivalencia formal.",
+      "source": "Dhaliwal S. et al. (2019). Prospective, randomized, double-blind assessment of topical bakuchiol and retinol for facial photoageing. British Journal of Dermatology.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29947134/"
+    },
+    {
+      "slug": "niacinamida-piel-fotoenvejecida",
+      "title": "Niacinamida al 5 % y apariencia de la piel fotoenvejecida",
+      "description": "Un estudio de cara dividida evaluó cambios en arrugas, manchas, rojez, tono amarillento y elasticidad tras el uso de niacinamida.",
+      "insight": "En 50 mujeres, la mitad del rostro tratada con niacinamida al 5 % mostró mejorías en varios signos de fotoenvejecimiento frente a la mitad que recibió el vehículo, incluida la elasticidad medida por cutometría.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Doble ciego, aleatorizado, cara dividida y controlado con vehículo"
+        },
+        {
+          "label": "Participantes",
+          "value": "50 mujeres de 40 a 60 años"
+        },
+        {
+          "label": "Duración",
+          "value": "12 semanas; aplicación dos veces al día"
+        }
+      ],
+      "findings": [
+        "Se observaron mejoras estadísticamente significativas en líneas finas y arrugas, manchas hiperpigmentadas, textura, rojez irregular y tono amarillento de la piel.",
+        "La elasticidad también mejoró en las mediciones instrumentales.",
+        "El producto fue descrito como bien tolerado en esta población y durante el periodo evaluado."
+      ],
+      "interpretation": "La niacinamida puede influir en varios aspectos visibles a la vez. Este ensayo evalúa la apariencia y propiedades de la piel; no permite concluir que reduzca por sí sola una enfermedad pigmentaria ni que los cambios sean permanentes.",
+      "limitations": "Estudio pequeño, con mujeres blancas de una franja etaria acotada y duración de 12 semanas. El artículo presenta mecanismos posibles, pero los resultados clínicos no prueban cada mecanismo molecular en los participantes.",
+      "source": "Bissett DL, Oblong JE, Berge CA (2005). Niacinamide: A B vitamin that improves aging facial skin appearance. Dermatologic Surgery.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16029679/"
+    },
+    {
+      "slug": "vitamina-c-fotodano",
+      "title": "Vitamina C tópica: evaluación clínica e histológica",
+      "description": "Un ensayo de cara dividida estudió una formulación combinada de ácido ascórbico y un derivado liposoluble en piel con daño solar.",
+      "insight": "En diez pacientes, la formulación activa se asoció con mejoría clínica de arrugas y textura en zonas faciales y con cambios histológicos compatibles con mayor síntesis de colágeno. El tamaño de muestra limita la solidez y generalización del resultado.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Aleatorizado, doble ciego, cara dividida y controlado con vehículo"
+        },
+        {
+          "label": "Participantes",
+          "value": "10 pacientes con fotodaño facial"
+        },
+        {
+          "label": "Duración",
+          "value": "12 semanas; biopsias cutáneas"
+        }
+      ],
+      "findings": [
+        "La formulación estudiada contenía 10 % de ácido L-ascórbico y 7 % de ascorbato de tetrahexildecilo en una base anhidra de polisilicona.",
+        "Se informaron mejores puntuaciones clínicas de arrugas y textura en la hemicara tratada; las diferencias fueron significativas en mejillas (P = 0,006) y región perioral (P = 0,01).",
+        "Las biopsias mostraron aumento de colágeno en la zona de Grenz y mayor señal de ARNm de procolágeno tipo I."
+      ],
+      "interpretation": "El trabajo aporta una combinación de observaciones clínicas y tisulares que apoya investigar formulaciones de vitamina C diseñadas para uso tópico. Los resultados se refieren a la formulación concreta ensayada y no a cualquier producto que incluya vitamina C.",
+      "limitations": "Solo participaron diez personas. El ensayo no separa el efecto de cada forma de vitamina C y no permite estimar con precisión la magnitud del beneficio en distintas poblaciones o formulaciones.",
+      "source": "Fitzpatrick RE, Rostan EF (2002). Double-blind, half-face study comparing topical vitamin C and vehicle for rejuvenation of photodamage. Dermatologic Surgery.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11896774/"
+    },
+    {
+      "slug": "acido-hialuronico-nano",
+      "title": "Nanoácido hialurónico de bajo peso molecular",
+      "description": "Un estudio longitudinal examinó hidratación, elasticidad y relieve cutáneo tras el uso de productos con ácido hialurónico de aproximadamente 5 kDa.",
+      "insight": "En 33 mujeres seguidas durante ocho semanas, los investigadores informaron cambios favorables en hidratación, profundidad de arrugas periorbitales y recuperación elástica. Al ser un estudio abierto sin grupo de control, no puede atribuir todos los cambios al ingrediente con la misma confianza que un ensayo controlado.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Estudio clínico longitudinal abierto"
+        },
+        {
+          "label": "Participantes",
+          "value": "33 mujeres; edad media 45,2 años"
+        },
+        {
+          "label": "Duración",
+          "value": "8 semanas; crema, suero o loción"
+        }
+      ],
+      "findings": [
+        "La hidratación del estrato córneo aumentó hasta 96 % a las ocho semanas en las mediciones reportadas.",
+        "La perfilometría tridimensional registró reducción de la aspereza desde el día 15 y hasta 40 % menos profundidad de arrugas periorbitales al cierre.",
+        "La recuperación elástica (parámetro r7) aumentó hasta 55 % según cutometría."
+      ],
+      "interpretation": "Los resultados sugieren que las formulaciones ensayadas pueden mejorar medidas instrumentales de hidratación y apariencia. No demuestran que el ácido hialurónico tópico alcance necesariamente la dermis profunda; la medición de hidratación superficial no equivale a una prueba directa de penetración profunda.",
+      "limitations": "Sin aleatorización ni grupo placebo, y con una muestra pequeña. Los porcentajes son cambios observados en ese protocolo y no deben generalizarse a todos los productos con ácido hialurónico.",
+      "source": "Jegasothy SM, Zabolotniaia V, Bielfeldt S (2014). Efficacy of a New Topical Nano-hyaluronic Acid in Humans. Journal of Clinical and Aesthetic Dermatology.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24688623/"
+    },
+    {
+      "slug": "acido-hialuronico-multipeso",
+      "title": "Suero de ácido hialurónico de múltiples pesos moleculares",
+      "description": "Un estudio clínico evaluó un suero junto con protector solar en mujeres con distintos fototipos y signos de fotoenvejecimiento.",
+      "insight": "En 40 mujeres, el uso del suero se asoció con aumentos de hidratación medidos por corneometría y mejorías calificadas por el investigador durante seis semanas. Como no hubo grupo control, los cambios no permiten aislar el efecto del suero frente a la evolución natural, la rutina acompañante o las expectativas.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Estudio clínico abierto"
+        },
+        {
+          "label": "Participantes",
+          "value": "40 mujeres de 30–65 años; fototipos I–VI"
+        },
+        {
+          "label": "Duración",
+          "value": "6 semanas; suero dos veces al día más protector solar"
+        }
+      ],
+      "findings": [
+        "La hidratación medida aumentó 134 % inmediatamente después de la aplicación y se mantuvo 55 % por encima del valor basal en la semana 6.",
+        "En la semana 6, la evaluación del investigador reportó mejoras en suavidad (64 %), turgencia (60 %), hidratación visible (63 %), líneas finas (31 %) y arrugas (14 %).",
+        "En un subgrupo se detectó más ácido hialurónico superficial; no hubo aumento estadísticamente significativo de IL‑1α, un marcador evaluado como señal de irritación."
+      ],
+      "interpretation": "El estudio respalda el efecto hidratante y cosmético de la fórmula utilizada durante el periodo observado. La combinación con protector solar forma parte del protocolo, así que no conviene atribuir todos los cambios al suero de manera aislada.",
+      "limitations": "Ensayo abierto, de corta duración y sin comparador. Parte de las medidas proceden de escalas del investigador y de un subgrupo de 15 participantes; no son pruebas de remodelación dérmica profunda.",
+      "source": "Draelos ZD et al. (2021). Efficacy Evaluation of a Topical Hyaluronic Acid Serum in Facial Photoaging. Dermatology and Therapy.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34176098/"
+    },
+    {
+      "slug": "ceramidas-barrera-cutanea",
+      "title": "Lípidos fisiológicos y ceramidas para la barrera cutánea",
+      "description": "Un ensayo cruzado comparó una emulsión con lípidos fisiológicos y glicerina frente a una emulsión de glicerina sin esos lípidos en adultos con antecedentes de eccema.",
+      "insight": "Tras 28 días, la emulsión con lípidos fisiológicos mejoró medidas de integridad de barrera y redujo la sensibilidad a un irritante químico; el comparador con glicerina no produjo los mismos cambios en esas medidas. Ambos productos mejoraron la sequedad visible.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Doble ciego, controlado dentro de cada participante"
+        },
+        {
+          "label": "Participantes",
+          "value": "58 adultos con antecedentes de eccema"
+        },
+        {
+          "label": "Duración",
+          "value": "28 días; aplicación dos veces al día"
+        }
+      ],
+      "findings": [
+        "Tras 20 tiras adhesivas, la TEWL media pasó de 38,02 a 29,79 g·m⁻²·h⁻¹ en los sitios tratados con la emulsión multivesicular (P < 0,001). En los sitios control no se observó mejoría significativa.",
+        "La respuesta a la exposición a laurilsulfato de sodio también mejoró en los sitios tratados con lípidos fisiológicos; se redujo la pérdida de agua y el eritema.",
+        "El análisis de más de 1.600 especies lipídicas mostró aumentos de Ceramide NP(18) (+24 %) y AP(18) (+19 %) con la emulsión estudiada."
+      ],
+      "interpretation": "El ensayo vincula una fórmula concreta que contiene lípidos fisiológicos con mejoría de medidas de barrera en adultos predispuestos a eccema. Sus hallazgos son más pertinentes para la función de barrera y la sequedad que para el rejuvenecimiento estético.",
+      "limitations": "Duración de cuatro semanas y población con antecedentes de eccema; los resultados no demuestran prevención o tratamiento completo del eccema ni se extrapolan automáticamente a todas las cremas con ceramidas. El comparador era otra formulación específica.",
+      "source": "Andrew PV et al. (2025). Topical supplementation with physiological lipids rebalances the stratum corneum ceramide profile and strengthens skin barrier function in adults predisposed to atopic dermatitis. British Journal of Dermatology.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40408261/"
+    },
+    {
+      "slug": "permeacion-peptido-palmitoil-kttks",
+      "title": "Permeación de KTTKS y palmitoil-KTTKS en piel",
+      "description": "Este experimento de laboratorio comparó la estabilidad y distribución cutánea de un pentapéptido y su versión modificada con palmitoil.",
+      "insight": "En piel de ratón sin pelo, el palmitoil-KTTKS se detectó en distintas capas cutáneas, mientras que KTTKS libre no se detectó en esas capas. Es evidencia de permeación ex vivo, no una demostración de eficacia antiarrugas en personas.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Estudio de estabilidad y permeación in vitro"
+        },
+        {
+          "label": "Modelo",
+          "value": "Piel de ratón sin pelo"
+        },
+        {
+          "label": "Mediciones",
+          "value": "LC-MS/MS y cuantificación por capa cutánea"
+        }
+      ],
+      "findings": [
+        "Se recuperó palmitoil-KTTKS en estrato córneo (4,2 ± 0,7 µg/cm²), epidermis (2,8 ± 0,5 µg/cm²) y dermis (0,3 ± 0,1 µg/cm²).",
+        "KTTKS sin modificación no se detectó en las capas examinadas.",
+        "Ninguno de los dos péptidos apareció en el fluido receptor, por lo que el ensayo no observó paso completo a través de todo el espesor de piel usado."
+      ],
+      "interpretation": "La modificación con palmitoil cambió la estabilidad y distribución del péptido en este modelo experimental. El resultado no prueba que una crema comercial entregue una dosis activa en piel humana ni que reduzca arrugas.",
+      "limitations": "Modelo animal de laboratorio; no es ensayo clínico. La cantidad detectada en capas de piel no equivale a efecto biológico o beneficio percibido.",
+      "source": "Choi YL et al. (2014). Dermal Stability and In Vitro Skin Permeation of Collagen Pentapeptides (KTTKS and palmitoyl-KTTKS). Biomolecules & Therapeutics.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25143811/"
+    },
+    {
+      "slug": "palmitoil-pentapeptido-arrugas",
+      "title": "Palmitoil pentapéptido-4 y arrugas faciales",
+      "description": "Un ensayo de cara dividida evaluó una crema con 3 ppm de pal-KTTKS en mujeres con signos de fotoenvejecimiento facial.",
+      "insight": "En 93 mujeres, la formulación con palmitoil pentapéptido-4 mejoró las líneas finas y arrugas frente al vehículo tras 12 semanas, según análisis técnico de imágenes y evaluación experta. El resultado aplica a la fórmula y concentración estudiadas.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Doble ciego, controlado con vehículo, cara dividida"
+        },
+        {
+          "label": "Participantes",
+          "value": "93 mujeres de 35–55 años"
+        },
+        {
+          "label": "Duración",
+          "value": "12 semanas; 3 ppm de pal-KTTKS"
+        }
+      ],
+      "findings": [
+        "La cara se asignó de forma aleatoria a crema con péptido o crema vehículo.",
+        "El grupo tratado mostró una mejoría significativa frente al vehículo en arrugas y líneas finas, observada con análisis cuantitativo de imágenes y calificación experta.",
+        "El activo fue bien tolerado en el ensayo; los participantes también comunicaron mejorías en autoevaluaciones."
+      ],
+      "interpretation": "Este ensayo humano ofrece evidencia clínica para una fórmula concreta con pal-KTTKS, además de los estudios de permeación que investigan cómo puede distribuirse el péptido. No confirma por sí solo el mecanismo molecular propuesto ni permite generalizar a otros péptidos.",
+      "limitations": "Una fórmula, una concentración y una población acotada; periodo de 12 semanas. No es una comparación con retinoides ni un estudio de seguimiento prolongado.",
+      "source": "Robinson LR et al. (2005). Topical palmitoyl pentapeptide provides improvement in photoaged human facial skin. International Journal of Cosmetic Science.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18492182/"
+    },
+    {
+      "slug": "peptidos-patas-de-gallo",
+      "title": "Acetilhexapéptido-3 frente a palmitoil pentapéptido-4",
+      "description": "Un ensayo aleatorizado comparó dos cremas peptídicas con placebo para patas de gallo en mujeres indonesias.",
+      "insight": "En el ensayo de 21 participantes, ambos péptidos mostraron mejorías en algunas participantes y el palmitoil pentapéptido-4 pareció obtener mejores resultados. El tamaño pequeño y la distribución en tres grupos hacen que la comparación sea preliminar.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Ensayo aleatorizado, doble ciego, tres grupos"
+        },
+        {
+          "label": "Participantes",
+          "value": "21 mujeres indonesias de 26–55 años"
+        },
+        {
+          "label": "Duración",
+          "value": "8 semanas; aplicación dos veces al día"
+        }
+      ],
+      "findings": [
+        "Se compararon crema con acetilhexapéptido-3, crema con palmitoil pentapéptido-4 y placebo.",
+        "Las evaluaciones incluyeron corneometría, tewametría, cutometría, fotografía digital y escala de patas de gallo.",
+        "Los autores informaron una tendencia a mejores resultados con palmitoil pentapéptido-4 que con acetilhexapéptido-3 y placebo."
+      ],
+      "interpretation": "El estudio aporta una comparación directa inicial entre dos formulaciones peptídicas para arrugas perioculares. Los resultados no justifican afirmar que un péptido sea superior de forma general o que funcione como una intervención neuromuscular equivalente a toxina botulínica.",
+      "limitations": "Solo 21 participantes repartidas en tres grupos, ocho semanas y una población específica. La descripción del resultado comparativo es exploratoria; hace falta replicación con mayor potencia estadística.",
+      "source": "Aruan RR et al. (2023). Double-blind, Randomized Trial on the Effectiveness of Acetylhexapeptide-3 Cream and Palmitoyl Pentapeptide-4 Cream for Crow's Feet. Journal of Clinical and Aesthetic Dermatology.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36909866/"
+    },
+    {
+      "slug": "acido-glicolico-5-fotoenvejecimiento",
+      "title": "Ácido glicólico al 5 % para fotoenvejecimiento",
+      "description": "Un ensayo controlado examinó una crema diaria de ácido glicólico no neutralizado durante tres meses.",
+      "insight": "En 75 voluntarios, el ácido glicólico al 5 % mejoró significativamente la textura general y la decoloración frente al placebo. La tendencia de reducción de arrugas no alcanzó significancia estadística.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Aleatorizado, doble ciego y controlado con placebo"
+        },
+        {
+          "label": "Participantes",
+          "value": "75 voluntarios con fotoenvejecimiento facial y del cuello"
+        },
+        {
+          "label": "Duración",
+          "value": "3 meses; aplicación diaria"
+        }
+      ],
+      "findings": [
+        "Se comparó una crema con 5 % de ácido glicólico no neutralizado con una crema placebo.",
+        "Las evaluaciones clínicas favorecieron significativamente al activo en textura y decoloración de la piel.",
+        "La reducción de arrugas mostró una tendencia favorable, pero no fue estadísticamente significativa."
+      ],
+      "interpretation": "Los datos respaldan beneficios modestos en textura y pigmentación para la formulación y pauta probadas. No confirman una reducción de arrugas con esta concentración durante el seguimiento estudiado.",
+      "limitations": "La evaluación fue clínica y el seguimiento duró tres meses. El efecto depende de la formulación, incluido el grado de neutralización; no se puede trasladar directamente a productos con la misma cifra porcentual pero distinto pH o vehículo.",
+      "source": "Thibault PK, Wlodarczyk J, Wenck A (1998). A double-blind randomized clinical trial on the effectiveness of a daily glycolic acid 5% formulation in the treatment of photoaging. Dermatologic Surgery.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9598014/"
+    },
+    {
+      "slug": "peeling-acido-glicolico-50",
+      "title": "Peeling de ácido glicólico al 50 %",
+      "description": "Un ensayo controlado con vehículo estudió aplicaciones semanales de ácido glicólico al 50 % y cambios histológicos asociados.",
+      "insight": "En 41 voluntarios, los peelings semanales durante cuatro semanas mejoraron textura áspera y arrugas finas; algunas biopsias mostraron mayor grosor de haces de colágeno. Se trata de un protocolo de alta concentración realizado en condiciones de estudio, no de una recomendación de uso doméstico.",
+      "method": [
+        {
+          "label": "Diseño",
+          "value": "Doble ciego y controlado con vehículo"
+        },
+        {
+          "label": "Participantes",
+          "value": "41 voluntarios"
+        },
+        {
+          "label": "Duración",
+          "value": "Aplicación semanal por 4 semanas; biopsia en semana 5"
+        }
+      ],
+      "findings": [
+        "Se aplicó ácido glicólico al 50 % o vehículo durante cinco minutos en un lado de la cara, antebrazos y manos.",
+        "Los autores informaron disminución de textura áspera y arrugas finas, menos queratosis solares y aclaramiento leve de léntigos solares.",
+        "La histología mostró adelgazamiento del estrato córneo, aumento de la capa granulosa y engrosamiento epidérmico; algunas muestras presentaron haces de colágeno dérmico más gruesos."
+      ],
+      "interpretation": "El ensayo aporta evidencia de cambios clínicos e histológicos tras un procedimiento exfoliante concentrado. Sus resultados no deben extrapolarse a cosméticos de baja concentración ni entenderse como evidencia de seguridad para uso sin supervisión.",
+      "limitations": "Muestra pequeña y protocolo intensivo de cuatro sesiones. La biopsia se realizó en una ventana corta y no informa cuánto duraron los cambios ni la frecuencia de efectos adversos en la práctica general.",
+      "source": "Newman N et al. (1996). Clinical improvement of photoaged skin with 50% glycolic acid: a double-blind vehicle-controlled study. Dermatologic Surgery.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/8634809/"
+    },
+    {
+      "slug": "alpharet-retinoide-fotoenvejecimiento",
+      "title": "AlphaRet Overnight Cream frente a retinol o tretinoína",
+      "description": "Un ensayo de cara dividida comparó AlphaRet Overnight Cream con retinol al 1 % o tretinoína al 0,025 % en mujeres con fotodaño facial.",
+      "insight": "En 47 de 48 mujeres que completaron 12 semanas, el lado tratado con AlphaRet mostró mejoras frente al inicio en líneas finas, manchas y tono. Se observó menos eritema que con retinol al 1 % a las semanas 8 y 12; la comparación con tretinoína debe leerse dentro del margen y las condiciones del ensayo.",
+      "method": [
+        {"label": "Diseño", "value": "Aleatorizado, cara dividida; evaluador de imágenes enmascarado"},
+        {"label": "Participantes", "value": "48 mujeres de 30–65 años; 47 completaron"},
+        {"label": "Duración", "value": "12 semanas; AlphaRet frente a retinol 1 % (24) o tretinoína 0,025 % (24)"}
+      ],
+      "findings": [
+        "AlphaRet redujo la gravedad media de líneas finas y arrugas desde el inicio en todos los puntos de evaluación (P < 0,001).",
+        "El eritema fue menor con AlphaRet que con retinol al 1 % en semanas 8 (P = 0,008) y 12 (P < 0,02).",
+        "Los autores comunicaron no inferioridad frente a tretinoína para algunas categorías dentro de un margen predefinido; esto no establece equivalencia clínica general ni superioridad."
+      ],
+      "interpretation": "El artículo identifica la crema comercial AlphaRet Overnight Cream estudiada y aporta evidencia directa para esa formulación en fotoenvejecimiento facial. La correspondencia con una presentación importada en Perú requiere comprobar versión e INCI. Los resultados de tolerancia se refieren a este protocolo de aplicación diaria.",
+      "limitations": "Muestra pequeña, solo mujeres y seguimiento de 12 semanas. La asignación fue de cara dividida y el evaluador de imágenes estuvo enmascarado; la aplicación no fue plenamente ciega. Dos autores estaban afiliados a Skinbetter Science. La no inferioridad depende del margen y de los desenlaces evaluados.",
+      "source": "McDaniel DH et al. (2017). Efficacy and tolerability of a double-conjugated retinoid cream vs 1.0% retinol cream or 0.025% tretinoin cream in subjects with mild to severe photoaging. Journal of Cosmetic Dermatology. DOI 10.1111/jocd.12381.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/28762645/",
+      "tags": ["retinoides"]
+    },
+    {
+      "slug": "aestura-atobarrier-posmicroneedling",
+      "title": "AESTURA Atobarrier 365 Cream tras microneedling",
+      "description": "Un ensayo de cara dividida comparó la crema con complejo lipídico y una variante hidratante sin ese complejo tras microneedling.",
+      "insight": "Ambas variantes redujeron la pérdida de agua y el eritema durante cuatro semanas. La diferencia entre la crema con complejo lipídico y la variante comparadora no fue estadísticamente significativa, por lo que el estudio no demuestra un beneficio añadido del complejo.",
+      "method": [
+        {"label": "Diseño", "value": "Aleatorizado, doble ciego, cara dividida; dos variantes de la crema"},
+        {"label": "Participantes", "value": "30 personas de 22–60 años completaron; fototipos I–VI"},
+        {"label": "Duración", "value": "4 semanas; aplicación dos veces al día tras microneedling"}
+      ],
+      "findings": [
+        "La pérdida transepidérmica de agua bajó 15,0 % a la semana 4 con la variante que contenía el complejo lipídico y 16,3 % con la variante comparadora, frente a los valores posteriores al procedimiento.",
+        "Las reducciones entre variantes en pérdida de agua y eritema no mostraron diferencias estadísticamente significativas.",
+        "Las respuestas de satisfacción fueron altas en ambos lados; 93 % comunicó satisfacción con la variante activa frente a 90 % con la comparadora."
+      ],
+      "interpretation": "El trabajo nombra AESTURA Atobarrier 365 Cream y estudia su uso en un contexto específico de piel alterada por microneedling. No prueba que su complejo lipídico supere a una crema hidratante similar ni que la misma magnitud del efecto se dé en uso diario sin procedimiento. No corresponde a Atobarrier 365 Cream Mist.",
+      "limitations": "Solo 30 participantes, cuatro semanas y sin zona no tratada. Ambas variantes eran hidratantes y la recuperación tras el procedimiento también ocurre con el tiempo. Financiación de Amorepacific; dos autores empleados y una autora consultora de la empresa. Falta confirmar que la versión peruana conserve la formulación ensayada.",
+      "source": "Nawaz T et al. (2025). A Split-Face Micro-Needling Study to Evaluate the Efficacy and Consumer Perception of a Novel Moisturization Agent. Journal of Cosmetic Dermatology. DOI 10.1111/jocd.70109.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40099382/",
+      "tags": ["barrera", "hidratacion"]
+    },
+    {
+      "slug": "ce-ferulic-particulas-biomarcadores",
+      "title": "C E Ferulic ante una exposición breve a partículas",
+      "description": "Un estudio de zonas en la espalda examinó marcadores tisulares después de cuatro días de exposición controlada a partículas con y sin C E Ferulic.",
+      "insight": "En biopsias de 15 mujeres, las áreas pretratadas con C E Ferulic mostraron menor alteración de proteínas estructurales y marcadores de estrés oxidativo e inflamación que las áreas expuestas sin producto. No se midieron arrugas ni resultados visibles de uso facial prolongado.",
+      "method": [
+        {"label": "Diseño", "value": "Comparación de zonas de la espalda con exposición experimental a partículas"},
+        {"label": "Participantes", "value": "15 mujeres de 19–40 años; fototipos III–IV"},
+        {"label": "Duración", "value": "4 días; biopsias y análisis histológicos"}
+      ],
+      "findings": [
+        "El artículo identifica C E Ferulic de SkinCeuticals, con 15 % de ácido ascórbico, 0,5 % de ácido ferúlico y 1 % de tocoferol.",
+        "Frente a las zonas expuestas sin producto, el pretratamiento preservó señales de colágeno I y III, elastina y tropoelastina en las biopsias.",
+        "Se observaron diferencias favorables en los marcadores de estrés oxidativo 4-HNE e inflamación COX-2, además de proteínas relacionadas con la barrera."
+      ],
+      "interpretation": "La identidad comercial está indicada en el texto completo; es evidencia directa de un efecto biológico de la formulación ensayada bajo exposición controlada a partículas. La utilidad para la ficha peruana depende de confirmar que la versión comercializada conserve esa fórmula. El resultado no equivale a prevención clínica de envejecimiento visible.",
+      "limitations": "Solo 15 mujeres, fototipos III–IV, piel de espalda y cuatro días. Los desenlaces son biomarcadores tisulares, no apariencia ni eventos clínicos a largo plazo. El estudio recibió apoyo de SkinCeuticals y varios autores eran empleados de L'Oréal o SkinCeuticals.",
+      "source": "Ivarsson J et al. (2025). Application of Antioxidant Mixture Prevents Cutaneous Oxinflammaging in Subjects Exposed to Particulate Matter. Journal of Cosmetic Dermatology. DOI 10.1111/jocd.70306.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40642809/",
+      "tags": ["antioxidantes"]
+    },
+    {
+      "slug": "rutina-skinceuticals-laser-picosegundo",
+      "title": "Rutina SkinCeuticals añadida a láser de picosegundos",
+      "description": "Un ensayo de cara dividida estudió una rutina de C E Ferulic, Discoloration Defense y Triple Lipid Restore 2:4:2 después de láser facial.",
+      "insight": "En 35 personas, el lado con rutina añadida al láser mostró mayor mejoría de arrugas y textura que el lado de control. Como se aplicaron tres productos juntos, el estudio no mide el efecto aislado de C E Ferulic ni de Triple Lipid Restore.",
+      "method": [
+        {"label": "Diseño", "value": "Aleatorizado, evaluador enmascarado, cara dividida; un centro"},
+        {"label": "Participantes", "value": "35 personas de 25–63 años con fotoenvejecimiento facial"},
+        {"label": "Duración", "value": "12 semanas; tres sesiones de láser separadas por cuatro semanas"}
+      ],
+      "findings": [
+        "El lado experimental recibió C E Ferulic, Discoloration Defense y Triple Lipid Restore 2:4:2, además del láser; el control recibió Phyto Corrective y protector solar.",
+        "La diferencia ajustada en la puntuación de arrugas favoreció la rutina combinada (−2,33; P = 0,018); también mejoró la textura (−0,63; P = 0,027).",
+        "Trece de 35 participantes comunicaron eritema transitorio y 18 no comunicaron efectos adversos."
+      ],
+      "interpretation": "La evidencia corresponde a la rutina completa usada después de un procedimiento concreto. Puede contextualizar las fichas de C E Ferulic y Triple Lipid Restore, con indicación explícita de que no se aisló la contribución de cada producto.",
+      "limitations": "Un centro, 35 participantes y 12 semanas. Tres productos simultáneos y láser en ambos lados; el comparador también incluía cuidado tópico. Hay autores afiliados a L'Oréal y financiación de L'Oréal USA. La formulación de venta en Perú requiere verificación independiente.",
+      "source": "Lin LC et al. (2026). Integrated Topical Skincare Enhances Picosecond Laser Treatment Outcomes for Photoaging: A Prospective Split-Face Trial. Aesthetic Plastic Surgery. DOI 10.1007/s00266-026-05993-y.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42493591/",
+      "tags": ["rutina-combinada", "antioxidantes", "barrera"]
+    },
+    {
+      "slug": "retinaldehido-dos-concentraciones-fotodano",
+      "title": "Retinaldehído al 0,05 % y 0,1 % en fotodaño facial",
+      "description": "Un ensayo comparó dos cremas con retinaldehído en mujeres coreanas durante tres meses.",
+      "insight": "Ambas concentraciones se asociaron con mejorías de textura e hidratación frente al inicio, sin diferencia estadística entre ellas en esos resultados. El ensayo no estudió Medik8 Crystal Retinal 6 ni su concentración declarada de 0,06 %.",
+      "method": [
+        {"label": "Diseño", "value": "Aleatorizado y doble ciego; comparación entre dos concentraciones activas"},
+        {"label": "Participantes", "value": "40 mujeres coreanas"},
+        {"label": "Duración", "value": "3 meses; cremas de retinaldehído 0,05 % o 0,1 % dos veces al día"}
+      ],
+      "findings": [
+        "La textura mejoró 12,6 % con 0,05 % y 13,7 % con 0,1 %; la diferencia entre concentraciones no fue estadísticamente significativa.",
+        "La pérdida transepidérmica de agua bajó 17,9 % y 14,5 %, respectivamente, y la hidratación aumentó 6,0 % y 10,2 % frente al inicio.",
+        "Solo el grupo de 0,1 % mostró mejoría estadísticamente significativa del índice de melanina, de 6,5 %."
+      ],
+      "interpretation": "Aporta contexto clínico para el retinaldehído en las dos formulaciones y pautas estudiadas. No demuestra que 0,05 % y 0,1 % sean equivalentes ni que un producto diferente al 0,06 % produzca los mismos cambios.",
+      "limitations": "Muestra pequeña y solo mujeres coreanas. El resumen disponible compara dos tratamientos activos y no describe un brazo de vehículo inerte; la mejoría desde inicio no aísla el efecto del retinaldehído frente a la base. Texto completo no accesible en esta revisión. El artículo declara ausencia de conflictos de interés.",
+      "source": "Kwon HS et al. (2018). Efficacy and safety of retinaldehyde 0.1% and 0.05% creams used to treat photoaged skin: A randomized double-blind controlled trial. Journal of Cosmetic Dermatology. DOI 10.1111/jocd.12551.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29663701/",
+      "tags": ["retinoides"]
+    },
+    {
+      "slug": "retinol-estabilizado-01-fotodano",
+      "title": "Retinol estabilizado al 0,1 % en una crema facial",
+      "description": "Un ensayo de cara dividida comparó una crema hidratante con retinol al 0,1 % y su vehículo durante ocho semanas.",
+      "insight": "La formulación estudiada superó al vehículo en evaluaciones de líneas, pigmentación, elasticidad, firmeza y fotodaño global al final de ocho semanas. La concentración es diez veces menor que la de varios productos al 1 % del catálogo.",
+      "method": [
+        {"label": "Diseño", "value": "Aleatorizado, doble ciego, cara dividida y controlado con vehículo"},
+        {"label": "Participantes", "value": "Mujeres con fotodaño facial moderado; el resumen informa 36 con activo y 28 con vehículo"},
+        {"label": "Duración", "value": "8 semanas; aplicación una vez al día"}
+      ],
+      "findings": [
+        "A las ocho semanas, la crema con retinol fue significativamente mejor que el vehículo en líneas y arrugas, pigmentación, elasticidad, firmeza y fotodaño global.",
+        "Varias diferencias ya se observaron a la cuarta semana y progresaron hasta la octava.",
+        "El resumen no aporta magnitudes absolutas de cambio ni cifras de eventos adversos para estas comparaciones."
+      ],
+      "interpretation": "Apoya el efecto de una formulación estabilizada con retinol al 0,1 % frente a su vehículo. Sirve como contexto del ingrediente; no prueba SkinCeuticals Retinol 1.0, Obagi 360 Retinol 1.0, Revision Retinol Complete 1.0 ni fórmulas con concentraciones distintas.",
+      "limitations": "Solo ocho semanas, población femenina y crema concreta. El resumen describe números 36 y 28 en un diseño de cara dividida sin aclarar completamente cómo se distribuyeron los análisis; el texto completo no estuvo disponible en esta revisión. La primera autora estaba afiliada a Johnson & Johnson Consumer Companies.",
+      "source": "Tucker-Samaras S et al. (2009). A stabilized 0.1% retinol facial moisturizer improves the appearance of photodamaged skin in an eight-week, double-blind, vehicle-controlled study. Journal of Drugs in Dermatology. PMID 19852122.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19852122/",
+      "tags": ["retinoides"]
+    },
+    {
+      "slug": "protector-solar-diario-envejecimiento",
+      "title": "Uso diario de protector solar y envejecimiento visible",
+      "description": "Un ensayo comunitario australiano comparó el uso diario de un protector solar de amplio espectro con su uso a discreción durante cuatro años y medio.",
+      "insight": "La progresión del fotoenvejecimiento medido en el dorso de la mano fue menor con uso diario: odds relativas 0,76 (IC 95 %: 0,59–0,98) frente al uso discrecional. El ensayo evalúa el hábito de fotoprotección y no la eficacia de un protector comercial actual.",
+      "method": [
+        {"label": "Diseño", "value": "Ensayo aleatorizado comunitario, factorial con betacaroteno; evaluadores enmascarados"},
+        {"label": "Participantes", "value": "903 adultos menores de 55 años en Nambour, Australia"},
+        {"label": "Duración", "value": "4,5 años; comparación entre aplicación diaria y discrecional"}
+      ],
+      "findings": [
+        "El grupo de aplicación diaria no mostró un aumento detectable del grado de fotoenvejecimiento durante el seguimiento.",
+        "La progresión del fotoenvejecimiento fue 24 % menor en términos de odds relativas frente al grupo de uso discrecional (0,76; IC 95 %: 0,59–0,98).",
+        "La suplementación con betacaroteno no mostró un efecto global en el desenlace principal."
+      ],
+      "interpretation": "Es evidencia de beneficio del uso regular de protector solar de amplio espectro para el fotoenvejecimiento. Puede respaldar la recomendación general de uso diario en fichas de fotoprotectores, sin validar el SPF, la protección UVA o la seguridad de un SKU peruano concreto.",
+      "limitations": "Estudio realizado en una comunidad australiana y desenlace de microtopografía de la mano; faltaron datos de desenlace y la potencia para efectos moderados fue limitada. El estudio no identifica ninguno de los protectores del catálogo. Financiación principal pública australiana.",
+      "source": "Hughes MCB et al. (2013). Sunscreen and prevention of skin aging: a randomized trial. Annals of Internal Medicine. DOI 10.7326/0003-4819-158-11-201306040-00002.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+      "tags": ["fotoproteccion"]
+    },
+    {
+      "slug": "mexoryl-400-fotoprotector-china",
+      "title": "Fotoprotector con Mexoryl 400 en adultos de China",
+      "description": "Un estudio de un solo centro siguió durante cuatro semanas el uso de una fórmula con Mexoryl 400 y otros filtros solares.",
+      "insight": "En 60 personas que completaron el seguimiento, bajaron el índice de melanina y la pérdida de agua y aumentó la hidratación frente al inicio. Sin un grupo sin producto o con filtro alternativo, el estudio no aísla el efecto del Mexoryl 400 ni verifica el UVMune 400 vendido en Perú.",
+      "method": [
+        {"label": "Diseño", "value": "Un centro; mediciones antes y después, sin comparador concurrente sin producto"},
+        {"label": "Participantes", "value": "60 adultos chinos de 18–44 años; 30 con piel sensible declarada"},
+        {"label": "Duración", "value": "4 semanas; aplicación facial matutina y reaplicación vespertina"}
+      ],
+      "findings": [
+        "El índice de melanina bajó 13,49 % y la pérdida transepidérmica de agua 12,74 % al día 28 respecto del inicio.",
+        "La hidratación del estrato córneo aumentó 38,44 % y la medida de rojez bajó 9,84 % en el mismo periodo.",
+        "Los autores no comunicaron reacciones adversas durante las cuatro semanas evaluadas."
+      ],
+      "interpretation": "Describe cambios observados con una fórmula que combinaba Mexoryl 400, varios filtros UVA/UVB, glicerina y vitamina E. El artículo no nombra la variante comercial Anthelios UVMune 400 Invisible Fluid ni demuestra equivalencia de su INCI con la presentación peruana. Tampoco mide el SPF o UVA-PF del SKU peruano.",
+      "limitations": "Sin asignación aleatoria a intervención frente a control ni comparador concurrente sin producto. Estudio de un centro, cuatro semanas en invierno y rutina concomitante de limpiador e hidratante. El resultado no permite atribuir los cambios al filtro Mexoryl 400 aislado. Los autores estaban afiliados a L'Oréal China.",
+      "source": "Zhang X et al. (2024). Evaluation of the efficacy of a sunscreen containing ultra-long UVA1 and other UVR broad-spectrum filters on skin barrier protection and melanin content reduction in Chinese adults: A single-center study. Health Science Reports. DOI 10.1002/hsr2.1923.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38405170/",
+      "tags": ["fotoproteccion", "barrera"]
+    },
+    {
+      "slug": "te-verde-quitosano-piel-facial",
+      "title": "Extracto de té verde encapsulado en quitosano",
+      "description": "Un ensayo de cara dividida comparó durante ocho semanas una emulsión con micropartículas de té verde y su vehículo en 29 mujeres.",
+      "insight": "La formulación con té encapsulado mostró mayor elasticidad a la cuarta semana y menor índice de melanina a la sexta que el vehículo. Es una emulsión experimental distinta de AMOREPACIFIC Vintage Single Extract Essence.",
+      "method": [
+        {"label": "Diseño", "value": "Aleatorizado, doble ciego, cara dividida y controlado con vehículo"},
+        {"label": "Participantes", "value": "29 mujeres"},
+        {"label": "Duración", "value": "8 semanas; evaluación facial cada 2 semanas"}
+      ],
+      "findings": [
+        "La elasticidad R2 a la semana 4 fue 0,748 ± 0,05 con la emulsión activa frente a 0,722 ± 0,05 con vehículo.",
+        "El índice de melanina a la semana 6 fue 282,70 ± 59,62 con el activo y 295,60 ± 58,81 con vehículo.",
+        "Los autores describieron menos arrugas en las fotografías del lado tratado y no observaron signos de irritación en ninguno de los dos lados."
+      ],
+      "interpretation": "El ensayo respalda la investigación de una formulación específica de té verde encapsulado en micropartículas de quitosano. No prueba que el extracto de té por sí solo ni una esencia comercial con vehículo distinto reproduzca esos resultados.",
+      "limitations": "Solo 29 mujeres y ocho semanas. El vehículo de quitosano puede modificar la entrega del extracto; no es equivalente a AMOREPACIFIC Vintage Single Extract Essence. El texto completo no estuvo disponible en esta revisión; el resumen informa ausencia de conflictos de interés.",
+      "source": "Wisuitiprot W et al. (2022). Effect of green tea extract loaded chitosan microparticles on facial skin: A split-face, double-blind, randomized placebo-controlled study. Journal of Cosmetic Dermatology. DOI 10.1111/jocd.14707.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34965006/",
+      "tags": ["antioxidantes"]
+    },
+    {
+      "slug": "centella-ceramida-trabajadores-batik",
+      "title": "Centella o ceramida en piel seca de trabajadores",
+      "description": "Un ensayo doble ciego comparó cremas con Centella asiatica o ceramida en manos y brazos de trabajadores de batik con sequedad cutánea.",
+      "insight": "En 30 trabajadores, ambas cremas se asociaron con mejoras de medidas de hidratación durante cuatro semanas; el estudio no encontró diferencia significativa entre ellas. No evaluó PURITO Wonder Releaf Centella Serum ni su uso facial.",
+      "method": [
+        {"label": "Diseño", "value": "Ensayo doble ciego; comparación de dos cremas activas"},
+        {"label": "Participantes", "value": "30 trabajadores indonesios de batik con piel seca, sin dermatitis de contacto clínica"},
+        {"label": "Duración", "value": "4 semanas; aplicación dos veces al día en manos y brazos"}
+      ],
+      "findings": [
+        "Con Centella asiatica, mejoraron significativamente la hidratación de palma y dorso de mano y el pH del dorso desde el inicio.",
+        "Con ceramida, mejoraron hidratación, pH y pérdida transepidérmica de agua en determinadas zonas medidas.",
+        "No se halló una diferencia estadísticamente significativa entre las dos cremas para la mejoría de la barrera."
+      ],
+      "interpretation": "Aporta contexto para cremas de centella y ceramidas en sequedad ocupacional de manos y brazos. No autoriza una afirmación de eficacia del sérum facial PURITO ni demuestra prevención de dermatitis de contacto.",
+      "limitations": "Muestra pequeña, exposición ocupacional particular y ausencia de vehículo inerte en el resumen. Formulaciones y zonas diferentes a la ficha de PURITO. El fabricante PT Paragon Technology and Innovation proporcionó financiación y formuló las cremas; los autores declararon no tener conflictos de interés.",
+      "source": "Anggraeni S et al. (2021). Role of Centella asiatica and ceramide in skin barrier improvement: a double blind clinical trial of Indonesian batik workers. Journal of Basic and Clinical Physiology and Pharmacology. DOI 10.1515/jbcpp-2020-0510.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34214362/",
+      "tags": ["barrera", "hidratacion"]
+    },
+    {
+      "slug": "azelaico-retinal-concentrado-imperfecciones",
+      "title": "Concentrado de ácido azelaico al 10 % y retinal al 0,1 %",
+      "description": "Un ensayo de cara dividida comparó un concentrado anhidro con ambos activos frente a su vehículo en piel con tendencia a imperfecciones.",
+      "insight": "En 23 participantes que completaron ocho semanas, la fórmula combinada mejoró textura, irregularidades superficiales y rojez frente al vehículo. El ensayo no separa el efecto del ácido azelaico del retinal y no estudia el sérum Anua.",
+      "method": [
+        {"label": "Diseño", "value": "Prospectivo, aleatorizado, cara dividida y controlado con vehículo"},
+        {"label": "Participantes", "value": "23 personas de 16–49 años completaron; fototipos I–IV"},
+        {"label": "Duración", "value": "8 semanas; concentrado mezclado con hidratante antes de aplicar"}
+      ],
+      "findings": [
+        "La textura mejoró 5,6 % frente al vehículo (P = 0,0016) y las irregularidades superficiales bajaron 12,7 % (P = 0,0053).",
+        "La rojez general bajó 18,1 % frente al vehículo (P = 0,011) y la intensidad máxima de rojez 5,2 % (P = 0,029).",
+        "Los eventos adversos comunicados fueron pocos, leves y transitorios durante el seguimiento."
+      ],
+      "interpretation": "El estudio evalúa una mezcla precisa de 10 % de ácido azelaico y 0,1 % de retinal en un vehículo anhidro; las diferencias frente al control pertenecen a la fórmula completa. La identidad con el sérum Anua Azelaic Acid 10 Hyaluron no está documentada, por lo que el resultado no es evidencia directa de Anua ni de azelaico aislado.",
+      "limitations": "Solo 23 participantes y ocho semanas. El concentrado se mezcló con otra hidratante antes de aplicar; no se aisló cada activo. El texto completo no estuvo accesible en esta revisión. Todos los autores estaban afiliados a Skinome Research AB, fabricante de un concentrado distinto de Anua.",
+      "source": "Gaudicheau C et al. (2026). Efficacy and safety of a novel anhydrous 0.1% retinal and 10% azelaic acid concentrate for blemish-prone skin: An eight-week randomized prospective split-face, vehicle-controlled study. International Journal of Cosmetic Science. DOI 10.1111/ics.70131.",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42572367/",
+      "tags": ["retinoides", "azelaico"]
+    },
+    {
+      "slug": "triple-lipid-barrera-envejecida",
+      "title": "Triple Lipid Restore 2:4:2 y barrera cutánea",
+      "description": "Una evaluación piloto siguió el uso facial de Triple Lipid Restore 2:4:2 y realizó subestudios de barrera en antebrazo.",
+      "insight": "En 55 mujeres que completaron ocho semanas, mejoraron desde el inicio puntuaciones faciales, hidratación y pérdida de agua. En subestudios de antebrazo, las zonas tratadas mostraron recuperación de barrera más rápida que zonas sin tratar tras retirar cinta adhesiva. El seguimiento facial no tuvo grupo comparador.",
+      "method": [
+        {"label": "Diseño", "value": "Piloto facial antes y después; subestudios de antebrazo con zonas sin tratar"},
+        {"label": "Participantes", "value": "59 mujeres de 55–75 años inscritas; 55 completaron el seguimiento facial"},
+        {"label": "Duración", "value": "8 semanas de uso facial dos veces al día; protocolos breves de antebrazo"}
+      ],
+      "findings": [
+        "La evaluación facial mostró mejorías desde el inicio en nueve atributos a semanas 4 y 8, en hidratación a semanas 4 y 8 y en TEWL a semana 8.",
+        "En un subgrupo, los lípidos recogidos con cinta adhesiva mostraron aumento de ceramidas totales y colesterol después de ocho semanas.",
+        "En antebrazo, la pérdida de agua fue menor en zonas tratadas que sin tratar durante la recuperación posterior a la retirada repetida de cinta adhesiva."
+      ],
+      "interpretation": "El texto original identifica Triple Lipid Restore 2:4:2 de SkinCeuticals, por lo que es evidencia del producto ensayado. La comparación en antebrazo apoya una respuesta de barrera en ese modelo; los cambios faciales son antes/después y no prueban superioridad frente a otra crema. Falta verificar que la presentación peruana conserve la fórmula estudiada en 2016.",
+      "limitations": "Piloto de un solo centro, población femenina de 55–75 años y ocho semanas. Sin vehículo concurrente en rostro; el control de antebrazo fue piel sin tratar, no una crema comparadora. Varios autores eran empleados de L'Oréal/SkinCeuticals y la investigadora principal era consultora de SkinCeuticals.",
+      "source": "Sundaram H et al. (2016). Pilot Evaluation of a Novel Topical Formulation Containing High Level, Cholesterol-Dominant, Physiological Lipids for Specific Targeting of Skin Barrier Deficits in Aging Skin. Journal of Drugs in Dermatology 15(12):1513–1523.",
+      "sourceUrl": "https://www.jddonline.com/articles/pilot-evaluation-of-a-novel-topical-formulation-containing-high-level-cholesterol-dominant-physiolog-S1545961616P1513X",
+      "tags": ["barrera", "hidratacion"]
+    }
+  ]
+}

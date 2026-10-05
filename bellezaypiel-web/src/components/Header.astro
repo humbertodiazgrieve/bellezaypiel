@@ -14,12 +14,12 @@ const navItems = [
 ];
 ---
 
-<header style="border-bottom: 1px solid var(--color-divider);">
-  <div style="display:flex;align-items:center;gap:26px;padding:22px 56px;max-width:1280px;margin:0 auto;">
-    <a href="/" style="font-family:var(--font-heading);font-size:21px;letter-spacing:-.02em;color:var(--color-text);text-decoration:none;">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="/">
       bellza<span style="color:var(--color-accent);">y</span>piel
     </a>
-    <nav style="display:flex;gap:22px;font-size:14.5px;font-weight:600;margin-left:10px;">
+    <nav class="site-nav">
       {navItems.map(item => (
         <a 
           href={item.href} 
@@ -31,13 +31,33 @@ const navItems = [
         </a>
       ))}
     </nav>
-    <div style="margin-left:auto;display:flex;gap:12px;align-items:center;">
-      <button type="button" aria-label="Buscar" style="width:36px;height:36px;border-radius:999px;border:1px solid var(--color-divider);background:transparent;cursor:pointer;display:grid;place-content:center;">
+    <div class="site-header-actions">
+      <button class="search-button" type="button" aria-label="Buscar">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
       </button>
-      <a href="/rutina/" style="display:inline-flex;align-items:center;gap:6px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:14px;padding:10px 20px;border-radius:999px;text-decoration:none;">
+      <a class="routine-button" href="/rutina/">
         Armar mi rutina
       </a>
     </div>
   </div>
 </header>
+
+<style>
+  .site-header{border-bottom:1px solid var(--color-divider)}
+  .site-header-inner{display:flex;align-items:center;gap:26px;padding:22px 56px;max-width:1280px;margin:0 auto}
+  .site-brand{font-family:var(--font-heading);font-size:21px;letter-spacing:-.02em;color:var(--color-text);text-decoration:none;white-space:nowrap}
+  .site-nav{display:flex;flex-wrap:wrap;gap:22px;font-size:14.5px;font-weight:600;margin-left:10px;min-width:0}
+  .site-header-actions{margin-left:auto;display:flex;gap:12px;align-items:center;flex-shrink:0}
+  .search-button{width:36px;height:36px;flex:0 0 36px;border-radius:999px;border:1px solid var(--color-divider);background:transparent;cursor:pointer;display:grid;place-content:center}
+  .routine-button{display:inline-flex;align-items:center;gap:6px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:14px;padding:10px 20px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  @media(max-width:760px){
+    .site-header-inner{padding:18px 24px;gap:15px;flex-wrap:wrap}
+    .site-nav{order:3;flex:1 0 100%;margin-left:0;gap:10px 16px}
+  }
+  @media(max-width:390px){
+    .site-header-inner{padding-inline:18px}
+    .site-header-actions{gap:8px}
+    .routine-button{font-size:12px;padding:9px 13px}
+    .site-nav{font-size:13px;gap:8px 13px}
+  }
+</style>

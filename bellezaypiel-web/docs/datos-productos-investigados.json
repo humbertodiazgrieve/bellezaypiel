@@ -1,0 +1,417 @@
+{
+  "fechaConsulta": "2026-10-04",
+  "fuenteDeVerdad": "docs/investigacion-productos.md",
+  "productos": [
+    {
+      "slug": "skinceuticals-ce-ferulic",
+      "nombreOficial": "C E Ferulic with 15% L-Ascorbic Acid",
+      "urlOficial": "https://intl.skinceuticals.com/default/c-e-ferulic-with-15-l-ascorbic-acid/S17.html",
+      "inciEstado": "pendiente",
+      "mercadoVersion": "Internacional; confirmar versión peruana",
+      "concentracionDeclarada": "15% L-ascórbico; 1% alfa-tocoferol; 0,5% ácido ferúlico",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://www.skinceuticals.com/skincare/vitamin-c-serums/c-e-ferulic-with-15-l-ascorbic-acid/S17.html/"
+      ],
+      "observaciones": "La PDP muestra insignia Fragrance-Free pero el INCI indexado incluye Fragrance/Parfum; ausencia de fragancia no verificable."
+    },
+    {
+      "slug": "medik8-crystal-retinal-6",
+      "nombreOficial": "Crystal Retinal 6",
+      "urlOficial": "https://www.medik8.com/crystal-retinal-6.html",
+      "inciEstado": "completo",
+      "mercadoVersion": "EE. UU./Europa; el fabricante advierte variaciones regionales",
+      "concentracionDeclarada": "0,06% retinaldehído",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://us.medik8.com/products/crystal-retinal?variant=36716424593559",
+        "https://eu.medik8.com/products/crystal-retinal%C2%AE?variant=64630649618809"
+      ],
+      "observaciones": "Usar el INCI del envase peruano para la ficha final; el estudio de producto de 33 participantes/12 semanas requiere informe primario.",
+      "inciTexto": "Water, Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cyclodextrin, Cetearyl Alcohol, Sorbitan Olivate, Tocopheryl Acetate, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hydroxyacetophenone, 3-O-Ethyl Ascorbic Acid, Phenoxyethanol, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus Seed Oil, Pentylene Glycol, Daucus Carota Sativa (Carrot) Seed Oil, Retinal, Alumina, Isostearic Acid, Lecithin, Sodium Polyaspartate, Polyglyceryl-3 Polyricinoleate, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Polyhydroxystearic Acid, Disodium EDTA, Ethylhexylglycerin, Stearic Acid, Polysorbate 60, Sorbitan Isostearate, BHT, Vanilla Planifolia Fruit Extract, Dipteryx Odorata Bean Extract, Coumarin, Red 4, Titanium Dioxide/CI 77891."
+    },
+    {
+      "slug": "skinbetter-alpharet-overnight-cream",
+      "nombreOficial": "AlphaRet Overnight Cream",
+      "urlOficial": "https://www.skinbetter.com/shop-skincare/product-category/anti-aging/alpharet-overnight-cream-M001.html",
+      "inciEstado": "pendiente",
+      "mercadoVersion": "Internacional; confirmar presentación peruana",
+      "concentracionDeclarada": "No declarada; AlphaRet combina retinoide y AHA",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://www.skinbetter.com/shop-skincare/product-category/anti-aging/intensive-alpharet-overnight-cream-M002.html"
+      ],
+      "observaciones": "La marca indica estudiar el envase para el INCI vigente; estudio comparativo de 12 semanas pendiente de informe."
+    },
+    {
+      "slug": "skinceuticals-retinol-1-0",
+      "nombreOficial": "Retinol 1.0",
+      "urlOficial": "https://www.skinceuticals.com/skincare/retinol-creams/retinol-1.0/S70.html",
+      "inciEstado": "completo",
+      "mercadoVersion": "Internacional; confirmar Perú",
+      "concentracionDeclarada": "1% retinol puro",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://intl.skinceuticals.com/en_IN/retinol-creams/retinol-1.0-face-cream/S70.html?dwvar_S70_size=30ml+-+US"
+      ],
+      "observaciones": "La PDP ofrece el control de INCI, pero la lista completa no fue recuperable de forma estable.",
+      "inciTexto": "Water, Dipropylene Glycol, Glycerin, Pentylene Glycol, 1,2-Hexanediol, Niacinamide, Acetyl Hexapeptide-8, Copper Tripeptide-1, sh-Polypeptide-121, Dipeptide Diaminobutyroyl Benzylamide Diacetate, Oligopeptide-68, Palmitoyl Tripeptide-8, Allantoin, Sodium Hyaluronate, Acetyl Glucosamine, Serine, Alanine, Glycine, Threonine, Arginine, Proline, Betaine, Sodium PCA, Sodium Lactate, PCA, Glutamic Acid, Lysine HCl, Tocopherol, Dextran, Glycine Soja (Soybean) Oil, Hydrogenated Lecithin, Ammonium Acryloyldimethyltaurate/VP Copolymer, Polyacrylate Crosspolymer-6, Butylene Glycol, Xanthan Gum, Ethylhexylglycerin, Adenosine, Polyquaternium-51, Disodium EDTA, Citric Acid, Caprylyl Glycol, t-Butyl Alcohol, Potassium Sorbate, Sodium Oleate."
+    },
+    {
+      "slug": "revision-skincare-retinol-1-percent",
+      "nombreOficial": "Retinol Complete 1.0",
+      "urlOficial": "https://revisionskincare.com/products/retinol-complete-1-0",
+      "inciEstado": "completo",
+      "mercadoVersion": "EE. UU.; confirmar Perú",
+      "concentracionDeclarada": "1% retinol",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP publica INCI y resultados de estudios de marca; protocolo completo pendiente.",
+      "inciTexto": "Water/Aqua/Eau, Butylene Glycol, Glycerin, Butylene Glycol Dicaprylate/Dicaprate, Cetyl Ethylhexanoate, Squalane, Pentaerythrityl Tetraisostearate, Dicaprylyl Carbonate, Behenyl Alcohol, Dimethicone, Hydroxypropyl Bispalmitamide MEA, Stearic Acid, Betaine, Mannitol, C14-22 Alcohols, Palmitic Acid, Hydroxypropyl Bislauramide MEA, Arachidyl Alcohol, Cholesterol, Polyacrylate-13, C12-20 Alkyl Glucoside, Allantoin, Arachidyl Glucoside, Niacinamide, Ceramide NP, Glyceryl Caprylate, Ethylhexylglycerin, Hydrogenated Polyisobutene, Carbomer, Tromethamine, Dimethiconol, Polyglyceryl-10 Laurate, Hydrogenated Lecithin, Ethylhexyl Palmitate, Acrylates/Ammonium Methacrylate Copolymer, Sorbitan Isostearate, Silica, Phytosphingosine, Sphingolipids, Arachidic Acid, Tocopherol, Oleic Acid."
+    },
+    {
+      "slug": "dr-dennis-gross-advanced-retinol-ferulic",
+      "nombreOficial": "Advanced Retinol + Ferulic Texture Renewal Serum",
+      "urlOficial": "https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html",
+      "inciEstado": "completo",
+      "mercadoVersion": "EE. UU.; confirmar Perú",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "La marca declara estudio de una semana; faltan informe y concentraciones de las formas de retinol.",
+      "inciTexto": "Aqua/Water, Sodium Glycolate, Glycolic Acid, Cetearyl Olivate, Pentylene Glycol, Cyclopentasiloxane, Isohexadecane, Sorbitan Olivate, Tetrahexyldecyl Ascorbate, Glycerin, Ceresin, Glycol Palmitate, Butylene Glycol, Niacinamide, Squalane, Methyl Gluceth-20, Ethyl Lactyl Retinoate, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Ceramide NP, Hyaluronic Acid, Ubiquinone, Tocopherol, Bisabolol, Tocopheryl Acetate, Superoxide Dismutase, Butyrospermum Parkii (Shea) Butter, Allantoin Glycyrrhetinic Acid, Sodium PCA, Panthenol, Camellia Sinensis Leaf Extract, Portulaca Oleracea Extract, Linoleic Acid, Cholesterol, Linolenic Acid, Magnesium Aluminum Silicate, Dimethyl Isosorbide, Dimethicone, Glyceryl Stearate, PEG-100 Stearate, Steareth-2, Hydroxyethylcellulose, Acacia Senegal Gum, Xanthan Gum, Hydrated Silica, Carbomer, Polysorbate 20, Disodium EDTA, Ethylhexylglycerin, Phenoxyethanol, Titanium Dioxide (CI 77891). La marca indica revisar el envase para la lista más actual."
+    },
+    {
+      "slug": "skinceuticals-triple-lipid-restore",
+      "nombreOficial": "Triple Lipid Restore 2:4:2",
+      "urlOficial": "https://intl.skinceuticals.com/en_IN/anti-aging-creams/triple-lipid-restore-2-4-2-face-cream/S09.html?dwvar_S09_size=48ml+INTL",
+      "inciEstado": "completo",
+      "mercadoVersion": "Internacional/US; confirmar Perú",
+      "concentracionDeclarada": "2% ceramidas; 4% colesterol; 2% ácidos grasos",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://www.skinceuticals.com/skincare/moisturizers/triple-lipid-restore-2-4-2/S09.html"
+      ],
+      "observaciones": "PDP ofrece See full ingredient list, pero no fue recuperable en el rastreo.",
+      "inciTexto": "Water (Aqua), Glyceryl Stearate, Allyl Methacrylates Crosspolymer, Isosorbide Dicaprylate, Glycerin, Cyclopentasiloxane, Ethylhexyl Palmitate, Caprylic/Capric Triglyceride, PEG-100 Stearate, Bakuchiol, Biosaccharide Gum-1, Retinol, Ubiquinone, Tetrahexyldecyl Ascorbate, Squalane, Ophiopogon Japonicus Root Extract, Glyceryl Caprylate, Tocopherol, Phenoxyethanol, Disodium EDTA, Cetyl Alcohol, Sesamum Indicum (Sesame) Seed Extract, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Polysorbate 20, Butylene Glycol, Chlorphenesin, Triethanolamine, Xanthan Gum, Tocopheryl Acetate, Benzoic Acid, Sorbic Acid, Dimethyl Isosorbide, Fragrance (Parfum)."
+    },
+    {
+      "slug": "augustinus-bader-the-rich-cream",
+      "nombreOficial": "The Rich Cream",
+      "urlOficial": "https://augustinusbader.com/en-us/products/the-rich-cream",
+      "inciEstado": "completo",
+      "mercadoVersion": "US/Internacional; confirmar Perú",
+      "concentracionDeclarada": "No declarada; TFC8®",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://augustinusbader.com/en-int/products/the-rich-cream"
+      ],
+      "observaciones": "Formatos documentados: 15, 50 y 100 ml según PDP/soporte.",
+      "inciTexto": "Water/Aqua/Eau, Propylene Glycol, Dimethyl Isosorbide, Polyglyceryl-10 Laurate, Glycerin, Ethoxydiglycol, Lactic Acid, Hydroxypropyl Starch Phosphate, Mandelic Acid, Retinol, Bakuchiol, Nephelium Lappaceum Leaf Extract, Ferulic Acid, Squalane, Linoleic Acid, Salicylic Acid, Salix Alba (Willow) Bark Extract, Phospholipids, Soy Isoflavones, Sodium Hyaluronate, Saccharide Isomerate, Ubiquinone, Sodium PCA, Hexylresorcinol, Quercetin, Adenosine, Morus Alba Bark Extract, Panthenol, Glycolic Acid, Maltodextrin, Xanthan Gum, Leuconostoc/Radish Root Ferment Filtrate, Caprylic/Capric Triglyceride, Potassium Hydroxide, Polysorbate 20, Sodium Phytate, Citric Acid, Sodium Citrate, Phenoxyethanol, Sodium Benzoate, Potassium Sorbate."
+    },
+    {
+      "slug": "dr-barbara-sturm-face-cream-rich",
+      "nombreOficial": "FACE CREAM RICH",
+      "urlOficial": "https://eu.drsturm.com/face-cream-rich/",
+      "inciEstado": "pendiente",
+      "mercadoVersion": "Europa/US; confirmar Perú",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://www.drsturm.com/face-cream-rich/"
+      ],
+      "observaciones": "PDP muestra 20 y 50 ml; stock variable por región."
+    },
+    {
+      "slug": "skinceuticals-a-g-e-interrupter-advanced",
+      "nombreOficial": "A.G.E. Interrupter Advanced Cream",
+      "urlOficial": "https://www.skinceuticals.com/skincare/anti-aging-creams/a.g.e.-interrupter-advanced/S117.html",
+      "inciEstado": "completo",
+      "mercadoVersion": "US/Internacional; confirmar Perú",
+      "concentracionDeclarada": "18% Proxylane; 4,25% flavonoides; ácido glicirretínico 0,1%/1% inconsistente",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP no expone INCI completo; contradicción interna de concentración del ácido glicirretínico.",
+      "inciTexto": "Aqua/Water/Eau, Coco-Caprylate/Caprate, Helianthus Annuus (Sunflower) Seed Oil, Squalane, Glycerin, Argania Spinosa Kernel Oil, Ethyl Oleate, Persea Gratissima (Avocado) Oil, Polyglyceryl-4 Oleate, Magnesium Sulfate, Oenothera Biennis (Evening Primrose) Oil, Panthenol, Polyglyceryl-6 Oleate, Zinc PCA, Polyhydroxystearic Acid, Butylene Glycol, Butyrospermum Parkii (Shea) Butter, Potassium Sorbate, Sodium Benzoate, Tocopherol, Sodium Hyaluronate, Hydrolyzed Rice Protein, Maltodextrin, Citric Acid, Camellia Sinensis Leaf Extract, Hydrogenated Lecithin, Tocopheryl Acetate, Xanthan Gum, Alanyl Glutamine, Arginine, Oligopeptide-177, Phenylalanine, Sisymbrium Irio Seed Oil, Sodium Chloride, Dextran, Palmitoyl Tripeptide-8."
+    },
+    {
+      "slug": "la-roche-posay-anthelios-uvmune-400-fluid",
+      "nombreOficial": "Anthelios UVMune 400 Invisible Fluid SPF50+",
+      "urlOficial": "https://africa.laroche-posay.com/en-za/anthelios/anthelios-invisible-fluid-spf50-plus",
+      "inciEstado": "completo",
+      "mercadoVersion": "África/Europa; filtros e INCI regionales",
+      "concentracionDeclarada": "SPF50+",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "La versión consultada no muestra Mexoryl 400; confirmar envase peruano.",
+      "inciTexto": "Aqua/Water/Eau, Octyldodecanol, Urea, Glycerin, Butyrospermum Parkii (Shea) Butter, Decyl Oleate, Zea Mays (Corn) Germ Oil, C12-15 Alkyl Benzoate, Cetearyl Alcohol, Hydrogenated Vegetable Glycerides, Vitis Vinifera (Grape) Seed Oil, Lactobacillus/Portulaca Oleracea Ferment Extract, Persea Gratissima (Avocado) Oil, Sorbitol, Propanediol, Potassium Cetyl Phosphate, Tocopheryl Acetate, Dimethicone, Phytosterols, Panthenol, Olea Europaea (Olive) Fruit Oil, Leuconostoc/Radish Root Ferment Filtrate, Baicalin, Phenoxyethanol, Hydrogenated Palm Glycerides, Carbomer, Xanthan Gum, Ethylhexylglycerin, Potassium Sorbate, Alcohol, Caprylic/Capric Triglyceride, Ascorbyl Palmitate, Pantolactone, Citric Acid, Ascorbic Acid."
+    },
+    {
+      "slug": "skinceuticals-physical-fusion-uv-defense",
+      "nombreOficial": "Physical Fusion UV Defense SPF 50",
+      "urlOficial": "https://www.skinceuticals.com/skincare/sunscreens/physical-fusion-uv-defense-sunscreen-spf-50/S54.html",
+      "inciEstado": "sin_inci",
+      "mercadoVersion": "US/Internacional; confirmar Perú",
+      "concentracionDeclarada": "5% óxido de zinc; 6% dióxido de titanio; SPF50",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "No confundir con Sheer Physical UV Defense, que figura discontinuado."
+    },
+    {
+      "slug": "elizabeth-arden-prevage-anti-aging-daily-serum",
+      "nombreOficial": "PREVAGE Anti-Aging Daily Serum 2.0",
+      "urlOficial": "https://www.elizabetharden.com/products/prevage-anti-aging-daily-serum-2-0",
+      "inciEstado": "completo",
+      "mercadoVersion": "US; confirmar Perú",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP declara estudios de 32 y 55 mujeres; tamaño de presentación debe confirmarse.",
+      "inciTexto": "Aqua/Water, Alcohol Denat., Diisopropyl Sebacate, Silica, Isopropyl Myristate, Ethylhexyl Salicylate, Ethylhexyl Triazone, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Butyl Methoxydibenzoylmethane, Glycerin, C12-22 Alkyl Acrylate/Hydroxyethylacrylate Copolymer, Propanediol, Drometrizole Trisiloxane, Perlite, Tocopherol, Caprylic/Capric Triglyceride, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Caprylyl Glycol, Hydroxyethylcellulose, Terephthalylidene Dicamphor Sulfonic Acid, Triethanolamine, Trisodium Ethylenediamine Disuccinate, Parfum/Fragrance."
+    },
+    {
+      "slug": "neostrata-triple-firming-neck-cream",
+      "nombreOficial": "Triple Firming Neck Cream",
+      "urlOficial": "https://www.neostrata.com/products/triple-firming-neck-cream",
+      "inciEstado": "pendiente",
+      "mercadoVersion": "US; producto original discontinuado",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://www.neostrata.com/products/new-triple-firming-neck-cream-with-microdipeptide229%C2%AE"
+      ],
+      "observaciones": "El reemplazo MicroDiPeptide229® tiene fórmula distinta."
+    },
+    {
+      "slug": "obagi360-retinol-1-0",
+      "nombreOficial": "Obagi360 Retinol 1.0",
+      "urlOficial": "https://www.obagi.com/products/obagi360-retinol-1-0-serum-fine-lines-wrinkles",
+      "inciEstado": "completo",
+      "mercadoVersion": "US; confirmar Perú",
+      "concentracionDeclarada": "1.0 retinol declarado",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP no muestra tamaño estable; listas profesionales indican 1 oz.",
+      "inciTexto": "Aqua/Water/Eau, PEG-8, Dimethicone, Cyclopentasiloxane, Butylene Glycol, C12-15 Alkyl Benzoate, Glycerin, Tetrahydroxypropyl Ethylenediamine, Dimethicone Crosspolymer, Ascorbyl Glucoside, Propanediol, Hydrogenated Lecithin, Ammonium Acryloyldimethyltaurate/VP Copolymer, C12-20 Alkyl Glucoside, C14-22 Alcohols, Caprylyl/Capryl Glucoside, Carbomer, Cassia Angustifolia Seed Polysaccharide, Cetyl Palmitate, Citric Acid, Cyclohexasiloxane, Dimethicone/Vinyl Dimethicone Crosspolymer, Dimethylmethoxy Chromanol, Ergothioneine, Hexylene Glycol, Hibiscus Abelmoschus Seed Extract, Hydrogenated Phosphatidylcholine, Hydroxydecyl Ubiquinone, Hydroxyethylcellulose, Lauryl Glucoside, Lespedeza Capitata Leaf/Stem Extract, Mica, Myristyl Glucoside, Paeonia Lactiflora Root Extract, Palmitoyl Tetrapeptide-7, Palmitoyl Tripeptide-1, PEG-100 Stearate, PEG-40 Hydrogenated Castor Oil, Peucedanum Graveolens (Dill) Extract, Phenylethyl Resorcinol, Polyacrylate Crosspolymer-6, Polyglyceryl-6 Laurate, Polyisobutene, Polyphosphorylcholine Glycol Acrylate, Polyquaternium-51, Polysorbate 20, Sclareolide, Silica, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Sodium Hyaluronate, Sodium Laureth Sulfate, Sodium PCA, Tocopherol, Trehalose, Urea, Xanthan Gum, Zingiber Officinale (Ginger) Root Extract, Hydroxycitronellal, Benzoic Acid, Chlorphenesin, Phenoxyethanol, Sorbic Acid, Red 4 (CI 14700), Titanium Dioxide (CI 77891), Yellow 5 (CI 19140). La página también muestra una versión indexada con cambios de orden y conservantes; validar el envase."
+    },
+    {
+      "slug": "sulwhasoo-first-care-activating-serum-vi",
+      "nombreOficial": "First Care Activating Serum VI",
+      "urlOficial": "https://int.sulwhasoo.com/products/first-care-activating-serum-vi",
+      "inciEstado": "completo",
+      "mercadoVersion": "Internacional/US; confirmar Perú",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://us.sulwhasoo.com/products/first-care-activating-serum?variant=41665230798893"
+      ],
+      "observaciones": "Set oficial documenta 90 ml; contiene alcohol denat. y perfume.",
+      "inciTexto": "Acetyl Glucosamine, Ammonium Hydroxide, Aqua/Water/Eau, Butyrospermum Parkii (Shea) Butter, C12-15 Alkyl Benzoate, Caprylyl Glycol, Caramel, Carbomer, Ceteareth-20, Cetearyl Alcohol, Chlorphenesin, Cyclohexasiloxane, Cyclopentasiloxane, Dimethicone, Dimethiconol, Disodium EDTA, Ethoxydiglycol, Ethylene Brassylate, Glycerin, Glyceryl Stearate, Hydrogenated Palm Glycerides, Hydrogenated Palm Kernel Glycerides, Isobutyl Methyl Tetrahydropyranol, Isocetyl Stearoyl Stearate, Isopropyl Myristate, Isostearic Acid, Lecithin, Malus Domestica Fruit Cell Culture Extract, Methyl Decenol, Methyldihydrojasmonate, Nylon-12, Palmitoyl Glycine, PEG-100 Stearate, PEG-40 Stearate, Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate, Phenoxyethanol, Polymethylsilsesquioxane, Sodium Bisulfite, Tocopheryl Acetate, Triethyl Citrate, Xanthan Gum, Yellow 5 (CI 19140)."
+    },
+    {
+      "slug": "sulwhasoo-timetreasure-renewing-serum",
+      "nombreOficial": "Timetreasure Honorstige Serum",
+      "urlOficial": "https://us.sulwhasoo.com/products/timetreasure-honorstige-serum",
+      "inciEstado": "completo",
+      "mercadoVersion": "US/Internacional; nombre antiguo Renovating/Renewing",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://int.sulwhasoo.com/collections/timetreasure-honorstige"
+      ],
+      "observaciones": "PDP declara estudio de 8 semanas en 31 mujeres asiáticas; stock regional variable.",
+      "inciTexto": "Aqua/Water/Eau, Caprylic/Capric Triglyceride, Glyceryl Stearate, Cyclopentasiloxane, Butylene Glycol, Stearic Acid, Butyrospermum Parkii (Shea) Butter, Polysorbate 60, Stearyl Alcohol, Glycerin, Allyl Methacrylates Crosspolymer, Retinol, Polysorbate 20, Dimethicone, Simmondsia Chinensis (Jojoba) Seed Oil, Chamomilla Recutita (Matricaria) Flower Extract, Hypericum Perforatum Flower Extract, Malva Sylvestris (Mallow) Flower Extract, Salvia Officinalis (Sage) Leaf Extract, Sambucus Nigra Flower Extract, Cyclohexasiloxane, Sorbitol, Tocopheryl Acetate, Ascorbic Acid, Ubiquinone, Sodium Hyaluronate, Propylene Glycol, BHT, Bisabolol, Dimethicone/Vinyl Dimethicone Crosspolymer, Dipotassium Glycyrrhizate, Disodium EDTA, Triethanolamine, Carbomer, Glyceryl Acrylate/Acrylic Acid Copolymer, Caprylyl Glycol, Ethylhexylglycerin, Hexylene Glycol, Phenoxyethanol."
+    },
+    {
+      "slug": "amorepacific-vintage-single-extract-essence",
+      "nombreOficial": "Vintage Single Extract Essence",
+      "urlOficial": "https://us.amorepacific.com/pages/vintage-single-extract-essence-destination",
+      "inciEstado": "completo",
+      "mercadoVersion": "US/AP Beauty; confirmar Perú",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://us.amorepacific.com/products/vintage-single-extract-essence-holiday-set"
+      ],
+      "observaciones": "Set oficial documenta 150 ml; colección actual sin productos y set agotado.",
+      "inciTexto": "Water/Aqua/Eau, Alcohol Denat., Butylene Glycol, Betaine, 1,2-Hexanediol, Bis-PEG-18 Methyl Ether Dimethyl Silane, Glyceryl Polymethacrylate, Propanediol, Carbomer, PPG-13-Decyltetradeceth-24, Tromethamine, Glyceryl Caprylate, Scutellaria Baicalensis Root Extract, Ethylhexylglycerin, Fragrance/Parfum, Adenosine, Limonene, Dextrin, Theobroma Cacao (Cocoa) Extract, Methyl Trimethicone, Disodium EDTA, Xanthan Gum, Cellulose Gum, Carrageenan, Honey/Mel/Miel, Madecassoside, Rehmannia Glutinosa Root Extract, Pentylene Glycol, Dipotassium Glycyrrhizate, 3-O-Ethyl Ascorbic Acid, Taurine, Ophiopogon Japonicus Root Extract, Paeonia Lactiflora Root Extract, Lilium Candidum Bulb Extract, Linalool, Polygonatum Odoratum Rhizome Extract, Biosaccharide Gum-1, Propylene Glycol, Panax Ginseng Root Extract, Nelumbo Nucifera Flower Extract, Natto Gum, Ziziphus Jujuba Fruit Extract, Juglans Regia (Walnut) Seed Extract, Prunus Mume Fruit Extract, Citronellol, Citral, Geraniol, Hydrogenated Lecithin, Tocopherol, Citric Acid."
+    },
+    {
+      "slug": "aestura-atobarrier-365-cream",
+      "nombreOficial": "ATOBARRIER365 CREAM",
+      "urlOficial": "https://int.aestura.com/products/atobarrier365-cream",
+      "inciEstado": "completo",
+      "mercadoVersion": "Internacional/Corea; fórmulas regionales distintas",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://es.aestura.com/products/atobarrier365-cream"
+      ],
+      "observaciones": "Tamaños 80 y 45 ml; validar variante peruana.",
+      "inciTexto": "Water/Aqua/Eau, Dimethicone, Glycerin, Cyclopentasiloxane, Butylene Glycol, Methyl Gluceth-20, Polysilicone-11, Cnidium Officinale Root Water, Angelica Acutiloba Root Water, Cyclohexasiloxane, Methoxy PEG-114/Polyepsilon Caprolactone, PEG-10 Dimethicone, Pentaerythrityl Tetraethylhexanoate, Dimethicone/Vinyl Dimethicone Crosspolymer, Vinyl Dimethicone/Methicone Silsesquioxane Crosspolymer, 1,2-Hexanediol, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Dimethiconol, Carbomer, Phenoxyethanol, Tromethamine, Fragrance/Parfum, Xanthan Gum, Hydrolyzed Ginseng Saponins (Enzyme-Treated Red Ginseng Saponins), Honey/Mel/Miel, Glyceryl Caprylate, Sclerotium Gum, Hydrolyzed Ginseng Saponins (Hydrolyzed White Ginseng Saponins), Hydroxypropyl Cyclodextrin, Nelumbo Nucifera Flower Extract, Polygonatum Officinale Rhizome/Root Extract, Rehmannia Glutinosa Root Extract, Paeonia Albiflora Root Extract, Lilium Candidum Bulb Extract, Ethylhexylglycerin, Disodium EDTA, Camellia Sinensis Leaf Extract, Propanediol, Ganoderma Lucidum (Mushroom) Extract, Sorbitan Isostearate, Polysorbate 60, Panax Ginseng Root Extract, Limonene, Glycine Soja (Soybean) Leaf Extract, Pinus Densiflora Leaf Extract, Glycyrrhiza Uralensis (Licorice) Root Extract, Ophiopogon Japonicus Root Extract, Dextrin, Theobroma Cacao (Cocoa) Extract, Hydrolyzed Proanthocyanidin, Linalool, Nephrite Powder, Cyclodextrin, Eugenol, Citral, Polymethyl Methacrylate, Panax Ginseng Root Protoplasts, Tocopherol."
+    },
+    {
+      "slug": "aestura-atobarrier-365-cream-mist",
+      "nombreOficial": "ATOBARRIER365 CREAM MIST",
+      "urlOficial": "https://int.aestura.com/products/atobarrier-365-cream-mist",
+      "inciEstado": "pendiente",
+      "mercadoVersion": "Internacional; confirmar Perú",
+      "concentracionDeclarada": "10.000 ppm ceramida",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP declara prueba en 30 adultos durante cuatro semanas."
+    },
+    {
+      "slug": "beauty-of-joseon-relief-sun-rice-probiotics",
+      "nombreOficial": "Relief Sun: Rice + Niacinamide (antes Rice + Probiotics)",
+      "urlOficial": "https://beautyofjoseon.com/products/relief-sun-rice-probiotics",
+      "inciEstado": "completo",
+      "mercadoVersion": "Global; actualización de nombre",
+      "concentracionDeclarada": "SPF50+ PA++++",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "La marca afirma que ambas etiquetas son el mismo producto durante la actualización global.",
+      "inciTexto": "Water/Aqua/Eau, Glycerin, Butylene Glycol, Caprylic/Capric Triglyceride, Hydrogenated Poly(C6-14 Olefin), Dimethicone, Cetyl Ethylhexanoate, Hydroxypropyl Bislauramide MEA, 1,2-Hexanediol, Sodium Surfactin, Cholesterol, Glyceryl Caprylate, Disodium EDTA, Ethylhexylglycerin, Behenic Acid, Tocopherol."
+    },
+    {
+      "slug": "round-lab-birch-juice-moisturizing-sunscreen",
+      "nombreOficial": "Birch Moisturizing Sunscreen UVLock SPF45+ / Birch Juice Moisturizing Sun Serum SPF50",
+      "urlOficial": "https://roundlab.com/products/round-lab-birch-moisturizing-sunscreen-spf-50-pa",
+      "inciEstado": "completo",
+      "mercadoVersion": "US/Canadá; dos variantes con fórmulas distintas",
+      "concentracionDeclarada": "SPF45+ UVLock o SPF50 Sun Serum",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://roundlab.com/en-ca/products/birch-juice-moisturizing-sun-serum-spf50"
+      ],
+      "observaciones": "Resolver variante exacta antes de publicar ficha.",
+      "inciTexto": "Aqua, Dibutyl Adipate, Propanediol, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Polymethylsilsesquioxane, Ethylhexyl Triazone, Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (Nano), Niacinamide, Coco-Caprylate/Caprate, Caprylyl Methicone, Diethylhexyl Butamido Triazone, Glycerin, 1,2-Hexanediol, Butylene Glycol, Pentylene Glycol, Behenyl Alcohol, Poly C10-30 Alkyl Acrylate, Polyglyceryl-3 Methylglucose Distearate, Decyl Glucoside, Oryza Sativa (Rice) Extract, Tromethamine, Carbomer, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Sodium Stearoyl Glutamate, Polyacrylate Crosspolymer-6, Ethylhexylglycerin, Adenosine, Xanthan Gum, T-Butyl Alcohol, Tocopherol, Oryza Sativa (Rice) Germ Extract, Camellia Sinensis Leaf Extract, Saccharum Officinarum (Sugarcane) Extract, Macrocystis Pyrifera (Kelp) Extract, Lactobacillus/Pumpkin Ferment Extract, Bacillus/Soybean Ferment Extract, Aspergillus Ferment, Cocos Nucifera (Coconut) Fruit Extract, Panax Ginseng Root Extract, Monascus/Rice Ferment, Lactobacillus/Rice Ferment, Saccharomyces/Rice Ferment Filtrate."
+    },
+    {
+      "slug": "haruharu-wonder-black-rice-hyaluronic-toner",
+      "nombreOficial": "Black Rice Hyaluronic Toner Free of Alcohol & Fragrance",
+      "urlOficial": "https://haruharuwonder.com/pages/p-60",
+      "inciEstado": "completo",
+      "mercadoVersion": "Internacional; 150 ml PDP y 300/30 ml en colección",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "Sin alcohol y sin fragancia.",
+      "inciTexto": "Water, Acrylates Copolymer, Caprylyl Methicone, Sparassis Crispa Extract, Tocopherol, Niacinamide, Polyglyceryl-3 Distearate, Avobenzone, Homosalate, Calcium Aluminum Borosilicate, 1,2-Hexanediol, Octisalate, Butyloctyl Salicylate, Poly C10-30 Alkyl Acrylate, Cetearyl Alcohol, Tromethamine, Glyceryl Stearate Citrate, Betula Platyphylla Japonica Juice, Artemisia Annua Extract, Anthemis Nobilis Flower Oil, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Glycerin, Butylene Glycol, Sodium Hyaluronate, Carbomer, Ethylhexylglycerin, Hyaluronic Acid, Glyceryl Glucoside, Propanediol, Pinus Sylvestris Leaf Oil, Allantoin, Portulaca Oleracea Extract, Sodium Stearoyl Glutamate, Glyceryl Polymethacrylate, Triethoxycaprylylsilane, Pentylene Glycol, Methylpropanediol, Biosaccharide Gum-1, Benzotriazolyl Dodecyl p-Cresol, Diethylhexyl 2,6-Naphthalate, Polymethylsilsesquioxane."
+    },
+    {
+      "slug": "dr-jart-ceramidin-cream",
+      "nombreOficial": "Ceramidin Skin Barrier Moisturizing Cream",
+      "urlOficial": "https://www.drjart.com/product/28258/111504/moisturizers/ceramidintm-skin-barrier-korean-moisturizing-face-cream",
+      "inciEstado": "completo",
+      "mercadoVersion": "US; confirmar Perú",
+      "concentracionDeclarada": "No declarada; cinco ceramidas",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP no expone INCI completo estable.",
+      "inciTexto": "Aqua (Water), Betaine, Glycerin, Propanediol, Scutellaria Baicalensis Root Extract, 1,2-Hexanediol, Aspergillus Ferment, Oryza Sativa Extract, Phyllostachys Pubescens Shoot Bark Extract, Pulsatilla Koreana Extract, Usnea Barbata Extract, Zanthoxylum Piperitum Fruit Extract, Butylene Glycol, Cellulose Gum, Xanthan Gum, Sodium Gluconate, Hyaluronic Acid, Cyclodextrin, Panax Ginseng Root Extract, Beta-Glucan, Tamarindus Indica Seed Polysaccharide, Glucose."
+    },
+    {
+      "slug": "laneige-water-bank-blue-hyaluronic-cream",
+      "nombreOficial": "Water Bank Blue Hyaluronic Intensive Moisturizer",
+      "urlOficial": "https://us.laneige.com/collections/all-products/products/water-bank-blue-hyaluronic-intensive-moisturizer",
+      "inciEstado": "pendiente",
+      "mercadoVersion": "US; nombre de catálogo equivalente",
+      "concentracionDeclarada": "No declarada",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "Tamaños 50 ml, refill y mini 20 ml."
+    },
+    {
+      "slug": "cosrx-the-6-peptide-skin-booster",
+      "nombreOficial": "The 6 Peptide Skin Booster Serum",
+      "urlOficial": "https://www.cosrx.com/collections/monthly-picks/products/the-6-peptide-skin-booster-serum",
+      "inciEstado": "completo",
+      "mercadoVersion": "Global; catálogo usa Collagen Booster Toner",
+      "concentracionDeclarada": "Seis péptidos nombrados; porcentajes no declarados",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "Formatos 150 y 50 ml; 150 ml figuró backordered en la tienda oficial.",
+      "inciTexto": "Water/Aqua/Eau, Butylene Glycol, Cetearyl Alcohol, Glycerin, Hydrogenated Poly(C6-14 Olefin), Diethylhexyl Succinate, 1,2-Hexanediol, Glyceryl Stearate SE, Phytosteryl/Behenyl/Octyldodecyl Lauroyl Glutamate, Triolein, Glyceryl Stearate, Squalane, Methyl Trimethicone, Isononyl Isononanoate, Myristyl Myristate, C10-18 Triglycerides, Lactobacillus Ferment Lysate, Cetearyl Glucoside, Carbomer, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Sodium Stearoyl Glutamate, Tromethamine, Niacinamide, Sodium Metaphosphate, Glyceryl Caprylate, Propanediol, Ethylhexylglycerin, Ceramide NP, Fragrance/Parfum, Caprylyl Glycol, Hydrolyzed Hyaluronic Acid, Sorbitan Isostearate, Sodium Hyaluronate, Dextrin, Asiaticoside, Carthamus Tinctorius (Safflower) Flower Extract, Madecassic Acid, Asiatic Acid, Theobroma Cacao (Cocoa) Extract, Tocopherol, Sodium Hyaluronate Crosspolymer, Hyaluronic Acid, Vegetable Oil/Olus Oil, Adenium Obesum Leaf Cell Extract, Sodium Acetylated Hyaluronate, Acetyl Tetrapeptide-2, Undaria Pinnatifida Extract."
+    },
+    {
+      "slug": "medicube-age-r-booster-pro",
+      "nombreOficial": "AGE-R Booster Pro",
+      "urlOficial": "https://medicube.us/products/age-r-booster-pro",
+      "inciEstado": "no_aplica",
+      "mercadoVersion": "US/Corea; dispositivo",
+      "concentracionDeclarada": "No aplica",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://medicube.us/pages/guide"
+      ],
+      "observaciones": "Confirmar modelo, voltaje, garantía y manual para Perú."
+    },
+    {
+      "slug": "isntree-hyaluronic-acid-water-essence",
+      "nombreOficial": "Hyaluronic Acid Water Essence",
+      "urlOficial": "https://isntree.com/product/%ED%9E%88%EC%95%84%EB%A3%A8%EB%A1%A0-%EC%9B%8C%ED%84%B0-%EC%97%90%EC%84%BC%EC%8A%A4-50ml/154/",
+      "inciEstado": "sin_inci",
+      "mercadoVersion": "Corea; 50 ml",
+      "concentracionDeclarada": "Ocho tipos de ácido hialurónico; porcentajes no publicados",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "PDP coreana no expone INCI completo recuperable."
+    },
+    {
+      "slug": "purito-seoul-wonder-releaf-centella-serum",
+      "nombreOficial": "Wonder Releaf Centella Serum Unscented",
+      "urlOficial": "https://purito.com/product/wonder-releaf-centella-serum-unscented/?sort=best",
+      "inciEstado": "completo",
+      "mercadoVersion": "Corea/Internacional; Unscented",
+      "concentracionDeclarada": "Centella 34.860 ppm; vesículas 10 ppm",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [],
+      "observaciones": "Tamaños 60 y 15 ml; fabricación en Corea.",
+      "inciTexto": "Water, Glycerin, Dipropylene Glycol, Propanediol, Centella Asiatica Extract (34,860 ppm), Butylene Glycol, Niacinamide, 1,2-Hexanediol, Sodium Hyaluronate, Panthenol, Madecassoside, Asiaticoside, Madecassic Acid, Asiatic Acid, Centella Asiatica Callus Extracellular Vesicles (10 ppm), Allantoin, Palmitoyl Tetrapeptide-7, Palmitoyl Hexapeptide-12, Palmitoyl Tripeptide-1, Palmitoyl Dipeptide-10, Carbomer, Polyglyceryl-10 Laurate, Polyglyceryl-10 Myristate, Hydrolyzed Jojoba Esters, Tromethamine, Ethylhexylglycerin, Xanthan Gum, Dipotassium Glycyrrhizate, Adenosine, Disodium EDTA, Sucrose Stearate, Glyceryl Stearate, Hydrogenated Lecithin, Polyglyceryl-10 Stearate, Ceramide NP, Camellia Sinensis Leaf Extract, Pancratium Maritimum Extract."
+    },
+    {
+      "slug": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum",
+      "nombreOficial": "Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+      "urlOficial": "https://anua.com/products/azelaic-acid-10-hyaluron-redness-soothing-serum",
+      "inciEstado": "sin_inci",
+      "mercadoVersion": "US; confirmar Perú",
+      "concentracionDeclarada": "10% ácido azelaico",
+      "licenciaFoto": "pendiente",
+      "peruConfirmado": false,
+      "fuentes": [
+        "https://anua.com/pages/regulatory"
+      ],
+      "observaciones": "PDP no expone INCI completo recuperable; formato 30 ml documentado en página regulatoria."
+    }
+  ]
+}

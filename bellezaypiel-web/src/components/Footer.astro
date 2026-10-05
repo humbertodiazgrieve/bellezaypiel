@@ -1,8 +1,8 @@
 ---
 ---
 
-<footer style="padding:0 56px 44px;max-width:1280px;margin:0 auto;">
-  <div style="display:flex;justify-content:space-between;align-items:center;font-size:13.5px;color:var(--color-neutral-700);">
+<footer class="site-footer">
+  <div class="site-footer-inner">
     <span>bellzaypiel.com · Información divulgativa, nunca consejo médico individual</span>
     <div style="display:flex;gap:20px">
       <a href="/metodologia/" style="color:var(--color-neutral-700);">Metodología</a>
@@ -11,3 +11,11 @@
     </div>
   </div>
 </footer>
+
+<style>
+  .site-footer{padding:0 56px 44px;max-width:1280px;margin:0 auto}
+  .site-footer-inner{display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:13.5px;color:var(--color-neutral-700)}
+  .site-footer-inner>span{max-width:58ch}
+  .site-footer-inner>div{display:flex;gap:20px;flex-wrap:wrap}
+  @media(max-width:640px){.site-footer{padding:0 20px 32px}.site-footer-inner{align-items:flex-start;flex-direction:column;gap:14px}.site-footer-inner>div{gap:13px}}
+</style>
