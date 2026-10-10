@@ -6,15 +6,27 @@
       "abreviatura": "Ret",
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
-      "descripcionCorta": "El activo antiedad mejor documentado. Acelera el recambio celular y estimula colágeno, pero la diferencia entre resultado e irritación suele ser la frecuencia.",
+      "descripcionCorta": "Retinoide con ensayos humanos sobre arrugas y fotodaño. La respuesta depende de la formulación y la tolerancia.",
       "queEs": "Forma tópica de vitamina A que se convierte en ácido retinoico dentro de la piel. Actúa sobre receptores nucleares que regulan la proliferación celular y la síntesis de colágeno.",
-      "concentracion": "0,1 % a 0,3 % para iniciar; 0,5 % a 1 % para mantenimiento. Más porcentaje no siempre significa más resultado, pero sí más descamación.",
-      "frecuencia": "Dos noches a la semana durante las primeras cuatro semanas, luego aumentar progresivamente según tolerancia.",
-      "combinarCon": ["Ceramidas", "Niacinamida", "Ácido hialurónico", "Péptidos"],
-      "evitarCon": ["Ácido salicílico", "Ácido glicólico", "Vitamina C en la misma rutina"],
+      "concentracion": "Los ensayos seleccionados usaron 0,1 %, 0,4 % y 0,5 % en vehículos y pautas distintos. La cifra del envase no predice por sí sola el resultado ni la tolerancia.",
+      "frecuencia": "Introducir pocas noches por semana y aumentar según tolerancia e instrucciones del producto.",
+      "combinarCon": [
+        "Ceramidas",
+        "Niacinamida",
+        "Ácido hialurónico",
+        "Péptidos"
+      ],
+      "evitarCon": [
+        "Introducir por separado otros activos irritantes; no existe una incompatibilidad universal con vitamina C"
+      ],
       "efectosSecundarios": "Rojez, descamación, tirantez y sensibilidad temporal al sol. Aparecen sobre todo en las primeras semanas.",
-      "notas": "Contraindicado en embarazo y lactancia. Siempre se usa de noche y con protector solar al día siguiente.",
-      "revisado": "agosto 2026"
+      "notas": "Evitar durante el embarazo o su planificación. En lactancia, consultar antes de elegir un retinoide. Usar según la pauta del producto y acompañar de fotoprotección.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "retinol-envejecimiento",
+        "retinol-estabilizado-01-fotodano",
+        "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento"
+      ]
     },
     {
       "slug": "retinal",
@@ -22,15 +34,26 @@
       "abreviatura": "RAL",
       "evidencia": "Evidencia media",
       "tagClass": "accent",
-      "descripcionCorta": "Paso intermedio entre retinol y ácido retinoico. Puede actuar más rápido que el retinol con algo menos de irritación.",
-      "queEs": "Aldehído de vitamina A que la piel transforma en ácido retinoico en un solo paso. En teoría es más eficiente que el retinol, que necesita dos conversiones.",
+      "descripcionCorta": "Precursor del ácido retinoico con ensayos sobre fotodaño. Una conversión menos no demuestra mayor rapidez ni menor irritación frente al retinol.",
+      "queEs": "Retinaldehído, una forma de vitamina A que puede convertirse en ácido retinoico en la piel. Su efecto depende también de estabilidad y vehículo.",
       "concentracion": "0,05 % a 0,1 % es el rango más frecuente en formulaciones cosméticas.",
       "frecuencia": "Dos o tres noches a la semana al inicio. Aumentar lentamente según respuesta de la barrera.",
-      "combinarCon": ["Ceramidas", "Niacinamida", "Escualano"],
-      "evitarCon": ["Ácidos exfoliantes fuertes", "Vitamina C en la misma sesión"],
-      "efectosSecundarios": "Puede causar irritación similar al retinol, aunque suele ser algo menor.",
-      "notas": "También está contraindicado en embarazo y lactancia. Menos estudios a largo plazo que retinol.",
-      "revisado": "julio 2026"
+      "combinarCon": [
+        "Ceramidas",
+        "Niacinamida",
+        "Escualano"
+      ],
+      "evitarCon": [
+        "Introducir por separado exfoliantes u otros activos irritantes según tolerancia"
+      ],
+      "efectosSecundarios": "Puede causar rojez, sequedad, escozor y descamación. No se puede garantizar mejor tolerancia que cualquier producto con retinol.",
+      "notas": "Evitar durante embarazo o planificación; consultar en lactancia. La evidencia de la fórmula combinada con azelaico no aísla retinal.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "retinaldehido-dos-concentraciones-fotodano",
+        "retinal-perfilometria",
+        "azelaico-retinal-concentrado-imperfecciones"
+      ]
     },
     {
       "slug": "vitamina-a",
@@ -38,15 +61,26 @@
       "abreviatura": "Vit A",
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
-      "descripcionCorta": "Familia de retinoides que incluye retinol, retinal y retinoides de prescripción. El estándar de oro en envejecimiento cutáneo y acné.",
-      "queEs": "Grupo de compuestos que incluyen retinol, retinal, ácido retinoico y palmitato de retinilo. Todos comparten actividad sobre receptores RAR y RXR.",
+      "descripcionCorta": "Familia de compuestos con actividad diferente. Los ensayos de una forma no validan automáticamente las demás.",
+      "queEs": "Incluye retinol, retinal y ácido retinoico, entre otras formas. Los precursores requieren conversiones metabólicas; no todos actúan directamente sobre los mismos receptores.",
       "concentracion": "Depende de la forma: retinol 0,1-1 %, retinal 0,05-0,1 %, ácido retinoico solo bajo prescripción médica.",
       "frecuencia": "Inicio gradual, de noche, ajustando la frecuencia antes que la concentración.",
-      "combinarCon": ["Niacinamida", "Ceramidas", "Hidratantes oclusivos"],
-      "evitarCon": ["Benzoyl peróxido", "Ácidos en la misma rutina"],
+      "combinarCon": [
+        "Niacinamida",
+        "Ceramidas",
+        "Hidratantes oclusivos"
+      ],
+      "evitarCon": [
+        "Revisar compatibilidad de cada fórmula con peróxido de benzoílo y otros irritantes; no es una prohibición general de toda la familia"
+      ],
       "efectosSecundarios": "Irritación, fotosensibilidad, descamación. Requieren supervisión médica las formas de prescripción.",
-      "notas": "No usar en embarazo ni lactancia. Los retinoides de prescripción requieren seguimiento dermatológico.",
-      "revisado": "agosto 2026"
+      "notas": "Evitar retinoides durante embarazo o planificación. La lactancia requiere valorar la forma y el uso con un profesional. Los medicamentos necesitan seguimiento.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "retinol-envejecimiento",
+        "retinal-perfilometria",
+        "retinol-estabilizado-01-fotodano"
+      ]
     },
     {
       "slug": "vitamina-c",
@@ -56,13 +90,25 @@
       "tagClass": "accent",
       "descripcionCorta": "Tres formas principales con comportamientos distintos. La estabilidad manda más que el porcentaje del envase.",
       "queEs": "Antioxidante soluble en agua que neutraliza radicales libres, inhibe la tirosinasa y participa en la síntesis de colágeno. El ácido ascórbico es la forma más estudiada.",
-      "concentracion": "Ácido ascórbico entre 8 % y 20 %. Por debajo aporta antioxidante; por encima aumenta la irritación sin garantía de más beneficio.",
+      "concentracion": "Los estudios enlazados evalúan 5 % de ácido ascórbico y una mezcla de 10 % con un derivado al 7 %. No existe un umbral universal válido para todas las fórmulas.",
       "frecuencia": "Por la mañana, antes del protector solar. También puede usarse de noche si la piel la tolera mal por el día.",
-      "combinarCon": ["Protector solar", "Vitamina E", "Ferúlico", "Niacinamida"],
-      "evitarCon": ["Retinol en la misma rutina", "Ácidos exfoliantes fuertes simultáneos"],
+      "combinarCon": [
+        "Protector solar",
+        "Vitamina E",
+        "Ferúlico",
+        "Niacinamida"
+      ],
+      "evitarCon": [
+        "Si irrita al combinarla con exfoliantes o retinoides, alternar aplicaciones"
+      ],
       "efectosSecundarios": "Picor, rojez o sensación cálida en pieles sensibles. Las formulaciones inestables pueden oxidarse y dejar color amarillo en la piel.",
-      "notas": "Buscar envases oscuros y herméticos. Los derivados como ascorbil glucósido o magnesio ascorbil fosfato son más estables pero menos potentes.",
-      "revisado": "junio 2026"
+      "notas": "La estabilidad, el envase y el vehículo importan. No puede afirmarse que todos los derivados sean más estables o menos potentes sin datos de la fórmula.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "vitamina-c-fotodano",
+        "vitamina-c-cinco",
+        "centella-vitamina-c"
+      ]
     },
     {
       "slug": "acido-hialuronico",
@@ -70,15 +116,28 @@
       "abreviatura": "AH",
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
-      "descripcionCorta": "Hidratante de peso molecular distinto que atrapa agua en la superficie y en capas más profundas de la piel.",
-      "queEs": "Glucosaminoglicano presente de forma natural en la piel. Tiene gran capacidad de retener agua. Su efectividad depende del peso molecular: alto hidrata superficialmente, bajo penetra más.",
-      "concentracion": "0,1 % a 2 %. Concentraciones muy altas pueden dejar sensación pegajosa o, en climas secos, extraer agua de la piel.",
+      "descripcionCorta": "Humectante con evidencia de hidratación superficial. El peso molecular influye en la formulación, pero no garantiza llegada a la dermis.",
+      "queEs": "Polisacárido presente en la piel que retiene agua. La penetración y el efecto dependen de tamaño, vehículo y condiciones de uso.",
+      "concentracion": "Se han estudiado cremas al 0,1 %. Comparar solo el porcentaje o el número de pesos moleculares no predice el beneficio.",
       "frecuencia": "Mañana y noche, sobre piel húmeda, antes de la crema.",
-      "combinarCon": ["Casi todo", "Retinol", "Vitamina C", "Niacinamida", "Ácidos"],
-      "evitarCon": ["No tiene combinaciones problemáticas generales"],
-      "efectosSecundarios": "Muy raros. En ambientes muy secos puede resecar si no se sella con una crema.",
-      "notas": "Seguro en embarazo y lactancia. Funciona mejor sellado con una crema hidratante o un aceite ligero.",
-      "revisado": "junio 2026"
+      "combinarCon": [
+        "Casi todo",
+        "Retinol",
+        "Vitamina C",
+        "Niacinamida",
+        "Ácidos"
+      ],
+      "evitarCon": [
+        "No tiene combinaciones problemáticas generales"
+      ],
+      "efectosSecundarios": "Puede haber irritación por el producto completo. Los estudios citados no demuestran que el ácido hialurónico extraiga agua de la piel en climas secos.",
+      "notas": "Puede acompañar a una crema con emolientes u oclusivos. Los ensayos de cosméticos no equivalen a los de rellenos inyectables.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "acido-hialuronico-nano",
+        "acido-hialuronico-multipeso",
+        "hialuronico-pesos"
+      ]
     },
     {
       "slug": "niacinamida",
@@ -86,15 +145,27 @@
       "abreviatura": "Nia",
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
-      "descripcionCorta": "Sebo, tono y barrera. El rango útil vive entre el 2 % y el 5 %; más arriba solo sube el riesgo de rojez.",
-      "queEs": "Forma de vitamina B3 que refuerza la barrera cutánea, regula la producción de sebo, atenúa manchas y reduce la inflamación.",
+      "descripcionCorta": "Los ensayos al 2–5 % apoyan mejoras de algunos indicadores de sebo, tono y apariencia; concentraciones mayores no garantizan más beneficio.",
+      "queEs": "Forma de vitamina B3 estudiada en formulaciones tópicas para pigmentación, sebo y barrera. La magnitud de respuesta varía según el desenlace.",
       "concentracion": "2 % a 5 % es el rango con mayor respaldo. Algunos productos usan 10 %, pero la evidencia no mejora proporcionalmente.",
       "frecuencia": "Mañana y/o noche. Es uno de los activos más versátiles y bien tolerados.",
-      "combinarCon": ["Retinol", "Vitamina C", "Ácido hialurónico", "Protector solar"],
-      "evitarCon": ["Ácido ascórbico puro en la misma rutina si se nota enrojecimiento, aunque la incompatibilidad real es baja"],
+      "combinarCon": [
+        "Retinol",
+        "Vitamina C",
+        "Ácido hialurónico",
+        "Protector solar"
+      ],
+      "evitarCon": [
+        "Ácido ascórbico puro en la misma rutina si se nota enrojecimiento, aunque la incompatibilidad real es baja"
+      ],
       "efectosSecundarios": "En concentraciones altas puede producir rubor temporal o pequeños granos.",
-      "notas": "Segura en embarazo y lactancia. Buen primer activo para quien empieza con skincare.",
-      "revisado": "agosto 2026"
+      "notas": "Conviene valorar el producto completo y empezar con una frecuencia tolerable. Los estudios enlazados no comparan directamente 5 % con 10 %.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "niacinamida-piel-fotoenvejecida",
+        "niacinamida-pigmentacion",
+        "niacinamida-sebo"
+      ]
     },
     {
       "slug": "peptidos",
@@ -103,14 +174,26 @@
       "evidencia": "Evidencia media",
       "tagClass": "accent",
       "descripcionCorta": "Cadenas cortas de aminoácidos que envían señales a la piel. Prometedores, pero la evidencia en humanos es más limitada que retinoides o ácido hialurónico.",
-      "queEs": "Fragmentos de proteínas que pueden estimular colágeno, relajar microcontracciones o reparar la barrera, según su tipo.",
+      "queEs": "Cadenas cortas de aminoácidos con funciones diversas. Algunos tienen ensayos cosméticos; otros cuentan principalmente con mecanismos propuestos o experimentos de laboratorio.",
       "concentracion": "No hay un consenso claro; depende del péptido específico. Se usan entre 0,001 % y 5 % según la molécula.",
       "frecuencia": "Mañana y/o noche. Suelen combinarse con otros activos.",
-      "combinarCon": ["Retinol", "Niacinamida", "Vitamina C", "Ácido hialurónico"],
-      "evitarCon": ["No tiene interacciones relevantes conocidas"],
+      "combinarCon": [
+        "Retinol",
+        "Niacinamida",
+        "Vitamina C",
+        "Ácido hialurónico"
+      ],
+      "evitarCon": [
+        "No tiene interacciones relevantes conocidas"
+      ],
       "efectosSecundarios": "Muy bien tolerados. Raramente causan irritación.",
-      "notas": "Son muchas moléculas distintas; no todos los péptidos tienen el mismo respaldo científico.",
-      "revisado": "julio 2026"
+      "notas": "No todos los péptidos comparten evidencia ni penetración. Los resultados de dos cremas concretas no validan toda la categoría ni una equivalencia con toxina botulínica.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "palmitoil-pentapeptido-arrugas",
+        "peptidos-patas-de-gallo",
+        "permeacion-peptido-palmitoil-kttks"
+      ]
     },
     {
       "slug": "ceramidas",
@@ -120,13 +203,25 @@
       "tagClass": "accent2",
       "descripcionCorta": "Reponen lo que la barrera pierde. Funcionan mejor acompañadas de colesterol y ácidos grasos que solas.",
       "queEs": "Lípidos que forman parte del cemento intercelular de la barrera cutánea. Ayudan a retener agua y a proteger contra irritantes.",
-      "concentracion": "No hay un estándar fijo. Lo importante es la proporción con colesterol y ácidos grasos, idealmente 3:1:1.",
+      "concentracion": "No hay una proporción universal óptima para toda piel. Se han evaluado mezclas y vehículos distintos; el estudio de Triple Lipid corresponde a una fórmula 2:4:2.",
       "frecuencia": "Mañana y noche, especialmente después de retinoides o ácidos.",
-      "combinarCon": ["Retinol", "Niacinamida", "Ácido hialurónico", "Escualano"],
-      "evitarCon": ["No tiene combinaciones problemáticas"],
-      "efectosSecundarios": "Prácticamente ninguno. Son componentes naturales de la piel.",
-      "notas": "Seguras en embarazo y lactancia. Ideales para pieles sensibles, con rosácea o barrera dañada.",
-      "revisado": "julio 2026"
+      "combinarCon": [
+        "Retinol",
+        "Niacinamida",
+        "Ácido hialurónico",
+        "Escualano"
+      ],
+      "evitarCon": [
+        "No tiene combinaciones problemáticas"
+      ],
+      "efectosSecundarios": "Generalmente se toleran bien, aunque la fórmula completa puede causar irritación o alergia.",
+      "notas": "Los ensayos apoyan formulaciones concretas para sequedad y barrera. No prueban que toda crema con ceramidas trate rosácea o dermatitis.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "ceramidas-barrera-cutanea",
+        "centella-ceramida-trabajadores-batik",
+        "triple-lipid-barrera-envejecida"
+      ]
     },
     {
       "slug": "acido-glicolico",
@@ -137,12 +232,24 @@
       "descripcionCorta": "Alfa-hidroxiácido de bajo peso molecular que exfolia, mejora la textura y potencia la luminosidad.",
       "queEs": "AHA derivado de la caña de azúcar. Por su pequeño tamaño penetra bien y rompe los puentes entre células muertas.",
       "concentracion": "Cosmético: 5 % a 10 % para mantenimiento; 20 % o más en peeling profesionales. pH bajo es clave para que actúe.",
-      "frecuencia": "Dos o tres veces por semana, de noche. No todos los días.",
-      "combinarCon": ["Hialurónico", "Niacinamida", "Ceramidas", "Protector solar"],
-      "evitarCon": ["Retinol", "Vitamina C", "Ácido salicílico en la misma rutina"],
+      "frecuencia": "Seguir el producto y comenzar con baja frecuencia. Ajustar según tolerancia; las pautas de estudios no son una indicación individual.",
+      "combinarCon": [
+        "Hialurónico",
+        "Niacinamida",
+        "Ceramidas",
+        "Protector solar"
+      ],
+      "evitarCon": [
+        "No acumular exfoliantes o retinoides si producen irritación; las fórmulas combinadas deben estar diseñadas para ese uso"
+      ],
       "efectosSecundarios": "Irritación, quemadura, fotosensibilidad. Puede resecar si se abusa.",
       "notas": "Obligatorio protector solar durante el día. No usar sobre piel irritada o con lesiones abiertas.",
-      "revisado": "junio 2026"
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "acido-glicolico-5-fotoenvejecimiento",
+        "peeling-acido-glicolico-50",
+        "aha-ocho"
+      ]
     },
     {
       "slug": "acido-lactico",
@@ -150,15 +257,28 @@
       "abreviatura": "AL",
       "evidencia": "Evidencia media",
       "tagClass": "accent",
-      "descripcionCorta": "AHA más grande que el glicólico, por lo que penetra más despacio y suele ser más tolerable para pieles sensibles.",
+      "descripcionCorta": "AHA con estudios de textura y fotodaño. El pH y el porcentaje cambian su acción; no es automáticamente suave para toda piel sensible.",
       "queEs": "Ácido alfa-hidroxílico que exfolia suavemente y también tiene cierta capacidad hidratante a concentraciones bajas.",
       "concentracion": "5 % a 10 % para exfoliación domiciliaria; 12 % en formulaciones más intensas.",
       "frecuencia": "Dos a tres veces por semana, de noche, según tolerancia.",
-      "combinarCon": ["Ceramidas", "Hialurónico", "Niacinamida"],
-      "evitarCon": ["Retinol", "Otros ácidos", "Vitamina C en la misma sesión"],
+      "combinarCon": [
+        "Ceramidas",
+        "Hialurónico",
+        "Niacinamida"
+      ],
+      "evitarCon": [
+        "Retinol",
+        "Otros ácidos",
+        "Vitamina C en la misma sesión"
+      ],
       "efectosSecundarios": "Molestia leve, enrojecimiento temporal, sequedad.",
-      "notas": "Opción más suave que glicólico. Compatible con pieles sensibles si se usa con moderación.",
-      "revisado": "mayo 2026"
+      "notas": "Introducir gradualmente y acompañar de fotoprotección. No usar sobre piel irritada; una concentración mayor puede elevar la irritación.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "aha-ocho",
+        "lactico-cinco-doce",
+        "lactico-ph"
+      ]
     },
     {
       "slug": "acido-salicilico",
@@ -167,14 +287,26 @@
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
       "descripcionCorta": "Beta-hidroxiácido liposoluble que penetra en los poros, desobstruye comedones y calma la inflamación del acné.",
-      "queEs": "BHA derivado de la corteza de sauce. Se disuelve en grasa, por eso llega al interior del poro y ayuda a limpiar comedones.",
-      "concentracion": "0,5 % a 2 % en productos de venta libre. Más del 2 % requiere supervisión profesional.",
-      "frecuencia": "De una a tres veces por semana, según tipo de piel. No se deja toda la noche a menos que el producto indique lo contrario.",
-      "combinarCon": ["Niacinamida", "Arcilla", "Zinc", "Protector solar"],
-      "evitarCon": ["Retinol", "Vitamina C", "Ácidos AHA en la misma rutina"],
+      "queEs": "Ácido liposoluble y queratolítico empleado en acné y exfoliación. El ingrediente cosmético no equivale a un extracto de corteza de sauce.",
+      "concentracion": "Los cosméticos de uso habitual suelen contener 0,5–2 %. Los peelings del 30 % de los estudios son procedimientos profesionales.",
+      "frecuencia": "Seguir la etiqueta: hay productos de enjuague y otros que permanecen en la piel. Introducir gradualmente según tolerancia.",
+      "combinarCon": [
+        "Niacinamida",
+        "Arcilla",
+        "Zinc",
+        "Protector solar"
+      ],
+      "evitarCon": [
+        "Evitar sumar productos irritantes si aparecen molestias; las combinaciones médicas requieren una pauta específica"
+      ],
       "efectosSecundarios": "Sequedad, descamación, irritación. Puede resecar mucho si se usa en exceso.",
-      "notas": "Evitar en embarazo o lactancia en grandes áreas sin consultar. No combinar con tratamientos con peróxido de benzoílo en la misma sesión.",
-      "revisado": "julio 2026"
+      "notas": "Los estudios seleccionados incluyen peelings y tratamientos combinados; no validan cualquier sérum al 2 %. En embarazo o lactancia, consultar sobre áreas extensas o productos concentrados.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "salicilico-glicolico-acne",
+        "peeling-acne-combinado",
+        "salicilico-clindamicina"
+      ]
     },
     {
       "slug": "bakuchiol",
@@ -182,15 +314,26 @@
       "abreviatura": "Bak",
       "evidencia": "Evidencia limitada",
       "tagClass": "outline",
-      "descripcionCorta": "Se vende como retinol suave. Los estudios son pocos y pequeños; útil si el retinol no se tolera.",
-      "queEs": "Compuesto vegetal obtenido de la planta Psoralea corylifolia. Actúa sobre vías similares al retinol sin ser un retinoide.",
-      "concentracion": "0,5 % a 2 % es lo más frecuente en cosmética.",
-      "frecuencia": "Mañana o noche. Puede usarse durante el día, a diferencia del retinol.",
-      "combinarCon": ["Niacinamida", "Hialurónico", "Ceramidas"],
-      "evitarCon": ["No tiene interacciones relevantes documentadas"],
-      "efectosSecundarios": "Muy bien tolerado. Irritación mucho menor que con retinoides.",
-      "notas": "Seguro en embarazo y lactancia según la evidencia disponible, aunque sigue siendo limitada.",
-      "revisado": "marzo 2026"
+      "descripcionCorta": "Activo con ensayos pequeños y algunas fórmulas combinadas. La evidencia clínica sigue siendo limitada.",
+      "queEs": "Compuesto vegetal distinto de los retinoides. Se han descrito respuestas celulares parcialmente parecidas, sin demostrar equivalencia de todos sus efectos.",
+      "concentracion": "El ensayo comparativo utilizó bakuchiol al 0,5 %. Otros porcentajes no están automáticamente respaldados por ese estudio.",
+      "frecuencia": "Seguir la pauta de la fórmula; el ensayo comparativo lo aplicó dos veces al día. No se estableció una frecuencia óptima universal.",
+      "combinarCon": [
+        "Niacinamida",
+        "Hialurónico",
+        "Ceramidas"
+      ],
+      "evitarCon": [
+        "No tiene interacciones relevantes documentadas"
+      ],
+      "efectosSecundarios": "Puede irritar o causar reacción de contacto. En un ensayo produjo menos escozor y descamación que una pauta concreta de retinol.",
+      "notas": "No hay evidencia clínica suficiente para afirmar que sea seguro durante embarazo o lactancia. Consultar antes de usarlo en esas etapas; su origen vegetal no establece seguridad.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento",
+        "bakuchiol-piloto",
+        "bakuchiol-retinal-mezcla"
+      ]
     },
     {
       "slug": "colageno",
@@ -198,15 +341,26 @@
       "abreviatura": "Col",
       "evidencia": "Evidencia limitada",
       "tagClass": "outline",
-      "descripcionCorta": "Proteína estructural de la piel. El colágeno tópico no atraviesa la barrera, pero puede hidratar y calmar.",
-      "queEs": "Proteína más abundante de la piel. Con la edad y el sol su síntesis disminuye. En cosmética se usa como hidratante superficial.",
+      "descripcionCorta": "El colágeno íntegro y sus péptidos son distintos. La evidencia oral no demuestra que una crema reconstruya colágeno dérmico.",
+      "queEs": "Proteína estructural; en cosmética se usan colágeno e hidrolizados de tamaños diversos. Un piloto tópico con tripéptidos no representa todas esas formas.",
       "concentracion": "No hay consenso claro; se usa como complemento hidratante en sérums y cremas.",
       "frecuencia": "Mañana y/o noche como paso hidratante.",
-      "combinarCon": ["Ácido hialurónico", "Ceramidas", "Vitamina C"],
-      "evitarCon": ["No tiene interacciones problemáticas"],
+      "combinarCon": [
+        "Ácido hialurónico",
+        "Ceramidas",
+        "Vitamina C"
+      ],
+      "evitarCon": [
+        "No tiene interacciones problemáticas"
+      ],
       "efectosSecundarios": "Muy raros. Posible alergia en personas sensibles a proteínas marinas.",
-      "notas": "El colágeno oral tiene más estudios sobre hidratación y elasticidad que el colágeno tópico.",
-      "revisado": "abril 2026"
+      "notas": "Dos de los estudios seleccionados son orales; el ensayo tópico fue pequeño y sin control. No se establece una dosis ni una recomendación de suplementación.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "colageno-topico-piloto",
+        "colageno-oral-elasticidad",
+        "colageno-elastina-oral"
+      ]
     },
     {
       "slug": "elastina",
@@ -214,31 +368,54 @@
       "abreviatura": "Ela",
       "evidencia": "Evidencia limitada",
       "tagClass": "outline",
-      "descripcionCorta": "Proteína que da elasticidad a la piel. En cosmética tópica tiene más valor como hidratante que como reparador de fibras.",
+      "descripcionCorta": "Proteína del tejido elástico. La investigación oral y de materiales no prueba que la elastina en crema reponga fibras de la piel.",
       "queEs": "Proteína del tejido conectivo que permite que la piel recupere su forma. Su producción disminuye con el fotoenvejecimiento.",
       "concentracion": "No hay un rango estándar definido. Suele aparecer en cremas reafirmantes.",
       "frecuencia": "Mañana y/o noche.",
-      "combinarCon": ["Colágeno", "Ácido hialurónico", "Ceramidas"],
-      "evitarCon": ["No tiene interacciones relevantes"],
+      "combinarCon": [
+        "Colágeno",
+        "Ácido hialurónico",
+        "Ceramidas"
+      ],
+      "evitarCon": [
+        "No tiene interacciones relevantes"
+      ],
       "efectosSecundarios": "Muy raros.",
-      "notas": "Al igual que el colágeno, las moléculas de elastina son grandes y no penetran fácilmente.",
-      "revisado": "marzo 2026"
+      "notas": "Las tres referencias son dos estudios orales y un modelo artificial de membrana. No se identificaron tres ensayos humanos tópicos sólidos; la eficacia reafirmante tópica permanece sin demostrar.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "elastina-oral",
+        "colageno-elastina-oral",
+        "elastina-membrana"
+      ]
     },
     {
       "slug": "coenzima-q10",
       "nombre": "Coenzima Q10",
       "abreviatura": "CoQ10",
-      "evidencia": "Evidencia media",
-      "tagClass": "accent",
-      "descripcionCorta": "Antioxidante endógeno que disminuye con la edad. Ayuda a neutralizar radicales libres y a reducir líneas finas.",
+      "evidencia": "Evidencia limitada",
+      "tagClass": "outline",
+      "descripcionCorta": "Antioxidante con datos tópicos sobre marcadores cutáneos. Parte de la investigación clínica usa suplementos y no se extrapola a cremas.",
       "queEs": "También llamada ubiquinona. Es una coenzima presente en las mitocondrias celulares con función antioxidante.",
-      "concentracion": "0,3 % a 3 % en formulaciones cosméticas.",
+      "concentracion": "No se establece una concentración cosmética óptima con las tres referencias seleccionadas.",
       "frecuencia": "Por la mañana, antes del protector solar, o por la noche.",
-      "combinarCon": ["Vitamina C", "Vitamina E", "Niacinamida", "Protector solar"],
-      "evitarCon": ["No tiene interacciones conocidas"],
+      "combinarCon": [
+        "Vitamina C",
+        "Vitamina E",
+        "Niacinamida",
+        "Protector solar"
+      ],
+      "evitarCon": [
+        "No tiene interacciones conocidas"
+      ],
       "efectosSecundarios": "Muy bien tolerada.",
-      "notas": "Segura en embarazo y lactancia. Más útil como complemento antioxidante que como tratamiento principal.",
-      "revisado": "mayo 2026"
+      "notas": "Un estudio tópico mecanístico y dos ensayos orales aportan contextos distintos. No sustituyen al protector solar ni establecen seguridad específica en embarazo o lactancia.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "q10-topica",
+        "q10-oral",
+        "q10-colageno-oral"
+      ]
     },
     {
       "slug": "centella-asiatica",
@@ -246,15 +423,27 @@
       "abreviatura": "Cent",
       "evidencia": "Evidencia media",
       "tagClass": "accent",
-      "descripcionCorta": "Planta tradicional con activos calmantes y reparadores. Útil para pieles sensibles, con rojez o tras irritación.",
+      "descripcionCorta": "Extractos y derivados estudiados en hidratación y modelos de irritación. Los resultados dependen de la preparación.",
       "queEs": "Planta cuyos principales activos son asiaticósido, madecasósido, ácido asiático y madecásico. Promueve la reparación de la barrera.",
       "concentracion": "Extractos entre 1 % y 5 %; principios activos aislados en porcentajes más bajos.",
       "frecuencia": "Mañana y/o noche.",
-      "combinarCon": ["Niacinamida", "Ceramidas", "Escualano", "Aloe vera"],
-      "evitarCon": ["No tiene interacciones problemáticas"],
+      "combinarCon": [
+        "Niacinamida",
+        "Ceramidas",
+        "Escualano",
+        "Aloe vera"
+      ],
+      "evitarCon": [
+        "No tiene interacciones problemáticas"
+      ],
       "efectosSecundarios": "Muy raros. Posible alergia a plantas de la misma familia.",
-      "notas": "Segura en embarazo y lactancia. Muy recomendada para pieles reactivas o con rosácea.",
-      "revisado": "abril 2026"
+      "notas": "La evidencia citada no demuestra tratamiento de rosácea ni establece seguridad específica durante embarazo o lactancia. Los extractos no son equivalentes entre sí.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "centella-ceramida-trabajadores-batik",
+        "centella-hidratacion",
+        "centella-vitamina-c"
+      ]
     },
     {
       "slug": "aloe-vera",
@@ -262,47 +451,83 @@
       "abreviatura": "Alo",
       "evidencia": "Evidencia media",
       "tagClass": "accent",
-      "descripcionCorta": "Gel calmante e hidratante. Funciona mejor en formulaciones sin alcohol y con alto contenido real de aloe.",
+      "descripcionCorta": "Algunas fórmulas con extracto de aloe mejoran hidratación o rojez experimental. El porcentaje por sí solo no predice su efecto.",
       "queEs": "Gel del interior de las hojas de Aloe barbadensis. Contiene polisacáridos, vitaminas y minerales con acción hidratante y calmante.",
-      "concentracion": "Buscar aloe como primer ingrediente o con alto porcentaje. Muchos geles contienen más agua y conservantes que aloe real.",
-      "frecuencia": "Tantas veces como se necesite, especialmente tras exposición solar o irritación.",
-      "combinarCon": ["Centella asiática", "Niacinamida", "Pantenol", "Escualano"],
-      "evitarCon": ["No combinar con formulaciones muy alcohólicas que resequen"],
+      "concentracion": "Extracto liofilizado, gel fresco y jugo no se comparan por porcentaje. Se estudiaron extractos al 0,1–0,5 % y un gel al 50 % junto a tretinoína.",
+      "frecuencia": "Seguir el producto y suspender si irrita. No usarlo para prolongar la exposición solar.",
+      "combinarCon": [
+        "Centella asiática",
+        "Niacinamida",
+        "Pantenol",
+        "Escualano"
+      ],
+      "evitarCon": [
+        "No combinar con formulaciones muy alcohólicas que resequen"
+      ],
       "efectosSecundarios": "Alergia muy rara. El aloe con alcohol puede irritar.",
-      "notas": "Seguro en embarazo y lactancia. No sustituye a un aftersun con ingredientes reparadores.",
-      "revisado": "mayo 2026"
+      "notas": "Los estudios tópicos no se extrapolan a ingerir aloe. No sustituye al protector solar y las referencias no establecen seguridad específica en embarazo o lactancia.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "aloe-hidratacion",
+        "aloe-eritema",
+        "aloe-tretinoina"
+      ]
     },
     {
       "slug": "cafeina",
       "nombre": "Cafeína",
       "abreviatura": "Caf",
-      "evidencia": "Evidencia media",
-      "tagClass": "accent",
-      "descripcionCorta": "Estimulante vascular que reduce temporalmente la retención de líquidos y mejora la apariencia de ojeras y bolsas.",
-      "queEs": "Alcaloide que por vía tópica produce vasoconstricción y drena líquidos. Muy usado en contornos de ojos.",
+      "evidencia": "Evidencia limitada",
+      "tagClass": "outline",
+      "descripcionCorta": "La evidencia para bolsas y ojeras es limitada: un gel no superó a su vehículo y otro estudio usó varios activos.",
+      "queEs": "Alcaloide capaz de atravesar la piel. Esa absorción y los mecanismos vasculares propuestos no demuestran por sí solos un efecto visible.",
       "concentracion": "0,3 % a 3 % en cosmética. Más no siempre es mejor.",
       "frecuencia": "Por la mañana, en contorno de ojos o zonas con retención.",
-      "combinarCon": ["Niacinamida", "Péptidos", "Vitamina C", "Protector solar"],
-      "evitarCon": ["No combinar con retinoides en el mismo paso si se irrita"],
+      "combinarCon": [
+        "Niacinamida",
+        "Péptidos",
+        "Vitamina C",
+        "Protector solar"
+      ],
+      "evitarCon": [
+        "No combinar con retinoides en el mismo paso si se irrita"
+      ],
       "efectosSecundarios": "Irritación ocular si entra en el ojo. Efecto temporal.",
-      "notas": "No elimina las ojeras genéticas ni las bolsas permanentes. Su efecto dura horas.",
-      "revisado": "junio 2026"
+      "notas": "No está demostrada una duración universal del efecto. Los estudios no justifican prometer eliminación de bolsas permanentes ni de cualquier tipo de ojera.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "cafeina-gel-bolsas",
+        "cafeina-parche",
+        "cafeina-penetracion"
+      ]
     },
     {
       "slug": "escualano",
       "nombre": "Escualano",
       "abreviatura": "Esc",
-      "evidencia": "Evidencia alta",
-      "tagClass": "accent2",
-      "descripcionCorta": "Emoliente ligero, no comedogénico, muy similar al sebo humano. Ideal para hidratar sin engrasar.",
-      "queEs": "Hidrocarburo saturado presente en la piel. El escualano usado en cosmética suele ser vegetal o sintético. Hidrata, suaviza y sella.",
+      "evidencia": "Evidencia limitada",
+      "tagClass": "outline",
+      "descripcionCorta": "Emoliente usado para suavizar la piel. Sus estudios clínicos directos son limitados y no garantizan ausencia de granitos.",
+      "queEs": "Forma saturada del escualeno, que sí forma parte del sebo humano. No deben confundirse ni trasladar automáticamente los efectos de uno al otro.",
       "concentracion": "1 % a 10 % en sérums y cremas. Puede usarse puro en pieles muy secas.",
       "frecuencia": "Mañana y noche, como último paso o mezclado con la crema.",
-      "combinarCon": ["Ácido hialurónico", "Retinol", "Niacinamida", "Ceramidas"],
-      "evitarCon": ["No tiene combinaciones problemáticas"],
-      "efectosSecundarios": "Muy raros. No comedogénico para la mayoría.",
-      "notas": "Seguro en embarazo y lactancia. Excelente para pieles grasas que necesitan hidratación ligera.",
-      "revisado": "junio 2026"
+      "combinarCon": [
+        "Ácido hialurónico",
+        "Retinol",
+        "Niacinamida",
+        "Ceramidas"
+      ],
+      "evitarCon": [
+        "No tiene combinaciones problemáticas"
+      ],
+      "efectosSecundarios": "La tolerancia depende de la fórmula y de la persona; ninguna etiqueta garantiza ausencia de irritación o comedones.",
+      "notas": "Se enlaza evidencia exploratoria de sequedad, tolerabilidad y un vehículo ex vivo. No son tres demostraciones clínicas de efecto antiedad.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "escualano-xerosis",
+        "escualano-parche",
+        "escualano-vehiculo"
+      ]
     },
     {
       "slug": "glicerina",
@@ -310,15 +535,27 @@
       "abreviatura": "Gli",
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
-      "descripcionCorta": "Hidratante clásico, económico y eficaz. Atrae agua a la piel y mejora la barrera.",
-      "queEs": "Humectante pequeño que capta moléculas de agua desde el ambiente hacia la capa córnea. Es uno de los ingredientes más estudiados y seguros.",
-      "concentracion": "1 % a 10 % en formulaciones. Concentraciones muy altas pueden sentirse pegajosas.",
+      "descripcionCorta": "Humectante bien estudiado para aumentar agua en el estrato córneo. La mejora de barrera depende de la fórmula.",
+      "queEs": "Molécula humectante que favorece la retención y distribución de agua en el estrato córneo; no depende exclusivamente de captarla del aire.",
+      "concentracion": "La concentración varía entre productos; dos estudios seleccionados evaluaron 20 %. La tolerancia y el resultado dependen del vehículo y de los demás componentes.",
       "frecuencia": "Mañana y noche en casi cualquier producto.",
-      "combinarCon": ["Todos los activos", "Ceramidas", "Escualano", "Ácido hialurónico"],
-      "evitarCon": ["No tiene interacciones relevantes"],
-      "efectosSecundarios": "Prácticamente ninguno.",
-      "notas": "Segura en embarazo y lactancia. Base de la mayoría de hidratantes.",
-      "revisado": "mayo 2026"
+      "combinarCon": [
+        "Todos los activos",
+        "Ceramidas",
+        "Escualano",
+        "Ácido hialurónico"
+      ],
+      "evitarCon": [
+        "No tiene interacciones relevantes"
+      ],
+      "efectosSecundarios": "Suele tolerarse bien; cualquier fórmula puede causar molestias en personas susceptibles.",
+      "notas": "Los ensayos muestran hidratación, pero no siempre cambios de pérdida de agua o resistencia a irritantes. Emolientes y oclusivos pueden complementar su acción.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "glicerina-veinte",
+        "glicerina-urea",
+        "glicerina-petrolato"
+      ]
     },
     {
       "slug": "aceites-faciales",
@@ -326,15 +563,27 @@
       "abreviatura": "Ace",
       "evidencia": "Evidencia media",
       "tagClass": "accent",
-      "descripcionCorta": "Sellan la hidratación y aportan ácidos grasos. La elección depende del tipo de piel: no todos los aceites son comedogénicos por igual.",
+      "descripcionCorta": "Los aceites producen respuestas distintas en la barrera. No todos son adecuados para toda piel, aunque sean naturales.",
       "queEs": "Mezclas de lípidos vegetales o sintéticos que actúan como oclusivos y emolientes. Algunos aportan antioxidantes o ácidos grasos esenciales.",
       "concentracion": "Se usan puros o en mezclas; pocas gotas suelen ser suficientes.",
       "frecuencia": "Noche, como último paso. También puede usarse de día en pieles muy secas.",
-      "combinarCon": ["Hialurónico", "Ceramidas", "Escualano"],
-      "evitarCon": ["No mezclar con protector solar", "Evitar aceites comedogénicos en pieles acneicas"],
+      "combinarCon": [
+        "Hialurónico",
+        "Ceramidas",
+        "Escualano"
+      ],
+      "evitarCon": [
+        "No mezclar con protector solar",
+        "Evitar aceites comedogénicos en pieles acneicas"
+      ],
       "efectosSecundarios": "Pueden obstruir poros en pieles propensas al acné si son comedogénicos.",
-      "notas": "El índice comedogénico varía: escualano y aceite de jojoba suelen ser seguros; coco y manteca de karité pueden obstruir.",
-      "revisado": "abril 2026"
+      "notas": "Los índices comedogénicos no predicen por sí solos la respuesta de una persona o fórmula. Los estudios seleccionados son de aceites y poblaciones concretos, no de todos los aceites faciales.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "aceites-oliva-girasol",
+        "aceite-coco-atopia",
+        "aceite-argan-elasticidad"
+      ]
     },
     {
       "slug": "protector-solar",
@@ -342,15 +591,27 @@
       "abreviatura": "FPS",
       "evidencia": "Evidencia alta",
       "tagClass": "accent2",
-      "descripcionCorta": "Base de cualquier rutina. Previene fotoenvejecimiento, manchas y cáncer de piel. No es negociable.",
-      "queEs": "Producto con filtros físicos o químicos que absorben o reflejan la radiación UV. Es el ingrediente con mayor evidencia antiedad.",
+      "descripcionCorta": "La fotoprotección regular reduce daño solar y puede disminuir algunos desenlaces de envejecimiento y cáncer cutáneo; la protección no es total.",
+      "queEs": "Producto formulado con filtros UV. Es una categoría de productos y no una molécula única; su protección depende de pruebas de la fórmula terminada.",
       "concentracion": "FPS 30 como mínimo diario; FPS 50 si hay manchas, retinoides o exposición prolongada. Dos dedos de producto para rostro y cuello.",
       "frecuencia": "Cada mañana, incluso con nublado. Reaplicar cada dos horas si hay exposición solar directa.",
-      "combinarCon": ["Vitamina C", "Niacinamida", "Hialurónico", "Todos los activos"],
-      "evitarCon": ["No combinar con productos que dejen residuo que interfiera con la película"],
+      "combinarCon": [
+        "Vitamina C",
+        "Niacinamida",
+        "Hialurónico",
+        "Todos los activos"
+      ],
+      "evitarCon": [
+        "No combinar con productos que dejen residuo que interfiera con la película"
+      ],
       "efectosSecundarios": "Puede dejar sensación grasa, residuo blanco o picor ocular según la fórmula.",
-      "notas": "Seguro en embarazo y lactancia. Filtros físicos (dióxido de titanio, óxido de zinc) son preferidos en pieles sensibles.",
-      "revisado": "agosto 2026"
+      "notas": "Usar junto con sombra y ropa cuando corresponda. Los tres artículos seleccionados proceden del ensayo de Nambour y no son tres cohortes independientes.",
+      "revisado": "octubre 2026",
+      "studySlugs": [
+        "protector-solar-diario-envejecimiento",
+        "solar-carcinomas",
+        "solar-melanoma"
+      ]
     }
   ]
 }

@@ -2,88 +2,77 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import data from '../data/estudios.json';
-const categories = [
-  ['retinoides', 'Retinoides'],
-  ['niacinamida', 'Niacinamida'],
-  ['hidratacion', 'Hidratación'],
-  ['barrera', 'Barrera'],
-  ['peptidos', 'Péptidos'],
-  ['antioxidantes', 'Antioxidantes'],
-  ['azelaico', 'Ácido azelaico'],
-  ['fotoproteccion', 'Fotoprotección'],
-  ['exfoliacion', 'Exfoliación'],
-  ['rutina-combinada', 'Rutinas combinadas'],
-];
-const legacyTags = (title) => {
-  const text = title.toLowerCase();
-  return [
-    text.includes('retinol') || text.includes('bakuchiol') ? 'retinoides' : '',
-    text.includes('niacinamida') ? 'niacinamida' : '',
-    text.includes('hialur') ? 'hidratacion' : '',
-    text.includes('ceramid') ? 'barrera' : '',
-    text.includes('pept') || text.includes('kttks') ? 'peptidos' : '',
-    text.includes('vitamina c') ? 'antioxidantes' : '',
-    text.includes('glicol') ? 'exfoliacion' : '',
-  ].filter(Boolean);
-};
+import { studies, ingredients, studyCategories, getStudyIngredients, getStudyCategories } from '../data/estudios';
+const rows = studies.map((study) => ({ study, ingredients: getStudyIngredients(study), categories: getStudyCategories(study) }));
 ---
-
-<Layout title="Estudios dermocosméticos — Bellezaypiel" description="Resúmenes claros y críticos de estudios clínicos sobre ingredientes y cuidado de la piel.">
-  <div class="studies-page">
-    <Header active="estudios" />
-
-    <main>
-      <section class="intro">
-        <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><span aria-current="page">Estudios</span></nav>
-        <span class="eyebrow">Evidencia, en contexto</span>
-        <h1>Estudios dermocosméticos</h1>
-        <p>Leemos los estudios sobre ingredientes y tratamientos para explicar qué evaluaron, qué encontraron y hasta dónde llegan sus conclusiones. Las fichas distinguen los ensayos en personas de los estudios de laboratorio.</p>
-      </section>
-
-      <section class="study-list" aria-label="Estudios resumidos">
-        <div class="study-filters" aria-label="Filtrar estudios"><button class="active" data-filter="all" type="button">Todos</button>{categories.map(([slug, label]) => <button data-filter={slug} type="button">{label}</button>)}</div>
-        {data.estudios.map((study, index) => (
-          <article class="study-row" data-tags={(study.tags?.length ? study.tags : legacyTags(study.title)).join(' ')}>
-            <span class="study-number">{String(index + 1).padStart(2, '0')}</span>
-            <div class="study-copy">
-              <span class="study-kind">{study.method[0]?.value}</span>
-              <h2><a href={`/estudios/${study.slug}/`}>{study.title}</a></h2>
-              <p>{study.description}</p>
-            </div>
-            <a class="read-link" href={`/estudios/${study.slug}/`} aria-label={`Leer el resumen: ${study.title}`}>Leer estudio <span aria-hidden="true">↗</span></a>
+<Layout title="Estudios dermocosméticos — Bellezaypiel" description="Estudios de cuidado de la piel por ingrediente y tema. Métodos, hallazgos y límites explicados con claridad.">
+  <Header active="estudios" />
+  <main class="studies-page">
+    <header class="intro">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><span aria-current="page">Estudios</span></nav>
+      <span class="eyebrow">Evidencia, en contexto</span>
+      <h1>La ciencia detrás<br />del cuidado.</h1>
+      <p>Qué se estudió, qué se encontró y qué sigue sin saberse. Explora las fuentes por ingrediente y distingue los ensayos en personas de la investigación de laboratorio.</p>
+      <div class="library-stats"><span><strong>{studies.length}</strong> estudios resumidos</span><span><strong>{ingredients.length}</strong> ingredientes para explorar</span></div>
+    </header>
+    <section class="library" aria-label="Biblioteca de estudios">
+      <form class="study-filters" id="study-filters" role="search">
+        <label class="search-field">Buscar en la biblioteca<input type="search" name="q" placeholder="Ingrediente, resultado o título…" autocomplete="off" /></label>
+        <label>Ingrediente<select name="ingrediente"><option value="">Todos los ingredientes</option>{ingredients.map((ingredient) => <option value={ingredient.slug}>{ingredient.nombre} ({rows.filter((row) => row.ingredients.some((item) => item.slug === ingredient.slug)).length})</option>)}</select></label>
+        <label>Tema<select name="tema"><option value="">Todos los temas</option>{studyCategories.map(([slug, label]) => <option value={slug}>{label}</option>)}</select></label>
+        <button type="reset" class="reset">Limpiar filtros</button>
+      </form>
+      <div class="result-bar"><p id="study-count" role="status" aria-live="polite">{studies.length} estudios</p><span>Cada resumen enlaza al estudio original</span></div>
+      <div class="study-grid">
+        {rows.map(({ study, ingredients: linked, categories }, index) => (
+          <article class="study-card" data-ingredients={linked.map((item) => item.slug).join(' ')} data-categories={categories.join(' ')} data-search={[study.title, study.description, ...linked.map((item) => item.nombre)].join(' ')}>
+            <div class="card-top"><span class="study-number">{String(index + 1).padStart(2, '0')}</span><span class="study-kind">{study.tipoEvidencia || study.method[0]?.value}</span></div>
+            <h2><a href={`/estudios/${study.slug}/`}>{study.title}</a></h2>
+            <p>{study.description}</p>
+            <div class="ingredient-tags">{linked.map((ingredient) => <a href={`/ingredientes/${ingredient.slug}/`}>{ingredient.nombre}</a>)}</div>
+            <a class="read-link" href={`/estudios/${study.slug}/`} aria-label={`Leer el resumen: ${study.title}`}>Leer el estudio <span aria-hidden="true">↗</span></a>
           </article>
         ))}
-      </section>
-    </main>
-
-    <Footer />
-  </div>
+      </div>
+      <div id="study-empty" class="empty" hidden><h2>No encontramos esa combinación</h2><p>Prueba otro término o elimina alguno de los filtros.</p><button type="button" id="empty-reset">Ver todos los estudios</button></div>
+    </section>
+  </main>
+  <Footer />
 </Layout>
-
 <style>
-  .studies-page{min-height:100vh;background:var(--color-bg)}
-  .intro{position:relative;max-width:1280px;margin:0 auto;padding:54px 56px 48px;overflow:hidden}
-  .intro:after{content:'';position:absolute;right:3%;top:-135px;width:330px;height:330px;border-radius:50%;background:var(--color-accent2-200);opacity:.72;z-index:0}
-  .intro>*{position:relative;z-index:1}
-  .breadcrumb{display:flex;gap:9px;margin-bottom:38px;font-size:13px;color:var(--color-neutral-700)}
-  .breadcrumb a{color:inherit}
-  .eyebrow,.study-kind{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-800)}
-  h1{max-width:16ch;margin:14px 0 18px;font-size:clamp(40px,6vw,62px);line-height:1.04}
-  .intro>p{max-width:62ch;margin:0;color:#3a3733;font-size:17px;line-height:1.75}
-  .study-list{max-width:1040px;margin:0 auto;padding:4px 56px 70px}
-  .study-filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.study-filters button{border:1px solid var(--color-divider);background:transparent;color:var(--color-text);border-radius:999px;padding:8px 13px;cursor:pointer;font:600 13px var(--font-body)}.study-filters button.active{background:var(--color-accent);color:var(--color-bg);border-color:var(--color-accent)}
-  .study-row{display:grid;grid-template-columns:54px 1fr auto;gap:22px;align-items:start;padding:26px 0 28px;border-bottom:1px solid var(--color-divider)}
-  .study-number{font-family:var(--font-heading);font-size:23px;color:var(--color-accent);padding-top:4px}
-  .study-kind{letter-spacing:.065em;color:var(--color-neutral-700)}
-  .study-copy h2{font-size:25px;line-height:1.22;margin:8px 0}
-  .study-copy h2 a{color:var(--color-text)}
-  .study-copy h2 a:hover{color:var(--color-accent-700)}
-  .study-copy p{max-width:68ch;margin:0;color:#4a463f;font-size:15.5px;line-height:1.65}
-  .read-link{white-space:nowrap;margin-top:27px;font-size:13.5px;font-weight:700;color:var(--color-accent-800)}
-  @media(max-width:700px){.intro{padding:34px 24px 34px}.breadcrumb{margin-bottom:30px}.intro:after{right:-180px;top:-150px}.study-list{padding:0 24px 48px}.study-row{grid-template-columns:38px 1fr;gap:14px}.study-number{font-size:19px}.read-link{grid-column:2;margin-top:0}.study-copy h2{font-size:22px}}
+.studies-page{max-width:1280px;margin:auto;padding:48px 56px 80px}.intro{max-width:760px;margin-bottom:40px}.breadcrumb{display:flex;gap:10px;font-size:13px;color:var(--color-neutral-700);margin-bottom:36px}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--color-accent-700)}h1{font-size:clamp(40px,5.5vw,64px);margin:18px 0 22px;line-height:1.06}.intro>p{max-width:66ch;font-size:17px;line-height:1.75;color:var(--color-neutral-700)}.library-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;font-size:13px}.library-stats strong{font-size:23px;font-family:var(--font-heading);font-weight:400;margin-right:5px}.study-filters{display:grid;grid-template-columns:1.5fr 1fr 1fr auto;gap:16px;align-items:end;padding:24px;border-radius:24px;background:var(--color-neutral-100);border:1px solid var(--color-divider)}.study-filters label{display:flex;flex-direction:column;gap:8px;font-size:12px;font-weight:700;min-width:0}input,select{width:100%;min-width:0;border:1px solid var(--color-neutral-300);border-radius:10px;padding:12px;background:var(--color-bg);color:var(--color-text);font:400 14px var(--font-body);min-height:46px}button{font:600 13px var(--font-body);cursor:pointer}.reset{min-height:46px;border:0;background:transparent;color:var(--color-accent-700);padding:8px}.result-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;color:var(--color-neutral-700);padding:16px 2px}.result-bar p{margin:0;font-weight:600}.study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.study-card{display:flex;flex-direction:column;align-items:flex-start;background:var(--color-neutral-100);border:1px solid var(--color-divider);border-radius:26px;padding:28px;min-width:0}.card-top{display:flex;align-items:flex-start;gap:16px;width:100%}.study-number{font:22px var(--font-heading);color:var(--color-accent)}.study-kind{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--color-neutral-700);padding-top:5px;line-height:1.5}.study-card h2{font-size:24px;line-height:1.2;margin:20px 0 12px}.study-card h2 a{color:var(--color-text)}.study-card>p{font-size:14px;line-height:1.7;margin:0 0 18px;color:var(--color-neutral-700)}.ingredient-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;margin-bottom:20px}.ingredient-tags a{background:var(--color-accent2-100);color:var(--color-accent2-800);font-size:11px;padding:5px 9px;border-radius:8px}.read-link{font-size:13px;font-weight:700;border-top:1px solid var(--color-divider);padding-top:16px;width:100%;display:flex;justify-content:space-between}.empty{text-align:center;background:var(--color-neutral-100);padding:48px 24px;border-radius:24px}.empty h2{font-size:26px}.empty button{border:0;border-radius:999px;background:var(--color-accent);color:white;padding:13px 22px}[hidden]{display:none!important}:is(input,select,button,a):focus-visible{outline:3px solid var(--color-accent2-600);outline-offset:4px}@media(max-width:960px){.study-filters{grid-template-columns:1fr 1fr}.search-field{grid-column:1/-1}.reset{grid-column:1/-1}}@media(max-width:600px){.studies-page{padding:30px 20px 50px}.intro{margin-bottom:28px}.study-filters{grid-template-columns:1fr;padding:20px}.search-field,.reset{grid-column:auto}.study-grid{grid-template-columns:1fr}.study-card{padding:24px}.result-bar{align-items:flex-start;flex-direction:column;gap:6px}.intro>p{font-size:16px}}
 </style>
 <script>
-  const buttons = [...document.querySelectorAll('.study-filters button')]; const rows = [...document.querySelectorAll('.study-row')];
-  buttons.forEach((button) => button.addEventListener('click', () => { buttons.forEach((b) => b.classList.remove('active')); button.classList.add('active'); const filter = button.dataset.filter; rows.forEach((row) => { row.hidden = filter !== 'all' && !row.dataset.tags?.includes(filter); }); }));
+  const form = document.querySelector<HTMLFormElement>('#study-filters')!;
+  const query = form.elements.namedItem('q') as HTMLInputElement;
+  const ingredient = form.elements.namedItem('ingrediente') as HTMLSelectElement;
+  const topic = form.elements.namedItem('tema') as HTMLSelectElement;
+  const cards = [...document.querySelectorAll<HTMLElement>('.study-card')];
+  const normalize = (text: string) => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const params = new URLSearchParams(location.search);
+  query.value = params.get('q') || '';
+  ingredient.value = params.get('ingrediente') || '';
+  topic.value = params.get('tema') || '';
+  function filterStudies() {
+    const term = normalize(query.value.trim());
+    let visible = 0;
+    for (const card of cards) {
+      const matches = (!term || normalize(card.dataset.search || '').includes(term)) && (!ingredient.value || (card.dataset.ingredients || '').split(' ').includes(ingredient.value)) && (!topic.value || (card.dataset.categories || '').split(' ').includes(topic.value));
+      card.hidden = !matches;
+      if (matches) visible++;
+    }
+    document.querySelector('#study-count')!.textContent = `${visible} ${visible === 1 ? 'estudio' : 'estudios'} de ${cards.length}`;
+    (document.querySelector('#study-empty') as HTMLElement).hidden = visible > 0;
+    const next = new URLSearchParams();
+    if (query.value.trim()) next.set('q', query.value.trim());
+    if (ingredient.value) next.set('ingrediente', ingredient.value);
+    if (topic.value) next.set('tema', topic.value);
+    history.replaceState(null, '', `${location.pathname}${next.size ? `?${next}` : ''}`);
+  }
+  form.addEventListener('input', filterStudies);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  form.addEventListener('reset', () => setTimeout(filterStudies, 0));
+  document.querySelector('#empty-reset')?.addEventListener('click', () => form.reset());
+  filterStudies();
 </script>
+

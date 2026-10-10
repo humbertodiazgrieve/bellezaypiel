@@ -3,6 +3,7 @@ dist/
 # generated types
 .astro/
 .wrangler/
+graphify-out/
 
 # dependencies
 node_modules/

@@ -1,0 +1,908 @@
+{
+  "products": {
+    "skinceuticals-ce-ferulic": {
+      "src": "/images/products/skinceuticals-ce-ferulic.jpg",
+      "alt": "SkinCeuticals C E Ferulic",
+      "sourceUrl": "https://www.dermstore.com/p/skinceuticals-c-e-ferulic-with-15-l-ascorbic-acid-vitamin-c-serum-30ml/11289609/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/11289609-1245359051983246.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "medik8-crystal-retinal-6": {
+      "src": "/images/products/medik8-crystal-retinal-6.jpg",
+      "alt": "Medik8 Crystal Retinal 6",
+      "sourceUrl": "https://www.dermstore.com/p/medik8-crystal-retinal-6-serum-30ml/12810727/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/12810727-1075299733136765.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "skinbetter-alpharet-overnight-cream": {
+      "src": "/images/products/skinbetter-alpharet-overnight-cream.jpg",
+      "alt": "Skinbetter Science AlphaRet Overnight Cream",
+      "sourceUrl": "https://skinlabusa.com/products/skinbetter-alpharet-overnight-cream",
+      "assetUrl": "https://skinlabusa.com/cdn/shop/files/24C427BD-577D-4A95-84B1-117261E3E401.png?v=1740944423",
+      "license": "Imagen de marca distribuida por retailer especializado; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "skinceuticals-retinol-1-0": {
+      "src": "/images/products/skinceuticals-retinol-1-0.jpg",
+      "alt": "SkinCeuticals Retinol 1.0",
+      "sourceUrl": "https://www.dermstore.com/p/skinceuticals-retinol-1.0/11289638/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/11289638-1805302038451023.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "revision-skincare-retinol-1-percent": {
+      "src": "/images/products/revision-skincare-retinol-1-percent.jpg",
+      "alt": "Revision Skincare Retinol Complete 1.0",
+      "sourceUrl": "https://revisionskincare.com/products/retinol-complete-1-0",
+      "assetUrl": "https://revisionskincare.com/cdn/shop/files/retinol-complete-1-0-1_a8f5da1b-9b1a-42f3-ac37-b7b6b0fbc98f.jpg?v=1769523247&width=1024",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-07"
+    },
+    "dr-dennis-gross-advanced-retinol-ferulic": {
+      "src": "/images/products/dr-dennis-gross-advanced-retinol-ferulic.jpg",
+      "alt": "Dr. Dennis Gross Advanced Retinol + Ferulic Texture Renewal Serum",
+      "sourceUrl": "https://www.drdennisgross.com/advanced-retinol-ferulic-texture-renewal-serum/695866572213.html",
+      "assetUrl": "https://www.drdennisgross.com/dw/image/v2/BBSK_PRD/on/demandware.static/-/Sites-itemmaster_ddg/default/dwcf20d674/2025/PDP/Categories/Serums/695866572213_ARF_Texture_Renewal_Serum/ARF_Texture_Renewal_Serum_695866572213_Alt_01.jpg?sw=960&sh=960&sm=fit",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-07"
+    },
+    "skinceuticals-triple-lipid-restore": {
+      "src": "/images/products/skinceuticals-triple-lipid-restore.jpg",
+      "alt": "SkinCeuticals Triple Lipid Restore 2:4:2",
+      "sourceUrl": "https://www.dermstore.com/p/skinceuticals-triple-lipid-restore-2-4-2-48ml/11290635/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/11290635-1835344536839355.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "augustinus-bader-the-rich-cream": {
+      "src": "/images/products/augustinus-bader-the-rich-cream.jpg",
+      "alt": "Augustinus Bader The Rich Cream",
+      "sourceUrl": "https://www.dermstore.com/p/augustinus-bader-the-rich-cream-100ml/14989377/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/14989377-2005276909648874.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "dr-barbara-sturm-face-cream-rich": {
+      "src": "/images/products/dr-barbara-sturm-face-cream-rich.jpg",
+      "alt": "Dr. Barbara Sturm Face Cream Rich",
+      "sourceUrl": "https://www.dermstore.com/p/dr.-barbara-sturm-face-cream-rich-50ml/13344776/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/13344776-1175328497335104.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "skinceuticals-a-g-e-interrupter-advanced": {
+      "src": "/images/products/skinceuticals-a-g-e-interrupter-advanced.jpg",
+      "alt": "SkinCeuticals A.G.E. Interrupter Advanced",
+      "sourceUrl": "https://www.dermstore.com/p/skinceuticals-a.g.e.-interrupter-advanced-cream-for-mature-skin-types-48ml/14203964/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/14203964-6795287544209578.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "la-roche-posay-anthelios-uvmune-400-fluid": {
+      "src": "/images/products/la-roche-posay-anthelios-uvmune-400-fluid.jpg",
+      "alt": "La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF50+",
+      "sourceUrl": "https://www.laroche-posay-me.com/en/anthelios/anthelios-uvmune/anthelios-uvmune-400-invisible-fluid-spf50-plus-non-perfumed",
+      "assetUrl": "https://www.laroche-posay-me.com/-/media/project/loreal/brand-sites/lrp/apac/my/products/anthelios/anthelios-uvmune-400-invisible-fluid-spf50--plus-non-perfumed/lrpproductpagesunantheliosuvmune400fluidspspf503337875797597frontpng.png",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "skinceuticals-physical-fusion-uv-defense": {
+      "src": "/images/products/skinceuticals-physical-fusion-uv-defense.jpg",
+      "alt": "SkinCeuticals Physical Fusion UV Defense SPF50",
+      "sourceUrl": "https://www.dermstore.com/p/skinceuticals-physical-fusion-uv-defense-spf50-sunscreen-50ml/11291565/",
+      "assetUrl": "https://static.thcdn.com/productimg/original/11291565-4415302040112093.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "elizabeth-arden-prevage-anti-aging-daily-serum": {
+      "src": "/images/products/elizabeth-arden-prevage-anti-aging-daily-serum.jpg",
+      "alt": "Elizabeth Arden Prevage Anti-Aging Daily Serum 2.0",
+      "sourceUrl": "https://www.elizabetharden.com/products/prevage-anti-aging-daily-serum-2-0",
+      "assetUrl": "https://www.elizabetharden.com/cdn/shop/files/2104-a0124504-prevage-daily-serum-2.0-1.7oz.jpg?crop=center&height=1024&v=1759517200&width=1024",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "neostrata-triple-firming-neck-cream": {
+      "src": "/images/products/neostrata-triple-firming-neck-cream.jpg",
+      "alt": "NeoStrata Triple Firming Neck Cream",
+      "assetUrl": "https://www.neostrata.com/cdn/shop/files/F30301X_main.jpg?v=1719809371",
+      "sourceUrl": "https://www.neostrata.com/products/new-triple-firming-neck-cream-with-microdipeptide229%C2%AE",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-07"
+    },
+    "obagi360-retinol-1-0": {
+      "src": "/images/products/obagi360-retinol-1-0.jpg",
+      "alt": "Obagi 360 Retinol 1.0",
+      "sourceUrl": "https://www.dermstore.com/obagi-medical-retinol-1.0-cream-0.18-oz/13219734.html",
+      "assetUrl": "https://static.thcdn.com/productimg/original/13219734-3395292726206337.jpg",
+      "license": "Imagen de marca distribuida por Dermstore; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-08"
+    },
+    "sulwhasoo-first-care-activating-serum-vi": {
+      "src": null,
+      "alt": "Sulwhasoo First Care Activating Serum VI",
+      "sourceUrl": "https://www.sulwhasoo.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "sulwhasoo-timetreasure-renewing-serum": {
+      "src": null,
+      "alt": "Sulwhasoo Timetreasure Renovating Serum",
+      "sourceUrl": "https://www.sulwhasoo.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "amorepacific-vintage-single-extract-essence": {
+      "src": null,
+      "alt": "AMOREPACIFIC Vintage Single Extract Essence",
+      "sourceUrl": "https://us.amorepacific.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "aestura-atobarrier-365-cream": {
+      "src": null,
+      "alt": "AESTURA Atobarrier 365 Cream",
+      "sourceUrl": "https://int.aestura.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "aestura-atobarrier-365-cream-mist": {
+      "src": null,
+      "alt": "AESTURA Atobarrier 365 Cream Mist",
+      "sourceUrl": "https://int.aestura.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "beauty-of-joseon-relief-sun-rice-probiotics": {
+      "src": null,
+      "alt": "Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+",
+      "sourceUrl": "https://beautyofjoseon.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "round-lab-birch-juice-moisturizing-sunscreen": {
+      "src": null,
+      "alt": "Round Lab Birch Juice Moisturizing Sunscreen SPF50+",
+      "sourceUrl": "https://roundlab.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "haruharu-wonder-black-rice-hyaluronic-toner": {
+      "src": "/images/products/haruharu-wonder-black-rice-hyaluronic-toner.jpg",
+      "alt": "Haruharu wonder Black Rice Hyaluronic Toner Fragrance Free",
+      "assetUrl": "https://haruharuwonder.com/cdn/shop/files/BLACK_RICE_hyaluronic_toner_free_of_alcohol_fragrance_150ml_5e323adf-be3b-4390-97d4-f09aa862098d.jpg?v=1751443658",
+      "sourceUrl": "https://haruharuwonder.com/products/haruharuwonder-black-rice-hyaluronic-toner-for-sensitive-skin",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-07"
+    },
+    "dr-jart-ceramidin-cream": {
+      "src": null,
+      "alt": "Dr.Jart+ Ceramidin Skin Barrier Moisturizing Cream",
+      "sourceUrl": "https://www.drjart.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "laneige-water-bank-blue-hyaluronic-cream": {
+      "src": null,
+      "alt": "LANEIGE Water Bank Blue Hyaluronic Acid Intensive Cream",
+      "sourceUrl": "https://us.laneige.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "cosrx-the-6-peptide-skin-booster": {
+      "src": "/images/products/cosrx-the-6-peptide-skin-booster.webp",
+      "alt": "COSRX The 6 Peptide Collagen Booster Toner",
+      "assetUrl": "https://www.cosrx.com/cdn/shop/files/THE_6_PEPTIDE_SKIN_BOOSTER_SERUM___800x1067_1_1200x1200.webp?v=1784097536",
+      "sourceUrl": "https://www.cosrx.com/products/the-6-peptide-skin-booster-serum",
+      "license": "Imagen de marca; licencia abierta no declarada",
+      "fechaConsulta": "2026-10-07"
+    },
+    "medicube-age-r-booster-pro": {
+      "src": null,
+      "alt": "medicube AGE-R Booster Pro",
+      "sourceUrl": "https://medicube.us/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "isntree-hyaluronic-acid-water-essence": {
+      "src": null,
+      "alt": "Isntree Hyaluronic Acid Water Essence",
+      "sourceUrl": "https://isntree.com/",
+      "license": "Fotografía oficial localizada en la página de marca; la página no publica una licencia de reutilización. Pendiente de permiso o sustitución por una imagen con licencia abierta."
+    },
+    "purito-seoul-wonder-releaf-centella-serum": {
+      "src": null,
+      "alt": "PURITO SEOUL Wonder Releaf Centella Serum Unscented",
+      "sourceUrl": "https://purito.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    },
+    "anua-azelaic-acid-10-hyaluron-redness-soothing-serum": {
+      "src": null,
+      "alt": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+      "sourceUrl": "https://anuaesthetics.com/",
+      "license": "Pendiente: no se asigna una fotografía sin concordancia visual verificada"
+    }
+  },
+  "articles": {
+    "yoga-facial-que-es-yoga-facial": {
+      "src": "/images/diario/editorial/yoga-facial-que-es-yoga-facial.jpg",
+      "alt": "Qué es el yoga facial: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/6628821/",
+      "assetUrl": "https://images.pexels.com/photos/6628821/pexels-photo-6628821.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "yoga-facial-beneficios-yoga-facial": {
+      "src": "/images/diario/editorial/yoga-facial-beneficios-yoga-facial.jpg",
+      "alt": "Beneficios del yoga facial: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/4723295/",
+      "assetUrl": "https://images.pexels.com/photos/4723295/pexels-photo-4723295.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "yoga-facial-yoga-facial-para-principiantes": {
+      "src": "/images/diario/editorial/yoga-facial-yoga-facial-para-principiantes.jpg",
+      "alt": "Yoga facial para principiantes: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/8076104/",
+      "assetUrl": "https://images.pexels.com/photos/8076104/pexels-photo-8076104.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "yoga-facial-yoga-facial-antes-y-despues": {
+      "src": "/images/diario/editorial/yoga-facial-yoga-facial-antes-y-despues.jpg",
+      "alt": "Yoga facial: antes y después: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/8460604/",
+      "assetUrl": "https://images.pexels.com/photos/8460604/pexels-photo-8460604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "yoga-facial-errores-comunes-yoga-facial": {
+      "src": "/images/diario/editorial/yoga-facial-errores-comunes-yoga-facial.jpg",
+      "alt": "Errores comunes del yoga facial: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/8076237/",
+      "assetUrl": "https://images.pexels.com/photos/8076237/pexels-photo-8076237.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "yoga-facial-contraindicaciones-yoga-facial": {
+      "src": "/images/diario/editorial/yoga-facial-contraindicaciones-yoga-facial.jpg",
+      "alt": "Contraindicaciones del yoga facial: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/5659020/",
+      "assetUrl": "https://images.pexels.com/photos/5659020/pexels-photo-5659020.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-papada": {
+      "src": "/images/diario/editorial/ejercicios-faciales-papada.jpg",
+      "alt": "Ejercicios faciales para la papada y el cuello: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/6663377/",
+      "assetUrl": "https://images.pexels.com/photos/6663377/pexels-photo-6663377.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-ojeras": {
+      "src": "/images/diario/editorial/ejercicios-faciales-ojeras.jpg",
+      "alt": "Ejercicios faciales para el contorno de ojos: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/7520395/",
+      "assetUrl": "https://images.pexels.com/photos/7520395/pexels-photo-7520395.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-frente": {
+      "src": "/images/diario/editorial/ejercicios-faciales-frente.jpg",
+      "alt": "Ejercicios faciales para la frente: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/8076096/",
+      "assetUrl": "https://images.pexels.com/photos/8076096/pexels-photo-8076096.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-patas-de-gallo": {
+      "src": "/images/diario/editorial/ejercicios-faciales-patas-de-gallo.jpg",
+      "alt": "Ejercicios faciales para las patas de gallo: fotografía editorial de cuidado facial con rostro o aplicación cosmética",
+      "sourceUrl": "https://www.pexels.com/photo/6706876/",
+      "assetUrl": "https://images.pexels.com/photos/6706876/pexels-photo-6706876.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-mejillas": {
+      "src": "/images/diario/editorial/ejercicios-faciales-mejillas.jpg",
+      "alt": "Ejercicios faciales para las mejillas: fotografía editorial de a woman using a facial massage tool on the cheek",
+      "sourceUrl": "https://www.pexels.com/photo/8990131/",
+      "assetUrl": "https://images.pexels.com/photos/8990131/pexels-photo-8990131.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-pomulos": {
+      "src": "/images/diario/editorial/ejercicios-faciales-pomulos.jpg",
+      "alt": "Ejercicios faciales para los pómulos: fotografía editorial de a woman using a facial roller on her cheek",
+      "sourceUrl": "https://www.pexels.com/photo/3762660/",
+      "assetUrl": "https://images.pexels.com/photos/3762660/pexels-photo-3762660.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-mandibula": {
+      "src": "/images/diario/editorial/ejercicios-faciales-mandibula.jpg",
+      "alt": "Ejercicios faciales para la mandíbula: fotografía editorial de hands performing a facial massage",
+      "sourceUrl": "https://www.pexels.com/photo/9335962/",
+      "assetUrl": "https://images.pexels.com/photos/9335962/pexels-photo-9335962.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-cuello": {
+      "src": "/images/diario/editorial/ejercicios-faciales-cuello.jpg",
+      "alt": "Ejercicios faciales para el cuello: fotografía editorial de a woman massaging her neck",
+      "sourceUrl": "https://www.pexels.com/photo/8076174/",
+      "assetUrl": "https://images.pexels.com/photos/8076174/pexels-photo-8076174.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "ejercicios-faciales-labios": {
+      "src": "/images/diario/editorial/ejercicios-faciales-labios.jpg",
+      "alt": "Ejercicios faciales para los labios: fotografía editorial de a woman touching her lips",
+      "sourceUrl": "https://www.pexels.com/photo/17114930/",
+      "assetUrl": "https://images.pexels.com/photos/17114930/pexels-photo-17114930.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-tipos-de-piel": {
+      "src": "/images/diario/editorial/cuidado-facial-tipos-de-piel.jpg",
+      "alt": "Tipos de piel: fotografía editorial de close view of facial skin texture",
+      "sourceUrl": "https://www.pexels.com/photo/1138531/",
+      "assetUrl": "https://images.pexels.com/photos/1138531/pexels-photo-1138531.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-piel-seca": {
+      "src": "/images/diario/editorial/cuidado-facial-piel-seca.jpg",
+      "alt": "Piel seca: fotografía editorial de close-up face applying moisturizer",
+      "sourceUrl": "https://www.pexels.com/photo/29755259/",
+      "assetUrl": "https://images.pexels.com/photos/29755259/pexels-photo-29755259.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-piel-grasa": {
+      "src": "/images/diario/editorial/cuidado-facial-piel-grasa.jpg",
+      "alt": "Piel grasa: fotografía editorial de woman washing her face",
+      "sourceUrl": "https://www.pexels.com/photo/8990467/",
+      "assetUrl": "https://images.pexels.com/photos/8990467/pexels-photo-8990467.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-piel-mixta": {
+      "src": "/images/diario/editorial/cuidado-facial-piel-mixta.jpg",
+      "alt": "Piel mixta: fotografía editorial de woman applying facial cream",
+      "sourceUrl": "https://www.pexels.com/photo/9038626/",
+      "assetUrl": "https://images.pexels.com/photos/9038626/pexels-photo-9038626.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-piel-sensible": {
+      "src": "/images/diario/editorial/cuidado-facial-piel-sensible.jpg",
+      "alt": "Piel sensible y reactiva: fotografía editorial de woman applying gentle facial care product",
+      "sourceUrl": "https://www.pexels.com/photo/9475320/",
+      "assetUrl": "https://images.pexels.com/photos/9475320/pexels-photo-9475320.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-piel-madura": {
+      "src": "/images/diario/editorial/cuidado-facial-piel-madura.jpg",
+      "alt": "Piel madura: fotografía editorial de mature woman using a skincare product",
+      "sourceUrl": "https://www.pexels.com/photo/30473027/",
+      "assetUrl": "https://images.pexels.com/photos/30473027/pexels-photo-30473027.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-barrera-cutanea": {
+      "src": "/images/diario/editorial/cuidado-facial-barrera-cutanea.jpg",
+      "alt": "La barrera cutánea: fotografía editorial de face cream texture and gentle skincare",
+      "sourceUrl": "https://www.pexels.com/photo/10221854/",
+      "assetUrl": "https://images.pexels.com/photos/10221854/pexels-photo-10221854.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-rutina-facial-basica": {
+      "src": "/images/diario/editorial/cuidado-facial-rutina-facial-basica.jpg",
+      "alt": "La rutina facial básica: fotografía editorial de morning skincare routine by a window",
+      "sourceUrl": "https://www.pexels.com/photo/4046418/",
+      "assetUrl": "https://images.pexels.com/photos/4046418/pexels-photo-4046418.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-rutina-facial-de-dia": {
+      "src": "/images/diario/editorial/cuidado-facial-rutina-facial-de-dia.jpg",
+      "alt": "Rutina facial de día: fotografía editorial de woman applying face cream in a morning mirror routine",
+      "sourceUrl": "https://www.pexels.com/photo/5240684/",
+      "assetUrl": "https://images.pexels.com/photos/5240684/pexels-photo-5240684.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "cuidado-facial-rutina-facial-de-noche": {
+      "src": "/images/diario/editorial/cuidado-facial-rutina-facial-de-noche.jpg",
+      "alt": "Rutina facial de noche: fotografía editorial de woman applying skincare cream in an evening routine",
+      "sourceUrl": "https://www.pexels.com/photo/29752614/",
+      "assetUrl": "https://images.pexels.com/photos/29752614/pexels-photo-29752614.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-yoga-facial-manana": {
+      "src": "/images/diario/editorial/rutinas-rutina-yoga-facial-manana-v2.jpg",
+      "alt": "Rutina de yoga facial para la mañana: mujer aplicando gua sha con las manos y herramienta facial",
+      "sourceUrl": "https://www.pexels.com/photo/9774576/",
+      "assetUrl": "https://images.pexels.com/photos/9774576/pexels-photo-9774576.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-yoga-facial-noche": {
+      "src": "/images/diario/editorial/rutinas-rutina-yoga-facial-noche-v2.jpg",
+      "alt": "Rutina de yoga facial para la noche: mujer masajeando las mejillas con los dedos",
+      "sourceUrl": "https://www.pexels.com/photo/6842354/",
+      "assetUrl": "https://images.pexels.com/photos/6842354/pexels-photo-6842354.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-yoga-facial-5-minutos": {
+      "src": "/images/diario/editorial/rutinas-rutina-yoga-facial-5-minutos-v2.jpg",
+      "alt": "Rutina de yoga facial de 5 minutos: terapeuta realizando masaje facial manual",
+      "sourceUrl": "https://www.pexels.com/photo/13899838/",
+      "assetUrl": "https://images.pexels.com/photos/13899838/pexels-photo-13899838.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-yoga-facial-10-minutos": {
+      "src": "/images/diario/editorial/rutinas-rutina-yoga-facial-10-minutos.jpg",
+      "alt": "Rutina de yoga facial de 10 minutos: fotografía editorial de woman massaging her face in a bathroom",
+      "sourceUrl": "https://www.pexels.com/photo/13641257/",
+      "assetUrl": "https://images.pexels.com/photos/13641257/pexels-photo-13641257.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-para-principiantes": {
+      "src": "/images/diario/editorial/rutinas-rutina-para-principiantes.jpg",
+      "alt": "Rutina para principiantes: fotografía editorial de woman applying facial cream in a daily skincare routine",
+      "sourceUrl": "https://www.pexels.com/photo/9774653/",
+      "assetUrl": "https://images.pexels.com/photos/9774653/pexels-photo-9774653.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-para-papada": {
+      "src": "/images/diario/editorial/rutinas-rutina-para-papada.jpg",
+      "alt": "Rutina para la papada: fotografía editorial de masaje de cuello y línea mandibular con las manos",
+      "sourceUrl": "https://www.pexels.com/photo/5793707/",
+      "assetUrl": "https://images.pexels.com/photos/5793707/pexels-photo-5793707.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-antiarrugas": {
+      "src": "/images/diario/editorial/rutinas-rutina-antiarrugas.jpg",
+      "alt": "Rutina antiarrugas: fotografía editorial de gua sha facial para cuidado antiedad",
+      "sourceUrl": "https://www.pexels.com/photo/7011201/",
+      "assetUrl": "https://images.pexels.com/photos/7011201/pexels-photo-7011201.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-con-gua-sha": {
+      "src": "/images/diario/editorial/rutinas-rutina-con-gua-sha.jpg",
+      "alt": "Rutina con gua sha: fotografía editorial de masaje facial con gua sha",
+      "sourceUrl": "https://www.pexels.com/photo/6933423/",
+      "assetUrl": "https://images.pexels.com/photos/6933423/pexels-photo-6933423.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-con-rodillo-facial": {
+      "src": "/images/diario/editorial/rutinas-rutina-con-rodillo-facial.jpg",
+      "alt": "Rutina con rodillo facial: fotografía editorial de rodillo de jade sobre el rostro",
+      "sourceUrl": "https://www.pexels.com/photo/6633667/",
+      "assetUrl": "https://images.pexels.com/photos/6633667/pexels-photo-6633667.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "rutinas-rutina-skincare-y-yoga-facial": {
+      "src": "/images/diario/editorial/rutinas-rutina-skincare-y-yoga-facial.jpg",
+      "alt": "Rutina de skincare y yoga facial: fotografía editorial de masaje facial manual con herramienta",
+      "sourceUrl": "https://www.pexels.com/photo/6663567/",
+      "assetUrl": "https://images.pexels.com/photos/6663567/pexels-photo-6663567.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-flacidez-facial": {
+      "src": "/images/diario/editorial/problemas-faciales-flacidez-facial.jpg",
+      "alt": "Flacidez facial: fotografía editorial de gua sha facial aplicado sobre la piel",
+      "sourceUrl": "https://www.pexels.com/photo/6417960/",
+      "assetUrl": "https://images.pexels.com/photos/6417960/pexels-photo-6417960.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-arrugas": {
+      "src": "/images/diario/editorial/problemas-faciales-arrugas.jpg",
+      "alt": "Arrugas: fotografía editorial de rodillo facial para cuidado de piel madura",
+      "sourceUrl": "https://www.pexels.com/photo/6724450/",
+      "assetUrl": "https://images.pexels.com/photos/6724450/pexels-photo-6724450.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-lineas-de-expresion": {
+      "src": "/images/diario/editorial/problemas-faciales-lineas-de-expresion.jpg",
+      "alt": "Líneas de expresión: fotografía editorial de masaje facial manual de autocuidado",
+      "sourceUrl": "https://www.pexels.com/photo/8076103/",
+      "assetUrl": "https://images.pexels.com/photos/8076103/pexels-photo-8076103.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-inflamacion-facial": {
+      "src": "/images/diario/editorial/problemas-faciales-inflamacion-facial.jpg",
+      "alt": "Inflamación facial: fotografía editorial de masaje facial relajante en primer plano",
+      "sourceUrl": "https://www.pexels.com/photo/9335966/",
+      "assetUrl": "https://images.pexels.com/photos/9335966/pexels-photo-9335966.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-rostro-hinchado": {
+      "src": "/images/diario/editorial/problemas-faciales-rostro-hinchado.jpg",
+      "alt": "Rostro hinchado: fotografía editorial de masaje facial para descongestionar el rostro",
+      "sourceUrl": "https://www.pexels.com/photo/15154181/",
+      "assetUrl": "https://images.pexels.com/photos/15154181/pexels-photo-15154181.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-papada": {
+      "src": "/images/diario/editorial/problemas-faciales-papada.jpg",
+      "alt": "Papada: fotografía editorial de mujer realizando masaje sobre la línea mandibular con las manos",
+      "sourceUrl": "https://www.pexels.com/photo/8076169/",
+      "assetUrl": "https://images.pexels.com/photos/8076169/pexels-photo-8076169.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-ojeras": {
+      "src": "/images/diario/editorial/problemas-faciales-ojeras.jpg",
+      "alt": "Ojeras: no todas son iguales: fotografía editorial de mujer aplicando parches cosméticos en el contorno de ojos",
+      "sourceUrl": "https://www.pexels.com/photo/6925491/",
+      "assetUrl": "https://images.pexels.com/photos/6925491/pexels-photo-6925491.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-bolsas-en-los-ojos": {
+      "src": "/images/diario/editorial/problemas-faciales-bolsas-en-los-ojos.jpg",
+      "alt": "Bolsas en los ojos: fotografía editorial de rostro en primer plano con cuidado del contorno ocular",
+      "sourceUrl": "https://www.pexels.com/photo/6763616/",
+      "assetUrl": "https://images.pexels.com/photos/6763616/pexels-photo-6763616.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-patas-de-gallo": {
+      "src": "/images/diario/editorial/problemas-faciales-patas-de-gallo.jpg",
+      "alt": "Patas de gallo: fotografía editorial de parches aplicados en el contorno de ojos",
+      "sourceUrl": "https://www.pexels.com/photo/6977869/",
+      "assetUrl": "https://images.pexels.com/photos/6977869/pexels-photo-6977869.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-piel-opaca": {
+      "src": "/images/diario/editorial/problemas-faciales-piel-opaca.jpg",
+      "alt": "Piel opaca: fotografía editorial de primer plano de textura facial natural",
+      "sourceUrl": "https://www.pexels.com/photo/6619512/",
+      "assetUrl": "https://images.pexels.com/photos/6619512/pexels-photo-6619512.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-manchas-faciales": {
+      "src": "/images/diario/editorial/problemas-faciales-manchas-faciales.jpg",
+      "alt": "Manchas faciales: fotografía editorial de primer plano de piel facial con textura visible",
+      "sourceUrl": "https://www.pexels.com/photo/33149027/",
+      "assetUrl": "https://images.pexels.com/photos/33149027/pexels-photo-33149027.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-poros-dilatados": {
+      "src": "/images/diario/editorial/problemas-faciales-poros-dilatados.jpg",
+      "alt": "Poros dilatados: fotografía editorial de primer plano de textura y poros de la piel",
+      "sourceUrl": "https://www.pexels.com/photo/18688854/",
+      "assetUrl": "https://images.pexels.com/photos/18688854/pexels-photo-18688854.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-piel-deshidratada": {
+      "src": "/images/diario/editorial/problemas-faciales-piel-deshidratada.jpg",
+      "alt": "Piel deshidratada: fotografía editorial de parches hidratantes en el contorno de ojos",
+      "sourceUrl": "https://www.pexels.com/photo/8558251/",
+      "assetUrl": "https://images.pexels.com/photos/8558251/pexels-photo-8558251.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "problemas-faciales-tension-mandibular": {
+      "src": "/images/diario/editorial/problemas-faciales-tension-mandibular.jpg",
+      "alt": "Tensión mandibular: fotografía editorial de manos realizando masaje sobre el mentón",
+      "sourceUrl": "https://www.pexels.com/photo/8076139/",
+      "assetUrl": "https://images.pexels.com/photos/8076139/pexels-photo-8076139.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-facial-drenante": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-facial-drenante.jpg",
+      "alt": "Masaje facial drenante: fotografía editorial de mujer recibiendo masaje facial manual en un contexto de spa",
+      "sourceUrl": "https://www.pexels.com/photo/5659004/",
+      "assetUrl": "https://images.pexels.com/photos/5659004/pexels-photo-5659004.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-lifting-facial": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-lifting-facial.jpg",
+      "alt": "Masaje lifting facial: fotografía editorial de mujer realizando masaje facial con una piedra gua sha",
+      "sourceUrl": "https://www.pexels.com/photo/7607271/",
+      "assetUrl": "https://images.pexels.com/photos/7607271/pexels-photo-7607271.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-kobido": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-kobido.jpg",
+      "alt": "Masaje Kobido: fotografía editorial de mujer recibiendo un masaje facial manual en un spa",
+      "sourceUrl": "https://www.pexels.com/photo/6663458/",
+      "assetUrl": "https://images.pexels.com/photos/6663458/pexels-photo-6663458.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-para-bruxismo": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-para-bruxismo.jpg",
+      "alt": "Masaje para el bruxismo: fotografía editorial de manos realizando un masaje de relajación sobre el rostro",
+      "sourceUrl": "https://www.pexels.com/photo/5659015/",
+      "assetUrl": "https://images.pexels.com/photos/5659015/pexels-photo-5659015.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-para-ojeras": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-para-ojeras.jpg",
+      "alt": "Masaje para las ojeras: fotografía editorial de manos realizando un masaje facial calmante en una sesión de cuidado",
+      "sourceUrl": "https://www.pexels.com/photo/9335967/",
+      "assetUrl": "https://images.pexels.com/photos/9335967/pexels-photo-9335967.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-para-papada": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-para-papada.jpg",
+      "alt": "Masaje para la papada: fotografía editorial de mujer usando una herramienta de masaje facial sobre el rostro y la mandíbula",
+      "sourceUrl": "https://www.pexels.com/photo/7433334/",
+      "assetUrl": "https://images.pexels.com/photos/7433334/pexels-photo-7433334.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "masajes-faciales-masaje-facial-con-aceite": {
+      "src": "/images/diario/editorial/masajes-faciales-masaje-facial-con-aceite.jpg",
+      "alt": "Masaje facial con aceite: fotografía editorial de mujer realizando masaje facial durante su rutina de cuidado",
+      "sourceUrl": "https://www.pexels.com/photo/8076072/",
+      "assetUrl": "https://images.pexels.com/photos/8076072/pexels-photo-8076072.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-yoga-facial-vs-gua-sha": {
+      "src": "/images/diario/editorial/guias-yoga-facial-vs-gua-sha.jpg",
+      "alt": "Yoga facial vs gua sha: fotografía editorial de manos sosteniendo gua sha y rodillo facial",
+      "sourceUrl": "https://www.pexels.com/photo/7011227/",
+      "assetUrl": "https://images.pexels.com/photos/7011227/pexels-photo-7011227.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-gua-sha-vs-rodillo-facial": {
+      "src": "/images/diario/editorial/guias-gua-sha-vs-rodillo-facial.jpg",
+      "alt": "Gua sha vs rodillo facial: fotografía editorial de rostro usando rodillo y gua sha como herramientas",
+      "sourceUrl": "https://www.pexels.com/photo/6417994/",
+      "assetUrl": "https://images.pexels.com/photos/6417994/pexels-photo-6417994.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-yoga-facial-vs-botox": {
+      "src": "/images/diario/editorial/guias-yoga-facial-vs-botox.jpg",
+      "alt": "Yoga facial vs bótox: fotografía editorial de masaje facial manual para relajar la expresión",
+      "sourceUrl": "https://www.pexels.com/photo/9718373/",
+      "assetUrl": "https://images.pexels.com/photos/9718373/pexels-photo-9718373.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-retinol-vs-bakuchiol": {
+      "src": "/images/diario/editorial/guias-retinol-vs-bakuchiol.jpg",
+      "alt": "Retinol vs bakuchiol: fotografía editorial de fotografía editorial de un frasco de sérum facial con gotero",
+      "sourceUrl": "https://www.pexels.com/photo/8709562/",
+      "assetUrl": "https://images.pexels.com/photos/8709562/pexels-photo-8709562.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-vitamina-c-vs-niacinamida": {
+      "src": "/images/diario/editorial/guias-vitamina-c-vs-niacinamida.jpg",
+      "alt": "Vitamina C vs niacinamida: fotografía editorial de composición editorial de productos cosméticos faciales en formato sérum y bálsamo",
+      "sourceUrl": "https://www.pexels.com/photo/34939703/",
+      "assetUrl": "https://images.pexels.com/photos/34939703/pexels-photo-34939703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-acido-hialuronico-vs-colageno": {
+      "src": "/images/diario/editorial/guias-acido-hialuronico-vs-colageno.jpg",
+      "alt": "Ácido hialurónico vs colágeno: fotografía editorial de mujer aplicando sérum facial con gotero sobre el rostro",
+      "sourceUrl": "https://www.pexels.com/photo/29752560/",
+      "assetUrl": "https://images.pexels.com/photos/29752560/pexels-photo-29752560.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-serum-vs-crema": {
+      "src": "/images/diario/editorial/guias-serum-vs-crema.jpg",
+      "alt": "Sérum vs crema: cuándo cada uno: fotografía editorial de composición editorial de un sérum y una crema facial",
+      "sourceUrl": "https://www.pexels.com/photo/8101530/",
+      "assetUrl": "https://images.pexels.com/photos/8101530/pexels-photo-8101530.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-crema-hidratante-vs-crema-antiedad": {
+      "src": "/images/diario/editorial/guias-crema-hidratante-vs-crema-antiedad.jpg",
+      "alt": "Crema hidratante vs crema antiedad: fotografía editorial de tarro de crema facial y productos cosméticos de cuidado",
+      "sourceUrl": "https://www.pexels.com/photo/6690857/",
+      "assetUrl": "https://images.pexels.com/photos/6690857/pexels-photo-6690857.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-lifting-facial-casero": {
+      "src": "/images/diario/editorial/guias-lifting-facial-casero.jpg",
+      "alt": "Lifting facial casero: fotografía editorial de mujer recibiendo masaje facial con herramienta gua sha",
+      "sourceUrl": "https://www.pexels.com/photo/6663559/",
+      "assetUrl": "https://images.pexels.com/photos/6663559/pexels-photo-6663559.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-como-rejuvenecer-el-rostro-naturalmente": {
+      "src": "/images/diario/editorial/guias-como-rejuvenecer-el-rostro-naturalmente.jpg",
+      "alt": "Cómo rejuvenecer el rostro naturalmente: fotografía editorial de mujer usando una herramienta gua sha durante su rutina facial",
+      "sourceUrl": "https://www.pexels.com/photo/7520402/",
+      "assetUrl": "https://images.pexels.com/photos/7520402/pexels-photo-7520402.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-mejores-productos-para-yoga-facial": {
+      "src": "/images/diario/editorial/guias-mejores-productos-para-yoga-facial.jpg",
+      "alt": "Qué tipo de productos usar con yoga facial: fotografía editorial de mujer recibiendo tratamiento facial con herramienta gua sha visible",
+      "sourceUrl": "https://www.pexels.com/photo/6663578/",
+      "assetUrl": "https://images.pexels.com/photos/6663578/pexels-photo-6663578.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-mejores-ingredientes-para-flacidez-facial": {
+      "src": "/images/diario/editorial/guias-mejores-ingredientes-para-flacidez-facial.jpg",
+      "alt": "Los ingredientes con mejor evidencia para la flacidez facial: fotografía editorial de tarro de crema facial sobre una superficie texturizada",
+      "sourceUrl": "https://www.pexels.com/photo/7941454/",
+      "assetUrl": "https://images.pexels.com/photos/7941454/pexels-photo-7941454.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-mejores-ingredientes-para-arrugas": {
+      "src": "/images/diario/editorial/guias-mejores-ingredientes-para-arrugas.jpg",
+      "alt": "Los ingredientes con mejor evidencia para las arrugas: fotografía editorial de tarro abierto de crema cosmética para el cuidado facial",
+      "sourceUrl": "https://www.pexels.com/photo/13794471/",
+      "assetUrl": "https://images.pexels.com/photos/13794471/pexels-photo-13794471.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    },
+    "guias-que-usar-antes-y-despues-del-yoga-facial": {
+      "src": "/images/diario/editorial/guias-que-usar-antes-y-despues-del-yoga-facial.jpg",
+      "alt": "Qué usar antes y después del yoga facial: fotografía editorial de mujer usando una herramienta gua sha durante su rutina de cuidado facial",
+      "sourceUrl": "https://www.pexels.com/photo/7520400/",
+      "assetUrl": "https://images.pexels.com/photos/7520400/pexels-photo-7520400.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "license": "Pexels License (uso gratuito con atribución opcional)",
+      "fechaConsulta": "2026-10-08",
+      "verified": true
+    }
+  },
+  "categories": {
+    "ejercicios-faciales": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08"
+    },
+    "cuidado-facial": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200"
+    },
+    "guias": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200"
+    },
+    "rutinas": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200"
+    },
+    "problemas-faciales": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200"
+    },
+    "yoga-facial": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08"
+    },
+    "masajes-faciales": {
+      "src": "/images/diario/editorial/aplicacion-facial.jpg",
+      "alt": "Fotografía editorial de una persona aplicando crema en el rostro",
+      "sourceUrl": "https://unsplash.com/photos/a-woman-putting-cream-on-her-face-NdcuSGxKbwE",
+      "assetUrl": "https://images.unsplash.com/photo-1693004925174-d9e06209d0ee?auto=format&fit=crop&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1200",
+      "license": "Unsplash License",
+      "fechaConsulta": "2026-10-08"
+    }
+  }
+}

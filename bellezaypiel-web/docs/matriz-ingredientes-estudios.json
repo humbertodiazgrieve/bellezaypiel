@@ -1,0 +1,764 @@
+{
+  "fechaRevision": "2026-10-08",
+  "criterio": "Tres publicaciones primarias por ingrediente; una publicación puede corresponder a varios ingredientes. El tipo de evidencia limita la aplicabilidad. No es una revisión sistemática ni una garantía de eficacia.",
+  "ingredientes": [
+    {
+      "slug": "retinol",
+      "nombre": "Retinol",
+      "estudios": [
+        {
+          "slug": "retinol-envejecimiento",
+          "titulo": "Retinol al 0,4 % en piel envejecida",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+          "pmid": "17515510",
+          "doi": "10.1001/archderm.143.5.606",
+          "limitacion": "No equivale a un ensayo facial ni demuestra prevención de heridas. Solo 6 y 4 personas aportaron los análisis de los dos marcadores."
+        },
+        {
+          "slug": "retinol-estabilizado-01-fotodano",
+          "titulo": "Retinol estabilizado al 0,1 % en una crema facial",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19852122/",
+          "pmid": "19852122",
+          "doi": null,
+          "limitacion": "Solo ocho semanas, población femenina y crema concreta. El resumen describe números 36 y 28 en un diseño de cara dividida sin aclarar completamente cómo se distribuyeron los análisis; el texto completo no estuvo disponible en esta revisión. La primera autora estaba afiliada a Johnson & Johnson Consumer Companies."
+        },
+        {
+          "slug": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento",
+          "titulo": "Bakuchiol y retinol: comparación clínica en fotoenvejecimiento",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29947134/",
+          "pmid": "29947134",
+          "doi": "10.1111/bjd.16918",
+          "limitacion": "Muestra reducida y seguimiento de 12 semanas. La comparación fue entre pautas distintas (frecuencia de aplicación diferente); los resultados corresponden a las formulaciones estudiadas. La ausencia de diferencia estadística no prueba equivalencia formal. No estudió embarazo ni lactancia."
+        }
+      ]
+    },
+    {
+      "slug": "retinal",
+      "nombre": "Retinal",
+      "estudios": [
+        {
+          "slug": "retinaldehido-dos-concentraciones-fotodano",
+          "titulo": "Retinaldehído al 0,05 % y 0,1 % en fotodaño facial",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29663701/",
+          "pmid": "29663701",
+          "doi": "10.1111/jocd.12551",
+          "limitacion": "Muestra pequeña y solo mujeres coreanas. El resumen disponible compara dos tratamientos activos y no describe un brazo de vehículo inerte; la mejoría desde inicio no aísla el efecto del retinaldehído frente a la base. Texto completo no accesible en esta revisión. El artículo declara ausencia de conflictos de interés."
+        },
+        {
+          "slug": "retinal-perfilometria",
+          "titulo": "Retinal al 0,05 % y relieve de las arrugas",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9843009/",
+          "pmid": "9843009",
+          "doi": "10.1016/s0190-9622(98)70270-1",
+          "limitacion": "No compara retinal con retinol; las cremas y la población condicionan la extrapolación."
+        },
+        {
+          "slug": "azelaico-retinal-concentrado-imperfecciones",
+          "titulo": "Concentrado de ácido azelaico al 10 % y retinal al 0,1 %",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42572367/",
+          "pmid": "42572367",
+          "doi": "10.1111/ics.70131",
+          "limitacion": "Solo 23 participantes y ocho semanas. El concentrado se mezcló con otra hidratante antes de aplicar; no se aisló cada activo. El texto completo no estuvo accesible en esta revisión. Todos los autores estaban afiliados a Skinome Research AB, fabricante de un concentrado distinto de Anua."
+        }
+      ]
+    },
+    {
+      "slug": "vitamina-a",
+      "nombre": "Vitamina A",
+      "estudios": [
+        {
+          "slug": "retinol-envejecimiento",
+          "titulo": "Retinol al 0,4 % en piel envejecida",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+          "pmid": "17515510",
+          "doi": "10.1001/archderm.143.5.606",
+          "limitacion": "No equivale a un ensayo facial ni demuestra prevención de heridas. Solo 6 y 4 personas aportaron los análisis de los dos marcadores."
+        },
+        {
+          "slug": "retinal-perfilometria",
+          "titulo": "Retinal al 0,05 % y relieve de las arrugas",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9843009/",
+          "pmid": "9843009",
+          "doi": "10.1016/s0190-9622(98)70270-1",
+          "limitacion": "No compara retinal con retinol; las cremas y la población condicionan la extrapolación."
+        },
+        {
+          "slug": "retinol-estabilizado-01-fotodano",
+          "titulo": "Retinol estabilizado al 0,1 % en una crema facial",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/19852122/",
+          "pmid": "19852122",
+          "doi": null,
+          "limitacion": "Solo ocho semanas, población femenina y crema concreta. El resumen describe números 36 y 28 en un diseño de cara dividida sin aclarar completamente cómo se distribuyeron los análisis; el texto completo no estuvo disponible en esta revisión. La primera autora estaba afiliada a Johnson & Johnson Consumer Companies."
+        }
+      ]
+    },
+    {
+      "slug": "vitamina-c",
+      "nombre": "Vitamina C",
+      "estudios": [
+        {
+          "slug": "vitamina-c-fotodano",
+          "titulo": "Vitamina C tópica: evaluación clínica e histológica",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11896774/",
+          "pmid": "11896774",
+          "doi": "10.1046/j.1524-4725.2002.01129.x",
+          "limitacion": "Solo participaron diez personas. El ensayo no separa el efecto de cada forma de vitamina C y no permite estimar con precisión la magnitud del beneficio en distintas poblaciones o formulaciones."
+        },
+        {
+          "slug": "vitamina-c-cinco",
+          "titulo": "Vitamina C al 5 % durante seis meses",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12823436/",
+          "pmid": "12823436",
+          "doi": "10.1034/j.1600-0625.2003.00008.x",
+          "limitacion": "El resumen no detalla el tamaño muestral; no compara derivados de vitamina C ni cosméticos actuales."
+        },
+        {
+          "slug": "centella-vitamina-c",
+          "titulo": "Madecasósido con vitamina C en fotodaño",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18503551/",
+          "pmid": "18503551",
+          "doi": "10.1111/j.1600-0625.2008.00732.x",
+          "limitacion": "No demuestra que centella sola produzca el mismo efecto ni que cualquier derivado de vitamina C sea equivalente."
+        }
+      ]
+    },
+    {
+      "slug": "acido-hialuronico",
+      "nombre": "Ácido Hialurónico",
+      "estudios": [
+        {
+          "slug": "acido-hialuronico-nano",
+          "titulo": "Nanoácido hialurónico de bajo peso molecular",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24688623/",
+          "pmid": "24688623",
+          "doi": null,
+          "limitacion": "Sin aleatorización ni grupo placebo, y con una muestra pequeña. Los porcentajes son cambios observados en ese protocolo y no deben generalizarse a todos los productos con ácido hialurónico."
+        },
+        {
+          "slug": "acido-hialuronico-multipeso",
+          "titulo": "Suero de ácido hialurónico de múltiples pesos moleculares",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34176098/",
+          "pmid": "34176098",
+          "doi": "10.1007/s13555-021-00566-0",
+          "limitacion": "Ensayo abierto, de corta duración y sin comparador. Parte de las medidas proceden de escalas del investigador y de un subgrupo de 15 participantes; no son pruebas de remodelación dérmica profunda."
+        },
+        {
+          "slug": "hialuronico-pesos",
+          "titulo": "Ácido hialurónico: cinco pesos moleculares",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22052267/",
+          "pmid": "22052267",
+          "doi": null,
+          "limitacion": "El resultado instrumental no prueba llegada a dermis profunda. No se estudió cualquier mezcla comercial de pesos moleculares."
+        }
+      ]
+    },
+    {
+      "slug": "niacinamida",
+      "nombre": "Niacinamida",
+      "estudios": [
+        {
+          "slug": "niacinamida-piel-fotoenvejecida",
+          "titulo": "Niacinamida al 5 % y apariencia de la piel fotoenvejecida",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16029679/",
+          "pmid": "16029679",
+          "doi": "10.1111/j.1524-4725.2005.31732",
+          "limitacion": "Estudio pequeño, con mujeres blancas de una franja etaria acotada y duración de 12 semanas. El artículo presenta mecanismos posibles, pero los resultados clínicos no prueban cada mecanismo molecular en los participantes."
+        },
+        {
+          "slug": "niacinamida-pigmentacion",
+          "titulo": "Niacinamida y transferencia de pigmento",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+          "pmid": "12100180",
+          "doi": "10.1046/j.1365-2133.2002.04834.x",
+          "limitacion": "No todos los brazos aíslan la niacinamida; la población fue japonesa. Afiliación del autor principal a Procter & Gamble."
+        },
+        {
+          "slug": "niacinamida-sebo",
+          "titulo": "Niacinamida al 2 % y medidas de sebo",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+          "pmid": "16766489",
+          "doi": "10.1080/14764170600717704",
+          "limitacion": "No evaluó resolución del acné ni demuestra que 10 % sea mejor que 2 %."
+        }
+      ]
+    },
+    {
+      "slug": "peptidos",
+      "nombre": "Péptidos",
+      "estudios": [
+        {
+          "slug": "palmitoil-pentapeptido-arrugas",
+          "titulo": "Palmitoil pentapéptido-4 y arrugas faciales",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18492182/",
+          "pmid": "18492182",
+          "doi": "10.1111/j.1467-2494.2005.00261.x",
+          "limitacion": "Una fórmula, una concentración y una población acotada; periodo de 12 semanas. No es una comparación con retinoides ni un estudio de seguimiento prolongado."
+        },
+        {
+          "slug": "peptidos-patas-de-gallo",
+          "titulo": "Acetilhexapéptido-3 frente a palmitoil pentapéptido-4",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/36909866/",
+          "pmid": "36909866",
+          "doi": null,
+          "limitacion": "Solo 21 participantes repartidas en tres grupos, ocho semanas y una población específica. La descripción del resultado comparativo es exploratoria; hace falta replicación con mayor potencia estadística."
+        },
+        {
+          "slug": "permeacion-peptido-palmitoil-kttks",
+          "titulo": "Permeación de KTTKS y palmitoil-KTTKS en piel",
+          "tipoEvidencia": "Preclínica · contexto, no eficacia clínica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25143811/",
+          "pmid": "25143811",
+          "doi": "10.4062/biomolther.2014.053",
+          "limitacion": "Modelo animal de laboratorio; no es ensayo clínico. La cantidad detectada en capas de piel no equivale a efecto biológico o beneficio percibido."
+        }
+      ]
+    },
+    {
+      "slug": "ceramidas",
+      "nombre": "Ceramidas",
+      "estudios": [
+        {
+          "slug": "ceramidas-barrera-cutanea",
+          "titulo": "Lípidos fisiológicos y ceramidas para la barrera cutánea",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/40408261/",
+          "pmid": "40408261",
+          "doi": "10.1093/bjd/ljaf200",
+          "limitacion": "Duración de cuatro semanas y población con antecedentes de eccema; los resultados no demuestran prevención o tratamiento completo del eccema ni se extrapolan automáticamente a todas las cremas con ceramidas. El comparador era otra formulación específica."
+        },
+        {
+          "slug": "centella-ceramida-trabajadores-batik",
+          "titulo": "Centella o ceramida en piel seca de trabajadores",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34214362/",
+          "pmid": "34214362",
+          "doi": "10.1515/jbcpp-2020-0510",
+          "limitacion": "Muestra pequeña, exposición ocupacional particular y ausencia de vehículo inerte en el resumen. Formulaciones y zonas diferentes a la ficha de PURITO. El fabricante PT Paragon Technology and Innovation proporcionó financiación y formuló las cremas; los autores declararon no tener conflictos de interés."
+        },
+        {
+          "slug": "triple-lipid-barrera-envejecida",
+          "titulo": "Triple Lipid Restore 2:4:2 y barrera cutánea",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://www.jddonline.com/articles/pilot-evaluation-of-a-novel-topical-formulation-containing-high-level-cholesterol-dominant-physiolog-S1545961616P1513X",
+          "pmid": null,
+          "doi": null,
+          "limitacion": "Piloto de un solo centro, población femenina de 55–75 años y ocho semanas. Sin vehículo concurrente en rostro; el control de antebrazo fue piel sin tratar, no una crema comparadora. Varios autores eran empleados de L'Oréal/SkinCeuticals y la investigadora principal era consultora de SkinCeuticals."
+        }
+      ]
+    },
+    {
+      "slug": "acido-glicolico",
+      "nombre": "Ácido Glicólico",
+      "estudios": [
+        {
+          "slug": "acido-glicolico-5-fotoenvejecimiento",
+          "titulo": "Ácido glicólico al 5 % para fotoenvejecimiento",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9598014/",
+          "pmid": "9598014",
+          "doi": "10.1111/j.1524-4725.1998.tb04209.x",
+          "limitacion": "La evaluación fue clínica y el seguimiento duró tres meses. El efecto depende de la formulación, incluido el grado de neutralización; no se puede trasladar directamente a productos con la misma cifra porcentual pero distinto pH o vehículo."
+        },
+        {
+          "slug": "peeling-acido-glicolico-50",
+          "titulo": "Peeling de ácido glicólico al 50 %",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/8634809/",
+          "pmid": "8634809",
+          "doi": "10.1111/j.1524-4725.1996.tb00347.x",
+          "limitacion": "Muestra pequeña y protocolo intensivo de cuatro sesiones. La biopsia se realizó en una ventana corta y no informa cuánto duraron los cambios ni la frecuencia de efectos adversos en la práctica general."
+        },
+        {
+          "slug": "aha-ocho",
+          "titulo": "Glicólico y láctico al 8 % en fotodaño",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://jamanetwork.com/journals/jamadermatology/article-abstract/557798",
+          "pmid": null,
+          "doi": "10.1001/archderm.1996.03890300047009",
+          "limitacion": "Un solo centro y población femenina; no prueba que todos los AHA o pH sean intercambiables."
+        }
+      ]
+    },
+    {
+      "slug": "acido-lactico",
+      "nombre": "Ácido Láctico",
+      "estudios": [
+        {
+          "slug": "aha-ocho",
+          "titulo": "Glicólico y láctico al 8 % en fotodaño",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://jamanetwork.com/journals/jamadermatology/article-abstract/557798",
+          "pmid": null,
+          "doi": "10.1001/archderm.1996.03890300047009",
+          "limitacion": "Un solo centro y población femenina; no prueba que todos los AHA o pH sean intercambiables."
+        },
+        {
+          "slug": "lactico-cinco-doce",
+          "titulo": "Láctico al 5 % y 12 %: efectos distintos",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/8784274/",
+          "pmid": "8784274",
+          "doi": "10.1016/s0190-9622(96)90602-7",
+          "limitacion": "El resumen no detalla aleatorización, vehículo ni tamaño muestral; la irritación y el pH deben considerarse."
+        },
+        {
+          "slug": "lactico-ph",
+          "titulo": "El pH cambia la acción del ácido láctico",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/9648571/",
+          "pmid": "9648571",
+          "doi": "10.1111/j.1524-4725.1998.tb04221.x",
+          "limitacion": "La desaparición de una tinción es un indicador de renovación, no una prueba de reducción de arrugas o de seguridad prolongada."
+        }
+      ]
+    },
+    {
+      "slug": "acido-salicilico",
+      "nombre": "Ácido Salicílico",
+      "estudios": [
+        {
+          "slug": "salicilico-glicolico-acne",
+          "titulo": "Peelings salicílico y glicólico al 30 %",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18053051/",
+          "pmid": "18053051",
+          "doi": "10.1111/j.1524-4725.2007.34007.x",
+          "limitacion": "Muestra pequeña; ausencia de diferencia no prueba equivalencia. El 30 % puede causar quemaduras y requiere manejo profesional."
+        },
+        {
+          "slug": "peeling-acne-combinado",
+          "titulo": "Glicólico con salicílico frente a Jessner",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29164826/",
+          "pmid": "29164826",
+          "doi": "10.1111/jocd.12445",
+          "limitacion": "Tratamiento profesional de corta duración y pocos pacientes. No permite reproducir la mezcla en casa."
+        },
+        {
+          "slug": "salicilico-clindamicina",
+          "titulo": "Salicílico o tretinoína junto a clindamicina",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/20666879/",
+          "pmid": "20666879",
+          "doi": "10.1111/j.1468-3083.2010.03793.x",
+          "limitacion": "No es prueba de un cosmético facial ni pauta de automedicación con antibióticos; muestra pequeña."
+        }
+      ]
+    },
+    {
+      "slug": "bakuchiol",
+      "nombre": "Bakuchiol",
+      "estudios": [
+        {
+          "slug": "bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento",
+          "titulo": "Bakuchiol y retinol: comparación clínica en fotoenvejecimiento",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/29947134/",
+          "pmid": "29947134",
+          "doi": "10.1111/bjd.16918",
+          "limitacion": "Muestra reducida y seguimiento de 12 semanas. La comparación fue entre pautas distintas (frecuencia de aplicación diferente); los resultados corresponden a las formulaciones estudiadas. La ausencia de diferencia estadística no prueba equivalencia formal. No estudió embarazo ni lactancia."
+        },
+        {
+          "slug": "bakuchiol-piloto",
+          "titulo": "Bakuchiol: modelos celulares y estudio piloto",
+          "tipoEvidencia": "Mixta · preclínica y humana tópica abierta",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24471735/",
+          "pmid": "24471735",
+          "doi": "10.1111/ics.12117",
+          "limitacion": "El resumen no precisa el tamaño clínico. Afiliación industrial; no estudia embarazo, lactancia ni seguridad a largo plazo."
+        },
+        {
+          "slug": "bakuchiol-retinal-mezcla",
+          "titulo": "Bakuchiol con retinal y otros activos",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/37615835/",
+          "pmid": "37615835",
+          "doi": "10.1007/s13555-023-01004-z",
+          "limitacion": "Sin comparador clínico adecuado para aislar cada activo; autores vinculados al fabricante ISDIN. No evaluó embarazo."
+        }
+      ]
+    },
+    {
+      "slug": "colageno",
+      "nombre": "Colágeno",
+      "estudios": [
+        {
+          "slug": "colageno-topico-piloto",
+          "titulo": "Tripéptido de colágeno tópico: piloto",
+          "tipoEvidencia": "Mixta · humana tópica abierta y preclínica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35163025/",
+          "pmid": "35163025",
+          "doi": "10.3390/ijms23031101",
+          "limitacion": "Duración corta, sin vehículo y relación de autores con NEWTREE. No demuestra sustitución del colágeno dérmico."
+        },
+        {
+          "slug": "colageno-oral-elasticidad",
+          "titulo": "Péptidos de colágeno oral y elasticidad",
+          "tipoEvidencia": "Humana oral · contexto, no eficacia tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23949208/",
+          "pmid": "23949208",
+          "doi": "10.1159/000351376",
+          "limitacion": "Péptidos específicos y muestra limitada. No extrapolar dosis ingeridas a concentraciones tópicas."
+        },
+        {
+          "slug": "colageno-elastina-oral",
+          "titulo": "Bebida de colágeno y elastina",
+          "tipoEvidencia": "Humana oral · fórmula combinada",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2950306X24000177",
+          "pmid": null,
+          "doi": "10.1016/j.jdsct.2024.100019",
+          "limitacion": "Producto específico, un centro y vínculos de autores con la empresa. Los múltiples desenlaces aconsejan cautela."
+        }
+      ]
+    },
+    {
+      "slug": "elastina",
+      "nombre": "Elastina",
+      "estudios": [
+        {
+          "slug": "elastina-oral",
+          "titulo": "Péptidos de elastina oral durante 12 semanas",
+          "tipoEvidencia": "Humana oral · contexto, no eficacia tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/38481080/",
+          "pmid": "38481080",
+          "doi": "10.1111/srt.13634",
+          "limitacion": "Una población y un suplemento específicos; seguimiento corto. Ausencia de eventos comunicados no garantiza seguridad general."
+        },
+        {
+          "slug": "colageno-elastina-oral",
+          "titulo": "Bebida de colágeno y elastina",
+          "tipoEvidencia": "Humana oral · fórmula combinada",
+          "sourceUrl": "https://www.sciencedirect.com/science/article/pii/S2950306X24000177",
+          "pmid": null,
+          "doi": "10.1016/j.jdsct.2024.100019",
+          "limitacion": "Producto específico, un centro y vínculos de autores con la empresa. Los múltiples desenlaces aconsejan cautela."
+        },
+        {
+          "slug": "elastina-membrana",
+          "titulo": "Elastina en una membrana experimental",
+          "tipoEvidencia": "Preclínica · contexto, no eficacia clínica",
+          "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10341422/",
+          "pmid": "37446192",
+          "doi": "10.3390/ijms241311016",
+          "limitacion": "Modelo artificial sin células, metabolismo ni barrera humana; no demuestra reconstrucción de fibras elásticas."
+        }
+      ]
+    },
+    {
+      "slug": "coenzima-q10",
+      "nombre": "Coenzima Q10",
+      "estudios": [
+        {
+          "slug": "q10-topica",
+          "titulo": "Coenzima Q10 tópica y capacidad antioxidante",
+          "tipoEvidencia": "Mixta · humana tópica y preclínica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/26648450/",
+          "pmid": "26648450",
+          "doi": "10.1002/biof.1239",
+          "limitacion": "Los biomarcadores no equivalen a reducción clínica duradera de arrugas. Autores afiliados a Beiersdorf."
+        },
+        {
+          "slug": "q10-oral",
+          "titulo": "Coenzima Q10 oral: beneficios y resultados nulos",
+          "tipoEvidencia": "Humana oral · contexto, no eficacia tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27548886/",
+          "pmid": "27548886",
+          "doi": "10.1002/biof.1316",
+          "limitacion": "Muestra pequeña, formulación oral específica y posible influencia estacional."
+        },
+        {
+          "slug": "q10-colageno-oral",
+          "titulo": "Q10 y colágeno en un suplemento combinado",
+          "tipoEvidencia": "Humana oral · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/32120787/",
+          "pmid": "32120787",
+          "doi": "10.3390/nu12030618",
+          "limitacion": "Solo 17 participantes por grupo; no es evidencia de una crema de Q10 ni de colágeno tópico."
+        }
+      ]
+    },
+    {
+      "slug": "centella-asiatica",
+      "nombre": "Centella Asiática",
+      "estudios": [
+        {
+          "slug": "centella-ceramida-trabajadores-batik",
+          "titulo": "Centella o ceramida en piel seca de trabajadores",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/34214362/",
+          "pmid": "34214362",
+          "doi": "10.1515/jbcpp-2020-0510",
+          "limitacion": "Muestra pequeña, exposición ocupacional particular y ausencia de vehículo inerte en el resumen. Formulaciones y zonas diferentes a la ficha de PURITO. El fabricante PT Paragon Technology and Innovation proporcionó financiación y formuló las cremas; los autores declararon no tener conflictos de interés."
+        },
+        {
+          "slug": "centella-hidratacion",
+          "titulo": "Centella en crema y gel: hidratación",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/27168678/",
+          "pmid": "27168678",
+          "doi": "10.4103/0250-474x.180247",
+          "limitacion": "Muestra pequeña y modelo de irritación provocada; concentración de extracto no equivale a porcentaje de madecasósido."
+        },
+        {
+          "slug": "centella-vitamina-c",
+          "titulo": "Madecasósido con vitamina C en fotodaño",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18503551/",
+          "pmid": "18503551",
+          "doi": "10.1111/j.1600-0625.2008.00732.x",
+          "limitacion": "No demuestra que centella sola produzca el mismo efecto ni que cualquier derivado de vitamina C sea equivalente."
+        }
+      ]
+    },
+    {
+      "slug": "aloe-vera",
+      "nombre": "Aloe Vera",
+      "estudios": [
+        {
+          "slug": "aloe-hidratacion",
+          "titulo": "Extracto de aloe e hidratación superficial",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/17026654/",
+          "pmid": "17026654",
+          "doi": "10.1111/j.0909-752X.2006.00155.x",
+          "limitacion": "No demuestra reparación profunda ni permite afirmar que más porcentaje de aloe siempre sea mejor."
+        },
+        {
+          "slug": "aloe-eritema",
+          "titulo": "Aloe en eritema inducido por UV",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23337964/",
+          "pmid": "23337964",
+          "doi": "10.1007/s00105-012-2505-x",
+          "limitacion": "La oclusión y la lesión experimental difieren del uso cosmético cotidiano; no justifica prolongar la exposición solar."
+        },
+        {
+          "slug": "aloe-tretinoina",
+          "titulo": "Aloe añadido a tretinoína para acné",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23336746/",
+          "pmid": "23336746",
+          "doi": "10.3109/09546634.2013.768328",
+          "limitacion": "No prueba que aloe solo trate acné ni valida preparaciones caseras o cualquier gel comercial."
+        }
+      ]
+    },
+    {
+      "slug": "cafeina",
+      "nombre": "Cafeína",
+      "estudios": [
+        {
+          "slug": "cafeina-gel-bolsas",
+          "titulo": "Cafeína al 3 % frente al gel sin cafeína",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
+          "pmid": null,
+          "doi": null,
+          "limitacion": "Modelo de hinchazón transitoria y muestra pequeña; no estudia bolsas grasas permanentes ni todas las causas de ojeras."
+        },
+        {
+          "slug": "cafeina-parche",
+          "titulo": "Parche de cafeína con vitamina K",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+          "pmid": "25625116",
+          "doi": "10.4103/2277-9175.148292",
+          "limitacion": "Muestra mínima, asignación fija del lado y vehículos diferentes; no permite garantizar resultados en ojeras pigmentarias."
+        },
+        {
+          "slug": "cafeina-penetracion",
+          "titulo": "Cómo atraviesa la piel la cafeína",
+          "tipoEvidencia": "Humana tópica · estudio mecanístico",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18070215/",
+          "pmid": "18070215",
+          "doi": "10.1111/j.1365-2125.2007.03065.x",
+          "limitacion": "No midió bolsas, pigmentación ni arrugas; concentración y vehículo difieren de los productos del catálogo."
+        }
+      ]
+    },
+    {
+      "slug": "escualano",
+      "nombre": "Escualano",
+      "estudios": [
+        {
+          "slug": "escualano-xerosis",
+          "titulo": "Escualano en piel seca: evaluación clínica",
+          "tipoEvidencia": "Humana tópica · exploratoria",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/skinresearch1959/33/2/33_2_155/_article/-char/en",
+          "pmid": null,
+          "doi": "10.11340/skinresearch1959.33.155",
+          "limitacion": "Estudio antiguo; el resumen no permite establecer calidad de aleatorización o control ni cuantificar beneficio."
+        },
+        {
+          "slug": "escualano-parche",
+          "titulo": "Escualano en pruebas de irritación por parche",
+          "tipoEvidencia": "Humana tópica · tolerabilidad",
+          "sourceUrl": "https://www.jstage.jst.go.jp/article/skinresearch1959/26/5/26_5_1119/_article",
+          "pmid": null,
+          "doi": "10.11340/skinresearch1959.26.1119",
+          "limitacion": "El resumen no da cifras específicas de escualano; una prueba de parche no prueba seguridad universal."
+        },
+        {
+          "slug": "escualano-vehiculo",
+          "titulo": "Escualano como vehículo de polifenoles",
+          "tipoEvidencia": "Preclínica · contexto, no eficacia clínica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/35994992/",
+          "pmid": "35994992",
+          "doi": "10.1016/j.colsurfb.2022.112779",
+          "limitacion": "Sin participantes ni desenlaces clínicos. No permite atribuir propiedades antioxidantes del escualeno al escualano."
+        }
+      ]
+    },
+    {
+      "slug": "glicerina",
+      "nombre": "Glicerina",
+      "estudios": [
+        {
+          "slug": "glicerina-veinte",
+          "titulo": "Glicerina al 20 %: hidratación y barrera",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+          "pmid": "18498456",
+          "doi": "10.1046/j.1467-2494.2001.00060.x",
+          "limitacion": "Pocos participantes, piel sana y una base concreta; autoría vinculada a una empresa cosmética."
+        },
+        {
+          "slug": "glicerina-urea",
+          "titulo": "Glicerina y urea en sequedad atópica",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/11737814/",
+          "pmid": "11737814",
+          "doi": null,
+          "limitacion": "No demuestra que glicerina carezca de utilidad en toda piel ni que urea aislada explique el resultado de la mezcla."
+        },
+        {
+          "slug": "glicerina-petrolato",
+          "titulo": "Glicerina y petrolato: funciones complementarias",
+          "tipoEvidencia": "Humana tópica · fórmula combinada",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+          "pmid": "31532576",
+          "doi": "10.1111/jocd.13163",
+          "limitacion": "Estudio breve de farmacología cutánea, no de beneficio terapéutico prolongado. Participación de Pierre Fabre."
+        }
+      ]
+    },
+    {
+      "slug": "aceites-faciales",
+      "nombre": "Aceites Faciales",
+      "estudios": [
+        {
+          "slug": "aceites-oliva-girasol",
+          "titulo": "Oliva y girasol: respuestas distintas de la barrera",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/22995032/",
+          "pmid": "22995032",
+          "doi": "10.1111/j.1525-1470.2012.01865.x",
+          "limitacion": "Pequeña muestra y aceites concretos; no permite trasladar el resultado a todas las cremas que contengan oliva ni a acné facial."
+        },
+        {
+          "slug": "aceite-coco-atopia",
+          "titulo": "Coco virgen frente a aceite mineral en dermatitis",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/24320105/",
+          "pmid": "24320105",
+          "doi": "10.1111/ijd.12339",
+          "limitacion": "Población infantil con enfermedad cutánea; no evalúa comedogenicidad ni sustituye tratamiento médico individual."
+        },
+        {
+          "slug": "aceite-argan-elasticidad",
+          "titulo": "Argán tópico y oral en mujeres posmenopáusicas",
+          "tipoEvidencia": "Humana tópica y oral · diseño combinado",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/25673976/",
+          "pmid": "25673976",
+          "doi": "10.2147/CIA.S71684",
+          "limitacion": "Sin vehículo tópico equivalente y con intervención oral concomitante; población y zona corporal limitadas."
+        }
+      ]
+    },
+    {
+      "slug": "protector-solar",
+      "nombre": "Protector Solar",
+      "estudios": [
+        {
+          "slug": "protector-solar-diario-envejecimiento",
+          "titulo": "Uso diario de protector solar y envejecimiento visible",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+          "pmid": "23732711",
+          "doi": "10.7326/0003-4819-158-11-201306040-00002",
+          "limitacion": "Estudio realizado en una comunidad australiana y desenlace de microtopografía de la mano; faltaron datos de desenlace y la potencia para efectos moderados fue limitada. El estudio no identifica ninguno de los protectores del catálogo. Financiación principal pública australiana."
+        },
+        {
+          "slug": "solar-carcinomas",
+          "titulo": "Protector diario y carcinomas cutáneos",
+          "tipoEvidencia": "Humana tópica",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/10475183/",
+          "pmid": "10475183",
+          "doi": "10.1016/S0140-6736(98)12168-2",
+          "limitacion": "Una población australiana; no valida el SPF de productos actuales. Relacionado con otros informes del mismo ensayo."
+        },
+        {
+          "slug": "solar-melanoma",
+          "titulo": "Seguimiento de protector diario y melanoma",
+          "tipoEvidencia": "Humana tópica · seguimiento de ensayo",
+          "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/21135266/",
+          "pmid": "21135266",
+          "doi": "10.1200/JCO.2010.28.7078",
+          "limitacion": "No es un ensayo independiente del de carcinomas y fotoenvejecimiento; no garantiza prevención individual ni cubre todos los tipos de piel."
+        }
+      ]
+    }
+  ],
+  "conteos": {
+    "ingredientes": 22,
+    "relacionesSeleccionadas": 66,
+    "publicacionesSeleccionadas": 58,
+    "estudiosPrevios": 23,
+    "estudiosNuevos": 41,
+    "estudiosTotales": 64
+  },
+  "incidencias": [
+    {
+      "fuente": "Escualano 1991, J-STAGE",
+      "estado": "Timeout inicial resuelto: resumen, autores y metadatos de J-STAGE accesibles el 8 de octubre. El resumen no especifica tamaño ni duración."
+    },
+    {
+      "fuente": "Colágeno tópico, PubMed/PMC",
+      "estado": "Interfaz web devolvió comprobación de navegador; título y resumen recuperados con la API oficial NCBI."
+    },
+    {
+      "fuente": "Stiller 1996",
+      "estado": "La búsqueda DOI en ESearch devolvió resultados ajenos, descartados. Verificación hecha directamente en JAMA."
+    },
+    {
+      "fuente": "Elastina en membrana, MDPI",
+      "estado": "La web editorial respondió 429; se enlazó el mismo artículo original disponible en PMC10341422 y se verificó PMID 37446192."
+    }
+  ],
+  "validacion": {
+    "jsonValido": true,
+    "referenciasBibliograficasSinVerificar": 0,
+    "referenciasInexistentesDetectadas": 0,
+    "verificacion": "Títulos e identificadores contra fuentes primarias; no garantiza disponibilidad permanente de webs externas."
+  }
+}

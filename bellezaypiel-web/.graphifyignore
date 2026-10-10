@@ -1,0 +1,9 @@
+# Generated or third-party files are not project knowledge.
+node_modules/
+dist/
+.astro/
+.wrangler/
+graphify-out/
+public/
+.codex/
+docs/agentes/graphify.md

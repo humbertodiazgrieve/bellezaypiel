@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import data from '../../data/ingredientes.json';
+import { getIngredientStudies } from '../../data/estudios';
 
 export function getStaticPaths() {
   return data.ingredientes.map((i) => ({ params: { slug: i.slug } }));
@@ -20,13 +21,14 @@ const tagStyle =
 
 const title = `${ingrediente.nombre} — Ingrediente — Bellezaypiel`;
 const description = ingrediente.descripcionCorta;
+const relatedStudies = getIngredientStudies(ingrediente.slug);
 ---
 
 <Layout title={title} description={description}>
-  <div style="background:var(--color-bg);min-height:100vh;">
+  <div class="ingredient-page" style="background:var(--color-bg);min-height:100vh;">
     <Header active="ingredientes" />
 
-    <div style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
+    <div class="ingredient-hero" style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
       <div style="position:absolute;right:-90px;top:-120px;width:300px;height:300px;border-radius:50%;background:var(--color-accent-100);opacity:.6;"></div>
       <div style="position:relative;display:flex;gap:8px;font-size:13.5px;color:var(--color-neutral-700);margin-bottom:20px;flex-wrap:wrap;">
         <a href="/" style="color:var(--color-neutral-700);">Inicio</a>
@@ -48,7 +50,7 @@ const description = ingrediente.descripcionCorta;
       </div>
     </div>
 
-    <div style="padding:52px 56px 0;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 380px;gap:48px;">
+    <div class="ingredient-layout" style="padding:52px 56px 0;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:32px;">
       <div style="display:flex;flex-direction:column;gap:28px;">
         <section style="background:var(--color-neutral-100);border-radius:28px;padding:34px;">
           <h2 style="font-family:var(--font-heading);font-size:25px;margin:0 0 14px;">Qué es</h2>
@@ -57,7 +59,7 @@ const description = ingrediente.descripcionCorta;
 
         <section style="background:var(--color-neutral-100);border-radius:28px;padding:34px;">
           <h2 style="font-family:var(--font-heading);font-size:25px;margin:0 0 18px;">Cómo usarlo</h2>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+          <div class="ingredient-two-col" style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
             <div>
               <h3 style="font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--color-neutral-600);margin:0 0 8px;">Concentración</h3>
               <p style="font-size:15.5px;line-height:1.65;color:#3a3733;margin:0;">{ingrediente.concentracion}</p>
@@ -71,7 +73,7 @@ const description = ingrediente.descripcionCorta;
 
         <section style="background:var(--color-neutral-100);border-radius:28px;padding:34px;">
           <h2 style="font-family:var(--font-heading);font-size:25px;margin:0 0 18px;">Combinaciones</h2>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;">
+          <div class="ingredient-two-col" style="display:grid;grid-template-columns:1fr 1fr;gap:28px;">
             <div>
               <h3 style="font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--color-accent2-700);margin:0 0 12px;">Se lleva bien con</h3>
               <ul style="margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;color:#3a3733;">
@@ -125,8 +127,17 @@ const description = ingrediente.descripcionCorta;
       </aside>
     </div>
 
-    <div style="padding:70px 56px 64px;max-width:1280px;margin:0 auto;">
-      <div style="background:var(--color-accent-100);border-radius:40px;padding:44px 48px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;">
+    <section class="ingredient-studies" aria-labelledby="ingredient-studies-title">
+      <div class="studies-heading"><div><span class="studies-eyebrow">De la afirmación a la fuente</span><h2 id="ingredient-studies-title">Estudios sobre {ingrediente.nombre.toLowerCase()}</h2></div><a href={`/estudios/?ingrediente=${ingrediente.slug}`}>Explorar en la biblioteca ↗</a></div>
+      <p class="studies-context">Cada estudio tiene un alcance distinto. Un ensayo oral, de laboratorio o de una fórmula combinada no demuestra por sí solo el efecto de una crema con este ingrediente.</p>
+      <div class="ingredient-study-grid">
+        {relatedStudies.map((study) => <article class="ingredient-study-card"><span class="study-type">{study.tipoEvidencia || study.method[0]?.value}</span><h3><a href={`/estudios/${study.slug}/`}>{study.title}</a></h3><p>{study.insight}</p><a class="study-cta" href={`/estudios/${study.slug}/`}>Leer resumen y límites <span aria-hidden="true">↗</span></a></article>)}
+      </div>
+      {!relatedStudies.length && <p>Estamos revisando las fuentes específicas de este ingrediente.</p>}
+    </section>
+
+    <div class="ingredient-cta" style="padding:50px 56px 64px;max-width:1280px;margin:0 auto;">
+      <div class="ingredient-cta-inner" style="background:var(--color-accent-100);border-radius:40px;padding:44px 48px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;">
         <div>
           <h3 style="font-family:var(--font-heading);font-size:27px;line-height:1.16;margin:0;">¿No sabes si este ingrediente te toca?</h3>
           <p style="font-size:15.5px;line-height:1.65;color:#4a463f;margin:14px 0 0;max-width:50ch;">Seis preguntas sobre tu piel y te devolvemos una rutina con las fichas de cada paso.</p>
@@ -138,3 +149,7 @@ const description = ingrediente.descripcionCorta;
     <Footer />
   </div>
 </Layout>
+
+<style>
+  .ingredient-layout>div,.ingredient-layout>aside{min-width:0}.ingredient-studies{max-width:1280px;margin:0 auto;padding:64px 56px 0}.studies-heading{display:flex;justify-content:space-between;align-items:end;gap:24px}.studies-eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--color-accent-700)}.studies-heading h2{font-size:34px;margin:12px 0 0}.studies-heading>a{font-size:13px;font-weight:700;flex:none}.studies-context{max-width:78ch;color:var(--color-neutral-700);font-size:15px;line-height:1.7;margin:20px 0 26px}.ingredient-study-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.ingredient-study-card{background:var(--color-neutral-100);border:1px solid var(--color-divider);border-radius:24px;padding:26px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}.study-type{font-size:10px;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;color:var(--color-accent2-800)}.ingredient-study-card h3{font-size:22px;line-height:1.25;margin:16px 0}.ingredient-study-card h3 a{color:var(--color-text)}.ingredient-study-card p{font-size:14px;line-height:1.7;margin:0 0 24px;color:var(--color-neutral-700)}.study-cta{display:flex;justify-content:space-between;width:100%;font-weight:700;font-size:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--color-divider)}a:focus-visible{outline:3px solid var(--color-accent2-600);outline-offset:4px}@media(max-width:1000px){.ingredient-layout{grid-template-columns:minmax(0,1fr)!important}.ingredient-study-grid{grid-template-columns:1fr}.ingredient-study-card{padding:24px}.studies-heading{align-items:flex-start;flex-direction:column}.ingredient-cta-inner{grid-template-columns:1fr!important}}@media(max-width:600px){.ingredient-hero{padding:32px 20px 0!important}.ingredient-hero h1{font-size:40px!important;overflow-wrap:anywhere}.ingredient-layout{padding:32px 20px 0!important;gap:24px!important}.ingredient-layout section{padding:24px!important}.ingredient-two-col{grid-template-columns:1fr!important}.ingredient-studies{padding:44px 20px 0}.studies-heading h2{font-size:29px}.ingredient-cta{padding:36px 20px 44px!important}.ingredient-cta-inner{padding:28px!important;border-radius:28px!important}}
+</style>

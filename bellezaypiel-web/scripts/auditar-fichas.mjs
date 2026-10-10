@@ -8,6 +8,7 @@ const { productos } = await readJson('src/data/productos.json');
 const { estudios } = await readJson('src/data/estudios.json');
 const relaciones = await readJson('docs/relaciones-producto-estudio.json');
 const { productos: investigaciones } = await readJson('docs/datos-productos-investigados.json');
+const imageManifest = await readJson('src/data/imagenes.json');
 const productBySlug = new Map(productos.map((item) => [item.slug, item]));
 const studyBySlug = new Map(estudios.map((item) => [item.slug, item]));
 const relationBySlug = new Map(relaciones.productos.map((item) => [item.slug, item]));
@@ -48,7 +49,9 @@ const missingFields = (product) => {
   const missing = [];
   if (!product.urlOficial && (!product.fuente || /^https:\/\/[^/]+\/?$/.test(product.fuente))) missing.push('URL específica');
   if (!product.inci) missing.push('INCI sin integrar');
-  if (!product.imagen || !product.licenciaImagen) missing.push('foto/licencia');
+  const image = imageManifest.products?.[product.slug];
+  if (!image?.src) missing.push('foto');
+  if (!image?.license || /no declarada|pendiente/i.test(image.license)) missing.push('licencia de imagen por confirmar');
   if (!product.versionPeru) missing.push('versión Perú');
   if (!product.ingredientesDestacados?.length) missing.push('ingredientes explicados');
   if (!product.articulos?.length) missing.push('artículos');
@@ -63,7 +66,7 @@ const lines = [
   '',
   'Este informe evalúa **datos integrados en el catálogo**. La investigación pendiente de integración está en `investigacion-productos.md`. Un estudio directo identificado no valida automáticamente la versión vendida en Perú ni cualquier resultado comercial.',
   '',
-  `Investigación estructurada: ${investigaciones.filter((item) => item.urlOficial).length}/${productos.length} URL oficiales específicas; ${investigaciones.filter((item) => item.inciEstado === 'completo').length} INCI completos; ${investigaciones.filter((item) => item.inciEstado === 'sin_inci').length} «Sin INCI»; ${investigaciones.filter((item) => item.inciEstado === 'pendiente').length} pendientes; ${investigaciones.filter((item) => item.inciEstado === 'no_aplica').length} no aplicables. Ninguna foto se reutiliza sin licencia.`,
+  `Investigación estructurada: ${investigaciones.filter((item) => item.urlOficial).length}/${productos.length} URL oficiales específicas; ${investigaciones.filter((item) => item.inciEstado === 'completo').length} INCI completos; ${investigaciones.filter((item) => item.inciEstado === 'sin_inci').length} «Sin INCI»; ${investigaciones.filter((item) => item.inciEstado === 'pendiente').length} pendientes; ${investigaciones.filter((item) => item.inciEstado === 'no_aplica').length} no aplicables. Fotografías integradas: ${productos.filter((item) => imageManifest.products?.[item.slug]?.src).length}/${productos.length}; procedencia y estado de licencia en el manifiesto de imágenes.`,
   '',
   `Integridad de referencias: ${errors.length ? `${errors.length} errores` : 'sin enlaces internos rotos'}.`,
   '',

@@ -2,70 +2,71 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import productData from '../data/productos.json';
+const products = productData.productos;
 ---
-
-<Layout title="Armar mi rutina — Bellezaypiel">
-  <div style="background:var(--color-bg);min-height:100vh;">
-    <Header />
-    
-    <div style="display:grid;grid-template-columns:1fr 380px;gap:56px;padding:64px 56px 0;max-width:1280px;margin:0 auto;">
-      <div>
-        <span style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:18px;">Tolerancia a activos</span>
-        <h1 style="font-family:var(--font-heading);font-size:44px;line-height:1.1;letter-spacing:-.025em;margin:0;max-width:24ch;">¿Cómo reacciona tu piel al retinol?</h1>
-        <p style="font-size:16.5px;line-height:1.7;color:#3a3733;margin:20px 0 0;max-width:52ch;">Con esto decidimos la frecuencia inicial y si conviene empezar por retinaldehído. Si nunca lo has usado, la última opción es la correcta.</p>
-        
-        <div style="display:flex;flex-direction:column;gap:14px;margin-top:38px;max-width:640px;">
-          <label style="display:flex;gap:18px;align-items:flex-start;background:var(--color-accent2-100);border-radius:24px;padding:22px 24px;border:2px solid var(--color-accent2-600);cursor:pointer;">
-            <span style="width:22px;height:22px;border-radius:50%;border:2px solid var(--color-accent2-600);display:grid;place-content:center;flex:none;margin-top:2px;"><span style="width:10px;height:10px;border-radius:50%;background:var(--color-accent2-600);"></span></span>
-            <span><strong style="display:block;font-weight:600;font-size:17px;margin-bottom:4px;">Lo uso sin problema, dos o tres noches por semana</strong><span style="font-size:14.5px;line-height:1.6;color:var(--color-accent2-800);">Podemos subir concentración o frecuencia, no las dos a la vez.</span></span>
-          </label>
-          <label style="display:flex;gap:18px;align-items:flex-start;background:var(--color-neutral-100);border-radius:24px;padding:22px 24px;border:2px solid transparent;cursor:pointer;">
-            <span style="width:22px;height:22px;border-radius:50%;border:2px solid var(--color-neutral-400);flex:none;margin-top:2px;"></span>
-            <span><strong style="display:block;font-weight:600;font-size:17px;margin-bottom:4px;">Lo he probado y me descamé</strong><span style="font-size:14.5px;line-height:1.6;color:#4a463f;">Bajamos a una noche por semana y añadimos reparación de barrera antes.</span></span>
-          </label>
-          <label style="display:flex;gap:18px;align-items:flex-start;background:var(--color-neutral-100);border-radius:24px;padding:22px 24px;border:2px solid transparent;cursor:pointer;">
-            <span style="width:22px;height:22px;border-radius:50%;border:2px solid var(--color-neutral-400);flex:none;margin-top:2px;"></span>
-            <span><strong style="display:block;font-weight:600;font-size:17px;margin-bottom:4px;">Me irrita incluso en dosis bajas</strong><span style="font-size:14.5px;line-height:1.6;color:#4a463f;">Buscaremos alternativa con menos irritación declarada.</span></span>
-          </label>
-          <label style="display:flex;gap:18px;align-items:flex-start;background:var(--color-neutral-100);border-radius:24px;padding:22px 24px;border:2px solid transparent;cursor:pointer;">
-            <span style="width:22px;height:22px;border-radius:50%;border:2px solid var(--color-neutral-400);flex:none;margin-top:2px;"></span>
-            <span><strong style="display:block;font-weight:600;font-size:17px;margin-bottom:4px;">Nunca lo he usado</strong><span style="font-size:14.5px;line-height:1.6;color:#4a463f;">Empezamos por lo más suave, con una pauta de introducción de ocho semanas.</span></span>
-          </label>
-        </div>
-        
-        <div style="display:flex;gap:14px;align-items:center;margin-top:34px;">
-          <a href="#" style="display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:15px;padding:13px 24px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Atrás</a>
-          <a href="#" style="display:inline-flex;align-items:center;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:15px;padding:13px 30px;border-radius:999px;text-decoration:none;">Siguiente paso</a>
-          <span style="font-size:13.5px;color:var(--color-neutral-700);margin-left:6px;">Sin registro. Nada se guarda hasta el final.</span>
-        </div>
-      </div>
-      
-      <aside style="background:var(--color-neutral-100);border-radius:32px;padding:32px 30px;align-self:start;">
-        <span style="display:block;font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--color-neutral-700);margin-bottom:8px;">Tu rutina hasta ahora</span>
-        <h3 style="font-family:var(--font-heading);font-size:23px;line-height:1.2;margin:0 0 22px;">Piel mixta, brotes leves</h3>
-        <div style="display:flex;flex-direction:column;gap:18px;">
-          <div style="display:flex;gap:16px;align-items:flex-start;">
-            <span style="width:34px;height:34px;border-radius:50%;background:var(--color-accent-200);display:grid;place-content:center;font-family:var(--font-heading);font-size:15px;color:var(--color-accent-800);flex:none;">1</span>
-            <div><strong style="display:block;font-weight:600;font-size:15.5px;">Limpiador en gel sin sulfatos</strong><span style="font-size:14px;color:var(--color-neutral-700);">Mañana y noche</span></div>
-          </div>
-          <div style="display:flex;gap:16px;align-items:flex-start;">
-            <span style="width:34px;height:34px;border-radius:50%;background:var(--color-accent-200);display:grid;place-content:center;font-family:var(--font-heading);font-size:15px;color:var(--color-accent-800);flex:none;">2</span>
-            <div><strong style="display:block;font-weight:600;font-size:15.5px;">Niacinamida 5%</strong><span style="font-size:14px;color:var(--color-neutral-700);">Mañana</span></div>
-          </div>
-          <div style="display:flex;gap:16px;align-items:flex-start;opacity:.5;">
-            <span style="width:34px;height:34px;border-radius:50%;background:var(--color-neutral-300);display:grid;place-content:center;font-family:var(--font-heading);font-size:15px;color:var(--color-neutral-900);flex:none;">3</span>
-            <div><strong style="display:block;font-weight:600;font-size:15.5px;">Retinoide, por decidir</strong><span style="font-size:14px;color:var(--color-neutral-700);">Depende de esta respuesta</span></div>
-          </div>
-          <div style="display:flex;gap:16px;align-items:flex-start;opacity:.5;">
-            <span style="width:34px;height:34px;border-radius:50%;background:var(--color-neutral-300);display:grid;place-content:center;font-family:var(--font-heading);font-size:15px;color:var(--color-neutral-900);flex:none;">4</span>
-            <div><strong style="display:block;font-weight:600;font-size:15.5px;">Protección solar</strong><span style="font-size:14px;color:var(--color-neutral-700);">Siempre, y no se negocia</span></div>
-          </div>
-        </div>
-        <p style="font-size:13.5px;line-height:1.6;color:var(--color-neutral-700);margin:26px 0 0;border-top:1px solid var(--color-divider);padding-top:18px;">Cada paso llegará con su ficha y las fuentes en las que nos apoyamos.</p>
-      </aside>
-    </div>
-    <div style="height:64px;"></div>
-    
-    <Footer />
-  </div>
-</Layout>
+<Layout title="Armar mi rutina — Bellezaypiel" description="Seis preguntas para ordenar una rutina cosmética conservadora y leer sus fuentes."><div class="routine-page"><Header /><main class="routine-wrap"><nav class="crumb"><a href="/">Inicio</a><span aria-hidden="true">/</span><span>Rutina</span></nav><div class="routine-grid"><section><span class="eyebrow">Orientación cosmética · seis preguntas</span><h1 id="question-title"></h1><p id="question-help" class="question-help"></p><div id="answers" class="answers" role="radiogroup" aria-labelledby="question-title"></div><p id="validation" class="validation" role="alert" hidden>Elige una respuesta para continuar.</p><div class="routine-controls"><button id="back" type="button">Atrás</button><button id="next" class="primary" type="button">Siguiente</button><button id="restart" type="button">Reiniciar</button><span id="save-state" class="save-state">Nada se guarda hasta que eliges «Guardar orientación».</span></div></section><aside class="progress-card"><span>Progreso</span><strong id="progress-label">Pregunta 1 de 6</strong><div class="progress-track"><i id="progress-bar"></i></div><p>Esta guía no diagnostica ni prescribe tratamientos. Si tienes una afección, embarazo o tratamiento activo, revisa los productos con un profesional.</p></aside></div><section id="result" class="result" hidden aria-live="polite"></section></main><Footer /></div></Layout>
+<script define:vars={{ products }}>
+  const questions = [
+    { id:'skin', title:'¿Cómo describirías tu piel la mayor parte del día?', help:'Piensa en cómo se siente después de limpiarla, sin productos.', options:[['seca','Tirante o con descamación'],['mixta','Brillo en zona T y mejillas cómodas'],['grasa','Brillo general y poros visibles'],['normal','Cómoda y equilibrada'],['no-segura','No estoy segura todavía']] },
+    { id:'objective', title:'¿Qué te gustaría priorizar?', help:'Escoge un objetivo para ordenar los pasos; una piel puede tener varios.', options:[['barrera','Confort y barrera cutánea'],['hidratacion','Hidratación'],['textura','Textura y tono irregular'],['brotes','Brotes ocasionales'],['prevencion','Prevención del fotoenvejecimiento']] },
+    { id:'sensitivity', title:'¿Cómo responde tu piel a productos nuevos?', help:'La tolerancia cambia con el tiempo. Empieza con la opción que más se parezca a tu experiencia.', options:[['sensible','Se enrojece o pica con facilidad'],['variable','Depende del producto'],['tolerante','Suele tolerar cambios'],['no-segura','No estoy segura']] },
+    { id:'retinoid', title:'¿Qué experiencia tienes con retinoides?', help:'Solo hablamos de cosméticos de venta libre; no incluimos tratamientos de prescripción.', options:[['ninguna','Nunca he usado uno'],['prueba','Lo probé y me irritó'],['ocasional','Lo uso ocasionalmente'],['estable','Lo uso con buena tolerancia'],['prefiero-no','Prefiero no usar retinoides']] },
+    { id:'precautions', title:'¿Hay alguna precaución que debamos respetar?', help:'Durante embarazo o lactancia, evita retinoides y consulta a tu equipo de salud antes de introducir activos.', options:[['ninguna','Ninguna de estas'],['embarazo','Embarazo o búsqueda de embarazo'],['lactancia','Lactancia'],['tratamiento','Tratamiento dermatológico activo'],['irritacion','Tengo irritación o lesión actual']] },
+    { id:'simplicity', title:'¿Cuántos pasos quieres sostener?', help:'Una rutina pequeña y constante suele ser más fácil de evaluar.', options:[['minima','Lo mínimo: tres pasos'],['simple','Pocos pasos, con un activo'],['completa','Estoy cómoda con una rutina más completa']] }
+  ];
+  const byId = (id) => document.querySelector(`#${id}`); const title = byId('question-title'); const help = byId('question-help'); const answers = byId('answers'); const result = byId('result'); let step = 0; let responses = {};
+  const allowed = Object.fromEntries(questions.map((q) => [q.id, new Set(q.options.map(([value]) => value))]));
+  function readSaved() { try { const value = JSON.parse(localStorage.getItem('routine-answers') || 'null'); if (!value || typeof value !== 'object' || Array.isArray(value)) return {}; return Object.fromEntries(Object.entries(value).filter(([key, answer]) => allowed[key]?.has(answer))); } catch { return {}; } }
+  responses = readSaved();
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
+  function save() { try { localStorage.setItem('routine-answers', JSON.stringify(responses)); byId('save-state').textContent = 'Orientación guardada localmente.'; return true; } catch { byId('save-state').textContent = 'No se pudo guardar en este navegador. Puedes usar la orientación sin guardarla.'; return false; } }
+  function renderQuestion() { const q = questions[step]; title.textContent = q.title; help.textContent = q.help; answers.innerHTML = q.options.map(([value,label]) => `<label class="answer"><input type="radio" name="${q.id}" value="${value}" ${responses[q.id] === value ? 'checked' : ''}><span><strong>${esc(label)}</strong></span></label>`).join(''); answers.querySelectorAll('input').forEach((input) => input.addEventListener('change', () => { responses[q.id] = input.value; byId('validation').hidden = true; })); byId('progress-label').textContent = `Pregunta ${step + 1} de ${questions.length}`; byId('progress-bar').style.width = `${((step + 1) / questions.length) * 100}%`; byId('back').disabled = step === 0; byId('next').textContent = step === questions.length - 1 ? 'Ver mi orientación' : 'Siguiente'; requestAnimationFrame(() => title.focus({ preventScroll: true })); }
+  function productLink(predicate) { const p = products.find(predicate); return p ? `<a href="/productos/${p.slug}/">${esc(p.marca)} · ${esc(p.nombre)}</a>` : '<a href="/catalogo/">Explorar el catálogo</a>'; }
+  function showResult() {
+    const cautious = ['embarazo','lactancia','tratamiento','irritacion'].includes(responses.precautions) || ['sensible','no-segura'].includes(responses.sensitivity);
+    const avoidRetinoid = cautious || ['prefiero-no','ninguna','prueba'].includes(responses.retinoid);
+    const active = responses.objective === 'brotes'
+      ? productLink((p) => p.activos.includes('acido-azelaico'))
+      : responses.objective === 'textura'
+        ? productLink((p) => p.activos.includes('vitamina-c'))
+        : productLink((p) => p.activos.includes('niacinamida'));
+    const moisturizer = productLink((p) => p.activos.includes('ceramidas'));
+    const retinoidStep = avoidRetinoid
+      ? `Hidratación y barrera: revisa la ficha de <a href="/ingredientes/ceramidas/">ceramidas</a>. Por tus respuestas no añadimos retinoides.`
+      : `Retinoide cosmético de forma gradual: empieza por la ficha de <a href="/ingredientes/${responses.retinoid === 'estable' ? 'retinal' : 'retinol'}/">${responses.retinoid === 'estable' ? 'retinal' : 'retinol'}</a> y cambia una sola variable cada vez.`;
+    const canAddActive = responses.simplicity !== 'minima' && !cautious;
+    const morningPlan = responses.simplicity === 'minima'
+      ? `<li>Hidratación: ${moisturizer}</li>`
+      : cautious
+        ? `<li>Hidratación y barrera: ${moisturizer}</li>`
+        : responses.simplicity === 'completa'
+          ? `<li>Hidratación: ${moisturizer}</li><li>Activo opcional según tu prioridad: ${active}</li>`
+          : `<li>Activo opcional según tu prioridad: ${active}</li>`;
+    const nightPlan = responses.simplicity === 'minima'
+      ? `<li>Hidratación: ${moisturizer}</li>`
+      : avoidRetinoid
+        ? `<li>Hidratación y barrera: ${moisturizer}. No hace falta añadir otro activo por ahora.</li>`
+        : `<li>${retinoidStep}</li>${responses.simplicity === 'completa' ? `<li>Hidratación: ${moisturizer}</li>` : ''}`;
+    const planNote = canAddActive ? 'Introduce solo un activo nuevo a la vez y detén su uso si irrita.' : 'Por tus respuestas, priorizamos una base corta y sin activos nuevos.';
+    result.innerHTML = `<div class="result-head"><span class="eyebrow">Orientación conservadora</span><h2>Una rutina que puedas sostener</h2><p>Esto organiza opciones del catálogo según tus respuestas; no es diagnóstico ni prescripción.</p></div><div class="routine-columns"><div><h3>Mañana</h3><ol><li>Limpieza suave según necesidad</li>${morningPlan}<li>Protector solar de amplio espectro</li></ol></div><div><h3>Noche</h3><ol><li>Limpieza suave</li>${nightPlan}</ol><p>${planNote}</p></div></div><p class="source-note">Para fotoprotección consulta <a href="https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen" target="_blank" rel="noreferrer">cómo elegir protector solar según AAD</a>. Para embarazo revisa <a href="https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care" target="_blank" rel="noreferrer">la guía de cuidado de la piel durante el embarazo de AAD</a>. Ante embarazo, lactancia, tratamiento o irritación persistente, consulta antes de incorporar activos.</p><div class="result-actions"><button id="edit" type="button">Editar respuestas</button><button id="save-routine" type="button" class="primary">Guardar orientación en este navegador</button><button id="result-restart" type="button">Reiniciar</button><span id="result-save-state" class="save-state" role="status">Nada se guarda hasta que eliges «Guardar orientación».</span></div>`;
+    result.hidden = false;
+    document.querySelector('.routine-grid').hidden = true;
+    result.querySelector('#edit').addEventListener('click', () => { result.hidden = true; document.querySelector('.routine-grid').hidden = false; renderQuestion(); });
+    result.querySelector('#result-restart').addEventListener('click', restart);
+    result.querySelector('#save-routine').addEventListener('click', () => {
+      const saved = save();
+      const status = result.querySelector('#result-save-state');
+      status.textContent = saved ? 'Orientación guardada localmente.' : 'No se pudo guardar en este navegador. Puedes usar la orientación sin guardarla.';
+      if (saved) result.querySelector('#save-routine').textContent = 'Guardada ✓';
+    });
+  }
+  function restart() { responses = {}; step = 0; try { localStorage.removeItem('routine-answers'); } catch {} result.hidden = true; document.querySelector('.routine-grid').hidden = false; renderQuestion(); }
+  byId('back').addEventListener('click', () => { if (step > 0) { step--; renderQuestion(); } }); byId('next').addEventListener('click', () => { if (!responses[questions[step].id]) { byId('validation').hidden = false; answers.querySelector('input')?.focus(); return; } if (step < questions.length - 1) { step++; renderQuestion(); } else showResult(); }); byId('restart').addEventListener('click', restart); renderQuestion();
+</script>
+<script>
+  document.querySelector('#question-title')?.setAttribute('tabindex', '-1');
+</script>
+<style is:global>
+.routine-page{background:var(--color-bg);min-height:100vh}.routine-page [hidden]{display:none!important}.routine-wrap{max-width:1220px;margin:auto;padding:45px 56px 70px}.routine-page .crumb{display:flex;gap:9px;font-size:13px;color:var(--color-neutral-700);margin-bottom:40px}.routine-page .crumb a{color:inherit}.routine-grid{display:grid;grid-template-columns:1fr 330px;gap:64px}.routine-page .eyebrow{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-accent-800);margin-bottom:16px}.routine-grid h1{font:clamp(38px,5vw,58px) var(--font-heading);line-height:1.1;max-width:18ch;margin:0}.question-help{font-size:17px;line-height:1.7;color:#3a3733;max-width:62ch}.answers{display:flex;flex-direction:column;gap:12px;margin:30px 0;max-width:700px}.answer{display:flex;gap:14px;align-items:center;background:var(--color-neutral-100);border:2px solid transparent;border-radius:18px;padding:17px 20px;cursor:pointer}.answer:has(input:checked){border-color:var(--color-accent2-600);background:var(--color-accent2-100)}.answer input{accent-color:var(--color-accent2-600);width:18px;height:18px}.answer strong{font-size:16px;font-weight:600}.validation{color:var(--color-accent-800);font-weight:600}.routine-controls,.result-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.routine-controls button,.result-actions button{border:1px solid var(--color-divider);background:transparent;color:var(--color-text);border-radius:999px;padding:12px 20px;cursor:pointer;font-weight:700}.routine-controls button:disabled{opacity:.4;cursor:not-allowed}.routine-controls .primary,.result-actions .primary{background:var(--color-accent);color:var(--color-bg);border-color:var(--color-accent)}.save-state{font-size:13px;color:var(--color-neutral-700)}.progress-card{background:var(--color-neutral-100);border-radius:24px;padding:25px;align-self:start}.progress-card>span{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--color-neutral-700)}.progress-card strong{display:block;font:22px var(--font-heading);margin:10px 0 18px}.progress-track{height:8px;background:var(--color-neutral-300);border-radius:99px;overflow:hidden}.progress-track i{display:block;height:100%;width:16%;background:var(--color-accent);transition:width .2s}.progress-card p,.source-note{font-size:13.5px;line-height:1.65;color:var(--color-neutral-700)}.result{margin-top:20px;background:var(--color-neutral-100);border-radius:30px;padding:36px;max-width:900px}.result-head h2{font:36px var(--font-heading);margin:8px 0}.result-head p{line-height:1.7;color:#3a3733}.routine-columns{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0}.routine-columns>div{background:var(--color-bg);border-radius:20px;padding:22px}.routine-columns h3{font:25px var(--font-heading);margin:0 0 12px}.routine-columns ol{margin:0;padding-left:22px;line-height:1.8}.routine-columns a{color:var(--color-accent-800);font-weight:700}.source-note{border-top:1px solid var(--color-divider);padding-top:18px}.source-note a{color:var(--color-accent-800)}@media(max-width:800px){.routine-wrap{padding:34px 22px 60px}.routine-grid{grid-template-columns:1fr;gap:24px}.progress-card{order:-1}.routine-columns{grid-template-columns:1fr}.result{padding:24px}}
+</style>

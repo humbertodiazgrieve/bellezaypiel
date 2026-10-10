@@ -10,7 +10,9 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "audit:evidence": "node scripts/auditar-fichas.mjs"
+    "audit:evidence": "node scripts/auditar-fichas.mjs",
+    "audit:ingredients": "node scripts/auditar-ingredientes.mjs",
+    "audit:images": "node scripts/auditar-imagenes.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises'; import path from 'node:path'; const root=process.cwd(),out=path.join(root,'public/images/diario/editorial'),mp=path.join(root,'src/data/imagenes.json');const m=JSON.parse(await fs.readFile(mp,'utf8'));await fs.mkdir(out,{recursive:true});const rows=[
+ ['rutinas-rutina-para-papada','rutinas-rutina-para-papada','Rutina para la papada',5793707,'masaje de cuello y línea mandibular con las manos'],
+ ['rutinas-rutina-antiarrugas','rutinas-rutina-antiarrugas','Rutina antiarrugas',7011201,'gua sha facial para cuidado antiedad'],
+ ['rutinas-rutina-con-gua-sha','rutinas-rutina-con-gua-sha','Rutina con gua sha',6933423,'masaje facial con gua sha'],
+ ['rutinas-rutina-con-rodillo-facial','rutinas-rutina-con-rodillo-facial','Rutina con rodillo facial',6633667,'rodillo de jade sobre el rostro'],
+ ['rutinas-rutina-skincare-y-yoga-facial','rutinas-rutina-skincare-y-yoga-facial','Rutina de skincare y yoga facial',6663567,'masaje facial manual con herramienta'],
+ ['problemas-faciales-flacidez-facial','problemas-faciales-flacidez-facial','Flacidez facial',6417960,'gua sha facial aplicado sobre la piel'],
+ ['problemas-faciales-arrugas','problemas-faciales-arrugas','Arrugas',6724450,'rodillo facial para cuidado de piel madura'],
+ ['problemas-faciales-lineas-de-expresion','problemas-faciales-lineas-de-expresion','Líneas de expresión',8076103,'masaje facial manual de autocuidado'],
+ ['problemas-faciales-inflamacion-facial','problemas-faciales-inflamacion-facial','Inflamación facial',9335966,'masaje facial relajante en primer plano'],
+ ['problemas-faciales-rostro-hinchado','problemas-faciales-rostro-hinchado','Rostro hinchado',15154181,'masaje facial para descongestionar el rostro']
+];for(const [key,base,title,id,reason] of rows){const assetUrl=`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;const res=await fetch(assetUrl);if(!res.ok)throw new Error(`${id}: ${res.status}`);await fs.writeFile(path.join(out,`${base}.jpg`),Buffer.from(await res.arrayBuffer()));m.articles[key]={src:`/images/diario/editorial/${base}.jpg`,alt:`${title}: fotografía editorial de ${reason}`,sourceUrl:`https://www.pexels.com/photo/${id}/`,assetUrl,license:'Pexels License (uso gratuito con atribución opcional)',fechaConsulta:'2026-10-08',verified:false};}await fs.writeFile(mp,JSON.stringify(m,null,2)+'\n');console.log('Lote 04 descargado sin validar: 10');

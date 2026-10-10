@@ -44,17 +44,9 @@ const colorFor = (idx: number) => {
       <p style="position:relative;font-size:17px;line-height:1.7;color:#3a3733;margin:22px 0 0;max-width:58ch;">{data.ingredientes.length} moléculas con su nivel de evidencia, la concentración que tiene sentido, con qué se lleva mal y qué esperar de verdad en piel. Las actualizamos cuando aparece algo nuevo, y decimos la fecha.</p>
     </div>
     
-    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:40px 56px 0;max-width:1280px;margin:0 auto;">
-      <span style="display:inline-flex;align-items:center;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:14px;padding:9px 18px;border-radius:999px;">Todos · {data.ingredientes.length}</span>
-      <a href="#" style="display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:14px;padding:9px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Activos</a>
-      <a href="#" style="display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:14px;padding:9px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Hidratantes</a>
-      <a href="#" style="display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:14px;padding:9px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Exfoliantes</a>
-      <a href="#" style="display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:14px;padding:9px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Filtros solares</a>
-      <a href="#" style="display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:14px;padding:9px 18px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Calmantes</a>
-      <span style="margin-left:auto;font-size:14px;color:var(--color-neutral-700);">Orden: <strong style="font-weight:600;color:var(--color-text);">evidencia primero</strong></span>
-    </div>
+    <div class="ingredient-filters" aria-label="Filtrar ingredientes"><button type="button" class="filter-chip is-active" data-filter="all">Todos · {data.ingredientes.length}</button><button type="button" class="filter-chip" data-filter="alta">Evidencia alta</button><button type="button" class="filter-chip" data-filter="media">Evidencia media</button><button type="button" class="filter-chip" data-filter="limitada">Evidencia limitada</button><label class="ingredient-search" for="ingredient-search">Buscar <input id="ingredient-search" type="search" placeholder="Nombre de ingrediente" /></label><span id="ingredient-count" aria-live="polite">Mostrando {data.ingredientes.length} de {data.ingredientes.length}</span></div>
     
-    <div style="padding:34px 56px 0;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+    <div class="ingredient-grid" style="padding:34px 56px 0;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
       {data.ingredientes.map((item, idx) => {
         const tagClass = tagClassFor(item.evidencia);
         const tagStyle = tagClass === 'outline'
@@ -63,7 +55,7 @@ const colorFor = (idx: number) => {
             ? 'background:var(--color-accent2-100);color:var(--color-accent2-800);'
             : 'background:var(--color-accent-100);color:var(--color-accent-800);';
         return (
-          <a href={`/ingredientes/${item.slug}/`} style={`background:var(--color-neutral-100);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:14px;color:var(--color-text);text-decoration:none;`}>
+            <a class="ingredient-card" data-evidence={item.evidencia.toLowerCase()} data-name={item.nombre.toLowerCase()} href={`/ingredientes/${item.slug}/`} style={`background:var(--color-neutral-100);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:14px;color:var(--color-text);text-decoration:none;`}>
             <div style="display:flex;justify-content:space-between;align-items:flex-start;">
               <span style={`width:52px;height:52px;border-radius:50%;background:${bgFor(idx)};display:grid;place-content:center;font-family:var(--font-heading);font-size:19px;color:${colorFor(idx)};`}>{item.abreviatura}</span>
               <span style={`display:inline-flex;align-items:center;font-size:11px;letter-spacing:.02em;padding:3px 10px;border-radius:calc(var(--radius-md)*.75);${tagStyle}align-self:flex-start;`}>{item.evidencia}</span>
@@ -77,11 +69,11 @@ const colorFor = (idx: number) => {
     </div>
     
     <div style="padding:44px 56px 0;max-width:1280px;margin:0 auto;display:flex;justify-content:center;gap:10px;align-items:center;">
-      <span style="font-size:13.5px;color:var(--color-neutral-700);margin-left:10px;">Mostrando {data.ingredientes.length} de {data.ingredientes.length}</span>
+      <span id="ingredient-count-bottom" style="font-size:13.5px;color:var(--color-neutral-700);margin-left:10px;">Mostrando {data.ingredientes.length} de {data.ingredientes.length}</span>
     </div>
     
     <!-- FAQ + Info -->
-    <div style="display:grid;grid-template-columns:1fr 420px;gap:64px;padding:80px 56px 0;max-width:1280px;margin:0 auto;">
+    <div class="ingredient-info" style="display:grid;grid-template-columns:1fr 420px;gap:64px;padding:80px 56px 0;max-width:1280px;margin:0 auto;">
       <div style="max-width:64ch;">
         <h2 style="font-family:var(--font-heading);font-size:31px;line-height:1.16;letter-spacing:-.02em;margin:0 0 20px;">Cómo leer una ficha de ingrediente</h2>
         <p style="font-size:16.5px;line-height:1.75;color:#3a3733;margin:0 0 20px;">Cada ficha empieza por el nivel de evidencia, porque es lo que decide si merece la pena seguir leyendo. Alta significa que hay ensayos controlados en humanos con resultados repetidos por equipos distintos. Media significa que hay estudios, pero pequeños, cortos o financiados por quien vende. Limitada significa que la molécula funciona en laboratorio y todavía no ha demostrado nada sobre una cara real.</p>
@@ -90,26 +82,12 @@ const colorFor = (idx: number) => {
       </div>
       <div>
         <h2 style="font-family:var(--font-heading);font-size:31px;line-height:1.16;letter-spacing:-.02em;margin:0 0 22px;">Preguntas frecuentes</h2>
-        <div style="display:flex;flex-direction:column;gap:12px;">
-          <div style="background:var(--color-neutral-100);border-radius:24px;padding:24px 26px;">
-            <div style="display:flex;gap:16px;align-items:flex-start;justify-content:space-between;">
-              <strong style="font-family:var(--font-heading);font-weight:400;font-size:19px;line-height:1.25;">¿Cuántos activos puedo usar a la vez?</strong>
-              <span style="font-family:var(--font-heading);font-size:20px;color:var(--color-accent);flex:none;">–</span>
-            </div>
-            <p style="font-size:15px;line-height:1.7;color:#4a463f;margin:14px 0 0;">Dos como máximo, y en momentos distintos del día. Cada activo nuevo entra solo, con una semana de margen, para saber a quién culpar si algo escuece.</p>
-          </div>
-          {['¿La concentración alta funciona mejor?', '¿Cuánto tardo en ver resultados?', '¿Necesito protector solar si uso ácidos?', '¿Qué hago si algo me irrita?', '¿Hay ingredientes seguros en embarazo?'].map(q => (
-            <div style="background:var(--color-neutral-100);border-radius:24px;padding:22px 26px;display:flex;gap:16px;align-items:center;justify-content:space-between;">
-              <strong style="font-family:var(--font-heading);font-weight:400;font-size:19px;line-height:1.25;">{q}</strong>
-              <span style="font-family:var(--font-heading);font-size:20px;color:var(--color-accent);flex:none;">+</span>
-            </div>
-          ))}
-        </div>
+        <div class="faq-list"><details open><summary>¿Cuántos activos puedo usar a la vez?</summary><p>Dos como máximo, y en momentos distintos del día. Cada activo nuevo entra solo, con una semana de margen, para saber a quién atribuir una irritación.</p></details><details><summary>¿La concentración alta funciona mejor?</summary><p>Más porcentaje puede aumentar la irritación sin asegurar más beneficio. Mira el rango respaldado y empieza con poca frecuencia.</p></details><details><summary>¿Cuánto tardo en ver resultados?</summary><p>Depende del activo y del objetivo; evalúa cambios durante varias semanas y mantén una rutina constante.</p></details><details><summary>¿Necesito protector solar si uso ácidos?</summary><p>Sí, la fotoprotección de amplio espectro forma parte de la rutina diaria, especialmente si usas exfoliantes.</p></details><details><summary>¿Qué hago si algo me irrita?</summary><p>Suspende el producto, simplifica la rutina y consulta si el ardor, dolor o lesión persiste.</p></details><details><summary>¿Hay ingredientes seguros en embarazo?</summary><p>La seguridad depende del ingrediente y de tu situación. Evita retinoides y consulta con tu equipo de salud antes de introducir activos.</p></details></div>
         <p style="font-size:14.5px;line-height:1.65;color:var(--color-neutral-700);margin:22px 0 0;">¿Falta la tuya? <a href="/contacto/" style="font-weight:600;">Escríbenos</a> y la respondemos en el diario.</p>
       </div>
     </div>
     
-    <div style="padding:70px 56px 64px;max-width:1280px;margin:0 auto;">
+    <div class="ingredient-cta" style="padding:70px 56px 64px;max-width:1280px;margin:0 auto;">
       <div style="background:var(--color-accent-100);border-radius:40px;padding:44px 48px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;">
         <div>
           <h3 style="font-family:var(--font-heading);font-size:27px;line-height:1.16;margin:0;">¿No sabes qué ingrediente te toca?</h3>
@@ -122,3 +100,13 @@ const colorFor = (idx: number) => {
     <Footer />
   </div>
 </Layout>
+<script>
+  const cards = [...document.querySelectorAll('.ingredient-card')]; const buttons = [...document.querySelectorAll('[data-filter]')]; const search = document.querySelector('#ingredient-search'); const counters = [document.querySelector('#ingredient-count'), document.querySelector('#ingredient-count-bottom')]; let filter = 'all';
+  function renderIngredients() { const q = search.value.toLowerCase().trim(); let shown = 0; cards.forEach((card) => { const evidence = card.dataset.evidence || ''; const matchFilter = filter === 'all' || evidence.includes(filter); const matchSearch = !q || card.dataset.name.includes(q); const visible = matchFilter && matchSearch; card.hidden = !visible; if (visible) shown++; }); counters.forEach((el) => { if (el) el.textContent = `Mostrando ${shown} de ${cards.length}`; }); }
+  buttons.forEach((button) => button.addEventListener('click', () => { filter = button.dataset.filter; buttons.forEach((b) => b.classList.toggle('is-active', b === button)); renderIngredients(); })); search.addEventListener('input', renderIngredients);
+</script>
+<style is:global>
+.ingredient-filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:40px 56px 0;max-width:1280px;margin:0 auto}.filter-chip{display:inline-flex;align-items:center;background:transparent;color:var(--color-text);font:14px var(--font-heading);padding:9px 18px;border-radius:999px;border:1px solid var(--color-divider);cursor:pointer}.filter-chip.is-active{background:var(--color-accent);color:var(--color-bg);border-color:var(--color-accent)}.ingredient-search{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:13px;color:var(--color-neutral-700)}.ingredient-search input{border:1px solid var(--color-divider);border-radius:999px;padding:9px 13px;background:var(--color-neutral-100)}.ingredient-filters>#ingredient-count{font-size:14px;color:var(--color-neutral-700)}.faq-list{display:flex;flex-direction:column;gap:12px}.faq-list details{background:var(--color-neutral-100);border-radius:24px;padding:20px 26px}.faq-list summary{cursor:pointer;list-style:none;font:19px var(--font-heading);display:flex;justify-content:space-between;gap:16px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary::after{content:'+';color:var(--color-accent);font:23px var(--font-heading)}.faq-list details[open] summary::after{content:'–'}.faq-list details p{font-size:15px;line-height:1.7;color:#4a463f;margin:14px 0 0}.ingredient-card[hidden]{display:none}@media(max-width:700px){.ingredient-filters{padding:28px 24px 0}.ingredient-search{margin-left:0;width:100%;justify-content:space-between}.ingredient-search input{width:60%}}
+@media(max-width:900px){.ingredient-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.ingredient-info{grid-template-columns:1fr!important;gap:40px!important}}
+@media(max-width:700px){.ingredient-grid{grid-template-columns:1fr!important;padding:28px 24px 0!important}.ingredient-info{padding:60px 24px 0!important}.ingredient-cta{padding:54px 24px 50px!important}.ingredient-cta>div{grid-template-columns:1fr!important;padding:30px 26px!important}.ingredient-cta a{justify-self:start}}
+</style>

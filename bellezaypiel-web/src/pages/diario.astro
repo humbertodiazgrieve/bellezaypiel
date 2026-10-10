@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { categoriasDiario } from '../data/diario';
+import { getArticleImage } from '../data/imagenes';
 
 const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
 ---
@@ -11,7 +12,7 @@ const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header active="diario" />
 
-    <div style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
+    <div class="diario-hero" style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
       <div style="position:absolute;right:-90px;top:-120px;width:300px;height:300px;border-radius:50%;background:var(--color-accent2-200);opacity:.7;"></div>
       <div style="position:relative;display:flex;gap:8px;font-size:13.5px;color:var(--color-neutral-700);margin-bottom:20px;">
         <a href="/" style="color:var(--color-neutral-700);">Inicio</a><span>/</span><span style="font-weight:600;color:var(--color-text);">Diario</span>
@@ -21,16 +22,16 @@ const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
     </div>
 
     {categoriasDiario.map((cat) => (
-      <section style="padding:56px 56px 0;max-width:1280px;margin:0 auto;">
+      <section class="diario-section" style="padding:56px 56px 0;max-width:1280px;margin:0 auto;">
         <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:24px;flex-wrap:wrap;gap:10px;">
           <h2 style="font-family:var(--font-heading);font-size:32px;letter-spacing:-.02em;margin:0;">{cat.nombre}</h2>
           <a href={`/diario/${cat.slug}/`} style="font-size:14.5px;font-weight:600;">Ver los {cat.articulos.length} artículos</a>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px;">
+        <div class="diario-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px;">
           {cat.articulos.slice(0, 3).map((art) => (
             <a href={`/diario/${cat.slug}/${art.slug}/`} style="display:flex;flex-direction:column;gap:12px;color:var(--color-text);text-decoration:none;">
               <figure style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;display:grid;place-content:center;">
-                <img src={`/images/diario/${cat.slug}/${art.slug}.svg`} alt={art.titulo} style="width:100%;height:100%;object-fit:cover;" loading="lazy" />
+                <img src={getArticleImage(art.slug, cat.slug).src ?? `/images/diario/${cat.slug}/${art.slug}.svg`} alt={getArticleImage(art.slug, cat.slug).alt || art.titulo} style="width:100%;height:100%;object-fit:cover;" loading="lazy" decoding="async" />
               </figure>
               <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-accent-700);">{cat.nombre}</span>
               <h3 style="font-family:var(--font-heading);font-weight:400;font-size:21px;line-height:1.25;margin:0;">{art.titulo}</h3>
@@ -42,13 +43,13 @@ const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
       </section>
     ))}
 
-    <div style="padding:76px 56px 64px;max-width:1280px;margin:0 auto;">
-      <div style="background:var(--color-accent2-100);border-radius:44px;padding:52px 56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;">
+    <div class="diario-newsletter-wrap" style="padding:76px 56px 64px;max-width:1280px;margin:0 auto;">
+      <div class="diario-newsletter" style="background:var(--color-accent2-100);border-radius:44px;padding:52px 56px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;">
         <div>
           <h3 style="font-family:var(--font-heading);font-size:31px;line-height:1.14;letter-spacing:-.02em;margin:0;max-width:26ch;">El resumen del mes, en cinco minutos de lectura</h3>
           <p style="font-size:16px;line-height:1.65;color:var(--color-accent2-800);margin:18px 0 0;max-width:52ch;">Un correo al mes con lo que salió publicado, lo que cambia una rutina real y lo que puedes ignorar sin culpa.</p>
         </div>
-        <div style="display:flex;gap:12px;align-items:stretch;width:400px;">
+        <div class="diario-newsletter-form" style="display:flex;gap:12px;align-items:stretch;width:400px;">
           <input type="email" placeholder="tu@correo.com" aria-label="Correo electrónico" style="flex:1;border-radius:999px;min-height:46px;padding:6px 14px;font:inherit;font-size:14px;color:var(--color-text);background:var(--color-surface);border:1px solid var(--color-divider);" />
           <button type="button" style="border-radius:999px;padding:0 24px;min-height:46px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:14px;border:none;cursor:pointer;">Suscribirme</button>
         </div>
@@ -57,4 +58,19 @@ const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
 
     <Footer />
   </div>
+  <style>
+    @media (max-width: 700px) {
+      .diario-hero { padding: 36px 20px 0 !important; }
+      .diario-hero h1 { font-size: 42px !important; }
+      .diario-hero p { font-size: 16px !important; }
+      .diario-section { padding: 40px 20px 0 !important; }
+      .diario-section h2 { font-size: 28px !important; }
+      .diario-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
+      .diario-newsletter-wrap { padding: 52px 20px 48px !important; }
+      .diario-newsletter { grid-template-columns: 1fr !important; gap: 28px !important; padding: 30px 24px !important; border-radius: 28px !important; }
+      .diario-newsletter h3 { font-size: 27px !important; }
+      .diario-newsletter-form { width: 100% !important; flex-direction: column; }
+      .diario-newsletter-form input, .diario-newsletter-form button { width: 100%; box-sizing: border-box; }
+    }
+  </style>
 </Layout>

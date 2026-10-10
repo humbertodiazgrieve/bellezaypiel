@@ -1,0 +1,9 @@
+import fs from 'node:fs/promises'; import path from 'node:path';
+const root=process.cwd(),out=path.join(root,'public/images/diario/editorial'),mp=path.join(root,'src/data/imagenes.json'); const m=JSON.parse(await fs.readFile(mp,'utf8'));
+const approved=['cuidado-facial-piel-madura','cuidado-facial-barrera-cutanea','cuidado-facial-rutina-facial-basica','cuidado-facial-rutina-facial-de-dia','cuidado-facial-rutina-facial-de-noche','rutinas-rutina-yoga-facial-10-minutos','rutinas-rutina-para-principiantes']; for(const k of approved)m.articles[k].verified=true;
+const rows=[
+ ['rutinas-rutina-yoga-facial-manana','rutinas-rutina-yoga-facial-manana','Rutina de yoga facial para la mañana',9774576,'mujer aplicando gua sha con las manos y herramienta facial'],
+ ['rutinas-rutina-yoga-facial-noche','rutinas-rutina-yoga-facial-noche','Rutina de yoga facial para la noche',6842354,'mujer masajeando las mejillas con los dedos'],
+ ['rutinas-rutina-yoga-facial-5-minutos','rutinas-rutina-yoga-facial-5-minutos','Rutina de yoga facial de 5 minutos',13899838,'terapeuta realizando masaje facial manual']
+]; await fs.mkdir(out,{recursive:true});
+for(const [key,base,title,id,reason] of rows){const assetUrl=`https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;const res=await fetch(assetUrl);if(!res.ok)throw new Error(`${id}: ${res.status}`);await fs.writeFile(path.join(out,`${base}-v2.jpg`),Buffer.from(await res.arrayBuffer()));m.articles[key]={src:`/images/diario/editorial/${base}-v2.jpg`,alt:`${title}: ${reason}`,sourceUrl:`https://www.pexels.com/photo/${id}/`,assetUrl,license:'Pexels License (uso gratuito con atribución opcional)',fechaConsulta:'2026-10-08',verified:false};} await fs.writeFile(mp,JSON.stringify(m,null,2)+'\n'); console.log('Lote 03: 7 validados y 3 sustituidos sin validar.');

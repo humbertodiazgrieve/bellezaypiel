@@ -3,6 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
 import { getAllArticulos, getArticulo, getCategoria } from '../../../data/diario';
+import { getArticleImage } from '../../../data/imagenes';
 
 export function getStaticPaths() {
   return getAllArticulos().map(({ categoria, articulo }) => ({
@@ -14,6 +15,7 @@ const { categoria, slug } = Astro.params;
 const data = getArticulo(categoria, slug)!;
 const cat = data.categoria;
 const art = data.articulo;
+const articleImage = getArticleImage(art.slug, cat.slug);
 
 const relacionados = cat.articulos.filter((a) => a.slug !== slug).slice(0, 3);
 
@@ -24,7 +26,7 @@ const title = `${art.titulo} — Bellezaypiel`;
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header active="diario" />
 
-    <div style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
+    <div class="article-hero" style="position:relative;padding:52px 56px 0;overflow:hidden;max-width:1280px;margin:0 auto;">
       <div style="position:absolute;right:-90px;top:-120px;width:300px;height:300px;border-radius:50%;background:var(--color-accent-100);opacity:.6;"></div>
       <div style="position:relative;display:flex;gap:8px;font-size:13.5px;color:var(--color-neutral-700);margin-bottom:20px;flex-wrap:wrap;">
         <a href="/" style="color:var(--color-neutral-700);">Inicio</a>
@@ -41,13 +43,13 @@ const title = `${art.titulo} — Bellezaypiel`;
       <p style="position:relative;font-size:13.5px;color:var(--color-neutral-700);margin:18px 0 0;">{art.fecha} · {art.lectura} de lectura</p>
     </div>
 
-    <div style="padding:40px 56px 0;max-width:1280px;margin:0 auto;">
+    <div class="article-image-wrap" style="padding:40px 56px 0;max-width:1280px;margin:0 auto;">
       <figure style="margin:0;border-radius:32px;overflow:hidden;background:var(--color-surface);aspect-ratio:21/9;display:grid;place-content:center;">
-        <img src={`/images/diario/${cat.slug}/${art.slug}.svg`} alt={art.titulo} style="width:100%;height:100%;object-fit:cover;" />
+        <img src={articleImage.src ?? `/images/diario/${cat.slug}/${art.slug}.svg`} alt={articleImage.alt || art.titulo} style="width:100%;height:100%;object-fit:cover;" decoding="async" />
       </figure>
     </div>
 
-    <div style="display:grid;grid-template-columns:1fr 340px;gap:56px;padding:52px 56px 0;max-width:1280px;margin:0 auto;">
+    <div class="article-layout" style="display:grid;grid-template-columns:1fr 340px;gap:56px;padding:52px 56px 0;max-width:1280px;margin:0 auto;">
       <article style="max-width:68ch;">
         {art.secciones.map((sec) => (
           <section style="margin-bottom:36px;">
@@ -87,13 +89,13 @@ const title = `${art.titulo} — Bellezaypiel`;
       </aside>
     </div>
 
-    <div style="padding:70px 56px 64px;max-width:1280px;margin:0 auto;">
-      <div style="background:var(--color-accent2-100);border-radius:40px;padding:44px 48px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;">
+    <div class="article-newsletter-wrap" style="padding:70px 56px 64px;max-width:1280px;margin:0 auto;">
+      <div class="article-newsletter" style="background:var(--color-accent2-100);border-radius:40px;padding:44px 48px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;">
         <div>
           <h3 style="font-family:var(--font-heading);font-size:27px;line-height:1.16;margin:0;">El resumen del mes, en cinco minutos de lectura</h3>
           <p style="font-size:15.5px;line-height:1.65;color:var(--color-accent2-800);margin:14px 0 0;max-width:50ch;">Un correo al mes con lo que salió publicado, lo que cambia una rutina real y lo que puedes ignorar sin culpa.</p>
         </div>
-        <div style="display:flex;gap:12px;align-items:stretch;width:380px;">
+        <div class="article-newsletter-form" style="display:flex;gap:12px;align-items:stretch;width:380px;">
           <input type="email" placeholder="tu@correo.com" aria-label="Correo electrónico" style="flex:1;border-radius:999px;min-height:46px;padding:6px 14px;font:inherit;font-size:14px;color:var(--color-text);background:var(--color-surface);border:1px solid var(--color-divider);" />
           <button type="button" style="border-radius:999px;padding:0 24px;min-height:46px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:14px;border:none;cursor:pointer;">Suscribirme</button>
         </div>
@@ -102,4 +104,27 @@ const title = `${art.titulo} — Bellezaypiel`;
 
     <Footer />
   </div>
+  <style>
+    @media (max-width: 960px) {
+      .article-layout { grid-template-columns: 1fr !important; gap: 36px !important; }
+      .article-layout article { max-width: 68ch !important; }
+      .article-layout aside { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 700px) {
+      .article-hero { padding: 36px 20px 0 !important; }
+      .article-hero h1 { font-size: 38px !important; }
+      .article-hero p { font-size: 16px !important; }
+      .article-image-wrap { padding: 32px 20px 0 !important; }
+      .article-image-wrap figure { border-radius: 24px !important; aspect-ratio: 4 / 3 !important; }
+      .article-layout { padding: 40px 20px 0 !important; }
+      .article-layout aside { grid-template-columns: 1fr; }
+      .article-layout h2 { font-size: 26px !important; }
+      .article-layout p { font-size: 16px !important; }
+      .article-newsletter-wrap { padding: 52px 20px 48px !important; }
+      .article-newsletter { grid-template-columns: 1fr !important; gap: 24px !important; padding: 30px 24px !important; border-radius: 28px !important; }
+      .article-newsletter h3 { font-size: 25px !important; }
+      .article-newsletter-form { width: 100% !important; flex-direction: column; }
+      .article-newsletter-form input, .article-newsletter-form button { width: 100%; box-sizing: border-box; }
+    }
+  </style>
 </Layout>

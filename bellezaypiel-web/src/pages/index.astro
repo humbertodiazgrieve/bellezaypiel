@@ -2,6 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { getProductImage, getArticleImage } from '../data/imagenes';
+import studyData from '../data/estudios.json';
+import ingredientData from '../data/ingredientes.json';
 ---
 
 <Layout title="Bellezaypiel — Skincare leído despacio">
@@ -22,17 +25,17 @@ import Footer from '../components/Footer.astro';
         </p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:32px;">
           <a href="/rutina/" style="display:inline-flex;align-items:center;gap:6px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:15px;padding:13px 26px;border-radius:999px;text-decoration:none;">Armar mi rutina en 6 pasos</a>
-          <a href="/estudios/" style="display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:15px;padding:13px 24px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Ver los estudios de agosto</a>
+          <a href="/estudios/" style="display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:15px;padding:13px 24px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Explorar los estudios</a>
         </div>
       </div>
       
       <div style="display:flex;gap:34px;align-items:center;margin:56px 0 0;padding-bottom:8px;">
         <div style="width:132px;height:132px;border-radius:50%;background:var(--color-accent-100);display:grid;place-content:center;text-align:center;flex:none;">
-          <span style="font-family:var(--font-heading);font-size:34px;color:var(--color-accent-700);">148</span>
+          <span style="font-family:var(--font-heading);font-size:34px;color:var(--color-accent-700);">{studyData.estudios.length}</span>
           <span style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-neutral-700);margin-top:4px;">estudios<br>reseñados</span>
         </div>
         <div style="width:104px;height:104px;border-radius:50%;background:var(--color-accent2-200);display:grid;place-content:center;text-align:center;flex:none;">
-          <span style="font-family:var(--font-heading);font-size:27px;color:var(--color-accent2-800);">31</span>
+          <span style="font-family:var(--font-heading);font-size:27px;color:var(--color-accent2-800);">{ingredientData.ingredientes.length}</span>
           <span style="font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-accent2-700);margin-top:2px;">fichas de<br>ingrediente</span>
         </div>
         <p style="font-size:15.5px;line-height:1.7;max-width:44ch;color:#4a463f;margin:0;">Todo lo que publicamos lleva su fuente al lado. Si un ingrediente solo tiene evidencia en tubo de ensayo, lo decimos en la primera línea.</p>
@@ -84,22 +87,20 @@ import Footer from '../components/Footer.astro';
     <!-- Producto del mes -->
     <div style="display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:center;padding:84px 56px 0;max-width:1280px;margin:0 auto;">
       <div>
-        <span style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:16px;">Producto del mes</span>
-        <h2 style="font-family:var(--font-heading);font-size:38px;line-height:1.12;letter-spacing:-.02em;margin:0;">Sérum de niacinamida 5% + zinc PCA</h2>
-        <p style="font-size:16.5px;line-height:1.7;color:#3a3733;margin:22px 0 0;max-width:48ch;">Lo probamos ocho semanas sobre piel mixta con brotes hormonales. Cumple lo que la molécula puede cumplir: menos brillo a mediodía y una barrera más tranquila. No borra marcas antiguas, y quien lo prometa te está vendiendo otra cosa.</p>
+        <span style="display:block;font-size:13px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:16px;">Una ficha del catálogo</span>
+        <h2 style="font-family:var(--font-heading);font-size:38px;line-height:1.12;letter-spacing:-.02em;margin:0;">SkinCeuticals C E Ferulic</h2>
+        <p style="font-size:16.5px;line-height:1.7;color:#3a3733;margin:22px 0 0;max-width:48ch;">Una fórmula comercial identificable. Reunimos su composición declarada, las fuentes disponibles y los límites de la evidencia para que puedas leer la ficha antes de elegir.</p>
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;">
-          <span style="display:inline-flex;align-items:center;font-size:11px;letter-spacing:.02em;padding:3px 10px;border-radius:calc(var(--radius-md)*.75);background:var(--color-neutral-100);color:var(--color-neutral-800);">Piel mixta</span>
-          <span style="display:inline-flex;align-items:center;font-size:11px;letter-spacing:.02em;padding:3px 10px;border-radius:calc(var(--radius-md)*.75);background:var(--color-neutral-100);color:var(--color-neutral-800);">Sin fragancia</span>
-          <span style="display:inline-flex;align-items:center;font-size:11px;letter-spacing:.02em;padding:3px 10px;border-radius:calc(var(--radius-md)*.75);background:var(--color-accent2-100);color:var(--color-accent2-800);">Evidencia sólida</span>
-          <span style="display:inline-flex;align-items:center;font-size:11px;letter-spacing:.02em;padding:3px 10px;border-radius:calc(var(--radius-md)*.75);background:var(--color-neutral-100);color:var(--color-neutral-800);">pH 5,8</span>
+          <span style="display:inline-flex;align-items:center;font-size:11px;padding:5px 12px;border-radius:12px;background:var(--color-neutral-100);">Vitamina C</span>
+          <span style="display:inline-flex;align-items:center;font-size:11px;padding:5px 12px;border-radius:12px;background:var(--color-accent2-100);">Fuentes y límites documentados</span>
         </div>
         <div style="display:flex;gap:14px;align-items:center;margin-top:30px;">
-          <a href="/producto/" style="display:inline-flex;align-items:center;gap:6px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:15px;padding:13px 26px;border-radius:999px;text-decoration:none;">Leer la ficha completa</a>
+          <a href="/productos/skinceuticals-ce-ferulic/" style="display:inline-flex;align-items:center;gap:6px;background:var(--color-accent);color:var(--color-bg);font-family:var(--font-heading);font-size:15px;padding:13px 26px;border-radius:999px;text-decoration:none;">Leer la ficha completa</a>
           <a href="/rutina/" style="display:inline-flex;align-items:center;gap:6px;background:transparent;color:var(--color-text);font-family:var(--font-heading);font-size:15px;padding:13px 24px;border-radius:999px;text-decoration:none;border:1px solid var(--color-divider);">Añadir a mi rutina</a>
         </div>
       </div>
       <figure style="margin:0;border-radius:40px;overflow:hidden;background:var(--color-surface);aspect-ratio:4/5;display:grid;place-content:center;">
-        <img src="/images/producto-serum.svg" alt="Sérum de niacinamida 5% + zinc PCA" style="width:100%;height:100%;object-fit:cover;" />
+        {getProductImage('skinceuticals-ce-ferulic').src && <img src={getProductImage('skinceuticals-ce-ferulic').src!} alt={getProductImage('skinceuticals-ce-ferulic').alt} loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:contain;" />}
       </figure>
     </div>
     
@@ -111,19 +112,19 @@ import Footer from '../components/Footer.astro';
       </div>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px;">
         <article style="display:flex;flex-direction:column;gap:14px;">
-          <figure class="washed" style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;display:grid;place-content:center;"><span style="font-size:12px;color:var(--color-neutral-600);">Textura de crema</span></figure>
+          <figure style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;"><img src={getArticleImage('piel-deshidratada', 'problemas-faciales').src!} alt={getArticleImage('piel-deshidratada', 'problemas-faciales').alt} loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;" /></figure>
           <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-accent-700);">Barrera</span>
           <h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.22;margin:0;"><a href="/diario/problemas-faciales/piel-deshidratada/" style="color:var(--color-text);text-decoration:none;">Cuando la piel no está seca, está agrietada</a></h3>
           <p style="font-size:14.5px;line-height:1.6;color:#4a463f;margin:0;">Cómo distinguir deshidratación de daño de barrera antes de comprar el sexto humectante.</p>
         </article>
         <article style="display:flex;flex-direction:column;gap:14px;">
-          <figure class="washed" style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;display:grid;place-content:center;"><span style="font-size:12px;color:var(--color-neutral-600);">Frascos sobre mármol</span></figure>
+          <figure style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;"><img src={getArticleImage('vitamina-c-vs-niacinamida', 'guias').src!} alt={getArticleImage('vitamina-c-vs-niacinamida', 'guias').alt} loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;" /></figure>
           <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-accent-700);">Activos</span>
           <h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.22;margin:0;"><a href="/diario/guias/vitamina-c-vs-niacinamida/" style="color:var(--color-text);text-decoration:none;">Vitamina C: qué forma comprar y cuál olvidar</a></h3>
           <p style="font-size:14.5px;line-height:1.6;color:#4a463f;margin:0;">Ácido ascórbico, ascorbil glucósido y THD. Estabilidad, penetración y qué esperar de cada uno.</p>
         </article>
         <article style="display:flex;flex-direction:column;gap:14px;">
-          <figure class="washed" style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;display:grid;place-content:center;"><span style="font-size:12px;color:var(--color-neutral-600);">Luz de mañana en la piel</span></figure>
+          <figure style="margin:0;border-radius:22px;overflow:hidden;background:var(--color-surface);aspect-ratio:3/2;"><img src={getArticleImage('rutina-facial-basica', 'cuidado-facial').src!} alt={getArticleImage('rutina-facial-basica', 'cuidado-facial').alt} loading="lazy" decoding="async" style="width:100%;height:100%;object-fit:cover;" /></figure>
           <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-accent-700);">Rutinas</span>
           <h3 style="font-family:var(--font-heading);font-size:21px;line-height:1.22;margin:0;"><a href="/diario/cuidado-facial/rutina-facial-basica/" style="color:var(--color-text);text-decoration:none;">La rutina de tres pasos que casi nadie necesita ampliar</a></h3>
           <p style="font-size:14.5px;line-height:1.6;color:#4a463f;margin:0;">Limpiar, hidratar, proteger. Todo lo demás entra por una razón concreta o no entra.</p>
