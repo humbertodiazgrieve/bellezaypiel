@@ -5,6 +5,7 @@ import { coleccionesPilares } from '../data/pilares';
 import productos from '../data/productos-categorias.json';
 import estudios from '../data/estudios.json';
 import productosComerciales from '../data/productos.json';
+import creadores from '../data/creadores.json';
 
 const SITE = 'https://bellezaypiel.com';
 
@@ -26,6 +27,7 @@ const staticPaths = [
 
 export const GET: APIRoute = () => {
   const urls: string[] = [...staticPaths];
+  urls.push('/creadores/', ...new Set(creadores.map(c => `/creadores/${c.countrySlug}/`)), ...creadores.map(c => c.path));
 
   for (const ing of ingredientes.ingredientes) {
     urls.push(`/ingredientes/${ing.slug}/`);

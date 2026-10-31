@@ -1,0 +1,34 @@
+---
+import creators from '../../data/creadores.json';
+import Card from './Card.astro';
+const { country } = Astro.props;
+const selected = country ? creators.filter(c => c.countrySlug === country) : creators;
+const countries = [...new Map(selected.map(c => [c.countrySlug,c.country])).entries()];
+const topics = [...new Set(selected.flatMap(c => c.topics))].sort();
+---
+<section aria-label="Explorar creadores" class="creator-directory">
+  <form class="creator-filters" onsubmit="return false">
+    <label>Buscar creador<input id="creator-search" type="search" placeholder="Nombre del creador" /></label>
+    <label>País<select id="creator-country"><option value="">Todos los países</option>{countries.map(([slug,name]) => <option value={slug}>{name}</option>)}</select></label>
+    <label>Tema<select id="creator-topic"><option value="">Todos los temas</option>{topics.map(topic => <option>{topic}</option>)}</select></label>
+    <button type="reset">Limpiar filtros</button>
+  </form>
+  <p id="creator-count" role="status">{selected.length} creadores seleccionados</p>
+  <div class="creator-grid">{selected.map(creator => <Card creator={creator} />)}</div>
+  <p id="creator-empty" hidden>No encontramos creadores con esos filtros. Prueba otro nombre o tema.</p>
+</section>
+<script>
+ const search = document.querySelector<HTMLInputElement>('#creator-search')!;
+ const country = document.querySelector<HTMLSelectElement>('#creator-country')!;
+ const topic = document.querySelector<HTMLSelectElement>('#creator-topic')!;
+ const cards = [...document.querySelectorAll<HTMLElement>('[data-creator]')];
+ const normalize = (s:string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ function filter() {
+   let count = 0;
+   cards.forEach(card => { const show = normalize(card.dataset.name || '').includes(normalize(search.value.trim())) && (!country.value || country.value === card.dataset.country) && (!topic.value || card.dataset.topics?.split('|').includes(topic.value)); card.hidden = !show; if(show) count++; });
+   document.querySelector('#creator-count')!.textContent = `${count} de ${cards.length} creadores`;
+   (document.querySelector('#creator-empty') as HTMLElement).hidden = count > 0;
+ }
+ search.addEventListener('input',filter); country.addEventListener('change',filter); topic.addEventListener('change',filter);
+ document.querySelector('.creator-filters')?.addEventListener('reset',()=>setTimeout(filter,0));
+</script>

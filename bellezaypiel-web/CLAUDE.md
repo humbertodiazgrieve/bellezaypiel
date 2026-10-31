@@ -23,7 +23,13 @@ Consult these guides before working on related tasks:
 
 ## Project agents
 
-The established project agent profiles, requested models, responsibilities, handoff order, and output files are documented in [docs/agentes/README.md](docs/agentes/README.md). Load the relevant profile before delegating product research, implementation, scientific review, relationship mapping, or visual validation.
+The established project agent profiles, requested models, responsibilities, handoff order, and output files are documented in [docs/agentes/README.md](docs/agentes/README.md). Load the relevant profile before delegating product research, editorial or product imagery, implementation and interactions, scientific review of products or ingredients, relationship mapping, or visual and functional validation.
+
+## Creadores de belleza
+
+La sección `/creadores/` usa el mismo Layout, Header, Footer y variables visuales del sitio. El piloto contiene cinco personas; no ampliar hasta recibir el visto bueno del usuario. Las fichas canónicas incluyen país: `/creadores/{pais}/{creador}/`. Datos, fuentes y créditos están en `src/data/creadores.json`; retratos locales en `public/images/creadores/`.
+
+Para investigar, redactar o actualizar fichas, delegar al mismo agente recurrente `curador_creadores`, que conserva la responsabilidad de investigación y redacción. Cargar [su perfil](docs/agentes/curador-creadores.md). La integración no debe inventar ni reemplazar afirmaciones investigadas. Las limitaciones de acceso a plataformas y los contadores históricos deben mantenerse explícitos.
 
 ## graphify
 

@@ -1,0 +1,13 @@
+---
+const { creator } = Astro.props;
+---
+<article class="creator-card" data-creator data-country={creator.countrySlug} data-topics={creator.topics.join('|')} data-name={creator.name}>
+  <a href={creator.path} tabindex="-1" aria-hidden="true"><img src={creator.image.src} alt="" width="600" height="600" loading="lazy" /></a>
+  <div class="creator-card-body">
+    <p class="creator-kicker"><a href={`/creadores/${creator.countrySlug}/`}>{creator.country}</a> · {creator.primaryTopic}</p>
+    <h2><a href={creator.path}>{creator.name}</a></h2>
+    <p>{creator.cardSummary}</p>
+    <div class="creator-socials">{creator.socials.map((social) => <a href={social.url} target="_blank" rel="noopener noreferrer" aria-label={`${social.network} de ${creator.name} (nueva pestaña)`}>{social.network} ↗</a>)}</div>
+    <a class="creator-more" href={creator.path}>Conocer su contenido →</a>
+  </div>
+</article>

@@ -1,0 +1,439 @@
+{
+  "pages": [
+    {
+      "route": "/creadores/",
+      "status": 200,
+      "title": "Creadores de belleza — Bellezaypiel",
+      "h1": "Creadores de belleza que vale la pena seguir",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 800
+        },
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 900
+        },
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1342
+        },
+        {
+          "src": "/images/creadores/roccibella.png",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1600
+        },
+        {
+          "src": "/images/creadores/doralys-britto.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1667
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 10
+    },
+    {
+      "route": "/creadores/peru/",
+      "status": 200,
+      "title": "Creadores de belleza de Perú — Bellezaypiel",
+      "h1": "Creadores de belleza de Perú",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 800
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 2
+    },
+    {
+      "route": "/creadores/chile/",
+      "status": 200,
+      "title": "Creadores de belleza de Chile — Bellezaypiel",
+      "h1": "Creadores de belleza de Chile",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 900
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 2
+    },
+    {
+      "route": "/creadores/mexico/",
+      "status": 200,
+      "title": "Creadores de belleza de México — Bellezaypiel",
+      "h1": "Creadores de belleza de México",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1342
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 2
+    },
+    {
+      "route": "/creadores/venezuela/",
+      "status": 200,
+      "title": "Creadores de belleza de Venezuela — Bellezaypiel",
+      "h1": "Creadores de belleza de Venezuela",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/roccibella.png",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1600
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 2
+    },
+    {
+      "route": "/creadores/republica-dominicana/",
+      "status": 200,
+      "title": "Creadores de belleza de República Dominicana — Bellezaypiel",
+      "h1": "Creadores de belleza de República Dominicana",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/doralys-britto.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1667
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 2
+    },
+    {
+      "route": "/creadores/peru/nicolle-chang/",
+      "status": 200,
+      "title": "Nicolle Chang: contenido y redes — Bellezaypiel",
+      "h1": "Nicolle Chang",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "Nicolle Chang con maquillaje de ojos y una prenda negra.",
+          "complete": true,
+          "naturalWidth": 800
+        },
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 900
+        },
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1342
+        },
+        {
+          "src": "/images/creadores/roccibella.png",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1600
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 8
+    },
+    {
+      "route": "/creadores/chile/gabriel-aedo/",
+      "status": 200,
+      "title": "Dr. Gabriel Aedo: contenido y redes — Bellezaypiel",
+      "h1": "Dr. Gabriel Aedo",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "Gabriel Aedo con gafas y bata blanca.",
+          "complete": true,
+          "naturalWidth": 900
+        },
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 800
+        },
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1342
+        },
+        {
+          "src": "/images/creadores/roccibella.png",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1600
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 8
+    },
+    {
+      "route": "/creadores/mexico/rosy-mcmichael/",
+      "status": 200,
+      "title": "Rosy McMichael: contenido y redes — Bellezaypiel",
+      "h1": "Rosy McMichael",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "Rosy McMichael sonriendo ante un fondo rosa.",
+          "complete": true,
+          "naturalWidth": 1342
+        },
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 800
+        },
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 900
+        },
+        {
+          "src": "/images/creadores/roccibella.png",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1600
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 8
+    },
+    {
+      "route": "/creadores/venezuela/roccibella/",
+      "status": 200,
+      "title": "Roccibella: contenido y redes — Bellezaypiel",
+      "h1": "Roccibella",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/roccibella.png",
+          "alt": "Roccibella sentada en un sillón ante una pared gris.",
+          "complete": true,
+          "naturalWidth": 1600
+        },
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 800
+        },
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 900
+        },
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1342
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 8
+    },
+    {
+      "route": "/creadores/republica-dominicana/doralys-britto/",
+      "status": 200,
+      "title": "Doralys Britto: contenido y redes — Bellezaypiel",
+      "h1": "Doralys Britto",
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "images": [
+        {
+          "src": "/images/creadores/doralys-britto.jpg",
+          "alt": "Doralys Britto con un turbante morado y vestido naranja.",
+          "complete": true,
+          "naturalWidth": 1667
+        },
+        {
+          "src": "/images/creadores/nicolle-chang.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 800
+        },
+        {
+          "src": "/images/creadores/gabriel-aedo.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 900
+        },
+        {
+          "src": "/images/creadores/rosy-mcmichael.jpg",
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 1342
+        }
+      ],
+      "emptyHrefs": [],
+      "socialCount": 8
+    },
+    {
+      "route": "/creadores/",
+      "responsive": {
+        "width": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "headerVisible": true,
+        "h1Visible": true
+      }
+    },
+    {
+      "route": "/creadores/",
+      "responsive": {
+        "width": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "headerVisible": true,
+        "h1Visible": true
+      }
+    },
+    {
+      "route": "/creadores/",
+      "responsive": {
+        "width": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "headerVisible": true,
+        "h1Visible": true
+      }
+    }
+  ],
+  "links": [
+    {
+      "text": "Instagram ↗",
+      "href": "https://www.instagram.com/nicollechangc/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "TikTok ↗",
+      "href": "https://www.tiktok.com/@nicollechangc",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "Instagram ↗",
+      "href": "https://www.instagram.com/dermaedo/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "TikTok ↗",
+      "href": "https://www.tiktok.com/@doctorgabrielaedo",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "Instagram ↗",
+      "href": "https://www.instagram.com/rosymcmichael/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "TikTok ↗",
+      "href": "https://www.tiktok.com/@rosymcmichael",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "Instagram ↗",
+      "href": "https://www.instagram.com/roccibella/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "TikTok ↗",
+      "href": "https://www.tiktok.com/@roccibella",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "Instagram ↗",
+      "href": "https://www.instagram.com/doralysbritto/",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    },
+    {
+      "text": "TikTok ↗",
+      "href": "https://www.tiktok.com/@doralysbritto",
+      "target": "_blank",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "filters": {
+    "combined": {
+      "count": 1,
+      "status": "1 de 5 creadores",
+      "emptyHidden": true
+    },
+    "empty": {
+      "count": 0,
+      "status": "0 de 5 creadores",
+      "emptyVisible": true
+    },
+    "reset": {
+      "search": "",
+      "country": "",
+      "count": 5,
+      "status": "5 de 5 creadores"
+    }
+  },
+  "consoleErrors": [],
+  "failedRequests": [],
+  "httpErrors": [],
+  "focus": {
+    "tag": "A",
+    "text": "Perú",
+    "outlineStyle": "solid",
+    "outlineWidth": "3px"
+  },
+  "mobileProfile": {
+    "clientWidth": 360,
+    "scrollWidth": 360
+  }
+}

@@ -1,0 +1,11 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import Directory from '../../../components/creadores/Directory.astro';
+import creators from '../../../data/creadores.json';
+import '../../../styles/creadores.css';
+export function getStaticPaths() { return [...new Map(creators.map(c => [c.countrySlug,c.country])).entries()].map(([pais,country])=>({params:{pais},props:{country}})); }
+const { country } = Astro.props;
+---
+<Layout title={`Creadores de belleza de ${country} — Bellezaypiel`} canonical={`https://bellezaypiel.com/creadores/${Astro.params.pais}/`}><Header active="creadores" /><main class="creators-wrap" id="contenido"><nav class="creator-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><a href="/creadores/">Creadores</a><span>/</span><span>{country}</span></nav><div class="creator-heading"><p class="creator-kicker">Voces de Latinoamérica</p><h1>Creadores de belleza de {country}</h1><p>Una primera selección editorial. Cada ficha explica si el vínculo con el país corresponde a origen, residencia o actividad profesional.</p></div><Directory country={Astro.params.pais} /><p class="creator-method"><a href="/creadores/">Explorar todos los países →</a></p></main><Footer /></Layout>
