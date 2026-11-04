@@ -1,0 +1,759 @@
+{
+  "pautips": {
+    "source": "https://forbes.co/editors-picks/top-creators-2024-paula-galindo-pautips",
+    "status": 200,
+    "og": [
+      "https://cdn.forbes.co/2024/12/Pautips.jpeg"
+    ],
+    "images": [
+      {
+        "src": "/_next/image?url=https%3A%2F%2Fcdn.forbes.co%2F2024%2F12%2FPautips.jpeg&w=3840&q=75",
+        "alt": ""
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/forbescolombia/",
+      "https://www.instagram.com/forbescolombia/"
+    ]
+  },
+  "kelvy": {
+    "source": "https://instyle.mx/beauty/pelo/pelo-que-se-ve-caro-hermanas-brulee/",
+    "status": 200,
+    "og": [
+      "https://i0.wp.com/instyle.mx/wp-content/uploads/2026/09/destacadas-instyle-6-1.png?fit=1080%2C1080&ssl=1"
+    ],
+    "images": [
+      {
+        "src": "https://sb.scorecardresearch.com/p?c1=2&c2=16170856&cv=2.0&cj=1",
+        "alt": null
+      },
+      {
+        "src": "https://instyle.mx/wp-content/themes/instyle-theme/assets/images/instyle-mx-logo.svg",
+        "alt": "InStyle M\u00e9xico"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='242'%20height='40'%20viewBox='0%200%20242%2040'%3E%3C/svg%3E",
+        "alt": "InStyle M\u00e9xico"
+      },
+      {
+        "src": "https://i0.wp.com/instyle.mx/wp-content/uploads/2026/09/destacadas-instyle-6-1.png?fit=1080%2C1080&ssl=1",
+        "alt": "Por qu\u00e9 tu pelo se ve de alto (o bajo) mantenimiento, seg\u00fan las hermanas Br\u00fbl\u00e9e"
+      },
+      {
+        "src": "https://i0.wp.com/instyle.mx/wp-content/uploads/2026/09/lux-oil.webp?resize=450%2C450&ssl=1",
+        "alt": "Wella Professionals Luxe Oil"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='447'%20height='447'%20viewBox='0%200%20447%20447'%3E%3C/svg%3E",
+        "alt": "Wella Professionals Ultimate Repair"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Wella Professionals Ultimate Repair, s\u00e9rum nocturno"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Nuevo mes, nueva wishlist: los lanzamientos de belleza de noviembre"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Nuevo mes, nueva wishlist: los lanzamientos de belleza de noviembre"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Este es el tratamiento definitivo para combatir la ca\u00edda del pelo que gan\u00f3 los BBB 2026"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Elemis llega a Ulta Beauty M\u00e9xico: qu\u00e9 hacen las algas en su skincare"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Vampire lips: tres lip combos para entrar en dark mode"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "\u00a1Selena Gomez y Demi Lovato juntas otra vez para Rare beauty!"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Makeup de mu\u00f1eca de porcelana: el look que hace todo el disfraz este Halloween"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Jennifer Lawrence tiene una nueva marca de haircare y no es como las otras celebrity brands"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "\u00bfC\u00f3mo encontrar tu tono de pelo ideal para el oto\u00f1o?"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "La teor\u00eda de noviembre: el mes que puede salvar o destruir tu relaci\u00f3n"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "\u00bfQu\u00e9 personaje de Jane Austen eres seg\u00fan tu signo zodiacal?"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "Estrenos de streaming de noviembre 2026 que no te puedes perder"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='800'%20viewBox='0%200%20800%20800'%3E%3C/svg%3E",
+        "alt": "El press tour de Mckenna Grace es una carta de amor a The Hunger Games"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='0'%20height='0'%20viewBox='0%200%200%200'%3E%3C/svg%3E",
+        "alt": "Loading..."
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='275'%20height='360'%20viewBox='0%200%20275%20360'%3E%3C/svg%3E",
+        "alt": "Portada del mes"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='79'%20height='19'%20viewBox='0%200%2079%2019'%3E%3C/svg%3E",
+        "alt": "InStyle  M\u00e9xico"
+      },
+      {
+        "src": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='79'%20height='19'%20viewBox='0%200%2079%2019'%3E%3C/svg%3E",
+        "alt": "InStyle  M\u00e9xico"
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/instyle.mexico/",
+      "https://www.instagram.com/kelvy_brulee/?hl=en",
+      "https://www.instagram.com/yadibrulee/?hl=en",
+      "https://www.instagram.com/bruleeloveforhair/?hl=en",
+      "https://www.instagram.com/p/DHn_ofJuJ3M/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/reel/DUoirWsDy5A/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/instyle.mexico/",
+      "https://www.instagram.com/instyle.mexico/"
+    ]
+  },
+  "camila-bravo": {
+    "source": "https://www.forwardartists.com/creators/camila-bravo-press",
+    "status": 200,
+    "og": [],
+    "images": [
+      {
+        "src": "/images/forward_logo_white.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/Forward-Logo-(Black).png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/caret-down.png",
+        "alt": ""
+      },
+      {
+        "src": "/images/pics/siteGray/2276_Ph8wHC_2025-07_camilabravo_press.png",
+        "alt": ""
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/forwardartists",
+      "https://www.instagram.com/forwardartists",
+      "https://www.instagram.com/kamilabravo/?hl=en",
+      "https://www.tiktok.com/@kamilabrav0?lang=en"
+    ]
+  },
+  "arianna-guillen": {
+    "source": "https://ariannaguillen.com/content/4-sobre-nosotros",
+    "status": 200,
+    "og": [
+      "https://ariannaguillen.com/img/logo-1727118645.jpg"
+    ],
+    "images": [
+      {
+        "src": "https://ariannaguillen.com/374-home_default/pestanas-brides.jpg",
+        "alt": "Pesta\u00f1as postizas individuales Brides"
+      },
+      {
+        "src": "https://ariannaguillen.com/279-home_default/pestana-postizas-foxy.jpg",
+        "alt": "Pesta\u00f1as postizas individuales Foxy"
+      },
+      {
+        "src": "",
+        "alt": ""
+      },
+      {
+        "src": "https://ariannaguillen.com/img/logo-1727118645.jpg",
+        "alt": "Arianna Guillen"
+      },
+      {
+        "src": "/icons/icon_lupa.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_lupa_black.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_user.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_user_black.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_cart.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_cart_black.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/bars.svg",
+        "alt": "bars"
+      },
+      {
+        "src": "https://ariannaguillen.com/img/logo-1727118645.jpg",
+        "alt": "Arianna Guillen"
+      },
+      {
+        "src": "/img/cms/sociales-novias.svg",
+        "alt": "Sociales y Novias"
+      },
+      {
+        "src": "/icons/icon_lupa_black.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_user_black.svg",
+        "alt": null
+      },
+      {
+        "src": "/icons/icon_cart_black.svg",
+        "alt": null
+      },
+      {
+        "src": "https://ariannaguillen.com/img/cms/Habitos%20-%20Curso/Logo%20Arianna%20blanco.png",
+        "alt": ""
+      },
+      {
+        "src": "https://iqit-commerce.com/ps17/demo1/img/cms/lgpng.png",
+        "alt": "Payments"
+      },
+      {
+        "src": "/modules/whatsappchat/views/img/agent/agent_2.jpg",
+        "alt": "Citas - Citas Maquillaje"
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/ariannaguillenbeauty/"
+    ]
+  },
+  "priscilla-rendon": {
+    "source": "https://revistagestion.primicias.ec/empresas/generation-makeup-llega-de-prati/",
+    "status": 200,
+    "og": [],
+    "images": [
+      {
+        "src": "https://d1xwsne3emv8k7.cloudfront.net/CnsKICAgICJidWNrZXQiOiAiYXloeDR5czUtaW1hZ2VzIiwKICAgICJrZXkiOiAiMjAxOS0xMC9NYXJjYWRvciBkZSB0ZXh0byAoNilfMi5wbmciLAogICAgImVkaXRzIjogewogICAgICAicmVzaXplIjogewogICAgICAgICJ3aWR0aCI6IDc3NSwKICAgICAgICAKICAgICAgICAiZml0IjogImNvbnRhaW4iLAogICAgICAgICJiYWNrZ3JvdW5kIjogewogICAgICAgICAgInIiOiAwLAogICAgICAgICAgImciOiAwLAogICAgICAgICAgImIiOiAwLAogICAgICAgICAgImFscGhhIjogMAogICAgICAgIH0KICAgICAgfQogICAgfQp9Cg==",
+        "alt": "revista gesti\u00c3\u00b3n"
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/primicias.ecuador/",
+      "https://www.tiktok.com/@primiciasecuador?_t=8sAHnDuz6c2&_r=1",
+      "https://www.instagram.com/primicias.ecuador/",
+      "https://www.tiktok.com/@primiciasecuador?_t=8sAHnDuz6c2&_r=1"
+    ]
+  },
+  "susy-joy": {
+    "source": "https://cosas.pe/cronica-de-marca/el-fin-de-la-caida-del-cabello-la-alopecia-tiene-tratamiento-y-los-dermatologos-lo-conocen",
+    "status": 403,
+    "og": [],
+    "images": [],
+    "social": []
+  },
+  "deborah-ruiz": {
+    "source": "https://peopleenespanol.com/ponte-bella/deborah-ruiz-influencer-evento-en-vivo-interactivo-people-covergirl/",
+    "status": 460,
+    "og": [],
+    "images": [],
+    "social": []
+  },
+  "mily-ajo": {
+    "source": "https://dermabless.com/",
+    "status": 200,
+    "og": [
+      "https://dermabless.com/og/dermabless-share-en.jpg"
+    ],
+    "images": [
+      {
+        "src": "/_astro/hero-trio.BRNZiH6G_Z1kHqvv.webp",
+        "alt": "Mily Ajo and the Dermabless artists in a luminous all-white Miami studio."
+      },
+      {
+        "src": "/_astro/nano-14.BpmESkPb_Z2qLa3P.webp",
+        "alt": "Hyperrealistic nano strokes eyebrow micropigmentation result at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/teddy-04.CZtMU_gm_2jHIwW.webp",
+        "alt": "Teddy Brows, the signature eyebrow technique created by Mily Ajo at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/lips-02.Dy1vjGma_GvhhG.webp",
+        "alt": "Natural looking lip enhancement result at Dermabless Med Spa Miami."
+      },
+      {
+        "src": "/_astro/maison-01.CLSAB7tB_Z2rfVa5.webp",
+        "alt": "Maison Lift facial harmonization at Dermabless Med Spa Miami."
+      },
+      {
+        "src": "/_astro/brows-02.iUrk0F3T_8jIXD.webp",
+        "alt": "Eyebrow micropigmentation result at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/lip-blush.DPyEtpsk_1fqjg2.webp",
+        "alt": "Lip blush micropigmentation at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/eyeliner-after.DLM9flE8_Z1s3JSj.webp",
+        "alt": "Permanent eyeliner result at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/massage-therapy.jAVYBpRa_1317uT.webp",
+        "alt": "Body recomposition program at Dermabless Med Spa Miami."
+      },
+      {
+        "src": "/_astro/custom-facial.DazaLb5w_Se3bD.webp",
+        "alt": "Custom facial at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/lash-extensions.CMduyxYD_1iNotK.webp",
+        "alt": "Lash extensions at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/laser-hair-removal.D_SGHNus_2svovl.webp",
+        "alt": "Laser hair removal at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/maison-03.CXQo8i5__qLzm.webp",
+        "alt": "Maison Lift facial harmonization, before and after, at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/lips-09.CFFFQJQS_Z2hQoWK.webp",
+        "alt": "Lip filler before and after at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/massage-therapy.jAVYBpRa_1317uT.webp",
+        "alt": "Body recomposition program at Dermabless Med Spa Miami."
+      },
+      {
+        "src": "/_astro/custom-facial.DazaLb5w_Se3bD.webp",
+        "alt": "Custom facial at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/lash-extensions.CMduyxYD_1iNotK.webp",
+        "alt": "Lash extensions at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/laser-hair-removal.D_SGHNus_2svovl.webp",
+        "alt": "Laser hair removal at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/maison-03.CXQo8i5__qLzm.webp",
+        "alt": "Maison Lift facial harmonization, before and after, at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/lips-09.CFFFQJQS_Z2hQoWK.webp",
+        "alt": "Lip filler before and after at Dermabless Miami."
+      },
+      {
+        "src": "/_astro/ethos-portrait.DWeoGTAm_Z22d6DY.webp",
+        "alt": "A Dermabless client in the Miami studio."
+      },
+      {
+        "src": "/_astro/p1.ClySOh6m.png",
+        "alt": ""
+      },
+      {
+        "src": "/_astro/p3.CWPCTlAA.png",
+        "alt": ""
+      },
+      {
+        "src": "/_astro/p4.BrUZG_JA.png",
+        "alt": ""
+      },
+      {
+        "src": "/_astro/mily-ajo-founder.BCRQneSy_ZFLrRM.webp",
+        "alt": "Mily Ajo, award-winning artist and founder of Dermabless, in the Miami studio."
+      },
+      {
+        "src": "/_astro/ig-01.c-rHYJMG_Z2qnnwQ.webp",
+        "alt": "Dermabless Instagram post 1. View on Instagram."
+      },
+      {
+        "src": "/_astro/ig-04.hNPefAD8_Z1kjUbf.webp",
+        "alt": "Dermabless Instagram post 2. View on Instagram."
+      },
+      {
+        "src": "/_astro/ig-11.BfKX9ZOe_sing3.webp",
+        "alt": "Dermabless Instagram post 3. View on Instagram."
+      },
+      {
+        "src": "/_astro/ig-06.CyB9SJWf_1Htyl7.webp",
+        "alt": "Dermabless Instagram post 4. View on Instagram."
+      },
+      {
+        "src": "/_astro/ig-10.BviHvm9U_1N95Fk.webp",
+        "alt": "Dermabless Instagram post 5. View on Instagram."
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/p/DTVS8bDDVhX/",
+      "https://www.instagram.com/p/DZbWKEGtyKN/",
+      "https://www.instagram.com/p/DY1xokVJEeT/",
+      "https://www.instagram.com/p/DZTp0XRB7p4/",
+      "https://www.instagram.com/dermabless/",
+      "https://www.instagram.com/p/DZPr3TuJSG_/",
+      "https://www.instagram.com/p/DKKLzS9N8Mn/",
+      "https://www.instagram.com/p/DZdD62pJZQn/",
+      "https://www.instagram.com/p/DZNQIJNll-W/",
+      "https://www.instagram.com/dermabless/",
+      "https://www.instagram.com/dermabless/"
+    ]
+  },
+  "matti-domingue": {
+    "source": "https://voyagemia.com/interview/meet-matti-domingue-of-pembroke/",
+    "status": 200,
+    "og": [],
+    "images": [
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2016/09/mia3.png",
+        "alt": "Voyage MIA Magazine | Miami City Guide"
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2026/10/VoyageMIA-INSP-main-cover-3-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2017/06/cover-min-1000x600-1-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2016/09/D-1000x600-1-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2016/09/asdfv-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2016/09/F-1000x600-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2025/09/Voyagemia-Staff_avatar_1507051811-240x240-3-120x120.jpg",
+        "alt": "Avatar photo"
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-PersonalMattiDomingue__74DC04EA928A4E5CBD8BD103732EDE17_1639713244020-300x300.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__0C16F422C2904C89BF3630C9B9275C7A_1639713516995.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__68A53200911F41089FEAE59F9D00DF07_1639713516914.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__861F5617E62B4AD2AB78B58DCABE7300_1639713516991.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__888C92F3416D42FC841BACBD1FE5E88D_1639713516996.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__9329A6500A504D4D980C7335E92D463D_1639713516922.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__729786A7DF154E8691D90039142B3D32_1639713516975.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__749980BB00AD41E4836FAF9BE81D1105_1639713516993.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__E81C68B0B9794256AA1408DFF9C1FEFC_1639713516992.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2022/01/c-MattiDomingue__EA996CCEC7354AB8ADE3A28850A0D973_1639713516901.jpeg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2026/10/VoyageMIA-INSP-main-cover-3-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2025/05/VoyageMIA-HG-main-cover-min-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2025/04/MIA-Portrait-min-1-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2026/08/Chelsea-Jay1-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2021/09/Highlights-Cover-1000x600-1-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2021/09/Heart-to-Heart-with-Whitely-Episode-4-Cover-1000x600-1-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2021/08/yagel-1000x600-1-450x270.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2016/09/mia2.png",
+        "alt": "Voyage MIA Magazine | Miami City Guide"
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2026/10/VoyageMIA-INSP-main-cover-3-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2025/05/VoyageMIA-HG-main-cover-min-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2025/04/MIA-Portrait-min-1-150x90.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://voyagemia.com/wp-content/uploads/2026/08/Chelsea-Jay1-150x90.jpg",
+        "alt": ""
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/voyagemiami/"
+    ]
+  },
+  "lamusu": {
+    "source": "https://www.musuacademy.com/",
+    "status": 200,
+    "og": [
+      "http://static1.squarespace.com/static/646292491df7395c5bc61c31/t/65e1ba31dbd76536387412d5/1747751977985/Musu+Academy-11+%281%29.png?format=1500w"
+    ],
+    "images": [
+      {
+        "src": "//images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/b51ee15b-3ed7-4611-be60-9ce0a69f1cd5/Musu+Academy-11+%281%29.png?format=1500w",
+        "alt": "MUSU Academy | Aprende de Negocios, Maquillaje y Skincare"
+      },
+      {
+        "src": "//images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/7025de07-88fb-4660-b995-369273605142/Musu+Academy-14+%281%29.png?format=1500w",
+        "alt": "MUSU Academy | Aprende de Negocios, Maquillaje y Skincare"
+      },
+      {
+        "src": "//images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/b51ee15b-3ed7-4611-be60-9ce0a69f1cd5/Musu+Academy-11+%281%29.png?format=1500w",
+        "alt": "MUSU Academy | Aprende de Negocios, Maquillaje y Skincare"
+      },
+      {
+        "src": "//images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/7025de07-88fb-4660-b995-369273605142/Musu+Academy-14+%281%29.png?format=1500w",
+        "alt": "MUSU Academy | Aprende de Negocios, Maquillaje y Skincare"
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/cf2b7c96-f5fc-4d08-a3c1-889fb059a9d2/musuacademy-bg-noblur-2.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/a7698529-be1d-4d25-9e21-828b65440828/musuacademy-lamusu-negocios-skincare-makeup.png",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/1d240344-2c12-439f-b817-55f01bfcd4e5/musu-academy-horizontal.png",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/2a002d66-af0f-40b5-8a07-a06c6dbbfaec/superlightpurplebg.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/2a002d66-af0f-40b5-8a07-a06c6dbbfaec/superlightpurplebg.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/17973101-3ed7-4621-a52f-99c413d1fd03/Musu-MAKEUP.png",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/88f0460b-5943-4012-aa7b-893496ae984d/maquillaje-vert.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/4c283592-de0f-456c-b27d-a45bccedc3d0/sticker-aprobado.png",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/8d1a84d3-46e5-4340-a946-d0a41e9e52bf/Musu-BUSINESS.png",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/60436de8-c698-4c3f-a099-2ff20386e319/negocios-hor.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/76157fb2-1b8c-4f36-88c9-c80d738a5f49/Musu-SKINCARE.png",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/ec252728-1e90-4fbc-b490-4b946380e62e/musuacademy-skincare-vert.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/0ee97e6f-389a-4a26-a374-ef498f0dbb2f/musuacademy-fullaccess.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/758bf5f6-e5bc-47fc-b34d-97aa986e690f/musuacademy-footer.jpg",
+        "alt": ""
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/b51ee15b-3ed7-4611-be60-9ce0a69f1cd5/Musu+Academy-11+%281%29.png",
+        "alt": ""
+      }
+    ],
+    "social": [
+      "http://instagram.com/lamusu",
+      "https://www.tiktok.com/@lamusuquerida/"
+    ]
+  },
+  "ydelays": {
+    "source": "https://hiplatina.com/ydelays-rodriguez-golden-dream/",
+    "status": 200,
+    "og": [
+      "https://hiplatina.com/wp-content/uploads/sites/6/2023/09/Ydelays-Rodriguez-of-Golden-Dream-Beauty.jpg?w=1200"
+    ],
+    "images": [
+      {
+        "src": "https://hiplatina.com/wp-content/uploads/sites/6/2023/09/Ydelays-Rodriguez-of-Golden-Dream-Beauty.jpg?fit=720,480&crop=0px,38px,720px,404px",
+        "alt": "Ydelays Rodriguez of Golden Dream Beauty"
+      },
+      {
+        "src": "https://hiplatina.com/wp-content/uploads/sites/6/2023/11/E9101069-69BA-4437-84D2-BA26953806B3_1_201_a-e1699546871986.jpeg?fit=96,108&crop=0px,6px,96px,96px",
+        "alt": "Avatar for Anna Ortega"
+      },
+      {
+        "src": null,
+        "alt": "Bad Bunny Verano album"
+      },
+      {
+        "src": null,
+        "alt": "Photo: Instagram/iamsamkirk"
+      },
+      {
+        "src": null,
+        "alt": "7 Curvy Latinas Changing the Modeling Game HipLatina"
+      },
+      {
+        "src": null,
+        "alt": "Latin America\u2019s obsession with whiteness HipLatina"
+      },
+      {
+        "src": null,
+        "alt": "header-sephora-"
+      },
+      {
+        "src": null,
+        "alt": "header-sephora-"
+      },
+      {
+        "src": null,
+        "alt": "header-friend-group (1)"
+      },
+      {
+        "src": null,
+        "alt": "Zameena Mejia"
+      },
+      {
+        "src": null,
+        "alt": "jlobeauty"
+      },
+      {
+        "src": null,
+        "alt": "Zameena Mejia"
+      },
+      {
+        "src": null,
+        "alt": "header-dia-de-muertos"
+      },
+      {
+        "src": null,
+        "alt": "header--2"
+      },
+      {
+        "src": null,
+        "alt": "sheader-ide-view-pregnant-woman-with-ball-exercise-mat-home"
+      }
+    ],
+    "social": [
+      "https://www.instagram.com/hip_latina/",
+      "https://www.tiktok.com/@hip_latina",
+      "https://www.instagram.com/reel/CiixxuZp2Dr/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/reel/CiixxuZp2Dr/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/p/BTb6fAFjIjg/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/p/BTb6fAFjIjg/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/p/BxtI-XahYOC/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/p/BxtI-XahYOC/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/reel/CvOR-F6sjEK/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/reel/CvOR-F6sjEK/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/reel/CvLAEV1tYxd/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/reel/CvLAEV1tYxd/?utm_source=ig_embed&utm_campaign=loading",
+      "https://www.instagram.com/hip_latina/"
+    ]
+  }
+}

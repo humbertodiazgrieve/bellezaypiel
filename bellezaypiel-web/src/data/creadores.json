@@ -1,87 +1,150 @@
 [
   {
-    "reviewedAt": "2026-10-24",
-    "id": "nicolle-chang",
-    "name": "Nicolle Chang",
-    "country": "Perú",
-    "countrySlug": "peru",
-    "slug": "nicolle-chang",
-    "path": "/creadores/peru/nicolle-chang/",
-    "countryConnection": "Maquilladora peruana con estudio y actividad profesional en Lima.",
-    "primaryTopic": "Maquillaje",
+    "id": "jonathan-di-giunta",
+    "name": "Jonathan Di Giunta",
+    "country": "Argentina",
+    "countrySlug": "argentina",
+    "slug": "jonathan-di-giunta",
+    "path": "/creadores/argentina/jonathan-di-giunta/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Argentino con actividad profesional en Buenos Aires, identificada en su perfil profesional y agencia.",
+    "primaryTopic": "Skincare",
     "topics": [
-      "Maquillaje",
-      "Tutoriales",
-      "Reseñas",
-      "Novias"
+      "Skincare",
+      "Productos",
+      "Cosmetología"
     ],
-    "role": "Maquilladora profesional y creadora de contenido",
-    "cardSummary": "Técnicas de maquillaje, looks de ocasión y pruebas de productos desde su experiencia como maquilladora en Lima.",
-    "intro": "Nicolle Chang combina el trabajo de maquilladora en Lima con tutoriales, consejos de aplicación y pruebas de productos. En sus redes muestra looks terminados, procesos de maquillaje y propuestas para ocasiones especiales. Su estudio también trabaja maquillaje social y de novias. El interés de su perfil está en conectar una técnica concreta con el resultado que busca quien se maquilla.",
-    "why": "Puede ayudarte a encontrar ideas para un evento y a entender cómo se construye un look. Los ejemplos accesibles incluyen maquillaje de ojos, fijadores y pruebas de productos de catálogo o de marcas peruanas. Esa mezcla permite mirar tanto la aplicación como el acabado, y comparar lo que te atrae de una tendencia antes de intentar adaptarla a tu rostro.",
-    "idealFor": "Quieres aprender técnicas de maquillaje, explorar looks para una ocasión especial o descubrir productos que aparecen en el mercado peruano, con demostraciones que te ayuden a visualizar el resultado.",
+    "role": "Cosmiatra y creador de contenido",
+    "cardSummary": "Explicaciones visuales sobre productos y cuidado facial desde su actividad como cosmiatra.",
+    "intro": "Jonathan Di Giunta comunica sobre el cuidado de la piel y los productos que forman parte de una rutina facial. Se presenta como cosmiatra y está vinculado a Jota Skin. Su contenido incluye explicaciones visuales, demostraciones y respuestas a preguntas de skincare; la agencia que publica su perfil lo identifica en esa especialidad.",
+    "why": "Su demostración de protección solar con una cámara UV es un ejemplo de cómo vuelve visible una idea difícil de apreciar a simple vista. Puede servir como punto de partida para entender la función de un producto y formular preguntas más concretas sobre una rutina, sin confundir una demostración con un resultado clínico personal.",
+    "idealFor": "Te ayudan las explicaciones visuales y quieres comprender para qué sirven los productos básicos de cuidado facial.",
     "whatToExpect": [
       {
-        "title": "Técnicas y acabados",
-        "text": "Consejos de aplicación, maquillaje de ojos y ejemplos de looks completos."
+        "title": "Demostraciones de productos",
+        "text": "Ejemplos visuales que ilustran funciones de cosméticos y protección solar."
       },
       {
-        "title": "Productos puestos a prueba",
-        "text": "Demostraciones de maquillaje y herramientas, incluidas propuestas de catálogo y marcas peruanas."
+        "title": "Preguntas de skincare",
+        "text": "Explicaciones sobre rutinas y dudas que aparecen alrededor del cuidado facial."
       },
       {
-        "title": "Maquillaje para ocasiones",
-        "text": "Referencias de maquillaje social y de novias vinculadas a su práctica profesional."
+        "title": "Contexto profesional",
+        "text": "Contenido asociado a su práctica de cosmiatría y a servicios de estética."
       }
     ],
-    "editorialNote": "Su actividad como maquilladora profesional está documentada en su web y en prensa. Las pruebas de productos muestran su experiencia de uso; no constituyen una evaluación dermatológica.",
+    "editorialNote": "La credencial corroborada es cosmiatra. No se le atribuye el título de dermatólogo ni se presenta su contenido como diagnóstico médico.",
+    "reviewLimitations": [
+      "Se contrastaron la agencia Matchers, su biolink y una demostración recogida por BioBioChile en 2023. No hubo acceso suficiente para revisar diez publicaciones actuales ni confirmar exhaustivamente actividad en los últimos 90 días."
+    ],
     "socials": [
       {
-        "network": "Instagram",
-        "handle": "nicollechangc",
-        "url": "https://www.instagram.com/nicollechangc/",
-        "followers": null,
-        "asOf": "Sin lectura actual consistente; consulta 24/10/2026",
-        "source": "https://www.famousbirthdays.com/people/nicolle-chang.html"
-      },
-      {
         "network": "TikTok",
-        "handle": "nicollechangc",
-        "url": "https://www.tiktok.com/@nicollechangc",
-        "followers": 2200000,
-        "asOf": "Más de 2,2 millones; fuente sin fecha de medición, consulta 24/10/2026",
-        "source": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+        "handle": "jonathan.digiunta",
+        "url": "https://www.tiktok.com/@jonathan.digiunta",
+        "followers": 6000000,
+        "asOf": "Consultado 2026-10-24; fuente sin fecha de medición; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://es.famousbirthdays.com/people/jonathan-di-giunta.html"
       }
     ],
     "sources": [
       {
-        "title": "Nicolle Chang Makeup: estudio, rol y retrato",
-        "url": "https://nicollechang.lat/"
+        "title": "Fuente consultada: www.matchers.com.ar",
+        "url": "https://www.matchers.com.ar/"
       },
       {
-        "title": "Nicolle Chang: de publicista a makeup artist — OJO, 23/10/2023",
-        "url": "https://ojo.pe/mujer/nicolle-chang-de-publicista-a-makeup-artist-noticia/"
+        "title": "Fuente consultada: biolink.info",
+        "url": "https://biolink.info/jonathandigiunta"
       },
       {
-        "title": "Perfil y cuentas de Nicolle Chang — Famous Birthdays",
-        "url": "https://www.famousbirthdays.com/people/nicolle-chang.html"
-      },
-      {
-        "title": "Publicaciones de TikTok indexadas — Urlebird",
-        "url": "https://urlebird.com/user/nicollechangc/"
+        "title": "Fuente consultada: es.famousbirthdays.com",
+        "url": "https://es.famousbirthdays.com/people/jonathan-di-giunta.html"
       }
     ],
+    "image": {
+      "src": "/images/creadores/jonathan-di-giunta.webp",
+      "url": "https://www.matchers.com.ar/assets/img/carousel/70.webp",
+      "sourceUrl": "https://www.matchers.com.ar/",
+      "credit": "Retrato publicado por www.matchers.com.ar; autor fotográfico no indicado",
+      "alt": "Retrato de Jonathan Di Giunta",
+      "dimensions": [
+        315,
+        315
+      ],
+      "originalAlt": "Jonathan Di Giunta, influencer Cosmiatra"
+    }
+  },
+  {
+    "id": "anahi-zambrano",
+    "name": "Anahí Zambrano",
+    "country": "Bolivia",
+    "countrySlug": "bolivia",
+    "slug": "anahi-zambrano",
+    "path": "/creadores/bolivia/anahi-zambrano/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Boliviana de Beni; su origen y participación en actividades de belleza están documentados en entrevistas.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Productos",
+      "Tutoriales"
+    ],
+    "role": "Creadora de belleza y estilo",
+    "cardSummary": "Maquillaje y belleza cotidiana desde una creadora boliviana que comparte su aprendizaje.",
+    "intro": "Anahí Zambrano combina maquillaje, cuidado personal y estilo. En entrevistas explica que comenzó a compartir su aprendizaje a partir de tutoriales y práctica propia. Su contenido de belleza convive con viajes y vida cotidiana, por lo que interesa especialmente a quien disfruta una conversación cercana alrededor de cómo se prepara un look.",
+    "why": "Su propuesta puede acompañar a quien está aprendiendo y quiere probar sin buscar una perfección inmediata. La entrevista de El Deber describe ese paso de aprender técnicas a compartirlas con otras personas. Conviene elegir sus contenidos de maquillaje si buscas ideas prácticas y mantener separados los consejos personales de cualquier indicación profesional.",
+    "idealFor": "Quieres ideas de maquillaje y una mirada cercana al proceso de aprender, experimentar y encontrar un estilo propio.",
+    "whatToExpect": [
+      {
+        "title": "Automaquillaje",
+        "text": "Ideas y experiencias sobre técnicas que ha incorporado a su propio maquillaje."
+      },
+      {
+        "title": "Belleza y productos",
+        "text": "Contenido de cuidado personal y colaboraciones dentro de la industria cosmética."
+      },
+      {
+        "title": "Estilo cotidiano",
+        "text": "Maquillaje mezclado con moda, viajes y momentos personales."
+      }
+    ],
+    "editorialNote": "Se presenta como creadora de contenido. Las fuentes consultadas describen aprendizaje y práctica; no se le atribuye formación sanitaria.",
     "reviewLimitations": [
-      "Instagram no pudo abrirse directamente. No se revisaron diez publicaciones en la plataforma ni se confirmó exhaustivamente la actividad de los últimos 90 días.",
-      "Se leyeron títulos y descripciones indexadas de publicaciones en Urlebird, no se reprodujeron los videos completos. La búsqueda y la página abierta devolvieron snapshots distintos, sin fechas absolutas fiables.",
-      "No se publica contador Instagram: la web propia declara +80K y la base secundaria 391.6K, sin fechas comparables. TikTok se conserva como umbral aproximado de una fuente biográfica sin fecha."
+      "Se contrastó la entrevista de El Deber del 20/06/2024 con Okey y cobertura de sus redes en Unitel. No hubo acceso a diez publicaciones recientes; la cifra de 1,6 millones es histórica de 2024."
+    ],
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "anahizambranoa",
+        "url": "https://www.tiktok.com/@anahizambranoa",
+        "followers": 1600000,
+        "asOf": "Aproximadamente 2024; histórico; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://eldeber.com.bo/edicion-impresa/anahi-zambrano-decido-ensenar-mis-secretos-de-belleza-para-empoderar-a-otras-mujeres-a-sentirse-segu_371707"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: eldeber.com.bo",
+        "url": "https://eldeber.com.bo/edicion-impresa/anahi-zambrano-decido-ensenar-mis-secretos-de-belleza-para-empoderar-a-otras-mujeres-a-sentirse-segu_371707"
+      },
+      {
+        "title": "Fuente consultada: www.okey.bo",
+        "url": "https://www.okey.bo/anahi-zambrano-me-aburre-chatear-a-no-ser-que-se-trate-de-un-buen-chisme/"
+      }
     ],
     "image": {
-      "src": "/images/creadores/nicolle-chang.jpg",
-      "url": "https://assets.cdn.filesafe.space/my65i5sJxC6MR3CzxSOc/media/6aad80674091fa65e665fb34.jpg",
-      "sourceUrl": "https://nicollechang.lat/",
-      "credit": "Nicolle Chang Makeup · imagen de su sitio oficial; autor fotográfico no indicado",
-      "alt": "Nicolle Chang con maquillaje de ojos y una prenda negra."
+      "src": "/images/creadores/anahi-zambrano.jpg",
+      "url": "https://pxcdn.eldeber.com.bo/eldeber/139300/092025/1757240595945.jpg?&cw=1200&ch=630",
+      "sourceUrl": "https://eldeber.com.bo/edicion-impresa/anahi-zambrano-decido-ensenar-mis-secretos-de-belleza-para-empoderar-a-otras-mujeres-a-sentirse-segu_371707",
+      "credit": "Retrato publicado por eldeber.com.bo; autor fotográfico no indicado",
+      "alt": "Retrato de Anahí Zambrano",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "originalAlt": "Imagen principal del artículo"
     }
   },
   {
@@ -172,6 +235,2764 @@
       "credit": "Dr. Gabriel Aedo · retrato de su Linktree oficial; autor fotográfico no indicado",
       "alt": "Gabriel Aedo con gafas y bata blanca."
     }
+  },
+  {
+    "id": "pautips",
+    "name": "Paula Galindo / Pautips",
+    "country": "Colombia",
+    "countrySlug": "colombia",
+    "slug": "pautips",
+    "path": "/creadores/colombia/pautips/",
+    "status": "ready",
+    "countryConnection": "Colombiana; su trayectoria y actividad en Colombia están documentadas por Forbes Colombia.",
+    "primaryTopic": "Maquillaje y reseñas",
+    "topics": [
+      "Maquillaje",
+      "Reseñas",
+      "Productos"
+    ],
+    "role": "Creadora de belleza y empresaria",
+    "cardSummary": "Buscas tutoriales en español y pruebas de maquillaje que te ayuden a explorar productos y comparar opciones antes de comprar.",
+    "intro": "Paula Galindo, conocida como Pautips, publica tutoriales de maquillaje, pruebas de productos y contenido de belleza. Forbes describe un formato que combina demostraciones, comparación de precios y visitas a tiendas. También tiene una marca de cosméticos. La ficha se centra en su cuenta personal y en lo que permite observar al elegir o aplicar maquillaje.",
+    "why": "Su propuesta permite conectar el producto con una decisión concreta: cómo se usa, qué acabado propone o cómo se compara con otras opciones de compra. Puede interesarte si disfrutas mirar demostraciones antes de armar tu neceser. La trayectoria está documentada, aunque esta revisión no permite asegurar qué frecuencia conserva hoy cada formato.",
+    "idealFor": "Buscas tutoriales en español y pruebas de maquillaje que te ayuden a explorar productos y comparar opciones antes de comprar.",
+    "whatToExpect": [
+      {
+        "title": "Tutoriales",
+        "text": "Ideas y demostraciones de maquillaje recogidas en su trayectoria editorial."
+      },
+      {
+        "title": "Pruebas de productos",
+        "text": "Presentación de cosméticos y observaciones de uso personal."
+      },
+      {
+        "title": "Compras de belleza",
+        "text": "Comparaciones de precios y recorridos por tiendas documentados por Forbes."
+      }
+    ],
+    "editorialNote": "Es fundadora de una marca de maquillaje. Las demostraciones son contenido de belleza y pueden convivir con colaboraciones; no equivalen a pruebas clínicas.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "pautips",
+        "url": "https://www.instagram.com/pautips/",
+        "followers": 7500000,
+        "asOf": "Edición 2026; sin fecha de medición; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://influencermarketing.ainfluencer.com/colombian-influencers/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://influencermarketing.ainfluencer.com/colombian-influencers/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://forbes.co/editors-picks/top-creators-2024-paula-galindo-pautips"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/pautips.jpg",
+      "url": "https://cdn.forbes.co/2024/12/Pautips.jpeg",
+      "sourceUrl": "https://forbes.co/editors-picks/top-creators-2024-paula-galindo-pautips",
+      "credit": "Acervo Paula Galindo / Forbes Colombia; según crédito de la edición Top Creators.",
+      "alt": "Retrato de Paula Galindo / Pautips."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "majo-ulate",
+    "name": "Majo Ulate",
+    "country": "Costa Rica",
+    "countrySlug": "costa-rica",
+    "slug": "majo-ulate",
+    "path": "/creadores/costa-rica/majo-ulate/",
+    "countryConnection": "Costarricense; actividad profesional documentada en Costa Rica.",
+    "primaryTopic": "Maquillaje profesional",
+    "topics": [
+      "Maquillaje profesional"
+    ],
+    "role": "Maquilladora y educadora",
+    "cardSummary": "Majo Ulate combina el maquillaje profesional con la enseñanza y la atención en su salón.",
+    "intro": "Majo Ulate combina el maquillaje profesional con la enseñanza y la atención en su salón. Su presencia incluye también contenido personal y participación en televisión.",
+    "why": "Su trayectoria ofrece una perspectiva práctica sobre el oficio. En agosto de 2026 anunció una pausa temporal en sus clases durante Mira quién baila; conviene comprobar las fechas disponibles.",
+    "idealFor": "Quieres inspiración de maquillaje y conocer formación profesional antes de elegir un curso.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Majo Ulate combina el maquillaje profesional con la enseñanza y la atención en su salón."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Su trayectoria ofrece una perspectiva práctica sobre el oficio."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres inspiración de maquillaje y conocer formación profesional antes de elegir un curso."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "majoulate",
+        "url": "https://www.instagram.com/majoulate/",
+        "followers": 288500,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura guardada el 24/10/2026",
+        "source": "https://hypeauditor.com/top-instagram-beauty-costa-rica/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hypeauditor.com/top-instagram-beauty-costa-rica/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.teletica.com/amp/noticias/x_415599"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://www.nacion.com/resizer/v2/LXHIQKKWZNCL7KTRMD6PPUMDVM.JPG?smart=true&auth=f94da1fb3c5fcd525fa5b2a4f9340a7aca875bee7b632e399c8a449ef3addb7f&width=1440",
+      "sourceUrl": "https://www.nacion.com/viva/majo-ulate-habla-sin-filtros-sobre-su-relacion-con/WCTNJUXGNFDBHJQBVLWG6EJIQA/story/",
+      "src": "/images/creadores/majo-ulate.jpg",
+      "dimensions": [
+        1440,
+        960
+      ],
+      "credit": "Retrato publicado en www.nacion.com; autor no indicado",
+      "alt": "Retrato de Majo Ulate"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "mily-ajo",
+    "name": "Mily Ajo",
+    "country": "Cuba",
+    "countrySlug": "cuba",
+    "slug": "mily-ajo",
+    "path": "/creadores/cuba/mily-ajo/",
+    "status": "ready",
+    "countryConnection": "Nació en Holguín, Cuba, y desarrolla su actividad en Miami, según su biografía propia.",
+    "primaryTopic": "Micropigmentación",
+    "topics": [
+      "Cejas",
+      "Micropigmentación",
+      "Maquillaje",
+      "Belleza"
+    ],
+    "role": "Artista de micropigmentación y fundadora de Dermabless",
+    "cardSummary": "Estás explorando micropigmentación de cejas y quieres conocer vocabulario y preguntas para una consulta informada.",
+    "intro": "Mily Ajo centra su trabajo en micropigmentación y diseño de cejas desde Dermabless, en Miami. Su biografía documenta origen en Holguín, Cuba, y formación vinculada a ese oficio. La propuesta muestra cómo se planifica un resultado según el rostro y reúne también academia y servicios estéticos. Es una especialidad distinta del maquillaje que se retira al final del día.",
+    "why": "Puede ayudarte a reconocer qué conviene preguntar antes de un procedimiento: diseño, técnica, expectativas y seguimiento. Su sitio explica el mapeo de cejas y presenta la micropigmentación como un proceso adaptado a cada rostro. Esa información sirve para preparar una consulta, sin convertir fotografías comerciales ni nombres de técnicas en una garantía de resultado.",
+    "idealFor": "Estás explorando micropigmentación de cejas y quieres conocer vocabulario y preguntas para una consulta informada.",
+    "whatToExpect": [
+      {
+        "title": "Diseño de cejas",
+        "text": "Explicaciones del mapeo y planificación de la forma."
+      },
+      {
+        "title": "Micropigmentación",
+        "text": "Presentación de técnicas y resultados del estudio."
+      },
+      {
+        "title": "Formación y estudio",
+        "text": "Actividad de su academia y servicios de Dermabless."
+      }
+    ],
+    "editorialNote": "Se corrobora su oficio de micropigmentación; no se atribuye una especialidad médica. Es fundadora del negocio y la cuenta comparte servicios comerciales. No se avala un procedimiento por aparecer en esta ficha.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "dermabless",
+        "url": "https://www.instagram.com/dermabless/",
+        "followers": 456000,
+        "asOf": "Sin fecha de medición; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://welovemedia.pro/talents/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://welovemedia.pro/talents/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://dermabless.com/about/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://dermabless.com/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/mily-ajo.webp",
+      "url": "https://dermabless.com/_astro/mily-ajo-founder.BCRQneSy_ZFLrRM.webp",
+      "sourceUrl": "https://dermabless.com/",
+      "credit": "Dermabless; retrato de Mily Ajo publicado por su estudio, autor no indicado.",
+      "alt": "Retrato de Mily Ajo."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "priscilla-rendon",
+    "name": "Priscilla Rendón",
+    "country": "Ecuador",
+    "countrySlug": "ecuador",
+    "slug": "priscilla-rendon",
+    "path": "/creadores/ecuador/priscilla-rendon/",
+    "status": "ready",
+    "countryConnection": "Maquilladora ecuatoriana con escuela y actividad en Guayaquil.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Productos"
+    ],
+    "role": "Maquilladora y educadora de belleza",
+    "cardSummary": "Buscas referencias de maquillaje en Ecuador y te interesa observar el trabajo de una maquilladora que también enseña.",
+    "intro": "Priscilla Rendón desarrolla una propuesta de maquillaje que combina práctica, formación y colaboración con productos de belleza. La prensa ecuatoriana documenta su trabajo y su relación con una colección de paletas; su escuela está vinculada a Guayaquil. La ficha se ocupa de la persona detrás de esa actividad y conserva el enlace a su cuenta personal.",
+    "why": "Puede interesarte como referencia de maquillaje realizado y enseñado desde Ecuador. Su actividad permite explorar looks y el uso de paletas desde una perspectiva profesional. La evidencia revisada confirma trayectoria y especialidad, pero no se comprobó una muestra suficiente de publicaciones recientes para convertir una colaboración histórica en una recomendación de compra actual.",
+    "idealFor": "Buscas referencias de maquillaje en Ecuador y te interesa observar el trabajo de una maquilladora que también enseña.",
+    "whatToExpect": [
+      {
+        "title": "Looks de maquillaje",
+        "text": "Referencias de su actividad profesional y propuestas de color."
+      },
+      {
+        "title": "Paletas y productos",
+        "text": "Contenido asociado a cosméticos y colaboraciones documentadas."
+      },
+      {
+        "title": "Enseñanza",
+        "text": "Una vertiente formativa vinculada a su escuela de belleza."
+      }
+    ],
+    "editorialNote": "La formación y las colaboraciones comerciales son parte de su actividad. Las referencias históricas no permiten garantizar la oferta actual de cursos ni productos.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "prisrendonmakeup",
+        "url": "https://www.instagram.com/prisrendonmakeup/",
+        "followers": 918200,
+        "asOf": "Julio 2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://starngage.com/plus/es/influencer/ranking/instagram/ecuador/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://starngage.com/plus/es/influencer/ranking/instagram/ecuador/beauty"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://revistagestion.primicias.ec/empresas/generation-makeup-llega-de-prati/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.findglocal.com/EC/Guayaquil/177327062327761/Escuela-de-Maquillaje-Priscilla-Rendon"
+      },
+      {
+        "title": "Entrevista a Priscilla Rendón",
+        "url": "https://www.cosas.com.ec/noticias/beauty-secretos-compartidos"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo.",
+      "Redacción e identidad documentadas; falta retrato real identificado descargable."
+    ],
+    "image": {
+      "src": "/images/creadores/priscilla-rendon.webp",
+      "url": "https://cdn.prod.website-files.com/65f0ca99d5eae2cef18b2cb8/663e62bcd3efb160c00b78dc_M4_2155-scaled.webp",
+      "sourceUrl": "https://www.cosas.com.ec/noticias/beauty-secretos-compartidos",
+      "credit": "Retrato publicado por COSAS Ecuador; autor no indicado en la imagen.",
+      "alt": "Priscilla Rendón, maquilladora ecuatoriana"
+    },
+    "editorialStatus": "ready",
+    "imageStatus": "real_image_reviewed"
+  },
+  {
+    "id": "adriana-daabub",
+    "name": "Adriana Daabub",
+    "country": "El Salvador",
+    "countrySlug": "el-salvador",
+    "slug": "adriana-daabub",
+    "path": "/creadores/el-salvador/adriana-daabub/",
+    "countryConnection": "Salvadoreña; también conocida públicamente como Adriana Hasbún.",
+    "primaryTopic": "Belleza y estilo personal",
+    "topics": [
+      "Belleza y estilo personal"
+    ],
+    "role": "Creadora de contenido",
+    "cardSummary": "Adriana Daabub, también conocida como Adriana Hasbún, combina belleza, moda y contenido cotidiano.",
+    "intro": "Adriana Daabub, también conocida como Adriana Hasbún, combina belleza, moda y contenido cotidiano. Su cuenta ofrece inspiración visual dentro de una propuesta amplia de estilo de vida.",
+    "why": "Su interés está en relacionar productos y arreglo personal con situaciones cotidianas. La prensa corrobora su identidad salvadoreña; no se le atribuye formación profesional en cosmética ni una metodología especializada de reseñas.",
+    "idealFor": "Prefieres belleza combinada con moda y vida cotidiana, en lugar de una cuenta exclusivamente técnica.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Adriana Daabub, también conocida como Adriana Hasbún, combina belleza, moda y contenido cotidiano."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Su interés está en relacionar productos y arreglo personal con situaciones cotidianas."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Prefieres belleza combinada con moda y vida cotidiana, en lugar de una cuenta exclusivamente técnica."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "adhasbun",
+        "url": "https://www.instagram.com/adhasbun/",
+        "followers": 1000000,
+        "asOf": "Octubre 2026; lectura guardada el 24/10/2026",
+        "source": "https://hypeauditor.com/es/instagram/adhasbun/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hypeauditor.com/es/instagram/adhasbun/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://xpot.sv/adriana-hasbun-se-convierte-en-una-de-las-salvadorenas-mas-seguidas-en-redes-sociales/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://xpot.sv/wp-content/uploads/2026/01/ADRIANA-HASBUN-INFLUENCER-SALVADORENA.jpg",
+      "sourceUrl": "https://xpot.sv/adriana-hasbun-se-convierte-en-una-de-las-salvadorenas-mas-seguidas-en-redes-sociales/",
+      "src": "/images/creadores/adriana-daabub.jpg",
+      "dimensions": [
+        800,
+        450
+      ],
+      "credit": "Retrato publicado en xpot.sv; autor no indicado",
+      "alt": "Retrato de Adriana Daabub"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "daniela-lou",
+    "name": "Daniela Lou",
+    "country": "Guatemala",
+    "countrySlug": "guatemala",
+    "slug": "daniela-lou",
+    "path": "/creadores/guatemala/daniela-lou/",
+    "countryConnection": "Vinculada con Guatemala por su universidad y actividad formativa documentada.",
+    "primaryTopic": "Maquillaje y formación",
+    "topics": [
+      "Maquillaje y formación"
+    ],
+    "role": "Maquilladora y emprendedora",
+    "cardSummary": "Daniela Lou combina maquillaje, enseñanza y emprendimiento.",
+    "intro": "Daniela Lou combina maquillaje, enseñanza y emprendimiento. Sus espacios propios conectan las redes con su proyecto de belleza y su testimonio universitario documenta el desarrollo de esa actividad.",
+    "why": "Una masterclass anunciada para noviembre de 2026 en Guatemala aporta evidencia de actividad formativa próxima. El anuncio no demuestra que el evento ya se haya celebrado ni acredita resultados de aprendizaje.",
+    "idealFor": "Quieres explorar técnicas y valorar formación, revisando temario y condiciones antes de inscribirte.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Daniela Lou combina maquillaje, enseñanza y emprendimiento."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Una masterclass anunciada para noviembre de 2026 en Guatemala aporta evidencia de actividad formativa próxima."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres explorar técnicas y valorar formación, revisando temario y condiciones antes de inscribirte."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "danielalou",
+        "url": "https://www.instagram.com/danielalou/",
+        "followers": 72100,
+        "asOf": "Octubre 2026; lectura guardada el 24/10/2026",
+        "source": "https://www.upgrow.com/find-influencers/guatemala"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.upgrow.com/find-influencers/guatemala"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://fce.ufm.edu/alumno/daniela-lou/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://fce.ufm.edu/wp-content/uploads/2026/01/DanielaLou.jpg",
+      "sourceUrl": "https://fce.ufm.edu/alumno/daniela-lou/",
+      "src": "/images/creadores/daniela-lou.jpg",
+      "dimensions": [
+        1080,
+        810
+      ],
+      "credit": "Retrato publicado en fce.ufm.edu; autor no indicado",
+      "alt": "Retrato de Daniela Lou"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "matti-domingue",
+    "name": "Matti Domingue",
+    "country": "Haití",
+    "countrySlug": "haiti",
+    "slug": "matti-domingue",
+    "path": "/creadores/haiti/matti-domingue/",
+    "status": "ready",
+    "countryConnection": "Su empresa propia documenta actividad basada en Haití; la entrevista con Voyage MIA amplía su trayectoria.",
+    "primaryTopic": "Maquillaje y educación",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Educación"
+    ],
+    "role": "Maquilladora, educadora y fundadora de Zoule Makeup",
+    "cardSummary": "Quieres ampliar referencias de maquillaje y conocer una creadora y educadora vinculada a Haití.",
+    "intro": "Matti Domingue combina maquillaje, educación y actividad empresarial a través de Zoule Makeup. Su página propia explica el trabajo con clientas de distintos tonos de piel y culturas, y sitúa el origen del servicio en Haití. La cuenta personal convive con una academia y una línea de cosméticos, por lo que interesa distinguir demostración, enseñanza y promoción.",
+    "why": "Su enfoque permite acercarse al maquillaje como una adaptación a la persona y no como un único rostro de referencia. La trayectoria documentada incluye servicios y educación, una base útil para explorar técnicas y decisiones de aplicación. La revisión confirma ese perfil, aunque no se reprodujeron clases ni diez publicaciones recientes para evaluar su propuesta completa.",
+    "idealFor": "Quieres ampliar referencias de maquillaje y conocer una creadora y educadora vinculada a Haití.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje para distintas pieles",
+        "text": "Un enfoque de aplicación que reconoce diferentes tonos y necesidades visuales."
+      },
+      {
+        "title": "Educación",
+        "text": "Demostraciones y actividad de formación asociada a su academia."
+      },
+      {
+        "title": "Marca y trayectoria",
+        "text": "Publicaciones sobre su empresa y recorrido en belleza."
+      }
+    ],
+    "editorialNote": "Su actividad de maquillaje y educación está documentada. Es fundadora de marca y academia; esta selección no constituye una evaluación de sus cursos o productos.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "mattidomingue",
+        "url": "https://www.instagram.com/mattidomingue/",
+        "followers": 216700,
+        "asOf": "21/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/haiti/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://www.modash.io/find-influencers/haiti/beauty"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://zoulemakeup.com/pages/about-us"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://voyagemia.com/interview/meet-matti-domingue-of-pembroke/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/matti-domingue.jpg",
+      "url": "https://voyagemia.com/wp-content/uploads/2022/01/c-PersonalMattiDomingue__74DC04EA928A4E5CBD8BD103732EDE17_1639713244020-300x300.jpeg",
+      "sourceUrl": "https://voyagemia.com/interview/meet-matti-domingue-of-pembroke/",
+      "credit": "Matti Domingue / Voyage MIA; fotografía aportada a su entrevista, autor no indicado.",
+      "alt": "Retrato de Matti Domingue."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "cristian-betanco",
+    "name": "Cristian Betanco",
+    "country": "Honduras",
+    "countrySlug": "honduras",
+    "slug": "cristian-betanco",
+    "path": "/creadores/honduras/cristian-betanco/",
+    "countryConnection": "Hondureño; actividad documentada por prensa nacional.",
+    "primaryTopic": "Maquillaje y transformación",
+    "topics": [
+      "Maquillaje y transformación"
+    ],
+    "role": "Maquillador y creador de contenido",
+    "cardSummary": "Cristian Betanco combina maquillaje con entretenimiento, baile y contenido personal.",
+    "intro": "Cristian Betanco combina maquillaje con entretenimiento, baile y contenido personal. Las fuentes hondureñas lo identifican como maquillador y emprendedor.",
+    "why": "Puede servir para descubrir un uso expresivo del maquillaje dentro del entretenimiento. No se ha comprobado que belleza sea hoy la categoría predominante de su cuenta y la ficha no atribuye formación sanitaria.",
+    "idealFor": "Te interesan los looks dentro de una cuenta que también publica baile y entretenimiento.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Cristian Betanco combina maquillaje con entretenimiento, baile y contenido personal."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Puede servir para descubrir un uso expresivo del maquillaje dentro del entretenimiento."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Te interesan los looks dentro de una cuenta que también publica baile y entretenimiento."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "betanco1",
+        "url": "https://www.tiktok.com/@betanco1",
+        "followers": 1200000,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura guardada el 24/10/2026",
+        "source": "https://www.famousbirthdays.com/people/cristian-betanco.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.famousbirthdays.com/people/cristian-betanco.html"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.tunota.com/entretenimiento/cristian-betanco-un-tiktoker-bailarin-y-emprendedor"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://www.tunota.com/wp-content/uploads/2021/03/principal_betanco.jpg",
+      "sourceUrl": "https://www.tunota.com/entretenimiento/cristian-betanco-un-tiktoker-bailarin-y-emprendedor",
+      "src": "/images/creadores/cristian-betanco.jpg",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "credit": "Retrato publicado en www.tunota.com; autor no indicado",
+      "alt": "Retrato de Cristian Betanco"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "fer-jalil",
+    "name": "Fer Jalil",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "fer-jalil",
+    "path": "/creadores/mexico/fer-jalil/",
+    "countryConnection": "Mexicana; originaria de Ciudad de México según entrevistas.",
+    "primaryTopic": "Maquillaje creativo",
+    "topics": [
+      "Maquillaje creativo"
+    ],
+    "role": "Creadora de contenido y fundadora de Ferja",
+    "cardSummary": "Fer Jalil explora maquillaje mediante color, texturas y formatos sensoriales.",
+    "intro": "Fer Jalil explora maquillaje mediante color, texturas y formatos sensoriales. Combina creación de contenido con Ferja, su marca de cosméticos.",
+    "why": "Su trabajo permite observar experimentación visual y la relación entre creación y desarrollo de productos. Cuando muestra Ferja existe un vínculo comercial como fundadora: no es una reseña independiente de la marca.",
+    "idealFor": "Te interesan el maquillaje expresivo, las texturas y los formatos visuales para experimentar con color.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Fer Jalil explora maquillaje mediante color, texturas y formatos sensoriales."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Su trabajo permite observar experimentación visual y la relación entre creación y desarrollo de productos."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Te interesan el maquillaje expresivo, las texturas y los formatos visuales para experimentar con color."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "fer.jalil",
+        "url": "https://www.tiktok.com/@fer.jalil",
+        "followers": 17000000,
+        "asOf": "04/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://tkmetrics.com/creators/country/mexico/beauty/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://tkmetrics.com/creators/country/mexico/beauty/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://stayonsocial.com/es/talents/fer-jalil/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://stayonsocial.com/wp-content/uploads/2025/07/5X8A6573-683x1024.jpg",
+      "sourceUrl": "https://stayonsocial.com/es/talents/fer-jalil/",
+      "src": "/images/creadores/fer-jalil.jpg",
+      "dimensions": [
+        683,
+        1024
+      ],
+      "credit": "Retrato publicado en stayonsocial.com; autor no indicado",
+      "alt": "Retrato de Fer Jalil"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "aztinay",
+    "name": "Aztinay",
+    "country": "Panamá",
+    "countrySlug": "panama",
+    "slug": "aztinay",
+    "path": "/creadores/panama/aztinay/",
+    "countryConnection": "Yanitza Delgado, panameña originaria de Bocas del Toro.",
+    "primaryTopic": "Maquillaje artístico",
+    "topics": [
+      "Maquillaje artístico"
+    ],
+    "role": "Maquilladora autodidacta y creadora de contenido",
+    "cardSummary": "Aztinay transforma referencias visuales en maquillaje.",
+    "intro": "Aztinay transforma referencias visuales en maquillaje. Su propuesta incluye personajes, tendencias y elementos culturales, con el rostro como superficie para desarrollar una idea.",
+    "why": "Las entrevistas documentan su proceso creativo autodidacta. Interesa para observar cómo cambia una referencia mediante color y caracterización; no se han comprobado los materiales ni su adecuación para cualquier zona de piel.",
+    "idealFor": "Te interesan las transformaciones y el maquillaje como expresión artística.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Aztinay transforma referencias visuales en maquillaje."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Las entrevistas documentan su proceso creativo autodidacta."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Te interesan las transformaciones y el maquillaje como expresión artística."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "aztinayy",
+        "url": "https://www.tiktok.com/@aztinayy",
+        "followers": 3500000,
+        "asOf": "Edición 2026; medición sin fecha exacta; lectura guardada el 24/10/2026",
+        "source": "https://out.pa/influencers-en-panama/belleza?ciudad=Panam%C3%A1&red=tiktok"
+      },
+      {
+        "network": "Instagram",
+        "handle": "aztinayy",
+        "url": "https://www.instagram.com/aztinayy/",
+        "followers": 642000,
+        "asOf": "Edición 2026; medición sin fecha exacta; lectura guardada el 24/10/2026",
+        "source": "https://out.pa/influencers-en-panama/belleza?ciudad=Panam%C3%A1&red=tiktok"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://out.pa/influencers-en-panama/belleza?ciudad=Panam%C3%A1&red=tiktok"
+      },
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://out.pa/influencers-en-panama/belleza?ciudad=Panam%C3%A1&red=tiktok"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://mujer.com.pa/entrevistas/aztinay-la-maquillista-panamena-que-le-da-poder-la-frase-querer-es-poder"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://mujer.com.pa/sites/default/files/field/image/342064057_587750843317041_5405041738108872548_n.jpg",
+      "sourceUrl": "https://mujer.com.pa/entrevistas/aztinay-la-maquillista-panamena-que-le-da-poder-la-frase-querer-es-poder",
+      "src": "/images/creadores/aztinay.jpg",
+      "dimensions": [
+        1080,
+        1350
+      ],
+      "credit": "Retrato publicado en mujer.com.pa; autor no indicado",
+      "alt": "Retrato de Aztinay"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "nicolle-chang",
+    "name": "Nicolle Chang",
+    "country": "Perú",
+    "countrySlug": "peru",
+    "slug": "nicolle-chang",
+    "path": "/creadores/peru/nicolle-chang/",
+    "countryConnection": "Maquilladora peruana con estudio y actividad profesional en Lima.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Reseñas",
+      "Novias"
+    ],
+    "role": "Maquilladora profesional y creadora de contenido",
+    "cardSummary": "Técnicas de maquillaje, looks de ocasión y pruebas de productos desde su experiencia como maquilladora en Lima.",
+    "intro": "Nicolle Chang combina el trabajo de maquilladora en Lima con tutoriales, consejos de aplicación y pruebas de productos. En sus redes muestra looks terminados, procesos de maquillaje y propuestas para ocasiones especiales. Su estudio también trabaja maquillaje social y de novias. El interés de su perfil está en conectar una técnica concreta con el resultado que busca quien se maquilla.",
+    "why": "Puede ayudarte a encontrar ideas para un evento y a entender cómo se construye un look. Los ejemplos accesibles incluyen maquillaje de ojos, fijadores y pruebas de productos de catálogo o de marcas peruanas. Esa mezcla permite mirar tanto la aplicación como el acabado, y comparar lo que te atrae de una tendencia antes de intentar adaptarla a tu rostro.",
+    "idealFor": "Quieres aprender técnicas de maquillaje, explorar looks para una ocasión especial o descubrir productos que aparecen en el mercado peruano, con demostraciones que te ayuden a visualizar el resultado.",
+    "whatToExpect": [
+      {
+        "title": "Técnicas y acabados",
+        "text": "Consejos de aplicación, maquillaje de ojos y ejemplos de looks completos."
+      },
+      {
+        "title": "Productos puestos a prueba",
+        "text": "Demostraciones de maquillaje y herramientas, incluidas propuestas de catálogo y marcas peruanas."
+      },
+      {
+        "title": "Maquillaje para ocasiones",
+        "text": "Referencias de maquillaje social y de novias vinculadas a su práctica profesional."
+      }
+    ],
+    "editorialNote": "Su actividad como maquilladora profesional está documentada en su web y en prensa. Las pruebas de productos muestran su experiencia de uso; no constituyen una evaluación dermatológica.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "nicollechangc",
+        "url": "https://www.instagram.com/nicollechangc/",
+        "followers": null,
+        "asOf": "Sin lectura actual consistente; consulta 24/10/2026",
+        "source": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+      },
+      {
+        "network": "TikTok",
+        "handle": "nicollechangc",
+        "url": "https://www.tiktok.com/@nicollechangc",
+        "followers": 2200000,
+        "asOf": "Más de 2,2 millones; fuente sin fecha de medición, consulta 24/10/2026",
+        "source": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nicolle Chang Makeup: estudio, rol y retrato",
+        "url": "https://nicollechang.lat/"
+      },
+      {
+        "title": "Nicolle Chang: de publicista a makeup artist — OJO, 23/10/2023",
+        "url": "https://ojo.pe/mujer/nicolle-chang-de-publicista-a-makeup-artist-noticia/"
+      },
+      {
+        "title": "Perfil y cuentas de Nicolle Chang — Famous Birthdays",
+        "url": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+      },
+      {
+        "title": "Publicaciones de TikTok indexadas — Urlebird",
+        "url": "https://urlebird.com/user/nicollechangc/"
+      }
+    ],
+    "reviewLimitations": [
+      "Instagram no pudo abrirse directamente. No se revisaron diez publicaciones en la plataforma ni se confirmó exhaustivamente la actividad de los últimos 90 días.",
+      "Se leyeron títulos y descripciones indexadas de publicaciones en Urlebird, no se reprodujeron los videos completos. La búsqueda y la página abierta devolvieron snapshots distintos, sin fechas absolutas fiables.",
+      "No se publica contador Instagram: la web propia declara +80K y la base secundaria 391.6K, sin fechas comparables. TikTok se conserva como umbral aproximado de una fuente biográfica sin fecha."
+    ],
+    "image": {
+      "src": "/images/creadores/nicolle-chang.jpg",
+      "url": "https://assets.cdn.filesafe.space/my65i5sJxC6MR3CzxSOc/media/6aad80674091fa65e665fb34.jpg",
+      "sourceUrl": "https://nicollechang.lat/",
+      "credit": "Nicolle Chang Makeup · imagen de su sitio oficial; autor fotográfico no indicado",
+      "alt": "Nicolle Chang con maquillaje de ojos y una prenda negra."
+    }
+  },
+  {
+    "id": "yarissa",
+    "name": "Yarissa",
+    "country": "República Dominicana",
+    "countrySlug": "republica-dominicana",
+    "slug": "yarissa",
+    "path": "/creadores/republica-dominicana/yarissa/",
+    "status": "ready",
+    "countryConnection": "Creadora dominicana vinculada a Santiago, documentada por prensa local.",
+    "primaryTopic": "Maquillaje y belleza",
+    "topics": [
+      "Maquillaje",
+      "Cabello",
+      "Tutoriales",
+      "Belleza"
+    ],
+    "role": "Creadora de belleza y estilo de vida",
+    "cardSummary": "Disfrutas ideas de maquillaje y peinados combinadas con experiencias cotidianas y una voz dominicana.",
+    "intro": "Yarissa Rodríguez comparte belleza y vida cotidiana en una propuesta que históricamente incluye maquillaje, peinados y experiencias personales. Su trayectoria dominicana está documentada en medios locales. El perfil resulta útil como referencia de belleza cercana y entretenimiento, con la precaución de que no todo su contenido está dedicado a técnicas o productos cosméticos.",
+    "why": "Puede interesarte si prefieres ideas de belleza dentro de una conversación cotidiana, en lugar de una cuenta exclusivamente técnica. La evidencia revisada confirma formatos de maquillaje y cabello en su trayectoria. Esta ficha no asegura una frecuencia actual de tutoriales: conviene abrir las redes y comprobar si el contenido reciente responde a la necesidad que tienes hoy.",
+    "idealFor": "Disfrutas ideas de maquillaje y peinados combinadas con experiencias cotidianas y una voz dominicana.",
+    "whatToExpect": [
+      {
+        "title": "Ideas de maquillaje",
+        "text": "Tutoriales y propuestas de belleza documentados en su trayectoria."
+      },
+      {
+        "title": "Cabello",
+        "text": "Peinados y experiencias personales de cuidado o estilo."
+      },
+      {
+        "title": "Contenido cotidiano",
+        "text": "Belleza mezclada con otros temas de estilo de vida."
+      }
+    ],
+    "editorialNote": "Se presenta como creadora; no se le atribuye una credencial sanitaria. Las fuentes de trayectoria son históricas y no prueban la frecuencia actual de contenido de belleza.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "yarissart",
+        "url": "https://www.instagram.com/yarissart/",
+        "followers": 2034039,
+        "asOf": "Octubre 2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://hypeauditor.com/es/instagram/yarissart/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://hypeauditor.com/es/instagram/yarissart/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://caribbeandigital.net/yarissa-rodriguez-joven-dominicana-que-gana-espacio-en-youtube/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://revistapandora.com.do/bureo-local/gente/entrevistas/en-portada-yarissa-rodriguez/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/yarissa.png",
+      "url": "https://revistapandora.com.do/wp-content/uploads/2022/04/web-pandora-7.png",
+      "sourceUrl": "https://revistapandora.com.do/bureo-local/gente/entrevistas/en-portada-yarissa-rodriguez/",
+      "credit": "Revista Pandora; fotografía editorial de Yarissa Rodríguez, autor pendiente de identificar.",
+      "alt": "Retrato de Yarissa."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "roccibella",
+    "name": "Roccibella",
+    "country": "Venezuela",
+    "countrySlug": "venezuela",
+    "slug": "roccibella",
+    "path": "/creadores/venezuela/roccibella/",
+    "countryConnection": "Roccibel Volpicella es venezolana y desarrolla su actividad en Estados Unidos.",
+    "primaryTopic": "K-beauty",
+    "topics": [
+      "Skincare",
+      "K-beauty",
+      "Maquillaje",
+      "Productos"
+    ],
+    "role": "Creadora de belleza y fundadora de una marca de skincare",
+    "cardSummary": "Demostraciones de cosmética coreana y maquillaje, con una mirada de creadora y emprendedora de skincare.",
+    "intro": "Roccibella, nombre público de Roccibel Volpicella, es una creadora venezolana dedicada al maquillaje y al cuidado de la piel, con énfasis en cosmética coreana. Publica demostraciones, rutinas y contenido sobre productos, y también comparte el desarrollo de su marca Zenttu. Su actividad combina la explicación para consumidoras con colaboraciones comerciales y su trabajo como emprendedora.",
+    "why": "Es una puerta de entrada para reconocer formatos y categorías de K-beauty que quizá aún no conoces. La muestra accesible incluye rutinas, productos de maquillaje coreano y una vuelta a los tutoriales. Su contenido permite identificar qué te interesa investigar después; conviene mirar cada demostración junto con su contexto comercial y las necesidades de tu propia piel.",
+    "idealFor": "Te interesa explorar cosmética coreana, conocer formatos de maquillaje o skincare y ver demostraciones antes de investigar ingredientes, uso y disponibilidad de un producto.",
+    "whatToExpect": [
+      {
+        "title": "Cosmética coreana",
+        "text": "Presentaciones y demostraciones de productos de K-beauty, desde maquillaje hasta cuidado facial."
+      },
+      {
+        "title": "Rutinas y aplicación",
+        "text": "Contenido sobre cómo incorpora productos a su cuidado personal y cómo los muestra en cámara."
+      },
+      {
+        "title": "Maquillaje y emprendimiento",
+        "text": "Tutoriales y escenas del desarrollo de su marca, junto con campañas y lanzamientos."
+      }
+    ],
+    "editorialNote": "La ficha recomienda su contenido de belleza, no acredita una especialidad sanitaria. Es fundadora de Zenttu y realiza colaboraciones comerciales; las demostraciones y opiniones deben interpretarse con ese contexto.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "roccibella",
+        "url": "https://www.instagram.com/roccibella/",
+        "followers": 3100000,
+        "asOf": "Fuente secundaria sin fecha del contador; consulta 24/10/2026",
+        "source": "https://app.fohr.co/creators/roccibella"
+      },
+      {
+        "network": "TikTok",
+        "handle": "roccibella",
+        "url": "https://www.tiktok.com/@roccibella",
+        "followers": 4000000,
+        "asOf": "Fuente secundaria sin fecha del contador; consulta 24/10/2026",
+        "source": "https://app.fohr.co/creators/roccibella"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sitio propio: contenido, colaboraciones y retrato",
+        "url": "https://roccibella.com/"
+      },
+      {
+        "title": "Mi historia — Roccibella",
+        "url": "https://roccibella.com/pages/mi-historia"
+      },
+      {
+        "title": "Cuentas y muestra fechada de publicaciones — Fohr",
+        "url": "https://app.fohr.co/creators/roccibella"
+      },
+      {
+        "title": "Origen venezolano y actividad en Estados Unidos — TN, 09/05/2026",
+        "url": "https://tn.com.ar/estilo/historias/2026/05/09/roccibella-la-venezolana-que-vendia-comida-en-la-calle-y-hoy-es-lider-de-una-marca-de-beauty-coreana/"
+      }
+    ],
+    "reviewLimitations": [
+      "Se revisaron los textos de cinco publicaciones expuestas por Fohr, fechadas el 22/09, 26/09, 01/10, 22/10 y 23/10/2026; no diez publicaciones ni videos completos.",
+      "La muestra permite acreditar actividad dentro de 90 días, pero no constituye auditoría completa de ese periodo.",
+      "Fohr muestra 3.1M Instagram y 4M TikTok sin fecha exacta del contador. La comunidad +2.4M de la web propia no identifica plataforma ni periodo y no se usa como audiencia agregada."
+    ],
+    "image": {
+      "src": "/images/creadores/roccibella.png",
+      "url": "https://cdn.shopify.com/s/files/1/0756/3971/8061/files/ROCCIBELLA_SHOOTING28914_1_1.png?v=1779904844&width=1600",
+      "sourceUrl": "https://roccibella.com/",
+      "credit": "Roccibella · imagen de su sitio oficial; autor fotográfico no indicado",
+      "alt": "Roccibella sentada en un sillón ante una pared gris."
+    }
+  },
+  {
+    "id": "dadatina",
+    "name": "Daniela López / Dadatina",
+    "country": "Argentina",
+    "countrySlug": "argentina",
+    "slug": "dadatina",
+    "path": "/creadores/argentina/dadatina/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Daniela López es argentina; su sitio propio y entrevistas documentan su actividad en el mercado local.",
+    "primaryTopic": "Skincare accesible",
+    "topics": [
+      "Skincare",
+      "Reseñas",
+      "Productos"
+    ],
+    "role": "Cosmetóloga profesional y creadora de contenido",
+    "cardSummary": "Reseñas y explicaciones de skincare con atención a opciones accesibles y rutinas sencillas.",
+    "intro": "Daniela López, conocida como Dadatina, comunica sobre cuidado de la piel y maquillaje desde su formación en cosmetología. En su sitio reúne reseñas y presenta su libro Pieles reales. Su propuesta presta atención a marcas de gama media y a la posibilidad de construir una rutina sin convertir cada tendencia en una compra.",
+    "why": "Puede ser útil si necesitas ordenar preguntas antes de sumar otro producto. Su archivo de reseñas y el enfoque accesible descrito en entrevistas invitan a mirar una rutina como conjunto: qué función cumple cada paso y qué opciones existen en el mercado argentino. Es un perfil para comparar criterios, además de conocer lanzamientos.",
+    "idealFor": "Quieres orientarte entre productos de skincare disponibles en Argentina y prefieres un enfoque atento al presupuesto y a la rutina.",
+    "whatToExpect": [
+      {
+        "title": "Reseñas accesibles",
+        "text": "Opiniones y comparaciones sobre cosméticos de cuidado facial y maquillaje."
+      },
+      {
+        "title": "Rutinas y etiquetas",
+        "text": "Explicaciones sobre pasos, componentes y funciones de los productos."
+      },
+      {
+        "title": "Divulgación y marca propia",
+        "text": "Material de su libro y contenido vinculado a ACF by Dadatina."
+      }
+    ],
+    "editorialNote": "Es cosmetóloga y licenciada en instrumentación quirúrgica, según su presentación propia. No se le atribuye especialidad dermatológica. Tiene una línea de productos; conviene reconocer ese interés comercial al leer sus recomendaciones.",
+    "reviewLimitations": [
+      "Se revisó el sitio propio y entrevistas sobre su enfoque. No se auditó una muestra completa de diez publicaciones de Instagram/TikTok ni toda la actividad de 90 días. Los contadores conservan su periodo de la investigación anterior."
+    ],
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "soydadatina",
+        "url": "https://www.instagram.com/soydadatina/",
+        "followers": 845420,
+        "asOf": "Consultado 2026-10-24; página contiene datos hasta septiembre 2026; contador sin fecha exacta; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://hafi.pro/income/soydadatina"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: dadatina.com",
+        "url": "https://dadatina.com/"
+      },
+      {
+        "title": "Fuente consultada: robertoramasso.com",
+        "url": "https://robertoramasso.com/contratar-a-dadatina/"
+      },
+      {
+        "title": "Fuente consultada: hafi.pro",
+        "url": "https://hafi.pro/income/soydadatina"
+      }
+    ],
+    "image": {
+      "src": "/images/creadores/daniela-lopez.png",
+      "url": "https://dadatina.com/wp-content/uploads/2023/10/Biografia.png",
+      "sourceUrl": "https://dadatina.com/",
+      "credit": "Retrato publicado por dadatina.com; autor fotográfico no indicado",
+      "alt": "Retrato de Daniela López / Dadatina",
+      "dimensions": [
+        525,
+        692
+      ],
+      "originalAlt": ""
+    }
+  },
+  {
+    "id": "gabriela-zegarra",
+    "name": "Gabriela Zegarra",
+    "country": "Bolivia",
+    "countrySlug": "bolivia",
+    "slug": "gabriela-zegarra",
+    "path": "/creadores/bolivia/gabriela-zegarra/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Originaria de Santa Cruz, Bolivia, según el perfil de Sociales Bolivia.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Productos",
+      "Tutoriales"
+    ],
+    "role": "Maquilladora, presentadora y creadora de contenido",
+    "cardSummary": "Maquillaje, belleza y experiencia frente a cámara desde Santa Cruz de la Sierra.",
+    "intro": "Gabriela Zegarra combina su trayectoria como presentadora con el maquillaje y la creación de contenido de belleza. Las fuentes consultadas documentan su actividad en Bolivia y su presencia en Instagram. Es un perfil que reúne productos, imagen personal y vida cotidiana, con la perspectiva de alguien cuyo trabajo también transcurre frente a las cámaras.",
+    "why": "Puede aportar referencias para pensar el maquillaje como parte de una imagen completa. Su vínculo profesional con esa actividad permite explorar looks y productos desde un contexto distinto al de una reseña aislada. La selección no implica que todas sus publicaciones sean didácticas: su contenido de belleza comparte espacio con entretenimiento y vida personal.",
+    "idealFor": "Quieres referencias de maquillaje y belleza vinculadas al entorno boliviano y disfrutas perfiles que combinan varias facetas profesionales.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje e imagen",
+        "text": "Contenido relacionado con su trabajo de maquillaje y su presentación pública."
+      },
+      {
+        "title": "Productos de belleza",
+        "text": "Cosméticos y colaboraciones dentro de una propuesta más amplia de estilo de vida."
+      },
+      {
+        "title": "Detrás de cámara",
+        "text": "Momentos de su actividad como presentadora y creadora."
+      }
+    ],
+    "editorialNote": "La fuente periodística la identifica como artista de maquillaje y presentadora. No se infiere formación médica ni se convierte una colaboración comercial en una garantía de producto.",
+    "reviewLimitations": [
+      "Se revisó el perfil de Sociales Bolivia y la cuenta documentada en Hafi. No se pudo observar una muestra de diez publicaciones ni auditar 90 días. El conteo se mantiene fechado el 24/10/2026."
+    ],
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "gabyzegarra_gz",
+        "url": "https://www.instagram.com/gabyzegarra_gz/",
+        "followers": 913700,
+        "asOf": "2026-10-24; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://hafi.pro/top/most-followed-instagram/bolivia"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: sociales.com.bo",
+        "url": "https://sociales.com.bo/tv/gabriela-zegarra/"
+      },
+      {
+        "title": "Fuente consultada: hafi.pro",
+        "url": "https://hafi.pro/top/most-followed-instagram/bolivia"
+      }
+    ],
+    "image": {
+      "src": "/images/creadores/gabriela-zegarra.jpg",
+      "url": "https://sociales.com.bo/wp-content/uploads/Gabriela-Zegarra.jpg",
+      "sourceUrl": "https://sociales.com.bo/tv/gabriela-zegarra/",
+      "credit": "Retrato publicado por sociales.com.bo; autor fotográfico no indicado",
+      "alt": "Retrato de Gabriela Zegarra",
+      "dimensions": [
+        698,
+        793
+      ],
+      "originalAlt": "Gabriela Zegarra"
+    }
+  },
+  {
+    "id": "camila-bravo",
+    "name": "Camila Bravo",
+    "country": "Colombia",
+    "countrySlug": "colombia",
+    "slug": "camila-bravo",
+    "path": "/creadores/colombia/camila-bravo/",
+    "status": "ready",
+    "countryConnection": "Colombiana radicada en Nueva York, según su agencia Forward Artists.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Cabello",
+      "Productos"
+    ],
+    "role": "Maquilladora y creadora de belleza",
+    "cardSummary": "Te interesan demostraciones de maquillaje y referencias de belleza en español e inglés, con una perspectiva de maquilladora.",
+    "intro": "Camila Bravo combina su experiencia como maquilladora con contenido de belleza en español e inglés. Su agencia documenta trabajo en mostradores de MAC y Macy’s y una propuesta que abarca maquillaje, piel, cabello y uñas. El perfil reúne demostraciones y referencias para explorar distintos aspectos de un look sin separar el producto de su aplicación.",
+    "why": "Su recorrido permite acercarse a las tendencias desde el uso de maquillaje, no solamente desde la novedad del lanzamiento. Es una opción para quien busca referencias visuales y explicaciones de belleza en un contexto bilingüe. La agencia confirma su actividad y especialidad, aunque no se revisó una secuencia completa de publicaciones actuales para evaluar cada recomendación.",
+    "idealFor": "Te interesan demostraciones de maquillaje y referencias de belleza en español e inglés, con una perspectiva de maquilladora.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje aplicado",
+        "text": "Demostraciones y tendencias vinculadas a su experiencia como maquilladora."
+      },
+      {
+        "title": "Belleza completa",
+        "text": "Contenido que también puede incluir piel, cabello y uñas."
+      },
+      {
+        "title": "Referencias bilingües",
+        "text": "Publicaciones en español e inglés para una comunidad multicultural."
+      }
+    ],
+    "editorialNote": "La actividad como maquilladora está corroborada por su agencia. Sus colaboraciones con firmas de cosmética forman parte de su trabajo y no acreditan independencia comercial.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "kamilabravo",
+        "url": "https://www.instagram.com/kamilabravo/",
+        "followers": 359300,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://instme.com/creators/beauty/colombia"
+      },
+      {
+        "network": "TikTok",
+        "handle": "kamilabrav0",
+        "url": "https://www.tiktok.com/@kamilabrav0",
+        "followers": null,
+        "asOf": "Cuenta enlazada desde agencia; sin conteo comprobado 04/11/2026",
+        "source": "https://www.forwardartists.com/creators/camila-bravo-press"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://instme.com/creators/beauty/colombia"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.forwardartists.com/creators/camila-bravo-press"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/camila-bravo.jpg",
+      "url": "https://www.forwardartists.com/images/pics/2276_Ph8wHC_2025-07_camilabravo_press.jpg",
+      "sourceUrl": "https://www.forwardartists.com/creators/camila-bravo-press",
+      "credit": "Retrato publicado por Forward Artists; autor fotográfico no indicado.",
+      "alt": "Retrato de Camila Bravo."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "grethel-gonzalez",
+    "name": "Grethel González",
+    "country": "Costa Rica",
+    "countrySlug": "costa-rica",
+    "slug": "grethel-gonzalez",
+    "path": "/creadores/costa-rica/grethel-gonzalez/",
+    "countryConnection": "Actividad documentada en San José, Costa Rica.",
+    "primaryTopic": "Maquillaje profesional",
+    "topics": [
+      "Maquillaje profesional"
+    ],
+    "role": "Maquilladora y docente",
+    "cardSummary": "Grethel González publica maquillaje y participa como docente en formación profesional de OFRA.",
+    "intro": "Grethel González publica maquillaje y participa como docente en formación profesional de OFRA. Su propuesta permite acercarse a técnicas, acabados y demostraciones de productos.",
+    "why": "La docencia está documentada por la entidad que ofrece el programa. Ese contexto aporta una razón para explorar su trabajo más allá de sus cifras de seguidores; no equivale a una acreditación sanitaria.",
+    "idealFor": "Quieres aprender técnicas de maquillaje y valorar formación práctica antes de inscribirte.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Grethel González publica maquillaje y participa como docente en formación profesional de OFRA."
+      },
+      {
+        "title": "Qué observar",
+        "text": "La docencia está documentada por la entidad que ofrece el programa."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres aprender técnicas de maquillaje y valorar formación práctica antes de inscribirte."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "grethelgonzalez__",
+        "url": "https://www.tiktok.com/@grethelgonzalez__",
+        "followers": 134100,
+        "asOf": "06/06/2026; lectura guardada el 24/10/2026",
+        "source": "https://www.flinque.com/costa-rica/influencers/top-tiktok/beauty-skincare/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.flinque.com/costa-rica/influencers/top-tiktok/beauty-skincare/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://ofra-cosmetics.pymestorebac.com/producto/programa-avanzado-de-maquillaje-profesional-matricula-maestria"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://pub-d1767b924c1540b4ae0c70a57adb5aa7.r2.dev/influencers/1782475405150_de087311-670a-4281-9563-a4c881d7ab7d.jpg",
+      "sourceUrl": "https://www.flinque.com/costa-rica/influencers/top-tiktok/beauty-skincare/",
+      "src": "/images/creadores/grethel-gonzalez.jpg",
+      "dimensions": [
+        720,
+        720
+      ],
+      "credit": "Retrato publicado en www.flinque.com; autor no indicado",
+      "alt": "Retrato de Grethel González"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "arianna-guillen",
+    "name": "Arianna Guillén",
+    "country": "Ecuador",
+    "countrySlug": "ecuador",
+    "slug": "arianna-guillen",
+    "path": "/creadores/ecuador/arianna-guillen/",
+    "status": "ready",
+    "countryConnection": "Actividad profesional y formación en Guayaquil, Ecuador, documentadas por Expreso.",
+    "primaryTopic": "Maquillaje y colorimetría",
+    "topics": [
+      "Maquillaje",
+      "Colorimetría",
+      "Tutoriales"
+    ],
+    "role": "Maquilladora y formadora",
+    "cardSummary": "Quieres mejorar la elección del tono de base, comprender el color en maquillaje o revisar cómo combinas fórmulas y técnicas.",
+    "intro": "Arianna Guillén comparte maquillaje y formación con énfasis en comprender el color y combinar productos. Las publicaciones accesibles hablan de subtonos, elección de bases, contorno y fórmulas; su sitio ofrece cursos y productos. Su trayectoria en Guayaquil está documentada en prensa. La propuesta resulta especialmente concreta para quien quiere entender las decisiones detrás de un acabado.",
+    "why": "Los ejemplos disponibles van más allá de enseñar un look terminado: explican problemas como identificar un subtono o evitar un contorno que produzca un efecto distinto al esperado. Esa atención al porqué puede ayudarte a evaluar tu técnica. Las clases y productos propios forman parte de su actividad, por lo que conviene distinguir enseñanza de promoción comercial.",
+    "idealFor": "Quieres mejorar la elección del tono de base, comprender el color en maquillaje o revisar cómo combinas fórmulas y técnicas.",
+    "whatToExpect": [
+      {
+        "title": "Subtonos y bases",
+        "text": "Explicaciones sobre cómo observar el color de la piel al maquillarse."
+      },
+      {
+        "title": "Correcciones de técnica",
+        "text": "Ejemplos de contorno y otros detalles que cambian un acabado."
+      },
+      {
+        "title": "Formación",
+        "text": "Clases y demostraciones vinculadas a sus cursos."
+      }
+    ],
+    "editorialNote": "Se corrobora su actividad como maquilladora y formadora. La ficha no avala cursos ni atribuye resultados universales a sus técnicas.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "ariannaguillenmakeup",
+        "url": "https://www.instagram.com/ariannaguillenmakeup/",
+        "followers": 644400,
+        "asOf": "Julio 2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://starngage.com/plus/es/influencer/ranking/instagram/ecuador/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://starngage.com/plus/es/influencer/ranking/instagram/ecuador/beauty"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.expreso.ec/buenavida/arianna-guillen-nutricion-exito-maquillaje-248767.html"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.beautynailhairsalons.com/EC/Unknown/698589357169038/Arianna-Guill%C3%A9n"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/arianna-guillen.png",
+      "url": "https://imagenes.expreso.ec/files/og_thumbnail/uploads/2025/07/07/686c31dd2399e.png",
+      "sourceUrl": "https://www.expreso.ec/buenavida/arianna-guillen-nutricion-exito-maquillaje-248767.html",
+      "credit": "Cortesía Wolf Studios Ecuador / Expreso.",
+      "alt": "Retrato de Arianna Guillén."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "kiara",
+    "name": "Kiara",
+    "country": "El Salvador",
+    "countrySlug": "el-salvador",
+    "slug": "kiara",
+    "path": "/creadores/el-salvador/kiara/",
+    "countryConnection": "Su presentación pública identifica El Salvador con la bandera nacional.",
+    "primaryTopic": "Maquillaje creativo",
+    "topics": [
+      "Maquillaje creativo"
+    ],
+    "role": "Creadora de contenido",
+    "cardSummary": "Kiara comparte maquillaje bajo el nombre firesoulk.",
+    "intro": "Kiara comparte maquillaje bajo el nombre firesoulk. Las muestras indexadas relacionan su contenido con looks para eventos de K-pop y cosméticos de estética visual marcada.",
+    "why": "Permite encontrar referencias ligadas a ocasiones y comunidades concretas. Las muestras incluyen productos de Flower Knows; no se ha comprobado formación profesional ni la existencia de relaciones comerciales con esa marca.",
+    "idealFor": "Buscas ideas de maquillaje con referencias de K-pop y una estética creativa.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Kiara comparte maquillaje bajo el nombre firesoulk."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Permite encontrar referencias ligadas a ocasiones y comunidades concretas."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Buscas ideas de maquillaje con referencias de K-pop y una estética creativa."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "firesoulk",
+        "url": "https://www.instagram.com/firesoulk/",
+        "followers": 6400,
+        "asOf": "21/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/el-salvador/skincare"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.modash.io/find-influencers/el-salvador/skincare"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.modash.io/find-influencers/el-salvador/skincare"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDbcGiYx%2BLDMbnXUNCiki8XnrVfBcBmt0FtUr1kH9XrrqHAbHzmhwKu7%2F88rZ7PsdZleqm1NVKHPYwmtwzKjh4l5g%2Bxyy0iVudXYli5ANlF4vA%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/el-salvador/skincare",
+      "src": "/images/creadores/kiara.jpg",
+      "dimensions": [
+        320,
+        320
+      ],
+      "credit": "Retrato publicado en www.modash.io; autor no indicado",
+      "alt": "Retrato de Kiara"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "misha",
+    "name": "Misha",
+    "country": "Guatemala",
+    "countrySlug": "guatemala",
+    "slug": "misha",
+    "path": "/creadores/guatemala/misha/",
+    "countryConnection": "Melissa Batz documenta actividad en Guatemala y Miami en su web.",
+    "primaryTopic": "Maquillaje de novias y editorial",
+    "topics": [
+      "Maquillaje de novias y editorial"
+    ],
+    "role": "Maquilladora profesional",
+    "cardSummary": "Misha es el nombre profesional de Melissa Batz.",
+    "intro": "Misha es el nombre profesional de Melissa Batz. Su web presenta maquillaje para novias, eventos y proyectos editoriales, además de clases privadas.",
+    "why": "El portafolio permite comparar aplicaciones del maquillaje según el contexto. La información procede de su presentación profesional y no es una evaluación independiente de los servicios; no se reproducen premios sin contraste.",
+    "idealFor": "Buscas referencias para una boda, un evento o una sesión de fotos antes de contactar a una profesional.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Misha es el nombre profesional de Melissa Batz."
+      },
+      {
+        "title": "Qué observar",
+        "text": "El portafolio permite comparar aplicaciones del maquillaje según el contexto."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Buscas referencias para una boda, un evento o una sesión de fotos antes de contactar a una profesional."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "mishamakeupartist",
+        "url": "https://www.instagram.com/mishamakeupartist/",
+        "followers": 54000,
+        "asOf": "Octubre 2026; lectura guardada el 24/10/2026",
+        "source": "https://hiveinfluence.io/top-influencers/instagram/beauty/guatemala"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hiveinfluence.io/top-influencers/instagram/beauty/guatemala"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://mishamakeupartist.com/biografia/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://mishamakeupartist.com/wp-content/uploads/2025/07/IMG_8980-819x1024.jpg",
+      "sourceUrl": "https://mishamakeupartist.com/biografia/",
+      "src": "/images/creadores/misha.jpg",
+      "dimensions": [
+        819,
+        1024
+      ],
+      "credit": "Retrato publicado en mishamakeupartist.com; autor no indicado",
+      "alt": "Retrato de Misha"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "ana-alvarado",
+    "name": "Ana Alvarado / Lipstickfables",
+    "country": "Honduras",
+    "countrySlug": "honduras",
+    "slug": "ana-alvarado",
+    "path": "/creadores/honduras/ana-alvarado/",
+    "countryConnection": "Hondureña con actividad documentada en Estados Unidos; conocida como Lipstickfables.",
+    "primaryTopic": "Belleza y estilo de vida",
+    "topics": [
+      "Belleza y estilo de vida"
+    ],
+    "role": "Creadora de contenido",
+    "cardSummary": "Ana Alvarado, conocida como Lipstickfables, tiene un recorrido que incluye belleza, estilo personal y entretenimiento.",
+    "intro": "Ana Alvarado, conocida como Lipstickfables, tiene un recorrido que incluye belleza, estilo personal y entretenimiento. Su actividad se extiende a otros proyectos, de modo que esta ficha presenta una propuesta mixta.",
+    "why": "Su trayectoria conecta belleza y vida cotidiana, pero las fuentes no bastan para asegurar el peso actual de las reseñas. Conviene explorar sus publicaciones antes de seguirla si buscas exclusivamente maquillaje o skincare.",
+    "idealFor": "Prefieres belleza combinada con experiencias personales y entretenimiento.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Ana Alvarado, conocida como Lipstickfables, tiene un recorrido que incluye belleza, estilo personal y entretenimiento."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Su trayectoria conecta belleza y vida cotidiana, pero las fuentes no bastan para asegurar el peso actual de las reseñas."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Prefieres belleza combinada con experiencias personales y entretenimiento."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "lipstickfables",
+        "url": "https://www.instagram.com/lipstickfables/",
+        "followers": 1057683,
+        "asOf": "23/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://hypeauditor.com/es/instagram/lipstickfables/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hypeauditor.com/es/instagram/lipstickfables/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.honduras.com/notas/sociedad/hondurena-lipstickfables-estuvo-presente-en-premio-lo-nuestro-2023/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://www.honduras.com/wp-content/uploads/2023/02/ipiccy_image-1-1.jpg",
+      "sourceUrl": "https://www.honduras.com/notas/sociedad/hondurena-lipstickfables-estuvo-presente-en-premio-lo-nuestro-2023/",
+      "src": "/images/creadores/ana-alvarado.jpg",
+      "dimensions": [
+        2000,
+        1174
+      ],
+      "credit": "Retrato publicado en www.honduras.com; autor no indicado",
+      "alt": "Retrato de Ana Alvarado / Lipstickfables"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "yuya",
+    "name": "Yuya",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "yuya",
+    "path": "/creadores/mexico/yuya/",
+    "countryConnection": "Mexicana, originaria de Cuernavaca según prensa.",
+    "primaryTopic": "Maquillaje y cosméticos",
+    "topics": [
+      "Maquillaje y cosméticos"
+    ],
+    "role": "Creadora de contenido y empresaria",
+    "cardSummary": "Yuya tiene una trayectoria ligada a tutoriales de belleza y al desarrollo de su marca de cosméticos.",
+    "intro": "Yuya tiene una trayectoria ligada a tutoriales de belleza y al desarrollo de su marca de cosméticos. Su presencia combina proyectos de maquillaje y contenido personal.",
+    "why": "Es pertinente para explorar la conexión entre una creadora y una línea propia. No se asume que su cuenta actual mantiene el formato o frecuencia de sus primeros tutoriales; su marca no se presenta como recomendación independiente.",
+    "idealFor": "Te interesan creadoras mexicanas con marca propia e inspiración de maquillaje junto a contenido personal.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Yuya tiene una trayectoria ligada a tutoriales de belleza y al desarrollo de su marca de cosméticos."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Es pertinente para explorar la conexión entre una creadora y una línea propia."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Te interesan creadoras mexicanas con marca propia e inspiración de maquillaje junto a contenido personal."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "yuyacst",
+        "url": "https://www.instagram.com/yuyacst/",
+        "followers": 15436151,
+        "asOf": "Octubre 2026; lectura guardada el 24/10/2026",
+        "source": "https://hypeauditor.com/instagram/yuyacst/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hypeauditor.com/instagram/yuyacst/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://yuyatiendaoficial.com/pages/nosotros"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://editorialtelevisa.brightspotcdn.com/dims4/default/27d45ab/2147483647/strip/true/crop/900x506+0+47/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-editorial-televisa.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fwp-content%2Fuploads%2F2021%2F02%2Fyuya-biografia.jpg",
+      "sourceUrl": "https://www.tuenlinea.com/youtube/yuya-biografia-linea-de-maquillaje-novio-siddhartha",
+      "src": "/images/creadores/yuya.jpg",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "credit": "Retrato publicado en www.tuenlinea.com; autor no indicado",
+      "alt": "Retrato de Yuya"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "aliah-maurette",
+    "name": "Aliah Maurette",
+    "country": "Panamá",
+    "countrySlug": "panama",
+    "slug": "aliah-maurette",
+    "path": "/creadores/panama/aliah-maurette/",
+    "countryConnection": "Panameña; actividad profesional y formativa documentada en Panamá.",
+    "primaryTopic": "Maquillaje y enseñanza",
+    "topics": [
+      "Maquillaje y enseñanza"
+    ],
+    "role": "Maquilladora y fundadora de Maurette Makeup",
+    "cardSummary": "Aliah Maurette combina contenido, servicios y formación mediante Maurette Makeup.",
+    "intro": "Aliah Maurette combina contenido, servicios y formación mediante Maurette Makeup. Su web permite conocer la relación entre práctica y emprendimiento y localizar sus redes.",
+    "why": "Fuentes propias y prensa de 2026 documentan continuidad. La ficha se centra en su actividad como maquilladora y no convierte programas mencionados en acreditaciones contrastadas; tampoco evalúa resultados de sus clases.",
+    "idealFor": "Quieres explorar maquillaje y formación en Panamá, comparando temarios y condiciones antes de inscribirte.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Aliah Maurette combina contenido, servicios y formación mediante Maurette Makeup."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Fuentes propias y prensa de 2026 documentan continuidad."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres explorar maquillaje y formación en Panamá, comparando temarios y condiciones antes de inscribirte."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "aliahmaurette",
+        "url": "https://www.tiktok.com/@aliahmaurette",
+        "followers": 535600,
+        "asOf": "24/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://hafi.pro/top/most-followed-tiktok/panama"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hafi.pro/top/most-followed-tiktok/panama"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.maurettemakeup.com/about-1"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://static.wixstatic.com/media/404247_d1648fac11f74e2a969d2eb8f769b04c~mv2.png/v1/crop/x_0,y_830,w_4961,h_5356/fill/w_506,h_513,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Dise%C3%B1o%20sin%20t%C3%ADtulo-22.png",
+      "sourceUrl": "https://www.maurettemakeup.com/about-1",
+      "src": "/images/creadores/aliah-maurette.png",
+      "dimensions": [
+        506,
+        513
+      ],
+      "credit": "Retrato publicado en www.maurettemakeup.com; autor no indicado",
+      "alt": "Retrato de Aliah Maurette"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "martin-catalogne",
+    "name": "Martín Catalogne",
+    "country": "Perú",
+    "countrySlug": "peru",
+    "slug": "martin-catalogne",
+    "path": "/creadores/peru/martin-catalogne/",
+    "status": "ready",
+    "countryConnection": "Maquillador con actividad vinculada a Lima, Perú, en la base y fuentes de trayectoria.",
+    "primaryTopic": "Reseñas de maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Reseñas",
+      "Comparativas",
+      "Tutoriales"
+    ],
+    "role": "Maquillador y creador de contenido",
+    "cardSummary": "Quieres comparar maquillaje, seguir pruebas de bases y labiales o encontrar explicaciones de técnica en español.",
+    "intro": "Martín Catalogne publica tutoriales, evaluaciones de productos y comparativas de maquillaje. Su espacio propio organiza el contenido entre técnicas, reseñas, enfrentamientos de fórmulas y favoritos. Los títulos accesibles de agosto de 2026 incluyen pruebas de bases y labiales. También aparecen conversaciones personales, por lo que su propuesta mezcla belleza y comentario cotidiano.",
+    "why": "Es una opción para quien disfruta una reseña centrada en el comportamiento del maquillaje y no solo en mostrar el empaque. Los formatos accesibles permiten buscar comparaciones o pruebas de una categoría concreta. Para decidir una compra, conviene mirar el producto y la fecha del video: una opinión o un favorito antiguo puede corresponder a una fórmula diferente.",
+    "idealFor": "Quieres comparar maquillaje, seguir pruebas de bases y labiales o encontrar explicaciones de técnica en español.",
+    "whatToExpect": [
+      {
+        "title": "Evaluaciones de productos",
+        "text": "Pruebas de bases, labiales y novedades de maquillaje."
+      },
+      {
+        "title": "Comparativas",
+        "text": "Contenido organizado también como versus entre opciones."
+      },
+      {
+        "title": "Técnicas",
+        "text": "Consejos y demostraciones de aplicación de maquillaje."
+      }
+    ],
+    "editorialNote": "La propuesta corresponde a maquillaje y experiencia de uso. No se atribuye una especialidad dermatológica ni se avalan todos sus comentarios personales.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "martincatalogne",
+        "url": "https://www.instagram.com/martincatalogne/",
+        "followers": 228800,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://socialveins.com/influencer/instagram/martincatalogne"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://socialveins.com/influencer/instagram/martincatalogne"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://martincatalogne.wordpress.com/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.deperu.com/youtubers/udKs4SIWUmY_en-vivo-storytime-colega-amigo-que-me-traiciono_UCokBc8rovET0mE_wO37mYXQ.html"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/martin-catalogne.jpg",
+      "url": "https://gestion.pe/resizer/tOXgt3HkmD_qOJvjgrWygebOEN0=/980x528/smart/filters:format(jpeg):quality(75)/arc-anglerfish-arc2-prod-elcomercio.s3.amazonaws.com/public/S233SNGOWVHABFNXO6IKC34NAU.jpg",
+      "sourceUrl": "https://gestion.pe/tendencias/el-maquillador-que-prefiere-generar-ingresos-por-vistas-y-no-por-auspicios-noticia/",
+      "credit": "FotografÃ­a publicada por GestiÃ³n; crÃ©dito Mario Zapata",
+      "alt": "Retrato de Martín Catalogne."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "doralys-britto",
+    "name": "Doralys Britto",
+    "country": "República Dominicana",
+    "countrySlug": "republica-dominicana",
+    "slug": "doralys-britto",
+    "path": "/creadores/republica-dominicana/doralys-britto/",
+    "countryConnection": "Nació en Santo Domingo, República Dominicana, y reside en Los Ángeles, Estados Unidos.",
+    "primaryTopic": "Cabello y belleza",
+    "topics": [
+      "Cabello",
+      "Belleza",
+      "Rizos",
+      "Autocuidado"
+    ],
+    "role": "Creadora de belleza y estilo de vida",
+    "cardSummary": "Cabello natural, belleza y experiencia afrolatina para ampliar tus referencias de cuidado y expresión personal.",
+    "intro": "Doralys Britto es una creadora dominicana radicada en Los Ángeles. Su contenido relaciona belleza, cabello natural, identidad y autocuidado desde su experiencia como mujer afrolatina. En su web destaca su historia con los rizos, rutinas personales y reflexiones sobre la representación. Publica en español e inglés y combina consejos de belleza con conversaciones sobre la relación con la propia imagen.",
+    "why": "Aporta referencias para quien busca reconocer su cabello y su identidad en el contenido de belleza. Los materiales destacados en su web recorren su transición capilar y sus hábitos de cuidado. Puede interesarte tanto por las ideas prácticas como por la conversación que abre sobre textura, autoimagen y decisiones personales, sin convertir una experiencia individual en una receta universal.",
+    "idealFor": "Buscas contenido sobre cabello natural y rizos, valoras la representación afrolatina y quieres explorar ideas de belleza y autocuidado conectadas con la identidad y la experiencia personal.",
+    "whatToExpect": [
+      {
+        "title": "Historia y cuidado del cabello",
+        "text": "Experiencias con el cabello natural, la transición capilar y el aprendizaje sobre sus rizos."
+      },
+      {
+        "title": "Rutinas de belleza",
+        "text": "Hábitos y productos presentados desde su experiencia cotidiana, junto con colaboraciones de marca."
+      },
+      {
+        "title": "Identidad y autoimagen",
+        "text": "Conversaciones sobre representación, confianza y expresión personal dentro del mundo de la belleza."
+      }
+    ],
+    "editorialNote": "Su propuesta se basa en experiencia personal y comunicación de belleza. No se atribuye formación médica ni una especialidad sanitaria. Las recomendaciones de cuidado y productos pueden incluir colaboraciones comerciales.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "doralysbritto",
+        "url": "https://www.instagram.com/doralysbritto/",
+        "followers": 700000,
+        "asOf": "Cifra autodeclarada en sitio oficial sin fecha de medición; consulta 24/10/2026",
+        "source": "https://www.doralysbritto.com/"
+      },
+      {
+        "network": "TikTok",
+        "handle": "doralysbritto",
+        "url": "https://www.tiktok.com/@doralysbritto",
+        "followers": null,
+        "asOf": "Cuenta enlazada en Linktree propio; sin contador corroborado",
+        "source": "https://linktr.ee/doralysbritto"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sitio oficial: temática, residencia, cifra Instagram y retratos",
+        "url": "https://www.doralysbritto.com/"
+      },
+      {
+        "title": "Biografía propia: origen en Santo Domingo",
+        "url": "https://www.doralysbritto.com/about"
+      },
+      {
+        "title": "Linktree propio: cuentas Instagram y TikTok",
+        "url": "https://linktr.ee/doralysbritto"
+      },
+      {
+        "title": "Entrevista sobre belleza y amor propio — Pandora",
+        "url": "https://revistapandora.com.do/bureo-local/gente/entrevistas/doralys-brito/"
+      }
+    ],
+    "reviewLimitations": [
+      "Se revisaron la biografía y los materiales destacados en su sitio propio. No se reprodujeron diez publicaciones de Instagram/TikTok.",
+      "Los destacados sobre transición capilar y rutinas no muestran fechas que permitan confirmar actividad en los últimos 90 días. No se afirma una frecuencia de publicación actual.",
+      "Los 700K Instagram son autodeclarados sin fecha. No se presenta la cifra de comunidad de todas las plataformas como personas únicas ni se inventa contador TikTok."
+    ],
+    "image": {
+      "src": "/images/creadores/doralys-britto.jpg",
+      "url": "https://cdn.prod.website-files.com/62c5cac94a176efcb2eb32e4/62ea0ed6a0f502d95420e61a_Doralys%20Britto_9.jpg",
+      "sourceUrl": "https://www.doralysbritto.com/",
+      "credit": "Doralys Britto · imagen de su sitio oficial; autor fotográfico no indicado",
+      "alt": "Doralys Britto con un turbante morado y vestido naranja."
+    }
+  },
+  {
+    "id": "yulbert-zambrano",
+    "name": "Yulbert Zambrano",
+    "country": "Venezuela",
+    "countrySlug": "venezuela",
+    "slug": "yulbert-zambrano",
+    "path": "/creadores/venezuela/yulbert-zambrano/",
+    "status": "ready",
+    "countryConnection": "Nació en Maracay, Venezuela, y tiene actividad en Miami, según entrevista de El Tiempo.",
+    "primaryTopic": "Belleza y maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Belleza",
+      "Productos"
+    ],
+    "role": "Creadora de belleza y empresaria",
+    "cardSummary": "Quieres descubrir referencias de maquillaje de ojos y contenido de belleza dentro de una propuesta personal venezolana.",
+    "intro": "Yulbert Zambrano combina belleza, maquillaje y contenido personal con su actividad empresarial. Una entrevista documenta su origen en Maracay, su trabajo en Miami y el interés por el maquillaje de ojos. La propuesta es mixta: puede aportar referencias visuales y experiencias de belleza, aunque no funciona como una cuenta dedicada únicamente a técnica cosmética.",
+    "why": "Puede interesarte si buscas ideas de maquillaje centradas en la mirada y disfrutas una creadora que comparte también su vida cotidiana. La evidencia disponible confirma esa especialidad en su trayectoria, pero no se revisó una muestra suficiente de contenido actual para sostener que conserva idéntico enfoque. Conviene elegir los tutoriales concretos que respondan a tu interés.",
+    "idealFor": "Quieres descubrir referencias de maquillaje de ojos y contenido de belleza dentro de una propuesta personal venezolana.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje de ojos",
+        "text": "Referencias de trabajo con la mirada documentadas en prensa."
+      },
+      {
+        "title": "Belleza personal",
+        "text": "Experiencias y productos que conviven con otros temas cotidianos."
+      },
+      {
+        "title": "Emprendimiento",
+        "text": "Actividad empresarial vinculada a cosméticos y belleza."
+      }
+    ],
+    "editorialNote": "La fuente documenta cursos de estética y maquillaje, no una especialidad médica. La relación con negocios de belleza forma parte del contexto comercial de sus recomendaciones.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "yulbertz",
+        "url": "https://www.instagram.com/yulbertz/",
+        "followers": 3100000,
+        "asOf": "13/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://creatorfanbase.com/c/yulbert-zambrano"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://creatorfanbase.com/c/yulbert-zambrano"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://eltiempove.com/yulbert-zambrano-una-mujer-con-pie-firme-y-vision-de-futuro/"
+      },
+      {
+        "title": "Perfil Gondola con bio de la creadora",
+        "url": "https://gondola.cc/yulbertz"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo.",
+      "Redacción e identidad documentadas; falta retrato real identificado descargable."
+    ],
+    "image": {
+      "src": "/images/creadores/yulbert-zambrano.jpg",
+      "url": "https://img.gondola.cc/tr:w-400,h-400,fo-auto/userAvatars/instagram/yulbertz/3ba016c84e.jpg",
+      "sourceUrl": "https://gondola.cc/yulbertz",
+      "credit": "Retrato de perfil publicado por Gondola; autor no indicado.",
+      "alt": "Yulbert Zambrano"
+    },
+    "editorialStatus": "ready",
+    "imageStatus": "real_image_reviewed"
+  },
+  {
+    "id": "melina-quiroga",
+    "name": "Melina Quiroga",
+    "country": "Argentina",
+    "countrySlug": "argentina",
+    "slug": "melina-quiroga",
+    "path": "/creadores/argentina/melina-quiroga/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Maquilladora argentina, identificada por medios y perfiles biográficos; no se infiere una residencia más precisa.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Novias"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "cardSummary": "Maquillaje social, delineados y procesos de trabajo para observar cómo se construye un look.",
+    "intro": "Melina Quiroga publica maquillaje y contenido personal. Los ejemplos indexados incluyen trabajos para quinceañeras, propuestas de maquillaje social y un delineado pensado para párpados caídos. Su perfil puede interesarte si prefieres mirar el proceso de una maquilladora y sus decisiones para un evento, más allá de una imagen del resultado final.",
+    "why": "La muestra disponible ofrece referencias concretas de maquillaje de ocasión y recursos para los ojos. Puede ayudarte a encontrar una dirección para tu próximo look y a identificar detalles sobre los que practicar. Su contenido también incluye vida cotidiana: conviene acercarse a las publicaciones de maquillaje si ese es tu interés principal.",
+    "idealFor": "Buscas ideas de maquillaje social y recursos de delineado para practicar o conversar con tu maquilladora antes de un evento.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje de ocasión",
+        "text": "Procesos y resultados de trabajos sociales y para quinceañeras."
+      },
+      {
+        "title": "Técnicas de ojos",
+        "text": "Ejemplos de delineados y propuestas de maquillaje que puedes tomar como referencia."
+      },
+      {
+        "title": "Belleza y vida cotidiana",
+        "text": "Productos y momentos personales que acompañan su actividad como creadora."
+      }
+    ],
+    "editorialNote": "Su trabajo como maquilladora está documentado. Una técnica mostrada en otro rostro requiere adaptación; las recomendaciones de cosméticos no acreditan indicaciones médicas.",
+    "reviewLimitations": [
+      "Se leyeron descripciones indexadas en Urlebird y fuentes biográficas. Las fechas relativas del espejo no son prueba suficiente de publicación reciente; no se vieron diez videos completos ni se auditó el periodo de 90 días."
+    ],
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "melinaaquiroga",
+        "url": "https://www.instagram.com/melinaaquiroga/",
+        "followers": 100400,
+        "asOf": "Edición 2026; sin fecha exacta del contador; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://influencers.feedspot.com/argentina_beauty_instagram_influencers/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: es.famousbirthdays.com",
+        "url": "https://es.famousbirthdays.com/people/melina-quiroga.html"
+      },
+      {
+        "title": "Fuente consultada: urlebird.com",
+        "url": "https://urlebird.com/ru/user/melinaaquiroga/"
+      },
+      {
+        "title": "Fuente consultada: influencers.feedspot.com",
+        "url": "https://influencers.feedspot.com/argentina_beauty_instagram_influencers/"
+      }
+    ],
+    "image": {
+      "src": "/images/creadores/melina-quiroga.jpg",
+      "url": "https://www.famousbirthdays.com/faces/quiroga-melina-image.jpg",
+      "sourceUrl": "https://es.famousbirthdays.com/people/melina-quiroga.html",
+      "credit": "Retrato publicado por es.famousbirthdays.com; autor fotográfico no indicado",
+      "alt": "Retrato de Melina Quiroga",
+      "dimensions": [
+        300,
+        300
+      ],
+      "originalAlt": "Melina Quiroga Profile Picture"
+    }
+  },
+  {
+    "id": "ivanna-saldana",
+    "name": "Ivanna Saldaña",
+    "country": "Bolivia",
+    "countrySlug": "bolivia",
+    "slug": "ivanna-saldana",
+    "path": "/creadores/bolivia/ivanna-saldana/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Boliviana de Santa Cruz; su identidad y vínculo cultural se documentan en Unitel y El Deber.",
+    "primaryTopic": "Maquillaje artístico",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Transformaciones"
+    ],
+    "role": "Maquilladora y creadora de contenido artístico",
+    "cardSummary": "El rostro como lienzo: transformaciones que conectan pintura, maquillaje y referencias culturales.",
+    "intro": "Ivanna Saldaña trabaja el maquillaje como una forma de pintura sobre el rostro y el cuerpo. En entrevistas explica el proceso de diseñar personajes, paisajes y composiciones vinculadas a Bolivia. Su propuesta se aproxima al maquillaje artístico: más que una rutina rápida, ofrece una referencia de color, detalle y transformación.",
+    "why": "Es una buena candidata para ampliar tu repertorio visual si disfrutas el lado creativo de la belleza. Los trabajos descritos por Unitel y El Deber muestran cómo traduce referencias culturales a imágenes sobre la piel. Observar esa construcción puede inspirar una caracterización, una combinación de colores o una manera distinta de abordar un proyecto de maquillaje.",
+    "idealFor": "Te interesa la caracterización, la pintura corporal o el maquillaje que funciona como expresión artística y cultural.",
+    "whatToExpect": [
+      {
+        "title": "Transformaciones",
+        "text": "Composiciones que cambian el rostro mediante dibujo, color y maquillaje."
+      },
+      {
+        "title": "Referencias bolivianas",
+        "text": "Trabajos inspirados en símbolos, paisajes y celebraciones de su país."
+      },
+      {
+        "title": "Proceso creativo",
+        "text": "Explicaciones y fragmentos del trabajo que hay detrás de una imagen final."
+      }
+    ],
+    "editorialNote": "Se recomienda como contenido artístico. Su título en otra disciplina no se utiliza para atribuir autoridad dermatológica ni para validar cosméticos.",
+    "reviewLimitations": [
+      "Se revisaron entrevistas de 2023 y el reto Asoka recogido por Unitel en 2024. No se reprodujeron diez videos actuales ni se confirmó toda la actividad de 90 días. El retrato debe identificar a Ivanna y no sustituirse por una composición de varias creadoras."
+    ],
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "ivannar2s",
+        "url": "https://www.tiktok.com/@ivannar2s",
+        "followers": 849300,
+        "asOf": "2026-10-24; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://hafi.pro/top/most-followed-tiktok/bolivia"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: noticias.unitel.bo",
+        "url": "https://noticias.unitel.bo/tendencias/ivanna-saldana-la-boliviana-que-ha-hecho-de-su-piel-su-mejor-lienzo-estara-en-tiktok-live-de-unitel-AH9018640"
+      },
+      {
+        "title": "Fuente consultada: hafi.pro",
+        "url": "https://hafi.pro/top/most-followed-tiktok/bolivia"
+      }
+    ],
+    "image": {
+      "src": "/images/creadores/ivanna-saldana.jpg",
+      "url": "https://estaticos-noticias.unitel.bo/binrepository/1200x772/0c0/1199d630/none/125450566/TJQB/imagen-ivanna_101-6821437_20230828234844.jpg",
+      "sourceUrl": "https://noticias.unitel.bo/tendencias/ivanna-saldana-la-boliviana-que-ha-hecho-de-su-piel-su-mejor-lienzo-estara-en-tiktok-live-de-unitel-AH9018640",
+      "credit": "Retrato publicado por noticias.unitel.bo; autor fotográfico no indicado",
+      "alt": "Retrato de Ivanna Saldaña",
+      "dimensions": [
+        1199,
+        630
+      ],
+      "originalAlt": "Imagen principal del artículo"
+    }
+  },
+  {
+    "id": "alejandro-ramirez",
+    "name": "Alejandro Ramírez",
+    "country": "Costa Rica",
+    "countrySlug": "costa-rica",
+    "slug": "alejandro-ramirez",
+    "path": "/creadores/costa-rica/alejandro-ramirez/",
+    "countryConnection": "Costarricense; identificado como maquillador tico por La Nación.",
+    "primaryTopic": "Maquillaje creativo",
+    "topics": [
+      "Maquillaje creativo"
+    ],
+    "role": "Maquillador",
+    "cardSummary": "Alejandro Ramírez muestra maquillaje expresivo, transformaciones y referencias visuales.",
+    "intro": "Alejandro Ramírez muestra maquillaje expresivo, transformaciones y referencias visuales. La prensa distingue sus propuestas personales del trabajo que adapta a cada cliente.",
+    "why": "Interesa para ampliar referencias de color y caracterización. Una publicación indexada de octubre de 2026 aporta evidencia reciente de su faceta creativa, aunque no se comprobó una serie completa de tutoriales.",
+    "idealFor": "Te atraen los looks expresivos y buscas ideas visuales para adaptar a tu estilo.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Alejandro Ramírez muestra maquillaje expresivo, transformaciones y referencias visuales."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Interesa para ampliar referencias de color y caracterización."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Te atraen los looks expresivos y buscas ideas visuales para adaptar a tu estilo."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "makeupby_alejandro",
+        "url": "https://www.instagram.com/makeupby_alejandro/",
+        "followers": 74400,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura guardada el 24/10/2026",
+        "source": "https://imginn.com/makeupby_alejandro/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://imginn.com/makeupby_alejandro/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.nacion.com/teleguia/conozca-a-alejandro-ramirez-el-maquillista-tico/LOXHSHUIMJFPPKR7XVDKVQ2WJ4/story/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://www.nacion.com/resizer/v2/6ZF3RHIBYFALVHHXSMZZYEEZPI.jpg?smart=true&auth=2c3ebbf415a2b3c8af4ea5ed651d431a25512768e2c6dca03476cdd0acccfeaf&width=1440",
+      "sourceUrl": "https://www.nacion.com/teleguia/conozca-a-alejandro-ramirez-el-maquillista-tico/LOXHSHUIMJFPPKR7XVDKVQ2WJ4/story/",
+      "src": "/images/creadores/alejandro-ramirez.jpg",
+      "dimensions": [
+        1440,
+        907
+      ],
+      "credit": "Retrato publicado en www.nacion.com; autor no indicado",
+      "alt": "Retrato de Alejandro Ramírez"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "monique-pineda",
+    "name": "Monique Pineda",
+    "country": "Honduras",
+    "countrySlug": "honduras",
+    "slug": "monique-pineda",
+    "path": "/creadores/honduras/monique-pineda/",
+    "countryConnection": "Hondureña; trayectoria documentada por prensa nacional.",
+    "primaryTopic": "Tutoriales de maquillaje",
+    "topics": [
+      "Tutoriales de maquillaje"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "cardSummary": "Monique Pineda comparte maquillaje con orientación demostrativa.",
+    "intro": "Monique Pineda comparte maquillaje con orientación demostrativa. Los perfiles de prensa describen tutoriales y propuestas para ocasiones y temporadas.",
+    "why": "Interesa para observar cómo se organiza un look y comparar acabados. Esa revisión documental no permite garantizar que todos sus videos expliquen cada paso ni que un producto funcione igual en todas las personas.",
+    "idealFor": "Quieres ideas para practicar y observar combinaciones de productos y acabados.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Monique Pineda comparte maquillaje con orientación demostrativa."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Interesa para observar cómo se organiza un look y comparar acabados."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres ideas para practicar y observar combinaciones de productos y acabados."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "bymoniquepineda",
+        "url": "https://www.instagram.com/bymoniquepineda/",
+        "followers": 140600,
+        "asOf": "Octubre 2026; lectura guardada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/honduras/tegucigalpa"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.modash.io/find-influencers/honduras/tegucigalpa"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.modash.io/find-influencers/honduras/tegucigalpa"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://www.elheraldo.hn/binrepository/1200x900/0c30/1200d630/none/45933/RHPB/1_6306212_20231219192949.jpg",
+      "sourceUrl": "https://www.elheraldo.hn/entretenimiento/sociales/monique-pineda-makeup-tiktok-instagram-influencer-tutoriales-belleza-maquillaje-AJ16687043",
+      "src": "/images/creadores/monique-pineda.jpg",
+      "dimensions": [
+        1200,
+        630
+      ],
+      "credit": "Retrato publicado en www.elheraldo.hn; autor no indicado",
+      "alt": "Retrato de Monique Pineda"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "florencia-guillot",
+    "name": "Florencia Guillot",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "florencia-guillot",
+    "path": "/creadores/mexico/florencia-guillot/",
+    "countryConnection": "Mexicana; identificada así en entrevistas sobre belleza.",
+    "primaryTopic": "Maquillaje y productos",
+    "topics": [
+      "Maquillaje y productos"
+    ],
+    "role": "Creadora de contenido",
+    "cardSummary": "Florencia Guillot comparte maquillaje y productos.",
+    "intro": "Florencia Guillot comparte maquillaje y productos. Las entrevistas sobre su tocador aportan contexto para conocer sus preferencias y cómo integra cosméticos en una rutina personal.",
+    "why": "La conversación sobre rutinas permite comparar elecciones y entender el papel de cada producto. Las preferencias publicadas no prueban eficacia ni adecuación para cualquier piel; no se le atribuye formación sanitaria.",
+    "idealFor": "Buscas ideas de maquillaje y referencias de productos para contrastar antes de comprar.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Florencia Guillot comparte maquillaje y productos."
+      },
+      {
+        "title": "Qué observar",
+        "text": "La conversación sobre rutinas permite comparar elecciones y entender el papel de cada producto."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Buscas ideas de maquillaje y referencias de productos para contrastar antes de comprar."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "florencia.guillot",
+        "url": "https://www.tiktok.com/@florencia.guillot",
+        "followers": 6200000,
+        "asOf": "04/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://tkmetrics.com/creators/country/mexico/beauty/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://tkmetrics.com/creators/country/mexico/beauty/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.beautyjunkies.mx/post/desdeeltocadorbjmx-florencia-guillot-influencer-y-creadora-de-contenido"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://static.wixstatic.com/media/40004e_f7f00a22c8c74895bc60a733342c37aa~mv2.jpg/v1/fill/w_1000,h_1000,al_c,q_85,usm_0.66_1.00_0.01/40004e_f7f00a22c8c74895bc60a733342c37aa~mv2.jpg",
+      "sourceUrl": "https://www.beautyjunkies.mx/post/desdeeltocadorbjmx-florencia-guillot-influencer-y-creadora-de-contenido",
+      "src": "/images/creadores/florencia-guillot.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Retrato publicado en www.beautyjunkies.mx; autor no indicado",
+      "alt": "Retrato de Florencia Guillot"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "rafael-neuman",
+    "name": "Rafael Neuman",
+    "country": "Panamá",
+    "countrySlug": "panama",
+    "slug": "rafael-neuman",
+    "path": "/creadores/panama/rafael-neuman/",
+    "countryConnection": "Actividad profesional declarada en Panamá; no se infiere nacionalidad.",
+    "primaryTopic": "Maquillaje social y editorial",
+    "topics": [
+      "Maquillaje social y editorial"
+    ],
+    "role": "Maquillador y fotógrafo",
+    "cardSummary": "Rafael Neuman publica como neumanbeauty y combina maquillaje y fotografía.",
+    "intro": "Rafael Neuman publica como neumanbeauty y combina maquillaje y fotografía. Las muestras incluyen looks de bodas y proyectos de imagen.",
+    "why": "El portafolio permite observar el maquillaje en relación con la cámara y comparar acabados sociales. No se revisaron diez publicaciones consecutivas ni se confirmó disponibilidad de servicios; la ficha no garantiza resultados de contratación.",
+    "idealFor": "Buscas inspiración de maquillaje para eventos o fotos antes de consultar a un profesional.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Rafael Neuman publica como neumanbeauty y combina maquillaje y fotografía."
+      },
+      {
+        "title": "Qué observar",
+        "text": "El portafolio permite observar el maquillaje en relación con la cámara y comparar acabados sociales."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Buscas inspiración de maquillaje para eventos o fotos antes de consultar a un profesional."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "neumanbeauty",
+        "url": "https://www.instagram.com/neumanbeauty/",
+        "followers": 30400,
+        "asOf": "21/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/panama/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.modash.io/find-influencers/panama/beauty"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.modash.io/find-influencers/panama/beauty"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDanpi2I9gFiWXMq4pha1q5H3%2FBrEoW1af0V5Fim2BjHULON1jso7yyHlV7nlmfOYeH4hwNb3SPEo3n0HWfU7s1yg%2Bxyy0iVudXYli5ANlF4vA%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/panama/beauty",
+      "src": "/images/creadores/rafael-neuman.jpg",
+      "dimensions": [
+        320,
+        320
+      ],
+      "credit": "Retrato publicado en www.modash.io; autor no indicado",
+      "alt": "Retrato de Rafael Neuman"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "jeffrey-vivanco",
+    "name": "Jeffrey Vivanco",
+    "country": "Perú",
+    "countrySlug": "peru",
+    "slug": "jeffrey-vivanco",
+    "path": "/creadores/peru/jeffrey-vivanco/",
+    "status": "ready",
+    "countryConnection": "Su biografía pública indica Lima; actividad vinculada a marcas de Perú.",
+    "primaryTopic": "Skincare y maquillaje",
+    "topics": [
+      "Skincare",
+      "Maquillaje",
+      "Productos"
+    ],
+    "role": "Creador de belleza y estilo de vida",
+    "cardSummary": "Buscas ideas de maquillaje y skincare dentro de una propuesta cotidiana, especialmente referencias de belleza masculina.",
+    "intro": "Jeffrey Vivanco combina skincare, maquillaje y vida cotidiana desde Lima. Su presentación pública menciona belleza y una relación con Sesderma Perú, mientras que los ejemplos accesibles incluyen maquillaje para hombres. El interés del perfil está en incorporar el cuidado personal y el maquillaje a un contenido cercano, sin presentarlo como una cuenta dedicada exclusivamente a cosmética.",
+    "why": "Puede aportar referencias para hombres que quieren explorar maquillaje y cuidado personal, o para quien busca una perspectiva menos separada del día a día. La muestra consultada confirma esa mezcla temática. No se revisaron las publicaciones completas ni puede darse por evaluada cada afirmación sobre ingredientes; sus experiencias de uso deben leerse como contenido de creador.",
+    "idealFor": "Buscas ideas de maquillaje y skincare dentro de una propuesta cotidiana, especialmente referencias de belleza masculina.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje para hombres",
+        "text": "Ejemplos que incorporan maquillaje a una conversación de cuidado personal."
+      },
+      {
+        "title": "Skincare",
+        "text": "Productos y experiencias de belleza señalados en su presentación."
+      },
+      {
+        "title": "Vida cotidiana",
+        "text": "Contenido personal que convive con las publicaciones de belleza."
+      }
+    ],
+    "editorialNote": "No se corroboró formación sanitaria. Su biografía menciona una relación con una marca de skincare; no se presupone independencia comercial.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "jeffreyvivanco",
+        "url": "https://www.instagram.com/jeffreyvivanco/",
+        "followers": 182300,
+        "asOf": "21/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/peru/skincare"
+      },
+      {
+        "network": "TikTok",
+        "handle": "jeffreyvivanco",
+        "url": "https://www.tiktok.com/@jeffreyvivanco",
+        "followers": null,
+        "asOf": "21/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/peru/skincare"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://www.modash.io/find-influencers/peru/skincare"
+      },
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://www.modash.io/find-influencers/peru/skincare"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.modash.io/find-influencers/peru/skincare"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/jeffrey-vivanco.jpg",
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDbcGiYx%2BLDMbnXUNCiki8Xnoa2pTm6nJWftEv35uNB1dQZtFD1barWWh8zUvXx2dRcGZ3NbyggDmPDEJaPXOX5dg%2Bxyy0iVudXYli5ANlF4vA%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/peru/skincare",
+      "credit": "Retrato de perfil publicado por Modash; autor fotográfico no indicado.",
+      "alt": "Retrato de Jeffrey Vivanco."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "melissa-matos",
+    "name": "Melissa Matos",
+    "country": "República Dominicana",
+    "countrySlug": "republica-dominicana",
+    "slug": "melissa-matos",
+    "path": "/creadores/republica-dominicana/melissa-matos/",
+    "status": "ready",
+    "countryConnection": "Dominicoamericana: nació en el Bronx, creció en República Dominicana hasta los doce años y volvió a Estados Unidos, según su biografía publicada.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Productos"
+    ],
+    "role": "Maquilladora y creadora de belleza",
+    "cardSummary": "Quieres referencias de maquillaje y productos desde una perspectiva dominicoamericana y disfrutas observar looks aplicados.",
+    "intro": "Melissa Matos combina trabajo de maquillaje con creación de contenido de belleza. Su trayectoria dominicoamericana conecta una infancia en República Dominicana con su actividad posterior en Estados Unidos. Las fuentes la describen como maquilladora y documentan colaboraciones de marca. La ficha mantiene esa perspectiva práctica sin confundir la experiencia en maquillaje con una especialidad sobre salud de la piel.",
+    "why": "Puede ayudarte a ampliar las referencias de aplicación y looks que encuentras en redes. El interés está en observar el trabajo de una maquilladora, su uso de productos y el resultado visual. Las fuentes corroboran identidad y especialidad, pero la revisión no incluyó una secuencia completa de publicaciones recientes ni una evaluación de todas sus recomendaciones comerciales.",
+    "idealFor": "Quieres referencias de maquillaje y productos desde una perspectiva dominicoamericana y disfrutas observar looks aplicados.",
+    "whatToExpect": [
+      {
+        "title": "Looks y aplicación",
+        "text": "Referencias visuales de su trabajo de maquillaje."
+      },
+      {
+        "title": "Productos de belleza",
+        "text": "Contenido que presenta cosméticos y colaboraciones."
+      },
+      {
+        "title": "Estilo personal",
+        "text": "Maquillaje que convive con moda y vida cotidiana."
+      }
+    ],
+    "editorialNote": "Se corrobora su actividad como maquilladora en fuentes biográficas y comerciales. No se atribuye formación médica ni se presupone independencia de las marcas.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "melissamat_",
+        "url": "https://www.instagram.com/melissamat_/",
+        "followers": 459600,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://app.fohr.co/creators/melissa-j-matos"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://app.fohr.co/creators/melissa-j-matos"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.famousbirthdays.com/people/melissa-matos.html"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://app.fohr.co/creators/melissa-j-matos"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/melissa-matos.jpg",
+      "url": "https://cdn-d35wth38dfye85.fohr.co/creator/88061/profile_image/2566f190d5c88280726bdfd69591aef5.jpg",
+      "sourceUrl": "https://app.fohr.co/creators/melissa-j-matos",
+      "credit": "Retrato de Melissa Matos publicado por Fohr; autor fotográfico no indicado.",
+      "alt": "Retrato de Melissa Matos."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "la-musu",
+    "name": "Amanda Salazar / La Musu",
+    "country": "Venezuela",
+    "countrySlug": "venezuela",
+    "slug": "la-musu",
+    "path": "/creadores/venezuela/la-musu/",
+    "status": "ready",
+    "countryConnection": "Venezolana; trayectoria y formación de público en Venezuela documentadas en prensa.",
+    "primaryTopic": "Maquillaje y educación",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Skincare",
+      "Productos"
+    ],
+    "role": "Maquilladora, educadora y empresaria",
+    "cardSummary": "Quieres aprender maquillaje cotidiano y explorar técnicas de aplicación sin perder de vista el contexto comercial de cursos y productos propios.",
+    "intro": "Amanda Salazar, conocida como La Musu, comparte técnicas de maquillaje, productos y formación de belleza. Su academia incluye automaquillaje, ojos y otros contenidos, junto con cursos de negocios y skincare. Una aparición en televisión documenta su propuesta de maquillaje natural con productos multifunción. La ficha distingue su experiencia de maquillaje de las afirmaciones relacionadas con salud cutánea.",
+    "why": "Su enfoque permite mirar cómo simplificar un look y aprovechar productos de varias maneras. El ejemplo accesible sobre maquillaje de apariencia natural es útil para quien busca un resultado cotidiano y no un diseño de ocasión. También vende cosméticos y formación; esa relación debe tenerse en cuenta al evaluar recomendaciones o promesas de cursos.",
+    "idealFor": "Quieres aprender maquillaje cotidiano y explorar técnicas de aplicación sin perder de vista el contexto comercial de cursos y productos propios.",
+    "whatToExpect": [
+      {
+        "title": "Automaquillaje",
+        "text": "Clases y técnicas para aplicar productos en un look personal."
+      },
+      {
+        "title": "Ojos y acabado natural",
+        "text": "Demostraciones de detalles y uso de productos multifunción."
+      },
+      {
+        "title": "Academia y cosméticos",
+        "text": "Contenido educativo que convive con formación y marca propias."
+      }
+    ],
+    "editorialNote": "Se corrobora actividad de maquillaje y enseñanza. No se atribuye una credencial dermatológica por ofrecer cursos de skincare ni se avalan sus promesas comerciales.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "lamusu",
+        "url": "https://www.instagram.com/lamusu/",
+        "followers": 1300000,
+        "asOf": "13/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://creatorfanbase.com/c/amanda-salazar"
+      },
+      {
+        "network": "TikTok",
+        "handle": "lamusuquerida",
+        "url": "https://www.tiktok.com/@lamusuquerida",
+        "followers": null,
+        "asOf": "Cuenta enlazada desde academia; sin conteo comprobado 04/11/2026",
+        "source": "https://www.musuacademy.com/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://creatorfanbase.com/c/amanda-salazar"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.venevision.com/nota/la-musu-revela-los-secretos-del-maquillaje-efecto-cara-lavada-que-dura-todo-el-dia"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.musuacademy.com/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/la-musu.webp",
+      "url": "https://images.squarespace-cdn.com/content/v1/646292491df7395c5bc61c31/a7698529-be1d-4d25-9e21-828b65440828/musuacademy-lamusu-negocios-skincare-makeup.png",
+      "sourceUrl": "https://www.musuacademy.com/",
+      "credit": "Musu Academy; imagen publicada por su academia, autor no indicado.",
+      "alt": "Retrato de Amanda Salazar / La Musu."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "victoria-de-paes",
+    "name": "Victoria de Paes",
+    "country": "Argentina",
+    "countrySlug": "argentina",
+    "slug": "victoria-de-paes",
+    "path": "/creadores/argentina/victoria-de-paes/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Se identifica como creadora argentina en la biografía reproducida por dos directorios. Residencia actual no confirmada.",
+    "primaryTopic": "Reseñas de belleza",
+    "topics": [
+      "Skincare",
+      "Perfumes",
+      "Cabello",
+      "Reseñas"
+    ],
+    "role": "Creadora de contenido de belleza",
+    "cardSummary": "Productos para piel y cabello, con preguntas que ayudan a comparar su función dentro de una rutina.",
+    "intro": "Victoria de Paes, también presentada como Vic Paes, reúne reseñas de skincare, maquillaje, fragancias y cabello. Los textos accesibles de sus publicaciones incluyen limpiadores, protectores solares y necesidades capilares. Su enfoque permite acercarse a la belleza desde la función de los productos y la experiencia de uso, con variedad de categorías.",
+    "why": "Las preguntas que plantea sobre el champú o el gel de limpieza pueden ayudarte a expresar qué buscas en un cosmético antes de comprarlo. En vez de mirar únicamente un nombre o un envase, el interés editorial está en relacionar cada categoría con un objetivo de cuidado y comparar opciones con ese criterio.",
+    "idealFor": "Te gusta explorar productos de varias categorías y quieres pensar en la función que cumplen antes de incorporarlos.",
+    "whatToExpect": [
+      {
+        "title": "Cuidado facial",
+        "text": "Publicaciones sobre limpieza y protección solar, junto con reseñas de productos."
+      },
+      {
+        "title": "Cabello y necesidades",
+        "text": "Preguntas sobre champús y objetivos como brillo o limpieza."
+      },
+      {
+        "title": "Fragancias y maquillaje",
+        "text": "Otras categorías que completan su propuesta de reseñas de belleza."
+      }
+    ],
+    "editorialNote": "Se recomienda su contenido como experiencia y comunicación de belleza; no se le atribuye una especialidad sanitaria.",
+    "reviewLimitations": [
+      "Se contrastaron la biografía y tres textos de publicaciones en Leewou con Modash. No se reprodujeron videos completos ni se verificó el periodo de 90 días. La fecha de los textos no permite describirlos como novedades actuales."
+    ],
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "vicdepaes",
+        "url": "https://www.instagram.com/vicdepaes/",
+        "followers": 63500,
+        "asOf": "2026-10-21; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://www.modash.io/find-influencers/argentina/skincare"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: leewou.com",
+        "url": "https://leewou.com/influencers/beauty/argentina"
+      },
+      {
+        "title": "Fuente consultada: www.modash.io",
+        "url": "https://www.modash.io/find-influencers/argentina/skincare"
+      }
+    ],
+    "image": {
+      "src": "/images/creadores/victoria-de-paes.jpg",
+      "url": "https://leewou.com/_next/image?url=https%3A%2F%2Fimgp.sptds.icu%2Fv2%3Fmb0KwpL92uYofJiSjDn1%252F6peL1lBwv3s%252BUvShHERlDa6N%252F2cNrYhplCU7j8b6yVdqSKCLtxIcqYnnsQiO5KM0IwwNEm0az2gZFtep7%252B5SI7qjPGsVQsxBZUCGax9ZNTJXt%252FYzeksBPYLUknr5ild2A%253D%253D&w=256&q=75",
+      "sourceUrl": "https://leewou.com/influencers/beauty/argentina",
+      "credit": "Retrato publicado por leewou.com; autor fotográfico no indicado",
+      "alt": "Retrato de Victoria de Paes",
+      "dimensions": [
+        256,
+        256
+      ],
+      "originalAlt": "Victoria de Paes instagram profile photo"
+    }
+  },
+  {
+    "id": "ericka-gonzalez",
+    "name": "Ericka González",
+    "country": "Costa Rica",
+    "countrySlug": "costa-rica",
+    "slug": "ericka-gonzalez",
+    "path": "/creadores/costa-rica/ericka-gonzalez/",
+    "countryConnection": "Su media kit personal declara Costa Rica.",
+    "primaryTopic": "Maquillaje y reseñas",
+    "topics": [
+      "Maquillaje y reseñas"
+    ],
+    "role": "Creadora de contenido y maquilladora",
+    "cardSummary": "Ericka González se presenta como maquilladora y creadora de belleza.",
+    "intro": "Ericka González se presenta como maquilladora y creadora de belleza. Su media kit reúne enlaces a sus redes y permite distinguir su identidad de perfiles con nombres similares.",
+    "why": "Puede servir para descubrir demostraciones y productos desde una experiencia personal. La presentación propia respalda su actividad, pero no permite atribuirle un método de evaluación de cosméticos o garantizar resultados.",
+    "idealFor": "Quieres explorar una creadora costarricense de maquillaje y decidir si su estilo de demostraciones encaja contigo.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Ericka González se presenta como maquilladora y creadora de belleza."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Puede servir para descubrir demostraciones y productos desde una experiencia personal."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres explorar una creadora costarricense de maquillaje y decidir si su estilo de demostraciones encaja contigo."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "erigonzalezb",
+        "url": "https://www.tiktok.com/@erigonzalezb",
+        "followers": 67230,
+        "asOf": "Consulta 24/10/2026; sin fecha exacta; lectura guardada el 24/10/2026",
+        "source": "https://urlebird.com/user/erigonzalezb/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://urlebird.com/user/erigonzalezb/"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://viralmango.com/erigonzalezb"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://cdn.viralmango.com/media-kit/avatars/fDwyF4MI98tR2FX1vqmegmUWD3LI2HeXyVEWx64u.png",
+      "sourceUrl": "https://viralmango.com/erigonzalezb",
+      "src": "/images/creadores/ericka-gonzalez.png",
+      "dimensions": [
+        1290,
+        2796
+      ],
+      "credit": "Retrato publicado en viralmango.com; autor no indicado",
+      "alt": "Retrato de Ericka González"
+    },
+    "status": "ready",
+    "pendingReason": ""
   },
   {
     "reviewedAt": "2026-10-24",
@@ -268,173 +3089,654 @@
     }
   },
   {
-    "reviewedAt": "2026-10-24",
-    "id": "roccibella",
-    "name": "Roccibella",
-    "country": "Venezuela",
-    "countrySlug": "venezuela",
-    "slug": "roccibella",
-    "path": "/creadores/venezuela/roccibella/",
-    "countryConnection": "Roccibel Volpicella es venezolana y desarrolla su actividad en Estados Unidos.",
-    "primaryTopic": "K-beauty",
+    "id": "kiriam-nicole",
+    "name": "Kiriam Nicole",
+    "country": "Panamá",
+    "countrySlug": "panama",
+    "slug": "kiriam-nicole",
+    "path": "/creadores/panama/kiriam-nicole/",
+    "countryConnection": "Su presentación profesional indica Panamá y un estudio de maquillaje.",
+    "primaryTopic": "Maquillaje profesional",
     "topics": [
-      "Skincare",
-      "K-beauty",
-      "Maquillaje",
-      "Productos"
+      "Maquillaje profesional"
     ],
-    "role": "Creadora de belleza y fundadora de una marca de skincare",
-    "cardSummary": "Demostraciones de cosmética coreana y maquillaje, con una mirada de creadora y emprendedora de skincare.",
-    "intro": "Roccibella, nombre público de Roccibel Volpicella, es una creadora venezolana dedicada al maquillaje y al cuidado de la piel, con énfasis en cosmética coreana. Publica demostraciones, rutinas y contenido sobre productos, y también comparte el desarrollo de su marca Zenttu. Su actividad combina la explicación para consumidoras con colaboraciones comerciales y su trabajo como emprendedora.",
-    "why": "Es una puerta de entrada para reconocer formatos y categorías de K-beauty que quizá aún no conoces. La muestra accesible incluye rutinas, productos de maquillaje coreano y una vuelta a los tutoriales. Su contenido permite identificar qué te interesa investigar después; conviene mirar cada demostración junto con su contexto comercial y las necesidades de tu propia piel.",
-    "idealFor": "Te interesa explorar cosmética coreana, conocer formatos de maquillaje o skincare y ver demostraciones antes de investigar ingredientes, uso y disponibilidad de un producto.",
+    "role": "Maquilladora y creadora de contenido",
+    "cardSummary": "Kiriam Nicole comparte maquillaje bajo el nombre knicollemakeup.",
+    "intro": "Kiriam Nicole comparte maquillaje bajo el nombre knicollemakeup. Las muestras públicas incluyen looks terminados y propuestas para ocasiones concretas.",
+    "why": "Las publicaciones indexadas muestran maquillaje con referencias panameñas y actividad en septiembre de 2026. Permiten explorar el estilo de su portafolio, sin confirmar títulos, precios o disponibilidad de servicios.",
+    "idealFor": "Quieres comparar referencias de maquillaje para un evento antes de consultar condiciones y disponibilidad.",
     "whatToExpect": [
       {
-        "title": "Cosmética coreana",
-        "text": "Presentaciones y demostraciones de productos de K-beauty, desde maquillaje hasta cuidado facial."
+        "title": "Propuesta",
+        "text": "Kiriam Nicole comparte maquillaje bajo el nombre knicollemakeup."
       },
       {
-        "title": "Rutinas y aplicación",
-        "text": "Contenido sobre cómo incorpora productos a su cuidado personal y cómo los muestra en cámara."
+        "title": "Qué observar",
+        "text": "Las publicaciones indexadas muestran maquillaje con referencias panameñas y actividad en septiembre de 2026."
       },
       {
-        "title": "Maquillaje y emprendimiento",
-        "text": "Tutoriales y escenas del desarrollo de su marca, junto con campañas y lanzamientos."
+        "title": "Para explorar",
+        "text": "Quieres comparar referencias de maquillaje para un evento antes de consultar condiciones y disponibilidad."
       }
     ],
-    "editorialNote": "La ficha recomienda su contenido de belleza, no acredita una especialidad sanitaria. Es fundadora de Zenttu y realiza colaboraciones comerciales; las demostraciones y opiniones deben interpretarse con ese contexto.",
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
     "socials": [
       {
         "network": "Instagram",
-        "handle": "roccibella",
-        "url": "https://www.instagram.com/roccibella/",
-        "followers": 3100000,
-        "asOf": "Fuente secundaria sin fecha del contador; consulta 24/10/2026",
-        "source": "https://app.fohr.co/creators/roccibella"
-      },
-      {
-        "network": "TikTok",
-        "handle": "roccibella",
-        "url": "https://www.tiktok.com/@roccibella",
-        "followers": 4000000,
-        "asOf": "Fuente secundaria sin fecha del contador; consulta 24/10/2026",
-        "source": "https://app.fohr.co/creators/roccibella"
+        "handle": "knicollemakeup",
+        "url": "https://www.instagram.com/knicollemakeup/",
+        "followers": 24100,
+        "asOf": "21/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/panama/beauty"
       }
     ],
     "sources": [
       {
-        "title": "Sitio propio: contenido, colaboraciones y retrato",
-        "url": "https://roccibella.com/"
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.modash.io/find-influencers/panama/beauty"
       },
       {
-        "title": "Mi historia — Roccibella",
-        "url": "https://roccibella.com/pages/mi-historia"
-      },
-      {
-        "title": "Cuentas y muestra fechada de publicaciones — Fohr",
-        "url": "https://app.fohr.co/creators/roccibella"
-      },
-      {
-        "title": "Origen venezolano y actividad en Estados Unidos — TN, 09/05/2026",
-        "url": "https://tn.com.ar/estilo/historias/2026/05/09/roccibella-la-venezolana-que-vendia-comida-en-la-calle-y-hoy-es-lider-de-una-marca-de-beauty-coreana/"
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.modash.io/find-influencers/panama/skincare"
       }
     ],
+    "reviewedAt": "2026-11-04",
     "reviewLimitations": [
-      "Se revisaron los textos de cinco publicaciones expuestas por Fohr, fechadas el 22/09, 26/09, 01/10, 22/10 y 23/10/2026; no diez publicaciones ni videos completos.",
-      "La muestra permite acreditar actividad dentro de 90 días, pero no constituye auditoría completa de ese periodo.",
-      "Fohr muestra 3.1M Instagram y 4M TikTok sin fecha exacta del contador. La comunidad +2.4M de la web propia no identifica plataforma ni periodo y no se usa como audiencia agregada."
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
     ],
     "image": {
-      "src": "/images/creadores/roccibella.png",
-      "url": "https://cdn.shopify.com/s/files/1/0756/3971/8061/files/ROCCIBELLA_SHOOTING28914_1_1.png?v=1779904844&width=1600",
-      "sourceUrl": "https://roccibella.com/",
-      "credit": "Roccibella · imagen de su sitio oficial; autor fotográfico no indicado",
-      "alt": "Roccibella sentada en un sillón ante una pared gris."
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDanpi2I9gFiWXMq4pha1q5H1K0OizOd3CpYKqeWuEbpm7qESJvWQfLqYWZCkIWWZlAN%2FKUj%2Bn%2Bf5GxVfc7sRZ8pg%2Bxyy0iVudXYli5ANlF4vA%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/panama/beauty",
+      "src": "/images/creadores/kiriam-nicole.jpg",
+      "dimensions": [
+        320,
+        320
+      ],
+      "credit": "Retrato publicado en www.modash.io; autor no indicado",
+      "alt": "Retrato de Kiriam Nicole"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "dra-susy-joy",
+    "name": "Dra. Susy Joy",
+    "country": "Perú",
+    "countrySlug": "peru",
+    "slug": "dra-susy-joy",
+    "path": "/creadores/peru/dra-susy-joy/",
+    "status": "ready",
+    "countryConnection": "Consulta y actividad profesional en Miraflores, Lima, Perú.",
+    "primaryTopic": "Dermatología y skincare",
+    "topics": [
+      "Skincare",
+      "Dermatología",
+      "Cabello",
+      "Protección solar"
+    ],
+    "role": "Dermatóloga y divulgadora de cuidado de la piel",
+    "cardSummary": "Quieres comprender hábitos de cuidado de la piel y el cabello y preparar mejores preguntas para una consulta dermatológica.",
+    "intro": "La doctora Susy Joy comunica sobre cuidado de la piel desde su actividad dermatológica en Lima. Las fuentes consultadas incluyen prevención solar, hábitos de skincare y cuidado capilar, además de tratamientos ofrecidos en consulta. Su propuesta puede ayudar a poner preguntas cotidianas en contexto profesional, distinguiendo información general de la evaluación que requiere cada persona.",
+    "why": "Los materiales accesibles conectan hábitos concretos con el cuidado de la piel: protección solar, constancia en la rutina o secado del cabello. Esa mirada puede ser útil para revisar lo básico antes de buscar más productos. El contenido educativo convive con promociones de servicios; una publicación no permite decidir si un tratamiento está indicado para ti.",
+    "idealFor": "Quieres comprender hábitos de cuidado de la piel y el cabello y preparar mejores preguntas para una consulta dermatológica.",
+    "whatToExpect": [
+      {
+        "title": "Protección solar",
+        "text": "Contenido educativo sobre el hábito de proteger la piel."
+      },
+      {
+        "title": "Rutina y hábitos",
+        "text": "Preguntas cotidianas sobre cuidado facial y capilar."
+      },
+      {
+        "title": "Práctica dermatológica",
+        "text": "Información sobre tratamientos y actividad de su consulta."
+      }
+    ],
+    "editorialNote": "La actividad dermatológica está corroborada por prensa. La divulgación no permite diagnosticar ni sustituye una consulta; las promociones de tratamientos corresponden a su actividad comercial.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "dra.susyjoy",
+        "url": "https://www.instagram.com/dra.susyjoy/",
+        "followers": 41500,
+        "asOf": "21/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/peru/skincare"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://www.modash.io/find-influencers/peru/skincare"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://cosas.pe/cronica-de-marca/el-fin-de-la-caida-del-cabello-la-alopecia-tiene-tratamiento-y-los-dermatologos-lo-conocen"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.findglocal.com/PE/Case-Miraflores/1997258537057704/Dra.-Susy-Joy"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/dra-susy-joy.jpg",
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDae1vys6ENzDOn3uhaSPVAj%2BuJmTHWjOd6TYqnsZjOLE1XHk25p0nN3y8pwc1tp4ds2hOW8Br4%2F7dIppLotRksZgNlJUwVYqIiahjW32e%2BqWA%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/peru/skincare",
+      "credit": "Retrato de perfil publicado por Modash; autor fotográfico no indicado.",
+      "alt": "Retrato de Dra. Susy Joy."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "betsy-marie-lied",
+    "name": "Betsy Marie Lied",
+    "country": "República Dominicana",
+    "countrySlug": "republica-dominicana",
+    "slug": "betsy-marie-lied",
+    "path": "/creadores/republica-dominicana/betsy-marie-lied/",
+    "status": "ready",
+    "countryConnection": "Su biografía y publicaciones identifican herencia dominicana y japonesa; no se infiere residencia actual.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Belleza"
+    ],
+    "role": "Creadora de maquillaje y belleza",
+    "cardSummary": "Te interesa descubrir referencias personales de maquillaje y belleza de una creadora con raíces dominicanas y japonesas.",
+    "intro": "Betsy Marie Lied presenta una cuenta personal de maquillaje, belleza y vida cotidiana. Su biografía identifica raíces dominicanas y japonesas y enlaza actividades de estudio y belleza. Las publicaciones accesibles permiten reconocer maquillaje dentro de una propuesta mixta. La ficha se centra en esa persona creadora, no en presentar sus negocios como si fueran perfiles independientes.",
+    "why": "Puede aportar referencias de maquillaje y estilo desde una identidad cultural específica. Es más útil explorarla como creadora de looks que interpretar su número de seguidores como una certificación de experiencia. La muestra accesible es limitada y contiene bastante contenido personal; por eso no se afirma que su cuenta sea una guía exclusivamente técnica o de skincare.",
+    "idealFor": "Te interesa descubrir referencias personales de maquillaje y belleza de una creadora con raíces dominicanas y japonesas.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje",
+        "text": "Looks y referencias de belleza en su cuenta personal."
+      },
+      {
+        "title": "Estilo cotidiano",
+        "text": "Publicaciones personales que acompañan el contenido cosmético."
+      },
+      {
+        "title": "Actividad propia",
+        "text": "Enlaces a proyectos de estudio y belleza mencionados en su biografía."
+      }
+    ],
+    "editorialNote": "La identidad cultural se conserva como declaración de biografía, no como residencia. No se corroboraron credenciales sanitarias ni se avalan sus servicios.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "betsymariee",
+        "url": "https://www.instagram.com/betsymariee/",
+        "followers": 79700,
+        "asOf": "21/10/2026; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/dominican-republic/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://www.modash.io/find-influencers/dominican-republic/beauty"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://leewou.com/influencers/makeup/dominican-republic"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.modash.io/find-influencers/dominican-republic/beauty"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/betsy-marie-lied.jpg",
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDY9F5GYbaeWl4lnJ0Tkae%2Fag3KZ5KsnvGs6hrhrBOm2VTl6tZFxihcGsBFCVfNulYXLchSmACgN14rm0tq%2B9ENJXt%2FYzeksBPYLUknr5ild2A%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/dominican-republic/beauty",
+      "credit": "Retrato de perfil publicado por Modash; autor fotográfico no indicado.",
+      "alt": "Retrato de Betsy Marie Lied."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "ydelays-rodriguez",
+    "name": "Ydelays Rodríguez",
+    "country": "Venezuela",
+    "countrySlug": "venezuela",
+    "slug": "ydelays-rodriguez",
+    "path": "/creadores/venezuela/ydelays-rodriguez/",
+    "status": "ready",
+    "countryConnection": "Venezolana de Guatire radicada en Los Ángeles, según entrevistas con HipLatina y Voyage LA.",
+    "primaryTopic": "Maquillaje y productos",
+    "topics": [
+      "Maquillaje",
+      "Productos",
+      "Reseñas"
+    ],
+    "role": "Creadora de belleza y fundadora de Golden Dream Beauty",
+    "cardSummary": "Buscas referencias de maquillaje y pestañas, y te interesa la experiencia de una creadora venezolana dentro de la industria de belleza estadounidense.",
+    "intro": "Ydelays Rodríguez combina contenido de maquillaje con su actividad como fundadora de Golden Dream Beauty. Su trayectoria documenta trabajo con cosméticos y creación de videos para enseñar maquillaje. Nació en Venezuela y desarrolló su carrera en Estados Unidos. El perfil permite explorar tanto productos y aplicación como la perspectiva de una emprendedora latina en la industria cosmética.",
+    "why": "Puede interesarte si quieres conocer cómo una creadora comunica el uso de maquillaje y construye una marca. Las entrevistas revisadas aportan contexto sobre pestañas y representación latina en belleza. Eso ayuda a leer el contenido con criterio: una fundadora puede compartir ideas útiles y, al mismo tiempo, tener interés comercial en los productos que presenta.",
+    "idealFor": "Buscas referencias de maquillaje y pestañas, y te interesa la experiencia de una creadora venezolana dentro de la industria de belleza estadounidense.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje",
+        "text": "Contenido de aplicación y productos vinculado a su trayectoria."
+      },
+      {
+        "title": "Pestañas y marca propia",
+        "text": "Una categoría central en el desarrollo de Golden Dream Beauty."
+      },
+      {
+        "title": "Belleza latina",
+        "text": "Conversaciones sobre representación y emprendimiento en cosmética."
+      }
+    ],
+    "editorialNote": "Es fundadora de una marca de cosméticos. Su contenido se interpreta como experiencia de belleza con contexto comercial, sin atribuirle formación sanitaria.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "ydelays",
+        "url": "https://www.instagram.com/ydelays/",
+        "followers": 307300,
+        "asOf": "Edición 2026; fecha de medición no indicada; lectura histórica de la base consultada el 24/10/2026",
+        "source": "https://starngage.com/plus/jw/influencer/ranking/instagram/venezuela/celebrities"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente inicial de investigación; revisar vigencia",
+        "url": "https://starngage.com/plus/jw/influencer/ranking/instagram/venezuela/celebrities"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://hiplatina.com/ydelays-rodriguez-golden-dream/"
+      },
+      {
+        "title": "Comprobación editorial: fuente consultada 04/11/2026",
+        "url": "https://www.beautyindependent.com/latina-influencer-founded-brand-golden-dream-beauty-rebounded/"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Se consultaron las fuentes documentadas y las muestras públicas accesibles. No fue posible revisar de forma completa las últimas diez publicaciones de Instagram/TikTok ni comprobar íntegramente la actividad de los últimos 90 días.",
+      "Los seguidores se conservan como lecturas históricas de la base, no como contadores comprobados en vivo."
+    ],
+    "image": {
+      "src": "/images/creadores/ydelays-rodriguez.jpg",
+      "url": "https://hiplatina.com/wp-content/uploads/sites/6/2023/09/Ydelays-Rodriguez-of-Golden-Dream-Beauty.jpg?w=1200",
+      "sourceUrl": "https://hiplatina.com/ydelays-rodriguez-golden-dream/",
+      "credit": "Cortesía Ydelays Rodriguez y Golden Dream Beauty / HipLatina.",
+      "alt": "Retrato de Ydelays Rodríguez."
+    },
+    "imageStatus": "real_image_reviewed",
+    "editorialStatus": "ready"
+  },
+  {
+    "id": "nanu-schwarzkopf",
+    "name": "Nanu Schwarzkopf",
+    "country": "Argentina",
+    "countrySlug": "argentina",
+    "slug": "nanu-schwarzkopf",
+    "path": "/creadores/argentina/nanu-schwarzkopf/",
+    "reviewedAt": "2026-11-04",
+    "status": "ready",
+    "countryConnection": "Origen argentino documentado en su perfil biográfico; su contenido incluye productos del mercado argentino.",
+    "primaryTopic": "Reseñas de belleza",
+    "topics": [
+      "Maquillaje",
+      "Skincare",
+      "Perfumes",
+      "Cabello"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "cardSummary": "Pruebas de maquillaje, perfumes y skincare para observar aplicación y resultados cosméticos.",
+    "intro": "Nanu Schwarzkopf, conocida por Nanu Makeup, comparte reseñas, compras y tutoriales de belleza. Combina maquillaje con cuidado de la piel, fragancias y cabello. Entre los ejemplos indexados aparecen máscaras de pestañas, labiales y protectores solares. Esa variedad la convierte en una referencia para quien disfruta comparar cosméticos y descubrir cómo se presentan al usarlos.",
+    "why": "Sus pruebas de distintas máscaras de pestañas muestran un tipo de contenido útil para fijarse en detalles de aplicación y acabado. También permite pasar de una categoría a otra sin reducir el cuidado personal a una sola tendencia. La comparación puede orientar tus preguntas, aunque el resultado sobre otra persona no garantiza el que tendrás tú.",
+    "idealFor": "Disfrutas las pruebas de maquillaje y quieres explorar perfumes o skincare desde una mirada de consumidora y maquilladora.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje en uso",
+        "text": "Demostraciones y comparaciones de productos como máscaras de pestañas y labiales."
+      },
+      {
+        "title": "Skincare y cabello",
+        "text": "Pruebas de productos y explicaciones relacionadas con el cuidado personal."
+      },
+      {
+        "title": "Fragancias y compras",
+        "text": "Reseñas de perfumes y selecciones de novedades de belleza."
+      }
+    ],
+    "editorialNote": "Su actividad como maquilladora está documentada. Las opiniones sobre productos expresan una experiencia de uso; no se interpretan como indicaciones dermatológicas.",
+    "reviewLimitations": [
+      "Se revisaron el perfil biográfico y textos de publicaciones indexadas por Socialpruf. No se reprodujeron diez videos completos ni se confirmó una secuencia completa de actividad en 90 días."
+    ],
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "nanu.makeup",
+        "url": "https://www.instagram.com/nanu.makeup/",
+        "followers": 62800,
+        "asOf": "2026-10-21; lectura conservada de la base del 24/10/2026, no contador actual",
+        "source": "https://www.modash.io/find-influencers/argentina/skincare"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Fuente consultada: www.famousbirthdays.com",
+        "url": "https://www.famousbirthdays.com/people/nanu-schwarzkopf.html"
+      },
+      {
+        "title": "Fuente consultada: www.modash.io",
+        "url": "https://www.modash.io/find-influencers/argentina/skincare"
+      }
+    ],
+    "image": {
+      "src": "/images/creadores/nanu-schwarzkopf.jpg",
+      "url": "https://www.famousbirthdays.com/faces/schwarzkopf-nanu-image.jpg",
+      "sourceUrl": "https://www.famousbirthdays.com/people/nanu-schwarzkopf.html",
+      "credit": "Retrato publicado por www.famousbirthdays.com; autor fotográfico no indicado",
+      "alt": "Retrato de Nanu Schwarzkopf",
+      "dimensions": [
+        300,
+        300
+      ],
+      "originalAlt": "Nanu Schwarzkopf Profile Picture"
     }
   },
   {
-    "reviewedAt": "2026-10-24",
-    "id": "doralys-britto",
-    "name": "Doralys Britto",
-    "country": "República Dominicana",
-    "countrySlug": "republica-dominicana",
-    "slug": "doralys-britto",
-    "path": "/creadores/republica-dominicana/doralys-britto/",
-    "countryConnection": "Nació en Santo Domingo, República Dominicana, y reside en Los Ángeles, Estados Unidos.",
-    "primaryTopic": "Cabello y belleza",
+    "id": "luis-torres",
+    "name": "Luis Torres",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "luis-torres",
+    "path": "/creadores/mexico/luis-torres/",
+    "countryConnection": "Mexicano; trayectoria corroborada por prensa y colaboraciones oficiales.",
+    "primaryTopic": "Maquillaje profesional",
     "topics": [
-      "Cabello",
-      "Belleza",
-      "Rizos",
-      "Autocuidado"
+      "Maquillaje profesional"
     ],
-    "role": "Creadora de belleza y estilo de vida",
-    "cardSummary": "Cabello natural, belleza y experiencia afrolatina para ampliar tus referencias de cuidado y expresión personal.",
-    "intro": "Doralys Britto es una creadora dominicana radicada en Los Ángeles. Su contenido relaciona belleza, cabello natural, identidad y autocuidado desde su experiencia como mujer afrolatina. En su web destaca su historia con los rizos, rutinas personales y reflexiones sobre la representación. Publica en español e inglés y combina consejos de belleza con conversaciones sobre la relación con la propia imagen.",
-    "why": "Aporta referencias para quien busca reconocer su cabello y su identidad en el contenido de belleza. Los materiales destacados en su web recorren su transición capilar y sus hábitos de cuidado. Puede interesarte tanto por las ideas prácticas como por la conversación que abre sobre textura, autoimagen y decisiones personales, sin convertir una experiencia individual en una receta universal.",
-    "idealFor": "Buscas contenido sobre cabello natural y rizos, valoras la representación afrolatina y quieres explorar ideas de belleza y autocuidado conectadas con la identidad y la experiencia personal.",
+    "role": "Maquillador profesional",
+    "cardSummary": "Luis Torres trabaja piel, color y texturas para construir distintos acabados.",
+    "intro": "Luis Torres trabaja piel, color y texturas para construir distintos acabados. Entrevistas sobre su oficio permiten acercarse a decisiones de aplicación y herramientas.",
+    "why": "Una entrevista de julio de 2026 aborda texturas cremosas, color y brochas: evidencia concreta de interés técnico. Las colaboraciones con marcas forman parte de su actividad y deben distinguirse de reseñas independientes.",
+    "idealFor": "Quieres observar decisiones técnicas, especialmente en acabado de piel, color y uso de herramientas.",
     "whatToExpect": [
       {
-        "title": "Historia y cuidado del cabello",
-        "text": "Experiencias con el cabello natural, la transición capilar y el aprendizaje sobre sus rizos."
+        "title": "Propuesta",
+        "text": "Luis Torres trabaja piel, color y texturas para construir distintos acabados."
       },
       {
-        "title": "Rutinas de belleza",
-        "text": "Hábitos y productos presentados desde su experiencia cotidiana, junto con colaboraciones de marca."
+        "title": "Qué observar",
+        "text": "Una entrevista de julio de 2026 aborda texturas cremosas, color y brochas: evidencia concreta de interés técnico."
       },
       {
-        "title": "Identidad y autoimagen",
-        "text": "Conversaciones sobre representación, confianza y expresión personal dentro del mundo de la belleza."
+        "title": "Para explorar",
+        "text": "Quieres observar decisiones técnicas, especialmente en acabado de piel, color y uso de herramientas."
       }
     ],
-    "editorialNote": "Su propuesta se basa en experiencia personal y comunicación de belleza. No se atribuye formación médica ni una especialidad sanitaria. Las recomendaciones de cuidado y productos pueden incluir colaboraciones comerciales.",
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
     "socials": [
       {
         "network": "Instagram",
-        "handle": "doralysbritto",
-        "url": "https://www.instagram.com/doralysbritto/",
-        "followers": 700000,
-        "asOf": "Cifra autodeclarada en sitio oficial sin fecha de medición; consulta 24/10/2026",
-        "source": "https://www.doralysbritto.com/"
-      },
-      {
-        "network": "TikTok",
-        "handle": "doralysbritto",
-        "url": "https://www.tiktok.com/@doralysbritto",
-        "followers": null,
-        "asOf": "Cuenta enlazada en Linktree propio; sin contador corroborado",
-        "source": "https://linktr.ee/doralysbritto"
+        "handle": "ltorresbeauty",
+        "url": "https://www.instagram.com/ltorresbeauty/",
+        "followers": 2057883,
+        "asOf": "23/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://hypeauditor.com/es/instagram/ltorresbeauty/"
       }
     ],
     "sources": [
       {
-        "title": "Sitio oficial: temática, residencia, cifra Instagram y retratos",
-        "url": "https://www.doralysbritto.com/"
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://hypeauditor.com/es/instagram/ltorresbeauty/"
       },
       {
-        "title": "Biografía propia: origen en Santo Domingo",
-        "url": "https://www.doralysbritto.com/about"
-      },
-      {
-        "title": "Linktree propio: cuentas Instagram y TikTok",
-        "url": "https://linktr.ee/doralysbritto"
-      },
-      {
-        "title": "Entrevista sobre belleza y amor propio — Pandora",
-        "url": "https://revistapandora.com.do/bureo-local/gente/entrevistas/doralys-brito/"
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://instyle.mx/beauty/beauty-talk-con-luis-torres-el-talentoso-makeup-artist-mexicano-en-tus-videos-virales/"
       }
     ],
+    "reviewedAt": "2026-11-04",
     "reviewLimitations": [
-      "Se revisaron la biografía y los materiales destacados en su sitio propio. No se reprodujeron diez publicaciones de Instagram/TikTok.",
-      "Los destacados sobre transición capilar y rutinas no muestran fechas que permitan confirmar actividad en los últimos 90 días. No se afirma una frecuencia de publicación actual.",
-      "Los 700K Instagram son autodeclarados sin fecha. No se presenta la cifra de comunidad de todas las plataformas como personas únicas ni se inventa contador TikTok."
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
     ],
     "image": {
-      "src": "/images/creadores/doralys-britto.jpg",
-      "url": "https://cdn.prod.website-files.com/62c5cac94a176efcb2eb32e4/62ea0ed6a0f502d95420e61a_Doralys%20Britto_9.jpg",
-      "sourceUrl": "https://www.doralysbritto.com/",
-      "credit": "Doralys Britto · imagen de su sitio oficial; autor fotográfico no indicado",
-      "alt": "Doralys Britto con un turbante morado y vestido naranja."
-    }
+      "url": "https://cdn.omnilife.com/public/uploads/images/portal/pages/seytu/Luis-Torres/luis-torres-biografia.webp",
+      "sourceUrl": "https://seytu.omnilife.com/luis-torres",
+      "src": "/images/creadores/luis-torres.webp",
+      "dimensions": [
+        480,
+        480
+      ],
+      "credit": "Retrato publicado en seytu.omnilife.com; autor no indicado",
+      "alt": "Retrato de Luis Torres"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "dr-mario-toledo",
+    "name": "Dr. Mario Toledo",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "dr-mario-toledo",
+    "path": "/creadores/mexico/dr-mario-toledo/",
+    "countryConnection": "Consulta profesional documentada en Tijuana, México.",
+    "primaryTopic": "Divulgación dermatológica",
+    "topics": [
+      "Divulgación dermatológica"
+    ],
+    "role": "Dermatólogo",
+    "cardSummary": "Mario Toledo, conocido como Dermario, comunica temas de piel y dermatología.",
+    "intro": "Mario Toledo, conocido como Dermario, comunica temas de piel y dermatología. Su perfil profesional permite corroborar la especialidad y distinguirla de recomendaciones basadas solo en experiencia personal.",
+    "why": "El registro profesional y un episodio dedicado a su comunicación vinculan su nombre con Dermario. Esa base contextualiza su contenido, pero no implica que cada publicación haya sido auditada ni convierte una explicación en consulta individual.",
+    "idealFor": "Quieres comprender términos sobre piel antes de plantear dudas en una consulta profesional.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Mario Toledo, conocido como Dermario, comunica temas de piel y dermatología."
+      },
+      {
+        "title": "Qué observar",
+        "text": "El registro profesional y un episodio dedicado a su comunicación vinculan su nombre con Dermario."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Quieres comprender términos sobre piel antes de plantear dudas en una consulta profesional."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. Especialidad dermatológica corroborada en perfil profesional; la información pública no sustituye consulta individual.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "dermario_",
+        "url": "https://www.tiktok.com/@dermario_",
+        "followers": 1200000,
+        "asOf": "Julio 2026; lectura guardada el 24/10/2026",
+        "source": "https://starngage.com/plus/es/influencer/ranking/tiktok/mexico/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://starngage.com/plus/es/influencer/ranking/tiktok/mexico/beauty"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.doctoralia.com.mx/perfil/mario-toledo"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://s3.us-east-1.amazonaws.com/doctoralia.com.mx/doctor/653396/653396de3ba0ac946d12be40c6f89123_220_square.jpg",
+      "sourceUrl": "https://www.doctoralia.com.mx/perfil/mario-toledo",
+      "src": "/images/creadores/dr-mario-toledo.jpg",
+      "dimensions": [
+        220,
+        219
+      ],
+      "credit": "Retrato publicado en www.doctoralia.com.mx; autor no indicado",
+      "alt": "Retrato de Dr. Mario Toledo"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "dr-gabush",
+    "name": "Dr. Gabush",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "dr-gabush",
+    "path": "/creadores/mexico/dr-gabush/",
+    "countryConnection": "Actividad profesional documentada en Ciudad de México.",
+    "primaryTopic": "Medicina estética y piel",
+    "topics": [
+      "Medicina estética y piel"
+    ],
+    "role": "Médico dedicado a medicina estética",
+    "cardSummary": "Dr.",
+    "intro": "Dr. Gabush es el nombre público de Gabriel Cabrera Narváez, médico vinculado a medicina estética. Comunica sobre cuidado estético de la piel y procedimientos.",
+    "why": "Una publicación de octubre de 2026 corrobora su actividad y redes. No se le atribuye especialidad en dermatología ni cirugía plástica; la ficha no valida indicaciones, seguridad o resultados de tratamientos concretos.",
+    "idealFor": "Te interesa comprender el lenguaje de la medicina estética y preparar preguntas antes de una valoración individual.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Dr."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Una publicación de octubre de 2026 corrobora su actividad y redes."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Te interesa comprender el lenguaje de la medicina estética y preparar preguntas antes de una valoración individual."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "TikTok",
+        "handle": "dr.gabush",
+        "url": "https://www.tiktok.com/@dr.gabush",
+        "followers": 890600,
+        "asOf": "Julio 2026; lectura guardada el 24/10/2026",
+        "source": "https://starngage.com/plus/es/influencer/ranking/tiktok/mexico/beauty"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://starngage.com/plus/es/influencer/ranking/tiktok/mexico/beauty"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://elboletinmexicano.com/actualidad/eventos/mexico-convoca-a-medicos-a-capacitacion-gratuita-para-elevar-la-seguridad-en-la-medicina-estetica"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://imagenes.planb.mx/uploads/2024/06/WhatsApp-Image-2024-06-07-at-12.41.10-PM-768x1024.jpeg",
+      "sourceUrl": "https://planb.mx/dr-gabush-el-cirujano-1-de-tiktok/",
+      "src": "/images/creadores/dr-gabush.jpg",
+      "dimensions": [
+        768,
+        1024
+      ],
+      "credit": "Retrato publicado en planb.mx; autor no indicado",
+      "alt": "Retrato de Dr. Gabush"
+    },
+    "status": "ready",
+    "pendingReason": ""
+  },
+  {
+    "id": "jerusalen",
+    "name": "Jerusalén",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "jerusalen",
+    "path": "/creadores/mexico/jerusalen/",
+    "countryConnection": "Su presentación pública identifica México con la bandera nacional.",
+    "primaryTopic": "Belleza y cuidado personal",
+    "topics": [
+      "Belleza y cuidado personal"
+    ],
+    "role": "Creadora de contenido",
+    "cardSummary": "Jerusalén publica como sharis.gs y combina piel, cabello y estilo personal.",
+    "intro": "Jerusalén publica como sharis.gs y combina piel, cabello y estilo personal. Las muestras públicas relacionan su propuesta con hábitos cotidianos y productos.",
+    "why": "Su interés está en conectar partes del arreglo personal en una misma cuenta. El acceso parcial no permite comprobar un método de reseñas o eficacia de productos; se presenta experiencia personal, no formación sanitaria.",
+    "idealFor": "Prefieres contenido que mezcle piel, cabello y estilo cotidiano y contrastas las recomendaciones según tus necesidades.",
+    "whatToExpect": [
+      {
+        "title": "Propuesta",
+        "text": "Jerusalén publica como sharis.gs y combina piel, cabello y estilo personal."
+      },
+      {
+        "title": "Qué observar",
+        "text": "Su interés está en conectar partes del arreglo personal en una misma cuenta."
+      },
+      {
+        "title": "Para explorar",
+        "text": "Prefieres contenido que mezcle piel, cabello y estilo cotidiano y contrastas las recomendaciones según tus necesidades."
+      }
+    ],
+    "editorialNote": "Actividad descrita según las fuentes consultadas. La ficha no certifica productos, servicios o resultados. No se atribuyen credenciales sanitarias por popularidad o contenido.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "sharis.gs",
+        "url": "https://www.instagram.com/sharis.gs/",
+        "followers": 218000,
+        "asOf": "21/10/2026; lectura guardada el 24/10/2026",
+        "source": "https://www.modash.io/find-influencers/mexico/skincare"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Base de investigación: fuente de cuenta y contador",
+        "url": "https://www.modash.io/find-influencers/mexico/skincare"
+      },
+      {
+        "title": "Fuente de contraste editorial e identidad",
+        "url": "https://www.modash.io/find-influencers/mexico/beauty/affiliates"
+      }
+    ],
+    "reviewedAt": "2026-11-04",
+    "reviewLimitations": [
+      "Revisión documental y muestras públicas indexadas; no se revisaron diez publicaciones consecutivas ni actividad completa de 90 días.",
+      "Seguidores históricos de la base del 24/10/2026: no son contadores comprobados en vivo el 04/11/2026."
+    ],
+    "image": {
+      "url": "https://imgigp.modash.io/v2?mb0KwpL92uYofJiSjDn1%2F6peL1lBwv3s%2BUvShHERlDbcGiYx%2BLDMbnXUNCiki8Xngm3GMw%2Fro2%2BhjgizDRDZy4%2F4AXT6dvj1jid26W5fBrE9PW4su0wKMIg5bNoLTEeZg%2Bxyy0iVudXYli5ANlF4vA%3D%3D",
+      "sourceUrl": "https://www.modash.io/find-influencers/mexico/skincare",
+      "src": "/images/creadores/jerusalen.jpg",
+      "dimensions": [
+        320,
+        320
+      ],
+      "credit": "Retrato publicado en www.modash.io; autor no indicado",
+      "alt": "Retrato de Jerusalén"
+    },
+    "status": "ready",
+    "pendingReason": ""
   }
 ]

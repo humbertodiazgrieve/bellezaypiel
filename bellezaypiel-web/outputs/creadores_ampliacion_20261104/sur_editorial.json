@@ -1,0 +1,403 @@
+{
+  "cande.copello": {
+    "slug": "cande-copello",
+    "primaryTopic": "Maquillaje creativo",
+    "topics": [
+      "Maquillaje",
+      "K-beauty",
+      "Tutoriales"
+    ],
+    "role": "Creadora de maquillaje y estilo",
+    "countryConnection": "Creadora argentina; su trabajo y sus clases de maquillaje en Argentina están documentados en prensa.",
+    "cardSummary": "Transformaciones de personajes y maquillaje coreano para explorar color, texturas y acabados.",
+    "intro": "Cande Copello explora dos vertientes del maquillaje: las transformaciones de personajes y los acabados suaves de la cosmética coreana. Su trabajo combina caracterizaciones elaboradas, pruebas de productos y demostraciones. La cobertura de sus actividades en La Plata permite conocer también cómo adapta recursos del K-beauty a un público argentino.",
+    "why": "Vale la pena observar cómo pasa de una referencia cultural a una técnica que puede recrearse. En una entrevista de octubre de 2026 explicó el efecto de labios brillantes del maquillaje coreano e hizo una demostración. Esa combinación de explicación y ejecución aporta ideas concretas, además de inspiración para quien disfruta las caracterizaciones.",
+    "idealFor": "Quieres experimentar con maquillaje de personajes o descubrir recursos del K-beauty que puedas adaptar a tu propio estilo.",
+    "whatToExpect": [
+      {
+        "title": "Transformaciones",
+        "text": "Caracterizaciones que usan maquillaje para recrear personajes y propuestas visuales."
+      },
+      {
+        "title": "K-beauty aplicado",
+        "text": "Demostraciones de labios, brillo y acabados inspirados en tendencias coreanas."
+      },
+      {
+        "title": "Productos y herramientas",
+        "text": "Pruebas y aperturas de colecciones, algunas dentro de colaboraciones comerciales."
+      }
+    ],
+    "editorialNote": "Es una recomendación de contenido creativo. Sus demostraciones de cosméticos no equivalen a una evaluación dermatológica; revisar la identificación de publicidad de cada publicación.",
+    "reviewLimitations": [
+      "Se revisaron la entrevista de 0221 del 24/10/2026 y descripciones de cuatro publicaciones fechadas en octubre en Scrumball. No se reprodujeron diez videos completos ni se auditó todo el periodo de 90 días."
+    ]
+  },
+  "jonathan.digiunta": {
+    "slug": "jonathan-di-giunta",
+    "primaryTopic": "Skincare",
+    "topics": [
+      "Skincare",
+      "Productos",
+      "Cosmetología"
+    ],
+    "role": "Cosmiatra y creador de contenido",
+    "countryConnection": "Argentino con actividad profesional en Buenos Aires, identificada en su perfil profesional y agencia.",
+    "cardSummary": "Explicaciones visuales sobre productos y cuidado facial desde su actividad como cosmiatra.",
+    "intro": "Jonathan Di Giunta comunica sobre el cuidado de la piel y los productos que forman parte de una rutina facial. Se presenta como cosmiatra y está vinculado a Jota Skin. Su contenido incluye explicaciones visuales, demostraciones y respuestas a preguntas de skincare; la agencia que publica su perfil lo identifica en esa especialidad.",
+    "why": "Su demostración de protección solar con una cámara UV es un ejemplo de cómo vuelve visible una idea difícil de apreciar a simple vista. Puede servir como punto de partida para entender la función de un producto y formular preguntas más concretas sobre una rutina, sin confundir una demostración con un resultado clínico personal.",
+    "idealFor": "Te ayudan las explicaciones visuales y quieres comprender para qué sirven los productos básicos de cuidado facial.",
+    "whatToExpect": [
+      {
+        "title": "Demostraciones de productos",
+        "text": "Ejemplos visuales que ilustran funciones de cosméticos y protección solar."
+      },
+      {
+        "title": "Preguntas de skincare",
+        "text": "Explicaciones sobre rutinas y dudas que aparecen alrededor del cuidado facial."
+      },
+      {
+        "title": "Contexto profesional",
+        "text": "Contenido asociado a su práctica de cosmiatría y a servicios de estética."
+      }
+    ],
+    "editorialNote": "La credencial corroborada es cosmiatra. No se le atribuye el título de dermatólogo ni se presenta su contenido como diagnóstico médico.",
+    "reviewLimitations": [
+      "Se contrastaron la agencia Matchers, su biolink y una demostración recogida por BioBioChile en 2023. No hubo acceso suficiente para revisar diez publicaciones actuales ni confirmar exhaustivamente actividad en los últimos 90 días."
+    ]
+  },
+  "soydadatina": {
+    "slug": "dadatina",
+    "primaryTopic": "Skincare accesible",
+    "topics": [
+      "Skincare",
+      "Reseñas",
+      "Productos"
+    ],
+    "role": "Cosmetóloga profesional y creadora de contenido",
+    "countryConnection": "Daniela López es argentina; su sitio propio y entrevistas documentan su actividad en el mercado local.",
+    "cardSummary": "Reseñas y explicaciones de skincare con atención a opciones accesibles y rutinas sencillas.",
+    "intro": "Daniela López, conocida como Dadatina, comunica sobre cuidado de la piel y maquillaje desde su formación en cosmetología. En su sitio reúne reseñas y presenta su libro Pieles reales. Su propuesta presta atención a marcas de gama media y a la posibilidad de construir una rutina sin convertir cada tendencia en una compra.",
+    "why": "Puede ser útil si necesitas ordenar preguntas antes de sumar otro producto. Su archivo de reseñas y el enfoque accesible descrito en entrevistas invitan a mirar una rutina como conjunto: qué función cumple cada paso y qué opciones existen en el mercado argentino. Es un perfil para comparar criterios, además de conocer lanzamientos.",
+    "idealFor": "Quieres orientarte entre productos de skincare disponibles en Argentina y prefieres un enfoque atento al presupuesto y a la rutina.",
+    "whatToExpect": [
+      {
+        "title": "Reseñas accesibles",
+        "text": "Opiniones y comparaciones sobre cosméticos de cuidado facial y maquillaje."
+      },
+      {
+        "title": "Rutinas y etiquetas",
+        "text": "Explicaciones sobre pasos, componentes y funciones de los productos."
+      },
+      {
+        "title": "Divulgación y marca propia",
+        "text": "Material de su libro y contenido vinculado a ACF by Dadatina."
+      }
+    ],
+    "editorialNote": "Es cosmetóloga y licenciada en instrumentación quirúrgica, según su presentación propia. No se le atribuye especialidad dermatológica. Tiene una línea de productos; conviene reconocer ese interés comercial al leer sus recomendaciones.",
+    "reviewLimitations": [
+      "Se revisó el sitio propio y entrevistas sobre su enfoque. No se auditó una muestra completa de diez publicaciones de Instagram/TikTok ni toda la actividad de 90 días. Los contadores conservan su periodo de la investigación anterior."
+    ]
+  },
+  "melinaaquiroga": {
+    "slug": "melina-quiroga",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Novias"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "countryConnection": "Maquilladora argentina, identificada por medios y perfiles biográficos; no se infiere una residencia más precisa.",
+    "cardSummary": "Maquillaje social, delineados y procesos de trabajo para observar cómo se construye un look.",
+    "intro": "Melina Quiroga publica maquillaje y contenido personal. Los ejemplos indexados incluyen trabajos para quinceañeras, propuestas de maquillaje social y un delineado pensado para párpados caídos. Su perfil puede interesarte si prefieres mirar el proceso de una maquilladora y sus decisiones para un evento, más allá de una imagen del resultado final.",
+    "why": "La muestra disponible ofrece referencias concretas de maquillaje de ocasión y recursos para los ojos. Puede ayudarte a encontrar una dirección para tu próximo look y a identificar detalles sobre los que practicar. Su contenido también incluye vida cotidiana: conviene acercarse a las publicaciones de maquillaje si ese es tu interés principal.",
+    "idealFor": "Buscas ideas de maquillaje social y recursos de delineado para practicar o conversar con tu maquilladora antes de un evento.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje de ocasión",
+        "text": "Procesos y resultados de trabajos sociales y para quinceañeras."
+      },
+      {
+        "title": "Técnicas de ojos",
+        "text": "Ejemplos de delineados y propuestas de maquillaje que puedes tomar como referencia."
+      },
+      {
+        "title": "Belleza y vida cotidiana",
+        "text": "Productos y momentos personales que acompañan su actividad como creadora."
+      }
+    ],
+    "editorialNote": "Su trabajo como maquilladora está documentado. Una técnica mostrada en otro rostro requiere adaptación; las recomendaciones de cosméticos no acreditan indicaciones médicas.",
+    "reviewLimitations": [
+      "Se leyeron descripciones indexadas en Urlebird y fuentes biográficas. Las fechas relativas del espejo no son prueba suficiente de publicación reciente; no se vieron diez videos completos ni se auditó el periodo de 90 días."
+    ]
+  },
+  "sofiacuculo": {
+    "slug": "sofia-cuculo",
+    "primaryTopic": "Skincare",
+    "topics": [
+      "Skincare",
+      "Ingredientes",
+      "Reseñas"
+    ],
+    "role": "Comunicadora de belleza y cosmetóloga, según su presentación propia",
+    "countryConnection": "La base y el directorio editorial la sitúan en Argentina; no se corroboró residencia actual independiente.",
+    "cardSummary": "Guías de rutina e información sobre ingredientes y lanzamientos para ordenar el cuidado de la piel.",
+    "intro": "Sofía Cúculo se presenta como comunicadora, cosmetóloga y asesora de imagen. Su enlace propio reúne una guía de rutina de día, contenido de skincare y una selección de productos. El eje de su propuesta es explicar el cuidado de la piel y contextualizar novedades, con un espacio para consultas y colaboraciones.",
+    "why": "Su organización por rutinas puede ayudar a quien necesita entender el orden y la finalidad de los pasos antes de seguir un lanzamiento. La guía enlazada y la selección temática hacen visible ese enfoque. Conviene contrastar las recomendaciones con las necesidades de tu piel y distinguir información editorial de enlaces comerciales.",
+    "idealFor": "Quieres empezar a organizar tu rutina de día y encontrar explicaciones sobre ingredientes y novedades de cuidado facial.",
+    "whatToExpect": [
+      {
+        "title": "Guías de rutina",
+        "text": "Material para orientarte entre los pasos del cuidado de la piel."
+      },
+      {
+        "title": "Ingredientes y novedades",
+        "text": "Contenido sobre componentes y lanzamientos dentro del universo del skincare."
+      },
+      {
+        "title": "Selecciones de productos",
+        "text": "Productos de su interés y enlaces que pueden incluir códigos comerciales."
+      }
+    ],
+    "editorialNote": "Las credenciales se citan como presentación de la propia creadora, no como certificación independiente. No se le atribuye formación médica.",
+    "reviewLimitations": [
+      "Se revisó su Linktree propio y el perfil editorial de Feedspot. No se confirmaron publicaciones de los últimos 90 días ni se reprodujeron diez reels. El vínculo con Argentina requiere una comprobación primaria adicional."
+    ],
+    "pendingReason": "El vínculo país solo está respaldado por directorios; falta confirmación propia o de prensa de origen/residencia/actividad en Argentina."
+  },
+  "vicdepaes": {
+    "slug": "victoria-de-paes",
+    "primaryTopic": "Reseñas de belleza",
+    "topics": [
+      "Skincare",
+      "Perfumes",
+      "Cabello",
+      "Reseñas"
+    ],
+    "role": "Creadora de contenido de belleza",
+    "countryConnection": "Se identifica como creadora argentina en la biografía reproducida por dos directorios. Residencia actual no confirmada.",
+    "cardSummary": "Productos para piel y cabello, con preguntas que ayudan a comparar su función dentro de una rutina.",
+    "intro": "Victoria de Paes, también presentada como Vic Paes, reúne reseñas de skincare, maquillaje, fragancias y cabello. Los textos accesibles de sus publicaciones incluyen limpiadores, protectores solares y necesidades capilares. Su enfoque permite acercarse a la belleza desde la función de los productos y la experiencia de uso, con variedad de categorías.",
+    "why": "Las preguntas que plantea sobre el champú o el gel de limpieza pueden ayudarte a expresar qué buscas en un cosmético antes de comprarlo. En vez de mirar únicamente un nombre o un envase, el interés editorial está en relacionar cada categoría con un objetivo de cuidado y comparar opciones con ese criterio.",
+    "idealFor": "Te gusta explorar productos de varias categorías y quieres pensar en la función que cumplen antes de incorporarlos.",
+    "whatToExpect": [
+      {
+        "title": "Cuidado facial",
+        "text": "Publicaciones sobre limpieza y protección solar, junto con reseñas de productos."
+      },
+      {
+        "title": "Cabello y necesidades",
+        "text": "Preguntas sobre champús y objetivos como brillo o limpieza."
+      },
+      {
+        "title": "Fragancias y maquillaje",
+        "text": "Otras categorías que completan su propuesta de reseñas de belleza."
+      }
+    ],
+    "editorialNote": "Se recomienda su contenido como experiencia y comunicación de belleza; no se le atribuye una especialidad sanitaria.",
+    "reviewLimitations": [
+      "Se contrastaron la biografía y tres textos de publicaciones en Leewou con Modash. No se reprodujeron videos completos ni se verificó el periodo de 90 días. La fecha de los textos no permite describirlos como novedades actuales."
+    ]
+  },
+  "nanu.makeup": {
+    "slug": "nanu-schwarzkopf",
+    "primaryTopic": "Reseñas de belleza",
+    "topics": [
+      "Maquillaje",
+      "Skincare",
+      "Perfumes",
+      "Cabello"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "countryConnection": "Origen argentino documentado en su perfil biográfico; su contenido incluye productos del mercado argentino.",
+    "cardSummary": "Pruebas de maquillaje, perfumes y skincare para observar aplicación y resultados cosméticos.",
+    "intro": "Nanu Schwarzkopf, conocida por Nanu Makeup, comparte reseñas, compras y tutoriales de belleza. Combina maquillaje con cuidado de la piel, fragancias y cabello. Entre los ejemplos indexados aparecen máscaras de pestañas, labiales y protectores solares. Esa variedad la convierte en una referencia para quien disfruta comparar cosméticos y descubrir cómo se presentan al usarlos.",
+    "why": "Sus pruebas de distintas máscaras de pestañas muestran un tipo de contenido útil para fijarse en detalles de aplicación y acabado. También permite pasar de una categoría a otra sin reducir el cuidado personal a una sola tendencia. La comparación puede orientar tus preguntas, aunque el resultado sobre otra persona no garantiza el que tendrás tú.",
+    "idealFor": "Disfrutas las pruebas de maquillaje y quieres explorar perfumes o skincare desde una mirada de consumidora y maquilladora.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje en uso",
+        "text": "Demostraciones y comparaciones de productos como máscaras de pestañas y labiales."
+      },
+      {
+        "title": "Skincare y cabello",
+        "text": "Pruebas de productos y explicaciones relacionadas con el cuidado personal."
+      },
+      {
+        "title": "Fragancias y compras",
+        "text": "Reseñas de perfumes y selecciones de novedades de belleza."
+      }
+    ],
+    "editorialNote": "Su actividad como maquilladora está documentada. Las opiniones sobre productos expresan una experiencia de uso; no se interpretan como indicaciones dermatológicas.",
+    "reviewLimitations": [
+      "Se revisaron el perfil biográfico y textos de publicaciones indexadas por Socialpruf. No se reprodujeron diez videos completos ni se confirmó una secuencia completa de actividad en 90 días."
+    ]
+  },
+  "anahizambranoa": {
+    "slug": "anahi-zambrano",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Productos",
+      "Tutoriales"
+    ],
+    "role": "Creadora de belleza y estilo",
+    "countryConnection": "Boliviana de Beni; su origen y participación en actividades de belleza están documentados en entrevistas.",
+    "cardSummary": "Maquillaje y belleza cotidiana desde una creadora boliviana que comparte su aprendizaje.",
+    "intro": "Anahí Zambrano combina maquillaje, cuidado personal y estilo. En entrevistas explica que comenzó a compartir su aprendizaje a partir de tutoriales y práctica propia. Su contenido de belleza convive con viajes y vida cotidiana, por lo que interesa especialmente a quien disfruta una conversación cercana alrededor de cómo se prepara un look.",
+    "why": "Su propuesta puede acompañar a quien está aprendiendo y quiere probar sin buscar una perfección inmediata. La entrevista de El Deber describe ese paso de aprender técnicas a compartirlas con otras personas. Conviene elegir sus contenidos de maquillaje si buscas ideas prácticas y mantener separados los consejos personales de cualquier indicación profesional.",
+    "idealFor": "Quieres ideas de maquillaje y una mirada cercana al proceso de aprender, experimentar y encontrar un estilo propio.",
+    "whatToExpect": [
+      {
+        "title": "Automaquillaje",
+        "text": "Ideas y experiencias sobre técnicas que ha incorporado a su propio maquillaje."
+      },
+      {
+        "title": "Belleza y productos",
+        "text": "Contenido de cuidado personal y colaboraciones dentro de la industria cosmética."
+      },
+      {
+        "title": "Estilo cotidiano",
+        "text": "Maquillaje mezclado con moda, viajes y momentos personales."
+      }
+    ],
+    "editorialNote": "Se presenta como creadora de contenido. Las fuentes consultadas describen aprendizaje y práctica; no se le atribuye formación sanitaria.",
+    "reviewLimitations": [
+      "Se contrastó la entrevista de El Deber del 20/06/2024 con Okey y cobertura de sus redes en Unitel. No hubo acceso a diez publicaciones recientes; la cifra de 1,6 millones es histórica de 2024."
+    ]
+  },
+  "lisbethperaltamakeup": {
+    "slug": "lisbeth-peralta",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Productos"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "countryConnection": "Nació en Bolivia según la fuente biográfica; residencia actual no corroborada.",
+    "cardSummary": "Rutinas y consejos de maquillaje para explorar looks y formas de aplicación.",
+    "intro": "Lisbeth Peralta es una creadora boliviana identificada por sus rutinas de belleza y consejos de maquillaje. Su actividad se desarrolla principalmente en videos cortos, donde combina maquillaje con formatos de entretenimiento. La selección se centra en su contenido de belleza y en las ideas que puede ofrecer para experimentar con distintos looks.",
+    "why": "Puede interesarte como referencia visual para salir de un maquillaje repetido y observar otras propuestas. La documentación disponible respalda la presencia de rutinas y consejos, pero no permite evaluar una secuencia reciente completa. Por eso conviene entrar en su cuenta y elegir demostraciones que expliquen el proceso, además de fijarte en el resultado.",
+    "idealFor": "Buscas inspiración de maquillaje en video corto y te interesa descubrir creadoras de origen boliviano.",
+    "whatToExpect": [
+      {
+        "title": "Rutinas de belleza",
+        "text": "Videos centrados en maquillaje y preparación de looks."
+      },
+      {
+        "title": "Consejos de aplicación",
+        "text": "Recursos de maquillaje presentados en formatos breves."
+      },
+      {
+        "title": "Entretenimiento",
+        "text": "Contenido personal y tendencias que acompañan las publicaciones de belleza."
+      }
+    ],
+    "editorialNote": "Su actividad como maquilladora está descrita en fuentes biográficas. No se le atribuyen credenciales médicas; las cifras de seguidores consultadas son contradictorias.",
+    "reviewLimitations": [
+      "No se reprodujeron diez publicaciones ni se acreditó actividad de los últimos 90 días. Famous Birthdays habla de más de 1,4 millones sin fecha y Crevideo registra 964.300 el 22/06/2026; se conserva esta lectura fechada.",
+      "El retrato genérico recuperado de la fuente fue descartado. Hace falta una fotografía real individual con procedencia clara."
+    ]
+  },
+  "gabyzegarra_gz": {
+    "slug": "gabriela-zegarra",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Productos",
+      "Tutoriales"
+    ],
+    "role": "Maquilladora, presentadora y creadora de contenido",
+    "countryConnection": "Originaria de Santa Cruz, Bolivia, según el perfil de Sociales Bolivia.",
+    "cardSummary": "Maquillaje, belleza y experiencia frente a cámara desde Santa Cruz de la Sierra.",
+    "intro": "Gabriela Zegarra combina su trayectoria como presentadora con el maquillaje y la creación de contenido de belleza. Las fuentes consultadas documentan su actividad en Bolivia y su presencia en Instagram. Es un perfil que reúne productos, imagen personal y vida cotidiana, con la perspectiva de alguien cuyo trabajo también transcurre frente a las cámaras.",
+    "why": "Puede aportar referencias para pensar el maquillaje como parte de una imagen completa. Su vínculo profesional con esa actividad permite explorar looks y productos desde un contexto distinto al de una reseña aislada. La selección no implica que todas sus publicaciones sean didácticas: su contenido de belleza comparte espacio con entretenimiento y vida personal.",
+    "idealFor": "Quieres referencias de maquillaje y belleza vinculadas al entorno boliviano y disfrutas perfiles que combinan varias facetas profesionales.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje e imagen",
+        "text": "Contenido relacionado con su trabajo de maquillaje y su presentación pública."
+      },
+      {
+        "title": "Productos de belleza",
+        "text": "Cosméticos y colaboraciones dentro de una propuesta más amplia de estilo de vida."
+      },
+      {
+        "title": "Detrás de cámara",
+        "text": "Momentos de su actividad como presentadora y creadora."
+      }
+    ],
+    "editorialNote": "La fuente periodística la identifica como artista de maquillaje y presentadora. No se infiere formación médica ni se convierte una colaboración comercial en una garantía de producto.",
+    "reviewLimitations": [
+      "Se revisó el perfil de Sociales Bolivia y la cuenta documentada en Hafi. No se pudo observar una muestra de diez publicaciones ni auditar 90 días. El conteo se mantiene fechado el 24/10/2026."
+    ]
+  },
+  "ivannar2s": {
+    "slug": "ivanna-saldana",
+    "primaryTopic": "Maquillaje artístico",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Transformaciones"
+    ],
+    "role": "Maquilladora y creadora de contenido artístico",
+    "countryConnection": "Boliviana de Santa Cruz; su identidad y vínculo cultural se documentan en Unitel y El Deber.",
+    "cardSummary": "El rostro como lienzo: transformaciones que conectan pintura, maquillaje y referencias culturales.",
+    "intro": "Ivanna Saldaña trabaja el maquillaje como una forma de pintura sobre el rostro y el cuerpo. En entrevistas explica el proceso de diseñar personajes, paisajes y composiciones vinculadas a Bolivia. Su propuesta se aproxima al maquillaje artístico: más que una rutina rápida, ofrece una referencia de color, detalle y transformación.",
+    "why": "Es una buena candidata para ampliar tu repertorio visual si disfrutas el lado creativo de la belleza. Los trabajos descritos por Unitel y El Deber muestran cómo traduce referencias culturales a imágenes sobre la piel. Observar esa construcción puede inspirar una caracterización, una combinación de colores o una manera distinta de abordar un proyecto de maquillaje.",
+    "idealFor": "Te interesa la caracterización, la pintura corporal o el maquillaje que funciona como expresión artística y cultural.",
+    "whatToExpect": [
+      {
+        "title": "Transformaciones",
+        "text": "Composiciones que cambian el rostro mediante dibujo, color y maquillaje."
+      },
+      {
+        "title": "Referencias bolivianas",
+        "text": "Trabajos inspirados en símbolos, paisajes y celebraciones de su país."
+      },
+      {
+        "title": "Proceso creativo",
+        "text": "Explicaciones y fragmentos del trabajo que hay detrás de una imagen final."
+      }
+    ],
+    "editorialNote": "Se recomienda como contenido artístico. Su título en otra disciplina no se utiliza para atribuir autoridad dermatológica ni para validar cosméticos.",
+    "reviewLimitations": [
+      "Se revisaron entrevistas de 2023 y el reto Asoka recogido por Unitel en 2024. No se reprodujeron diez videos actuales ni se confirmó toda la actividad de 90 días. El retrato debe identificar a Ivanna y no sustituirse por una composición de varias creadoras."
+    ]
+  },
+  "briyitmichelmakeup": {
+    "slug": "briyit-michel",
+    "primaryTopic": "Maquillaje artístico",
+    "topics": [
+      "Maquillaje",
+      "Transformaciones",
+      "Tutoriales"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "countryConnection": "La publicación de su reto Asoka se identifica con Bolivia y Santa Cruz; Unitel la incluye entre maquilladoras bolivianas.",
+    "cardSummary": "Caracterizaciones y transiciones de maquillaje para descubrir el trabajo detrás de un look elaborado.",
+    "intro": "Briyit Michel aparece en la cobertura de Unitel sobre maquilladoras bolivianas que realizaron el reto Asoka. Su propuesta combina maquillaje y transiciones para construir una caracterización. La evidencia consultada permite reconocer ese interés artístico, aunque todavía falta una muestra reciente suficientemente amplia para describir con precisión toda su actividad.",
+    "why": "El ejemplo documentado muestra el cuidado que requiere coordinar maquillaje, vestuario y edición. Puede interesarte si quieres entender una transformación como proyecto completo y buscar inspiración para una caracterización. La ficha se apoya en ese trabajo concreto y evita extenderlo a técnicas o resultados que no se pudieron revisar.",
+    "idealFor": "Disfrutas el maquillaje de transformación y quieres referencias bolivianas para proyectos creativos.",
+    "whatToExpect": [
+      {
+        "title": "Caracterización",
+        "text": "Looks elaborados inspirados en retos y referencias visuales."
+      },
+      {
+        "title": "Transiciones",
+        "text": "Maquillaje combinado con edición para presentar distintas etapas de un resultado."
+      },
+      {
+        "title": "Trabajo de producción",
+        "text": "Contenido donde el vestuario y la puesta en escena forman parte de la propuesta."
+      }
+    ],
+    "editorialNote": "La evidencia respalda su actividad como maquilladora, no una especialidad sanitaria. El alcance de un video no equivale al número de seguidores.",
+    "reviewLimitations": [
+      "Se revisó la publicación de Unitel de mayo de 2024. No hubo muestra accesible de diez videos ni confirmación de actividad de 90 días.",
+      "La cifra de 126.600 procede de una analítica de música sin fecha de medición. Falta retrato individual: la imagen principal de Unitel reúne varias personas y fue descartada."
+    ]
+  }
+}

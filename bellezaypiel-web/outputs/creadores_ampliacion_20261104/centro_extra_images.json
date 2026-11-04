@@ -1,0 +1,38 @@
+{
+  "sherry-maldonado": {
+    "source": "https://www.tunota.com/entretenimiento/sherry-maldonado-la-talentosa-hondurena-que-paso-de-estudiar-arte-dramatico-a-triunfar-en-las-redes-sociales",
+    "og": [
+      "https://www.tunota.com/wp-content/uploads/2021/10/principal_sherry_maldonado.jpg"
+    ]
+  },
+  "iris-beilin": {
+    "source": "https://www.hola.com/us/latinapowerhouse/20210915g2ccvwm11d/irishcel-beilin/",
+    "og": [
+      "https://www.hola.com/us/horizon/landscape/1200/9b8f2d91f8b7-iris-beilin.jpg"
+    ]
+  },
+  "ester-tania": {
+    "source": "https://wearemitu.com/wearemitu/culture/ester-tania-on-self-love-and-dressing-for-dopamine-i-call-myself-a-colorphile/",
+    "og": [
+      "https://d18ufwot1963hr.cloudfront.net/wp-content-production/uploads/2022/09/Ester-HERO.png",
+      "1200",
+      "650",
+      "image/png"
+    ]
+  },
+  "franz-munoz": {
+    "source": "https://www.vostv.com.ni/reportajes/28454-maquillista-nicaraguense-lanza-su-propia-linea-de/",
+    "og": [
+      "http://www.vostv.com.ni/media/news/ddb403d6b38c11eda46e567103a612d1.jpeg"
+    ]
+  },
+  "angel-merino": {
+    "error": "HTTPSConnectionPool(host='diarioelsalvador.com', port=443): Read timed out. (read timeout=25)"
+  },
+  "july-escobar": {
+    "source": "https://www.elsalvador.com/h-entretenimiento/h-viral-entretenimiento/july-escobar-maquillista-salvadorena-en-estados-unidos/976295/2022/",
+    "og": [
+      "https://cdn-pro.elsalvador.com/wp-content/uploads/2022/07/portada-.jpg"
+    ]
+  }
+}

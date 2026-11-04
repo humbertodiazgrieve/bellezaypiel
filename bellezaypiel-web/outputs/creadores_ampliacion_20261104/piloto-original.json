@@ -1,0 +1,440 @@
+[
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "nicolle-chang",
+    "name": "Nicolle Chang",
+    "country": "Perú",
+    "countrySlug": "peru",
+    "slug": "nicolle-chang",
+    "path": "/creadores/peru/nicolle-chang/",
+    "countryConnection": "Maquilladora peruana con estudio y actividad profesional en Lima.",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Reseñas",
+      "Novias"
+    ],
+    "role": "Maquilladora profesional y creadora de contenido",
+    "cardSummary": "Técnicas de maquillaje, looks de ocasión y pruebas de productos desde su experiencia como maquilladora en Lima.",
+    "intro": "Nicolle Chang combina el trabajo de maquilladora en Lima con tutoriales, consejos de aplicación y pruebas de productos. En sus redes muestra looks terminados, procesos de maquillaje y propuestas para ocasiones especiales. Su estudio también trabaja maquillaje social y de novias. El interés de su perfil está en conectar una técnica concreta con el resultado que busca quien se maquilla.",
+    "why": "Puede ayudarte a encontrar ideas para un evento y a entender cómo se construye un look. Los ejemplos accesibles incluyen maquillaje de ojos, fijadores y pruebas de productos de catálogo o de marcas peruanas. Esa mezcla permite mirar tanto la aplicación como el acabado, y comparar lo que te atrae de una tendencia antes de intentar adaptarla a tu rostro.",
+    "idealFor": "Quieres aprender técnicas de maquillaje, explorar looks para una ocasión especial o descubrir productos que aparecen en el mercado peruano, con demostraciones que te ayuden a visualizar el resultado.",
+    "whatToExpect": [
+      {
+        "title": "Técnicas y acabados",
+        "text": "Consejos de aplicación, maquillaje de ojos y ejemplos de looks completos."
+      },
+      {
+        "title": "Productos puestos a prueba",
+        "text": "Demostraciones de maquillaje y herramientas, incluidas propuestas de catálogo y marcas peruanas."
+      },
+      {
+        "title": "Maquillaje para ocasiones",
+        "text": "Referencias de maquillaje social y de novias vinculadas a su práctica profesional."
+      }
+    ],
+    "editorialNote": "Su actividad como maquilladora profesional está documentada en su web y en prensa. Las pruebas de productos muestran su experiencia de uso; no constituyen una evaluación dermatológica.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "nicollechangc",
+        "url": "https://www.instagram.com/nicollechangc/",
+        "followers": null,
+        "asOf": "Sin lectura actual consistente; consulta 24/10/2026",
+        "source": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+      },
+      {
+        "network": "TikTok",
+        "handle": "nicollechangc",
+        "url": "https://www.tiktok.com/@nicollechangc",
+        "followers": 2200000,
+        "asOf": "Más de 2,2 millones; fuente sin fecha de medición, consulta 24/10/2026",
+        "source": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nicolle Chang Makeup: estudio, rol y retrato",
+        "url": "https://nicollechang.lat/"
+      },
+      {
+        "title": "Nicolle Chang: de publicista a makeup artist — OJO, 23/10/2023",
+        "url": "https://ojo.pe/mujer/nicolle-chang-de-publicista-a-makeup-artist-noticia/"
+      },
+      {
+        "title": "Perfil y cuentas de Nicolle Chang — Famous Birthdays",
+        "url": "https://www.famousbirthdays.com/people/nicolle-chang.html"
+      },
+      {
+        "title": "Publicaciones de TikTok indexadas — Urlebird",
+        "url": "https://urlebird.com/user/nicollechangc/"
+      }
+    ],
+    "reviewLimitations": [
+      "Instagram no pudo abrirse directamente. No se revisaron diez publicaciones en la plataforma ni se confirmó exhaustivamente la actividad de los últimos 90 días.",
+      "Se leyeron títulos y descripciones indexadas de publicaciones en Urlebird, no se reprodujeron los videos completos. La búsqueda y la página abierta devolvieron snapshots distintos, sin fechas absolutas fiables.",
+      "No se publica contador Instagram: la web propia declara +80K y la base secundaria 391.6K, sin fechas comparables. TikTok se conserva como umbral aproximado de una fuente biográfica sin fecha."
+    ],
+    "image": {
+      "src": "/images/creadores/nicolle-chang.jpg",
+      "url": "https://assets.cdn.filesafe.space/my65i5sJxC6MR3CzxSOc/media/6aad80674091fa65e665fb34.jpg",
+      "sourceUrl": "https://nicollechang.lat/",
+      "credit": "Nicolle Chang Makeup · imagen de su sitio oficial; autor fotográfico no indicado",
+      "alt": "Nicolle Chang con maquillaje de ojos y una prenda negra."
+    }
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "gabriel-aedo",
+    "name": "Dr. Gabriel Aedo",
+    "country": "Chile",
+    "countrySlug": "chile",
+    "slug": "gabriel-aedo",
+    "path": "/creadores/chile/gabriel-aedo/",
+    "countryConnection": "Dermatólogo chileno con consulta en Santiago.",
+    "primaryTopic": "Skincare",
+    "topics": [
+      "Skincare",
+      "Dermatología",
+      "Cabello",
+      "Productos"
+    ],
+    "role": "Dermatólogo y tricólogo",
+    "cardSummary": "Explicaciones sobre piel, pelo e ingredientes para poner en contexto las rutinas y los productos virales.",
+    "intro": "Gabriel Aedo es dermatólogo y tricólogo en Chile. Su contenido aborda el cuidado de la piel, el pelo y las uñas mediante explicaciones sobre productos, ingredientes y hábitos. Parte de preguntas cotidianas y de cosméticos conocidos para explicar qué conviene considerar según cada caso. Su perfil resulta útil para introducir una mirada profesional en una conversación dominada por tendencias.",
+    "why": "Aporta contexto al momento de evaluar una recomendación viral. La evidencia consultada recoge explicaciones sobre hidratantes y sobre cómo valorar productos con activos, atendiendo al tipo de piel y a sus limitaciones. Seguir esa lógica puede ayudarte a formular mejores preguntas y a distinguir entre una demostración atractiva y una recomendación que necesita considerar tus circunstancias personales.",
+    "idealFor": "Buscas comprender mejor los ingredientes y los hábitos de cuidado de la piel o el cabello, y quieres una explicación dermatológica antes de incorporar productos a tu rutina.",
+    "whatToExpect": [
+      {
+        "title": "Productos bajo la lupa",
+        "text": "Explicaciones sobre cosméticos conocidos, su función y los casos en que pueden no ser adecuados."
+      },
+      {
+        "title": "Ingredientes con contexto",
+        "text": "Contenido educativo sobre activos y aspectos que conviene considerar al incorporarlos a una rutina."
+      },
+      {
+        "title": "Piel y cabello",
+        "text": "Preguntas frecuentes sobre cuidado cutáneo y capilar desde su actividad dermatológica."
+      }
+    ],
+    "editorialNote": "Su condición de dermatólogo y tricólogo está corroborada por su presentación profesional y entrevistas. El contenido educativo de redes no permite diagnosticar tu caso ni sustituye una consulta individual.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "dermaedo",
+        "url": "https://www.instagram.com/dermaedo/",
+        "followers": 1510916,
+        "asOf": "13/10/2026; fuente secundaria",
+        "source": "https://hypeauditor.com/es/instagram/dermaedo/"
+      },
+      {
+        "network": "TikTok",
+        "handle": "doctorgabrielaedo",
+        "url": "https://www.tiktok.com/@doctorgabrielaedo",
+        "followers": 1400000,
+        "asOf": "Casi 1,4 millones; prensa de octubre 2026",
+        "source": "https://www.cronista.com/informacion-gral/gabriel-aedo-dermatologo-sobre-la-crema-nivea-azul-no-te-la-recomiendo-usar-en-el-rostro-si/"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Doctor Gabriel Aedo: presentación profesional y redes",
+        "url": "https://linktr.ee/dermaedo"
+      },
+      {
+        "title": "Perfil de Instagram — HypeAuditor",
+        "url": "https://hypeauditor.com/es/instagram/dermaedo/"
+      },
+      {
+        "title": "Explicación sobre hidratantes y cuentas sociales — El Cronista, octubre 2026",
+        "url": "https://www.cronista.com/informacion-gral/gabriel-aedo-dermatologo-sobre-la-crema-nivea-azul-no-te-la-recomiendo-usar-en-el-rostro-si/"
+      },
+      {
+        "title": "Entrevista sobre su divulgación dermatológica — Página 7, 23/09/2025",
+        "url": "https://www.pagina7.cl/entrevistas/gabriel-aedo-el-dermatologo-viral-en-redes-y-nominado-a-los-premios-cordillera-es-un-honor/"
+      },
+      {
+        "title": "Contenido sobre retinol recogido por 24 Horas, 08/06/2026",
+        "url": "https://www.24horas.cl/24horas/site/artic/20260608/pagspar/20260608121422_general_escroll.html"
+      }
+    ],
+    "reviewLimitations": [
+      "No se reprodujeron diez publicaciones recientes en Instagram o TikTok. La revisión temática se apoya en su presentación profesional y contenido reproducido en prensa.",
+      "La noticia de octubre permite documentar una referencia reciente; no se auditó toda la actividad de los últimos 90 días.",
+      "Los seguidores proceden de terceros. El dato TikTok es una aproximación ligeramente superior a la expresión 'casi 1,4 millones' de la fuente."
+    ],
+    "image": {
+      "src": "/images/creadores/gabriel-aedo.jpg",
+      "url": "https://ugc.production.linktr.ee/15306a5d-c161-4063-83e8-f44892275896_rkczTOQZz1QztDEqRlwxgLcL9ZhFq2fRA0zXhohvJlnqof8d8JZ-Ma4JbukbtGyBxUjEGj-Tt7I-s900-c-k-c0x00ffffff-no-.jpeg",
+      "sourceUrl": "https://linktr.ee/dermaedo",
+      "credit": "Dr. Gabriel Aedo · retrato de su Linktree oficial; autor fotográfico no indicado",
+      "alt": "Gabriel Aedo con gafas y bata blanca."
+    }
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "rosy-mcmichael",
+    "name": "Rosy McMichael",
+    "country": "México",
+    "countrySlug": "mexico",
+    "slug": "rosy-mcmichael",
+    "path": "/creadores/mexico/rosy-mcmichael/",
+    "countryConnection": "De familia mexicana y criada en Tamaulipas; nació en Brownsville, Texas, y reside en Estados Unidos. México es la vinculación editorial, no su lugar de nacimiento.",
+    "primaryTopic": "Reseñas de maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Reseñas",
+      "Comparativas",
+      "Tutoriales"
+    ],
+    "role": "Maquilladora y creadora de contenido de belleza",
+    "cardSummary": "Reseñas y comparativas de maquillaje para observar fórmulas, acabados y formas de aplicación antes de elegir.",
+    "intro": "Rosy McMichael se especializa en reseñas, tutoriales y novedades de maquillaje en español. Sus contenidos combinan pruebas de productos, comparaciones entre fórmulas y compras de belleza. Tiene formación en maquillaje y experiencia como maquilladora. Creció en Tamaulipas y mantiene un vínculo con México, aunque nació en Texas y desarrolla su actividad desde Estados Unidos.",
+    "why": "Su enfoque puede servirte para observar qué cambia entre dos productos y qué aspectos revisar antes de comprar. Entre los ejemplos accesibles hay una comparación de versiones de un polvo facial y una prueba de base que describe cobertura y acabado. El valor está en aprender a mirar esos detalles y contrastarlos con tus preferencias, sin asumir que obtendrás exactamente el mismo resultado.",
+    "idealFor": "Disfrutas comparar maquillaje, quieres entender diferencias de cobertura y acabado, o buscas tutoriales y novedades explicadas en español antes de decidir qué productos merecen tu atención.",
+    "whatToExpect": [
+      {
+        "title": "Pruebas y primeras impresiones",
+        "text": "Demostraciones de productos nuevos y comentarios sobre aplicación, cobertura o acabado."
+      },
+      {
+        "title": "Comparativas de fórmulas",
+        "text": "Contenido que contrasta productos o versiones para observar diferencias relevantes al maquillarse."
+      },
+      {
+        "title": "Tutoriales y compras de belleza",
+        "text": "Looks, novedades y selecciones de productos que amplían las ideas para tu neceser."
+      }
+    ],
+    "editorialNote": "Su formación y experiencia en maquillaje están documentadas en entrevistas. Las reseñas son valoraciones de uso, no ensayos clínicos. También tiene colaboraciones con marcas, un contexto a considerar al valorar cada recomendación.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "rosymcmichael",
+        "url": "https://www.instagram.com/rosymcmichael/",
+        "followers": 2439416,
+        "asOf": "Consulta 24/10/2026; fuente sin fecha exacta de medición",
+        "source": "https://socialblade.com/instagram/user/rosymcmichael"
+      },
+      {
+        "network": "TikTok",
+        "handle": "rosymcmichael",
+        "url": "https://www.tiktok.com/@rosymcmichael",
+        "followers": null,
+        "asOf": "Cuenta enlazada desde su YouTube; sin conteo corroborado",
+        "source": "https://www.youtube.com/watch?v=kIt8022iMVs"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Canal propio: descripción con enlaces a Instagram y TikTok, video del 17/07/2026",
+        "url": "https://www.youtube.com/watch?v=kIt8022iMVs"
+      },
+      {
+        "title": "Entrevista: formación y contenido de belleza — Martha Debayle",
+        "url": "https://www.marthadebayle.com/radio/rosy-mcmichael-mundo-de-la-belleza/"
+      },
+      {
+        "title": "Vínculo con Tamaulipas y residencia en Estados Unidos — Milenio",
+        "url": "https://www.milenio.com/virales/rosy-mcmichael-lanzara-coleccion-maquillaje-inspirada-en-tamaulipas"
+      },
+      {
+        "title": "Publicaciones de maquillaje archivadas en junio-julio 2025 — SocialAuditor",
+        "url": "https://socialauditor.io/profile/rosymcmichael"
+      },
+      {
+        "title": "Seguidores de Instagram — Social Blade",
+        "url": "https://socialblade.com/instagram/user/rosymcmichael"
+      },
+      {
+        "title": "Rosy McMichael, la estrella del maquillaje — Univision; origen del retrato",
+        "url": "https://www.univision.com/shows/nuestra-belleza-latina/rosy-mcmichael-la-estrella-del-maquillaje"
+      }
+    ],
+    "reviewLimitations": [
+      "Su sitio propio devolvió errores de acceso. Instagram no pudo abrirse directamente; no se revisaron diez publicaciones actuales.",
+      "Los ejemplos concretos de comparación MAC y prueba de base proceden de textos archivados fechados en junio de 2025. Se usan para describir formatos, no para afirmar novedades actuales.",
+      "El video de su canal propio del 17/07/2026 confirma cuentas sociales y continuidad del canal, pero cae fuera del periodo de 90 días anterior a esta revisión.",
+      "El contador Instagram carece de fecha exacta y difiere de otras fuentes secundarias; no debe describirse como contador en vivo. TikTok se deja sin cifra."
+    ],
+    "image": {
+      "src": "/images/creadores/rosy-mcmichael.jpg",
+      "url": "https://st1.uvnimg.com/e1/26/304903eb42a2a738cbb5df73992c/rosymcmichael-lista.jpg",
+      "sourceUrl": "https://www.univision.com/shows/nuestra-belleza-latina/rosy-mcmichael-la-estrella-del-maquillaje",
+      "credit": "Cortesía / Rosy McMichael, según crédito publicado por Univision",
+      "alt": "Rosy McMichael sonriendo ante un fondo rosa."
+    }
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "roccibella",
+    "name": "Roccibella",
+    "country": "Venezuela",
+    "countrySlug": "venezuela",
+    "slug": "roccibella",
+    "path": "/creadores/venezuela/roccibella/",
+    "countryConnection": "Roccibel Volpicella es venezolana y desarrolla su actividad en Estados Unidos.",
+    "primaryTopic": "K-beauty",
+    "topics": [
+      "Skincare",
+      "K-beauty",
+      "Maquillaje",
+      "Productos"
+    ],
+    "role": "Creadora de belleza y fundadora de una marca de skincare",
+    "cardSummary": "Demostraciones de cosmética coreana y maquillaje, con una mirada de creadora y emprendedora de skincare.",
+    "intro": "Roccibella, nombre público de Roccibel Volpicella, es una creadora venezolana dedicada al maquillaje y al cuidado de la piel, con énfasis en cosmética coreana. Publica demostraciones, rutinas y contenido sobre productos, y también comparte el desarrollo de su marca Zenttu. Su actividad combina la explicación para consumidoras con colaboraciones comerciales y su trabajo como emprendedora.",
+    "why": "Es una puerta de entrada para reconocer formatos y categorías de K-beauty que quizá aún no conoces. La muestra accesible incluye rutinas, productos de maquillaje coreano y una vuelta a los tutoriales. Su contenido permite identificar qué te interesa investigar después; conviene mirar cada demostración junto con su contexto comercial y las necesidades de tu propia piel.",
+    "idealFor": "Te interesa explorar cosmética coreana, conocer formatos de maquillaje o skincare y ver demostraciones antes de investigar ingredientes, uso y disponibilidad de un producto.",
+    "whatToExpect": [
+      {
+        "title": "Cosmética coreana",
+        "text": "Presentaciones y demostraciones de productos de K-beauty, desde maquillaje hasta cuidado facial."
+      },
+      {
+        "title": "Rutinas y aplicación",
+        "text": "Contenido sobre cómo incorpora productos a su cuidado personal y cómo los muestra en cámara."
+      },
+      {
+        "title": "Maquillaje y emprendimiento",
+        "text": "Tutoriales y escenas del desarrollo de su marca, junto con campañas y lanzamientos."
+      }
+    ],
+    "editorialNote": "La ficha recomienda su contenido de belleza, no acredita una especialidad sanitaria. Es fundadora de Zenttu y realiza colaboraciones comerciales; las demostraciones y opiniones deben interpretarse con ese contexto.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "roccibella",
+        "url": "https://www.instagram.com/roccibella/",
+        "followers": 3100000,
+        "asOf": "Fuente secundaria sin fecha del contador; consulta 24/10/2026",
+        "source": "https://app.fohr.co/creators/roccibella"
+      },
+      {
+        "network": "TikTok",
+        "handle": "roccibella",
+        "url": "https://www.tiktok.com/@roccibella",
+        "followers": 4000000,
+        "asOf": "Fuente secundaria sin fecha del contador; consulta 24/10/2026",
+        "source": "https://app.fohr.co/creators/roccibella"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sitio propio: contenido, colaboraciones y retrato",
+        "url": "https://roccibella.com/"
+      },
+      {
+        "title": "Mi historia — Roccibella",
+        "url": "https://roccibella.com/pages/mi-historia"
+      },
+      {
+        "title": "Cuentas y muestra fechada de publicaciones — Fohr",
+        "url": "https://app.fohr.co/creators/roccibella"
+      },
+      {
+        "title": "Origen venezolano y actividad en Estados Unidos — TN, 09/05/2026",
+        "url": "https://tn.com.ar/estilo/historias/2026/05/09/roccibella-la-venezolana-que-vendia-comida-en-la-calle-y-hoy-es-lider-de-una-marca-de-beauty-coreana/"
+      }
+    ],
+    "reviewLimitations": [
+      "Se revisaron los textos de cinco publicaciones expuestas por Fohr, fechadas el 22/09, 26/09, 01/10, 22/10 y 23/10/2026; no diez publicaciones ni videos completos.",
+      "La muestra permite acreditar actividad dentro de 90 días, pero no constituye auditoría completa de ese periodo.",
+      "Fohr muestra 3.1M Instagram y 4M TikTok sin fecha exacta del contador. La comunidad +2.4M de la web propia no identifica plataforma ni periodo y no se usa como audiencia agregada."
+    ],
+    "image": {
+      "src": "/images/creadores/roccibella.png",
+      "url": "https://cdn.shopify.com/s/files/1/0756/3971/8061/files/ROCCIBELLA_SHOOTING28914_1_1.png?v=1779904844&width=1600",
+      "sourceUrl": "https://roccibella.com/",
+      "credit": "Roccibella · imagen de su sitio oficial; autor fotográfico no indicado",
+      "alt": "Roccibella sentada en un sillón ante una pared gris."
+    }
+  },
+  {
+    "reviewedAt": "2026-10-24",
+    "id": "doralys-britto",
+    "name": "Doralys Britto",
+    "country": "República Dominicana",
+    "countrySlug": "republica-dominicana",
+    "slug": "doralys-britto",
+    "path": "/creadores/republica-dominicana/doralys-britto/",
+    "countryConnection": "Nació en Santo Domingo, República Dominicana, y reside en Los Ángeles, Estados Unidos.",
+    "primaryTopic": "Cabello y belleza",
+    "topics": [
+      "Cabello",
+      "Belleza",
+      "Rizos",
+      "Autocuidado"
+    ],
+    "role": "Creadora de belleza y estilo de vida",
+    "cardSummary": "Cabello natural, belleza y experiencia afrolatina para ampliar tus referencias de cuidado y expresión personal.",
+    "intro": "Doralys Britto es una creadora dominicana radicada en Los Ángeles. Su contenido relaciona belleza, cabello natural, identidad y autocuidado desde su experiencia como mujer afrolatina. En su web destaca su historia con los rizos, rutinas personales y reflexiones sobre la representación. Publica en español e inglés y combina consejos de belleza con conversaciones sobre la relación con la propia imagen.",
+    "why": "Aporta referencias para quien busca reconocer su cabello y su identidad en el contenido de belleza. Los materiales destacados en su web recorren su transición capilar y sus hábitos de cuidado. Puede interesarte tanto por las ideas prácticas como por la conversación que abre sobre textura, autoimagen y decisiones personales, sin convertir una experiencia individual en una receta universal.",
+    "idealFor": "Buscas contenido sobre cabello natural y rizos, valoras la representación afrolatina y quieres explorar ideas de belleza y autocuidado conectadas con la identidad y la experiencia personal.",
+    "whatToExpect": [
+      {
+        "title": "Historia y cuidado del cabello",
+        "text": "Experiencias con el cabello natural, la transición capilar y el aprendizaje sobre sus rizos."
+      },
+      {
+        "title": "Rutinas de belleza",
+        "text": "Hábitos y productos presentados desde su experiencia cotidiana, junto con colaboraciones de marca."
+      },
+      {
+        "title": "Identidad y autoimagen",
+        "text": "Conversaciones sobre representación, confianza y expresión personal dentro del mundo de la belleza."
+      }
+    ],
+    "editorialNote": "Su propuesta se basa en experiencia personal y comunicación de belleza. No se atribuye formación médica ni una especialidad sanitaria. Las recomendaciones de cuidado y productos pueden incluir colaboraciones comerciales.",
+    "socials": [
+      {
+        "network": "Instagram",
+        "handle": "doralysbritto",
+        "url": "https://www.instagram.com/doralysbritto/",
+        "followers": 700000,
+        "asOf": "Cifra autodeclarada en sitio oficial sin fecha de medición; consulta 24/10/2026",
+        "source": "https://www.doralysbritto.com/"
+      },
+      {
+        "network": "TikTok",
+        "handle": "doralysbritto",
+        "url": "https://www.tiktok.com/@doralysbritto",
+        "followers": null,
+        "asOf": "Cuenta enlazada en Linktree propio; sin contador corroborado",
+        "source": "https://linktr.ee/doralysbritto"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sitio oficial: temática, residencia, cifra Instagram y retratos",
+        "url": "https://www.doralysbritto.com/"
+      },
+      {
+        "title": "Biografía propia: origen en Santo Domingo",
+        "url": "https://www.doralysbritto.com/about"
+      },
+      {
+        "title": "Linktree propio: cuentas Instagram y TikTok",
+        "url": "https://linktr.ee/doralysbritto"
+      },
+      {
+        "title": "Entrevista sobre belleza y amor propio — Pandora",
+        "url": "https://revistapandora.com.do/bureo-local/gente/entrevistas/doralys-brito/"
+      }
+    ],
+    "reviewLimitations": [
+      "Se revisaron la biografía y los materiales destacados en su sitio propio. No se reprodujeron diez publicaciones de Instagram/TikTok.",
+      "Los destacados sobre transición capilar y rutinas no muestran fechas que permitan confirmar actividad en los últimos 90 días. No se afirma una frecuencia de publicación actual.",
+      "Los 700K Instagram son autodeclarados sin fecha. No se presenta la cifra de comunidad de todas las plataformas como personas únicas ni se inventa contador TikTok."
+    ],
+    "image": {
+      "src": "/images/creadores/doralys-britto.jpg",
+      "url": "https://cdn.prod.website-files.com/62c5cac94a176efcb2eb32e4/62ea0ed6a0f502d95420e61a_Doralys%20Britto_9.jpg",
+      "sourceUrl": "https://www.doralysbritto.com/",
+      "credit": "Doralys Britto · imagen de su sitio oficial; autor fotográfico no indicado",
+      "alt": "Doralys Britto con un turbante morado y vestido naranja."
+    }
+  }
+]

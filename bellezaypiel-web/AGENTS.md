@@ -27,7 +27,7 @@ The established project agent profiles, requested models, responsibilities, hand
 
 ## Creadores de belleza
 
-La sección `/creadores/` usa el mismo Layout, Header, Footer y variables visuales del sitio. El piloto contiene cinco personas; no ampliar hasta recibir el visto bueno del usuario. Las fichas canónicas incluyen país: `/creadores/{pais}/{creador}/`. Datos, fuentes y créditos están en `src/data/creadores.json`; retratos locales en `public/images/creadores/`.
+La sección `/creadores/` usa el mismo Layout, Header, Footer y variables visuales del sitio. El piloto de cinco personas fue aprobado por el usuario el 4 de noviembre de 2026, quien autorizó ampliar el resto de la base latinoamericana. Las fichas canónicas incluyen país: `/creadores/{pais}/{creador}/`. Datos, fuentes y créditos están en `src/data/creadores.json`; retratos locales en `public/images/creadores/`.
 
 Para investigar, redactar o actualizar fichas, delegar al mismo agente recurrente `curador_creadores`, que conserva la responsabilidad de investigación y redacción. Cargar [su perfil](docs/agentes/curador-creadores.md). La integración no debe inventar ni reemplazar afirmaciones investigadas. Las limitaciones de acceso a plataformas y los contadores históricos deben mantenerse explícitos.
 

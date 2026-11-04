@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, minimum-scale=1.0">
+	
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.8 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>One-On-One With Mariale - L&#039;Etage Magazine</title>
+	<link rel="canonical" href="https://letagemagazine.com/one-on-one-with-mariale/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="One-On-One With Mariale - L&#039;Etage Magazine" />
+	<meta property="og:description" content="With nearly three million followers on social media and obtaining major collaborations with elite beauty brands such as Maybelline, CoverGirl, MAC Cosmetics, and Pantene, just to name a few, it is needless to say that Mariale Marrero is taking the beauty world by storm. The native Venezuelan first sought YouTube as a way to connect with other like-minded individuals and represent Latinas in the beauty spectrum of social media, yet her initial intentions have drastically evolved since 2010. Not only [&hellip;]" />
+	<meta property="og:url" content="https://letagemagazine.com/one-on-one-with-mariale/" />
+	<meta property="og:site_name" content="L&#039;Etage Magazine" />
+	<meta property="article:publisher" content="https://www.facebook.com/letagemagazine/" />
+	<meta property="article:published_time" content="2015-12-18T19:19:38+00:00" />
+	<meta property="article:modified_time" content="2015-12-18T20:11:11+00:00" />
+	<meta property="og:image" content="https://secureservercdn.net/166.62.112.107/xms.5c0.myftpupload.com/wp-content/uploads/2015/12/1.jpg?time=1656254183" />
+	<meta property="og:image:width" content="1156" />
+	<meta property="og:image:height" content="1031" />
+	<meta property="og:image:type" content="image/jpeg" />
+	<meta name="author" content="Orianna Serrano" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@LetageMag" />
+	<meta name="twitter:site" content="@LetageMag" />
+	<meta name="twitter:label1" content="Written by" />
+	<meta name="twitter:data1" content="Orianna Serrano" />
+	<meta name="twitter:label2" content="Est. reading time" />
+	<meta name="twitter:data2" content="6 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"Article","@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#article","isPartOf":{"@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/"},"author":{"name":"Orianna Serrano","@id":"https:\/\/letagemagazine.com\/#\/schema\/person\/602044eee831c5d3625d99f401fd9bb4"},"headline":"One-On-One With Mariale","datePublished":"2015-12-18T19:19:38+00:00","dateModified":"2015-12-18T20:11:11+00:00","mainEntityOfPage":{"@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/"},"wordCount":1146,"commentCount":0,"publisher":{"@id":"https:\/\/letagemagazine.com\/#organization"},"image":{"@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#primaryimage"},"thumbnailUrl":"https:\/\/letagemagazine.com\/wp-content\/uploads\/2015\/12\/1.jpg","keywords":["beauty","Latina","makeup","Makeuplocalypse","Mariale","Marrero","youtuber"],"articleSection":["STYLE + BEAUTY"],"inLanguage":"en-US","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#respond"]}]},{"@type":"WebPage","@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/","url":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/","name":"One-On-One With Mariale - L&#039;Etage Magazine","isPartOf":{"@id":"https:\/\/letagemagazine.com\/#website"},"primaryImageOfPage":{"@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#primaryimage"},"image":{"@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#primaryimage"},"thumbnailUrl":"https:\/\/letagemagazine.com\/wp-content\/uploads\/2015\/12\/1.jpg","datePublished":"2015-12-18T19:19:38+00:00","dateModified":"2015-12-18T20:11:11+00:00","breadcrumb":{"@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https:\/\/letagemagazine.com\/one-on-one-with-mariale\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#primaryimage","url":"https:\/\/letagemagazine.com\/wp-content\/uploads\/2015\/12\/1.jpg","contentUrl":"https:\/\/letagemagazine.com\/wp-content\/uploads\/2015\/12\/1.jpg","width":1156,"height":1031},{"@type":"BreadcrumbList","@id":"https:\/\/letagemagazine.com\/one-on-one-with-mariale\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/letagemagazine.com\/"},{"@type":"ListItem","position":2,"name":"One-On-One With Mariale"}]},{"@type":"WebSite","@id":"https:\/\/letagemagazine.com\/#website","url":"https:\/\/letagemagazine.com\/","name":"Letage Magazine","description":"Entertainment | Magazine | Interviews | Art | Fashion | Film","publisher":{"@id":"https:\/\/letagemagazine.com\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/letagemagazine.com\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https:\/\/letagemagazine.com\/#organization","name":"Letage Magazine","url":"https:\/\/letagemagazine.com\/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/letagemagazine.com\/#\/schema\/logo\/image\/","url":"https:\/\/letagemagazine.com\/wp-content\/uploads\/2015\/12\/imageedit_5_5874430038.jpg","contentUrl":"https:\/\/letagemagazine.com\/wp-content\/uploads\/2015\/12\/imageedit_5_5874430038.jpg","width":640,"height":153,"caption":"Letage Magazine"},"image":{"@id":"https:\/\/letagemagazine.com\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/letagemagazine\/","https:\/\/x.com\/LetageMag","https:\/\/www.instagram.com\/letagemagazine\/"]},{"@type":"Person","@id":"https:\/\/letagemagazine.com\/#\/schema\/person\/602044eee831c5d3625d99f401fd9bb4","name":"Orianna Serrano","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https:\/\/secure.gravatar.com\/avatar\/e2b225112b2a72bfa741db95e422dee3f8c933e638c61b0c53b4c0d56bee5844?s=96&r=g","url":"https:\/\/secure.gravatar.com\/avatar\/e2b225112b2a72bfa741db95e422dee3f8c933e638c61b0c53b4c0d56bee5844?s=96&r=g","contentUrl":"https:\/\/secure.gravatar.com\/avatar\/e2b225112b2a72bfa741db95e422dee3f8c933e638c61b0c53b4c0d56bee5844?s=96&r=g","caption":"Orianna Serrano"},"description":"Orianna Serrano is a former pre-professional student with Miami City Ballet School, she studied in the elite ballet school for nine years. She is currently attending Miami Dade College and one day hopes to work in the fashion industry.","url":"https:\/\/letagemagazine.com\/author\/orianna\/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="L&#039;Etage Magazine &raquo; Feed" href="https://letagemagazine.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="L&#039;Etage Magazine &raquo; Comments Feed" href="https://letagemagazine.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://letagemagazine.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fletagemagazine.com%2Fone-on-one-with-mariale%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://letagemagazine.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fletagemagazine.com%2Fone-on-one-with-mariale%2F&#038;format=xml" />
+		<!-- This site uses the Google Analytics by ExactMetrics plugin v10.3.0 - Using Analytics tracking - https://www.exactmetrics.com/ -->
+		<!-- Note: ExactMetrics is not currently configured on this site. The site owner needs to authenticate with Google Analytics in the ExactMetrics settings panel. -->
+					<!-- No tracking code set -->
+				<!-- / Google Analytics by ExactMetrics -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="site-designer-shared-pattern-classes-inline-css">
+/* Dark cover/section overlay + on-dark text. */
+body .wp-site-blocks .is-style-overlay-dark .wp-block-cover__background { background-color: var(--wp--preset--color--base-3); color: var(--wp--preset--color--contrast-3); }
+.wp-block-cover.is-style-overlay-dark .wp-block-cover__background.has-background-dim { opacity: 0.50 !important; }
+:is(.wp-block-designsetgo-section, .wp-block-designsetgo-scroll-slides).is-style-overlay-dark { --dsgo-overlay-color: var(--wp--preset--color--base-3); --dsgo-overlay-opacity: 0.50; color: var(--wp--preset--color--contrast-3); }
+.dsgo-image-accordion-item.is-style-overlay-dark { --dsgo-overlay-color: var(--wp--preset--color--base-3); }
+.wp-block-group.has-background.is-style-overlay-dark { box-shadow: inset 0 0 0 9999px color-mix(in srgb, var(--wp--preset--color--base-3) 50%, transparent); }
+body .wp-site-blocks .is-style-overlay-dark, body .wp-site-blocks .is-style-on-dark { --dsgo-text-color: var(--wp--preset--color--contrast-3); color: var(--wp--preset--color--contrast-3) !important; }
+body .wp-site-blocks .is-style-overlay-dark :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,cite), body .wp-site-blocks .is-style-on-dark :is(h1,h2,h3,h4,h5,h6,p,li,blockquote,cite) { color: var(--wp--preset--color--contrast-3) !important; }
+
+/* Solid dark section background + light text. */
+.is-style-bg-dark { background-color: var(--wp--preset--color--contrast); color: var(--wp--preset--color--base); }
+.is-style-bg-dark a { color: var(--wp--preset--color--base); }
+/*# sourceURL=site-designer-shared-pattern-classes-inline-css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='lets-review-api-css' href='https://letagemagazine.com/wp-content/plugins/lets-review/assets/css/style-api.min.css?ver=3.3.6' media='all' />
+<link rel='stylesheet' id='wp-theme-css' href='https://letagemagazine.com/wp-includes/css/dist/theme/design-tokens.min.css?ver=7.1.4' media='all' />
+<link rel='stylesheet' id='wp-components-css' href='https://letagemagazine.com/wp-includes/css/dist/components/style.min.css?ver=7.1.4' media='all' />
+<link rel='stylesheet' id='godaddy-styles-css' href='https://letagemagazine.com/wp-content/mu-plugins/vendor/wpex/godaddy-launch/includes/Dependencies/GoDaddy/Styles/build/latest.css?ver=2.0.2' media='all' />
+<link rel='stylesheet' id='valenti-fonts-css' href='https://fonts.googleapis.com/css?family=Oswald%3A400%2C700%7COpen+Sans%3A400%2C700&#038;subset=greek%2Cgreek-ext&#038;display=swap' media='all' />
+<link rel='stylesheet' id='swipebox-css' href='https://letagemagazine.com/wp-content/themes/valenti/assets/css/swipebox.min.css?ver=1.4.4.1' media='all' />
+<link rel='stylesheet' id='valenti-style-css' href='https://letagemagazine.com/wp-content/themes/valenti/assets/css/style.min.css?ver=5.7.0' media='all' />
+<style id="valenti-style-inline-css">
+.wrap, .tipi-row{max-width:1200px}.bbp-topics-front ul.super-sticky, .bbp-topics ul.super-sticky, .bbp-topics ul.sticky, .bbp-forum-content ul.sticky {background-color: #ffffff!important;}body{ color:#808080}.entry-content h1, .entry-content h2, .entry-content h3, .entry-content h4, .entry-content h5, .entry-content h6{ color:#333333}.link-color-wrap a, .block-wrap-code .block a{ color:#3aa0ff}.link-color-wrap a:hover, .block-wrap-code .block a:hover{ color:#1a75ca}body{font-family:'Open Sans',sans-serif;font-size:14px;font-weight:400;line-height:1.666;text-transform:none;}.excerpt{font-family:'Open Sans',sans-serif;font-size:14px;font-weight:400;line-height:1.666;text-transform:none;}.preview-thumbnail .title, .preview-review .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;line-height:1.3;text-transform:none;}.byline{font-family:'Oswald',sans-serif;font-size:11px;font-weight:400;letter-spacing:0.1em;line-height:1.3;text-transform:none;}.hero-meta .byline{font-family:'Oswald',sans-serif;font-size:11px;font-weight:400;letter-spacing:0.05em;line-height:1.3;text-transform:none;}.tipi-button{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;}.secondary-menu-wrap, .secondary-menu-wrap .sub-menu a:not(.tipi-button){font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.1em;line-height:1;text-transform:uppercase;}.footer-menu{font-family:'Oswald',sans-serif;font-size:12px;font-weight:400;line-height:1;text-transform:none;}.site-footer .textwidget{font-family:'Open Sans',sans-serif;font-size:14px;font-weight:400;line-height:1.666;text-transform:none;}.copyright{font-family:'Open Sans',sans-serif;font-size:12px;font-weight:400;line-height:1;text-transform:none;}.preview-slider.title-s .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-slider.title-m .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-slider.title-l .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-slider.title-xl .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-grid.title-xs .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-grid.title-s .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-grid.title-m .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-grid.title-l .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.04em;line-height:1.4;text-transform:uppercase;}.preview-classic .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:400;letter-spacing:0.05em;line-height:1.3;text-transform:none;}.preview-2 .title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:400;letter-spacing:0.05em;line-height:1.3;text-transform:none;}.entry-content blockquote, .entry-content blockquote p{font-family:'Oswald',sans-serif;font-size:18px;font-weight:400;line-height:1.5;text-transform:none;}.hero-wrap .caption, .gallery-block__wrap .caption, figcaption{font-family:'Open Sans',sans-serif;font-size:10px;font-weight:400;line-height:1.2;text-transform:none;}.main-navigation .horizontal-menu > li > a{font-family:'Oswald',sans-serif;font-size:14px;font-weight:400;letter-spacing:0.15em;line-height:1;text-transform:uppercase;}.sub-menu a:not(.tipi-button){font-family:'Oswald',sans-serif;font-size:14px;font-weight:400;letter-spacing:0.13em;line-height:1.6;text-transform:uppercase;}.hero-meta.tipi-s-typo .title{font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;line-height:1.3;text-transform:none;}.hero-meta.tipi-m-typo .title{font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;line-height:1.3;text-transform:uppercase;}.hero-meta.tipi-l-typo .title{font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;line-height:1.3;text-transform:uppercase;}.entry-content h2{font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase;}.entry-content h3{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase;}.entry-content h4{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase;}.entry-content h5{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase;}.widget-title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:700;letter-spacing:0.1em;line-height:1.3;text-transform:uppercase;}.block-title-wrap .title{font-family:'Oswald',sans-serif;font-size:16px;font-weight:700;letter-spacing:0.16em;line-height:1.8;text-transform:uppercase;}.block-subtitle{font-family:'Open Sans',sans-serif;font-size:15px;font-weight:700;letter-spacing:0.1em;line-height:1.3;text-transform:none;}.preview-classic { padding-bottom: 30px; }.block-wrap-classic .block ~ .block { padding-top: 30px; }.preview-thumbnail { padding-bottom: 20px; }.valenti-widget .preview-thumbnail { padding-bottom: 15px; }.block-title-inner{ border-bottom:3px solid #161616;}.site-footer > .bg-area{ border-top:20px solid #333333;}.footer-widget-wrap{ border-right:1px solid #333333;}.split-1:not(.preview-thumbnail) .mask {
+		-webkit-flex: 0 0 40%;
+		-ms-flex: 0 0 40%;
+		flex: 0 0 40%;
+		width: 40%;
+	}.footer-lower {
+		padding-top: 30px;
+		padding-bottom: 30px;
+	}.footer-widget-wrap {
+		padding-top: 45px;
+		padding-bottom: 45px;
+	}.main-menu > li > a {
+		padding-top: 17px;
+		padding-bottom: 17px;
+	}.main-navigation .main-nav-wrap > .menu-icons a{padding-left:10px;}.main-navigation .main-nav-wrap > .menu-icons a{padding-right:10px;}.main-navigation .main-nav-wrap > .menu-icons {margin-right:-10px;}.main-navigation .main-nav-wrap .menu-icons > li > a {font-size:18px;}.secondary-menu-wrap .menu-icons a{padding-left:10px;}.secondary-menu-wrap .menu-icons a{padding-right:10px;}.secondary-menu-wrap .menu-icons {margin-right:-10px;}.secondary-menu-wrap .menu-icons > li > a {font-size:16px;}.accent--color, .bbp-submit-wrapper button, .bbp-submit-wrapper button:visited, .buddypress .cb-cat-header .title a, .woocommerce .star-rating:before, .woocommerce-page .star-rating:before, .woocommerce .star-rating span, .woocommerce-page .star-rating span, .woocommerce .stars a {
+		color:#eb9812;
+	}.bbp-submit-wrapper button, #buddypress button:hover, #buddypress a.button:hover, #buddypress a.button:focus, #buddypress input[type=submit]:hover, #buddypress input[type=button]:hover, #buddypress input[type=reset]:hover, #buddypress ul.button-nav li a:hover, #buddypress ul.button-nav li.current a, #buddypress div.generic-button a:hover, #buddypress .comment-reply-link:hover, #buddypress .activity-list li.load-more:hover, #buddypress #groups-list .generic-button a:hover {
+		border-color: #eb9812;
+	}.sidebar-widget .widget-title, .cb-cat-header, .site-footer .footer-widget-area .widget-title span, #wp-calendar caption, #buddypress #members-list .cb-member-list-box .item .item-title, #buddypress div.item-list-tabs ul li.selected, #buddypress div.item-list-tabs ul li.current, #buddypress .item-list-tabs ul li:hover, .woocommerce div.product .woocommerce-tabs ul.tabs li.active,
+	.author-page-box {
+		border-bottom-color: #eb9812 ;
+	}.cb-highlight, #buddypress button:hover, #buddypress a.button:hover, #buddypress a.button:focus, #buddypress input[type=submit]:hover, #buddypress input[type=button]:hover, #buddypress input[type=reset]:hover, #buddypress ul.button-nav li a:hover, #buddypress ul.button-nav li.current a, #buddypress div.generic-button a:hover, #buddypress .comment-reply-link:hover, #buddypress .activity-list li.load-more:hover, #buddypress #groups-list .generic-button a:hover {
+		background-color: #eb9812;
+	}.font-b { font-family: 'Open Sans',sans-serif; }h1, h2, h3, h4, h5, h6, .font-h, #bbp-user-navigation, .product_meta, .price, .woocommerce-review-link, .cart_item, .cart-collaterals .cart_totals th { font-family: 'Oswald',sans-serif }.site-mob-header:not(.site-mob-header-11) .header-padding .logo-main-wrap, .site-mob-header:not(.site-mob-header-11) .header-padding .icons-wrap a, .site-mob-header-11 .header-padding {
+		padding-top: 15px;
+		padding-bottom: 15px;
+	}.site-header .header-padding {
+		padding-top: 10px;
+		padding-bottom: 10px;
+	}.site-footer .bg-area{background-color: #1c1d1e;}.site-footer .background{background-position: center center;}.site-footer,.site-footer a{color: #e5e5e5;}.footer-widget-area{background-color: #272727;}.footer-widget-area{background-position: center center;}.footer-widget-area,.footer-widget-area a{color: #e5e5e5;}.grid-spacing { border-top-width: 3px; }.preview-slider.tile-overlay--1:after, .preview-slider.tile-overlay--2 .meta:after { opacity: 0.25; }.preview-grid.tile-overlay--1:after, .preview-grid.tile-overlay--2 .meta:after { opacity: 0.2; }.main-navigation-border { border-bottom-color: #161616; }@media only screen and (min-width: 481px) {.slider-spacing { margin-right: 3px;}.block-wrap-slider .slider { padding-top: 3px;}.grid-spacing { border-right-width: 3px; }.block-wrap-grid:not(.block-wrap-81) .block { width: calc( 100% + 3px ); }}@media only screen and (min-width: 768px) {.grid-spacing { border-right-width: 3px; }.block-wrap-55 .slide { margin-right: 3px!important; }.block-wrap-grid:not(.block-wrap-81) .block { width: calc( 100% + 3px ); }.preview-slider.tile-overlay--1:hover:after, .preview-slider.tile-overlay--2.tile-overlay--gradient:hover:after, .preview-slider.tile-overlay--2:hover .meta:after { opacity: 0.75 ; }.preview-grid.tile-overlay--1:hover:after, .preview-grid.tile-overlay--2.tile-overlay--gradient:hover:after, .preview-grid.tile-overlay--2:hover .meta:after { opacity: 0.3 ; }}@media only screen and (min-width: 1020px) {body{font-size:16px;}.hero-meta .byline{font-size:14px;}.tipi-button{font-size:12px;}.secondary-menu-wrap, .secondary-menu-wrap .sub-menu a:not(.tipi-button){font-size:12px;}.site-footer .textwidget{font-size:16px;}.preview-slider.title-s .title{font-size:16px;}.preview-slider.title-m .title{font-size:20px;}.preview-slider.title-l .title{font-size:30px;}.preview-slider.title-xl .title{font-size:40px;}.preview-grid.title-xs .title{font-size:16px;}.preview-grid.title-s .title{font-size:20px;}.preview-grid.title-m .title{font-size:32px;}.preview-grid.title-l .title{font-size:38px;}.preview-classic .title{font-size:22px;}.preview-2 .title{font-size:26px;}.entry-content blockquote, .entry-content blockquote p{font-size:26px;}.main-navigation .horizontal-menu > li > a{font-size:16px;}.hero-meta.tipi-s-typo .title{font-size:28px;}.hero-meta.tipi-m-typo .title{font-size:40px;}.hero-meta.tipi-l-typo .title{font-size:50px;}.entry-content h2{font-size:30px;}.entry-content h3{font-size:24px;}.entry-content h4{font-size:20px;}.entry-content h5{font-size:18px;}.widget-title{font-size:20px;}.block-title-wrap .title{font-size:22px;}}@media only screen and (min-width: 1200px) {.site {}}
+/*# sourceURL=valenti-style-inline-css */
+</style>
+<link rel='stylesheet' id='login-with-ajax-css' href='https://letagemagazine.com/wp-content/themes/valenti/plugins/login-with-ajax/widget.css?ver=4.5.1' media='all' />
+<script id="jquery-core-js" src="https://letagemagazine.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://letagemagazine.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="login-with-ajax-js-extra">
+var LWA = {"ajaxurl":"https://letagemagazine.com/wp-admin/admin-ajax.php","off":""};
+//# sourceURL=login-with-ajax-js-extra
+</script>
+<script id="login-with-ajax-js" src="https://letagemagazine.com/wp-content/themes/valenti/plugins/login-with-ajax/login-with-ajax.js?ver=4.5.1"></script>
+<script id="login-with-ajax-ajaxify-js" src="https://letagemagazine.com/wp-content/plugins/login-with-ajax/ajaxify/ajaxify.min.js?ver=4.5.1"></script>
+<link rel="https://api.w.org/" href="https://letagemagazine.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://letagemagazine.com/wp-json/wp/v2/posts/14728" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://letagemagazine.com/xmlrpc.php?rsd" />
+<link rel='shortlink' href='https://letagemagazine.com/?p=14728' />
+<link rel="preload" type="font/woff2" as="font" href="https://letagemagazine.com/wp-content/themes/valenti/assets/css/valenti/valenti.woff2?o9cfvj" crossorigin><link rel="dns-prefetch" href="//fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin><link rel="preload" as="image" href="https://letagemagazine.com/wp-content/uploads/2015/12/1.jpg" imagesrcset="https://letagemagazine.com/wp-content/uploads/2015/12/1.jpg 1156w, https://letagemagazine.com/wp-content/uploads/2015/12/1-300x268.jpg 300w, https://letagemagazine.com/wp-content/uploads/2015/12/1-768x685.jpg 768w, https://letagemagazine.com/wp-content/uploads/2015/12/1-1024x913.jpg 1024w" imagesizes="(max-width: 1156px) 100vw, 1156px"><link rel="icon" href="https://letagemagazine.com/wp-content/uploads/2023/07/L-125x125.jpg" sizes="32x32" />
+<link rel="icon" href="https://letagemagazine.com/wp-content/uploads/2023/07/L.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://letagemagazine.com/wp-content/uploads/2023/07/L.jpg" />
+<meta name="msapplication-TileImage" content="https://letagemagazine.com/wp-content/uploads/2023/07/L.jpg" />
+<style id="wp-site-designer-contrast-fallback"> .wp-block-group:not([data-dsgo-inline-bg]),.wp-block-column:not([data-dsgo-inline-bg]),.wp-block-columns:not([data-dsgo-inline-bg]){--dsgo-text-color:initial;} :is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover:not(.has-text-color){color:var(--wp--preset--color--contrast-3) !important;--dsgo-text-color:var(--wp--preset--color--contrast-3);} body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h1:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h2:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h3:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h4:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h5:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) h6:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) p:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(:is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column).has-background:not([class*="-background-color"]):not(.has-text-color):not(.is-style-footer-section):not(.is-style-header-section),.wp-block-cover) .wp-element-caption:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)){color:var(--dsgo-text-color,inherit) !important;} body .wp-site-blocks :is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column)[data-dsgo-inline-bg] .wp-block-button:is([class*="is-style-outline"],[class*="is-style-secondary"]) .wp-element-button{color:var(--dsgo-text-color,inherit) !important;border-color:currentColor !important;}body .wp-site-blocks :is(.wp-block-designsetgo-section,.wp-block-group,.wp-block-column)[data-dsgo-inline-bg] .wp-block-button:is([class*="is-style-outline"],[class*="is-style-secondary"]) .wp-element-button:hover{opacity:0.75;} body .wp-site-blocks [data-dsgo-inline-bg] h1:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h2:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h3:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h4:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h5:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] h6:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] p:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks [data-dsgo-inline-bg] .wp-element-caption:not(.has-text-color):where(:not(.elementor *):not([data-elementor-type] *)){color:var(--dsgo-text-color,inherit) !important;} .wp-block-designsetgo-section.has-background:not([data-dsgo-inline-bg]):not(.has-text-color){color:var(--wp--preset--color--contrast);--dsgo-text-color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-5);color:var(--wp--preset--color--contrast);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-1:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-2);color:var(--wp--preset--color--contrast);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-2:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-1);color:var(--wp--preset--color--contrast);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-3:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--contrast);} :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--accent-3);color:var(--wp--preset--color--accent-2);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-4:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--accent-2);} :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)),.has-background:is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)),.has-text-color:is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)){background-color:var(--wp--preset--color--contrast);color:var(--wp--preset--color--base);} body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h1:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h2:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h3:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h4:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h5:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) h6:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) p:where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) a:where(:not(.wp-element-button):not(.wp-block-social-link-anchor)):where(:not(.elementor *):not([data-elementor-type] *)),body .wp-site-blocks :is(.wp-block-group,.wp-block-column).is-style-section-5:not(:is(.has-white-background-color,.has-black-background-color)) .wp-element-caption:where(:not(.elementor *):not([data-elementor-type] *)){color:var(--wp--preset--color--base);}   body .wp-site-blocks input:not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="file"]):not([type="image"]):not([type="hidden"]),body .wp-site-blocks textarea,body .wp-site-blocks select{background-color:var(--wp--preset--color--base);color:var(--wp--preset--color--contrast);border:1px solid color-mix(in srgb, var(--wp--preset--color--contrast) 30%, transparent);} .wp-site-blocks input[type="submit"]:not(.wp-element-button),.wp-site-blocks button[type="submit"]:not(.wp-element-button){background-color:var(--wp--preset--color--accent-2);color:var(--wp--preset--color--base);border-width:0;padding:12px 30px;font-family:inherit;font-size:var(--wp--preset--font-size--medium, 1rem);line-height:inherit;cursor:pointer;}</style>
+		<style id="site-designer-logo-constraints">
+			.wp-block-site-logo.is-default-size img {
+				width: auto;
+				height: auto;
+				max-width: 180px;
+				max-height: 80px;
+			}
+			.wp-block-site-logo img {
+				height: auto;
+			}
+		</style>
+		<style id="valenti-logo-inline-css">
+@media only screen and (max-width: 767px) {.logo-mobile{display:inline-flex;width:512px; height:122px;}}
+/*# sourceURL=valenti-logo-inline-css */
+</style>
+<style id="valenti-mm-style-inline-css">
+.main-menu .mm-color.menu-item-14088 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14088 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #ffffff!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14088.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14088:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14088 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14088 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14088 > a
+			{ background: #ffffff; }.main-navigation .mm-color.menu-item-14088.mm-sb-left .sub-menu { background: #ffffff;}
+.main-menu .mm-color.menu-item-14102 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14102 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #eb9812!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14102.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14102:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14102 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14102 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14102 > a
+			{ background: #eb9812; }.main-navigation .mm-color.menu-item-14102.mm-sb-left .sub-menu { background: #eb9812;}
+.main-menu .mm-color.menu-item-14077 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14077 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #eb9812!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14077.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14077:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14077 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14077 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14077 > a
+			{ background: #eb9812; }.main-navigation .mm-color.menu-item-14077.mm-sb-left .sub-menu { background: #eb9812;}
+.main-menu .mm-color.menu-item-14089 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14089 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #eb9812!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14089.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14089:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14089 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14089 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14089 > a
+			{ background: #eb9812; }.main-navigation .mm-color.menu-item-14089.mm-sb-left .sub-menu { background: #eb9812;}
+.main-menu .mm-color.menu-item-14093 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14093 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #eb9812!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14093.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14093:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14093 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14093 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14093 > a
+			{ background: #eb9812; }.main-navigation .mm-color.menu-item-14093.mm-sb-left .sub-menu { background: #eb9812;}
+.main-menu .mm-color.menu-item-14092 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14092 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #eb9812!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14092.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14092:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14092 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14092 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14092 > a
+			{ background: #eb9812; }.main-navigation .mm-color.menu-item-14092.mm-sb-left .sub-menu { background: #eb9812;}
+.main-menu .mm-color.menu-item-14103 .block-title-wrap.block-title-border-2 .title, .main-menu .mm-color.menu-item-14103 .mm-51 .menu-wrap > .sub-menu > li > a
+		{ border-color: #eb9812!important; }
+			.main-menu-bar-color-1 .main-menu .mm-color.menu-item-14103.active > a,
+			.main-menu-bar-color-1.mm-ani-0 .main-menu .mm-color.menu-item-14103:hover > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-item.menu-item-14103 > a,
+			.main-menu-bar-color-1 .main-menu .current-post-ancestor.menu-item-14103 > a,
+			.main-menu-bar-color-1 .main-menu .current-menu-ancestor.menu-item-14103 > a
+			{ background: #eb9812; }.main-navigation .mm-color.menu-item-14103.mm-sb-left .sub-menu { background: #eb9812;}
+/*# sourceURL=valenti-mm-style-inline-css */
+</style>
+
+</head>
+<body class="wp-singular post-template-default single single-post postid-14728 single-format-standard wp-theme-valenti body-mob-header-2 site-mob-menu-a-4 site-mob-menu-1 sticky-sbs mob-fi-tall header--style-3 with--bg mm-ani-3 modal-skin-2">
+			<div id="cb-outer-container" class="site">
+		<header id="mobhead" class="site-header-block site-mob-header tipi-l-0 site-mob-header-2 sticky-menu-1 sticky-top site-skin-4 site-img-1"><div class="bg-area stickyable header-padding tipi-row tipi-vertical-c">
+	<div class="logo-main-wrap logo-mob-wrap tipi-vertical-c">
+		<div class="logo logo-mobile"><a href="https://letagemagazine.com" data-pin-nopin="true"><img src="https://letagemagazine.com/wp-content/uploads/2024/06/logo-2.jpg" srcset="https://letagemagazine.com/wp-content/uploads/2024/06/logo-2.jpg 2x" width="512" height="122"></a></div>	</div>
+	<ul class="menu-right icons-wrap tipi-vertical-c">
+		<li class="valenti-icon cb-icon-search cb-menu-icon vertical-c"><a href="#" data-title="Search" class="tipi-tip tipi-tip-b vertical-c modal-tr" data-type="search"><i class="valenti-i-search" aria-hidden="true"></i></a></li>				<li class="valenti-icon vertical-c"><a href="#" class="mob-tr-open" data-target="slide-menu"><i class="valenti-i-menu" aria-hidden="true"></i></a></li>	</ul>
+	<div class="background"></div></div>
+</header><!-- .site-mob-header --><div id="mob-line" class="tipi-m-0"></div>		<div id="cb-container" class="site-inner container clearfix">
+		<header id="masthead" class="site-header-block site-header clearfix site-header-3 header-skin-1 site-img-1 mm-skin-2 main-menu-skin-1 main-menu-width-3 main-menu-bar-color-2 logo-only-when-stuck main-menu-c"><div class="bg-area">
+			<div class="logo-main-wrap tipi-flex-lcr header-padding tipi-vertical-c tipi-flex-eq-height logo-main-wrap-center side-spacing">
+			<div class="logo-main-wrap header-padding tipi-all-c"><div class="logo logo-main"><a href="https://letagemagazine.com" data-pin-nopin="true"><img src="https://letagemagazine.com/wp-content/uploads/2015/11/imageedit_5_5874430038.jpg" srcset="https://letagemagazine.com/wp-content/uploads/2015/11/imageedit_5_5874430038.jpg 2x" alt="L&#039;Etage Magazine"></a></div></div>					</div>
+		<div class="background"></div></div>
+</header><!-- .site-header --><div id="header-line"></div><nav id="cb-nav-bar" class="main-navigation cb-nav-bar-wrap nav-bar tipi-m-0-down clearfix mm-ani-3 mm-skin-2 main-menu-bar-color-1 sticky-top sticky-menu sticky-menu-1 logo-always-vis main-menu-c">	<div class="site-skin-2 menu-bg-area">
+		<div id="main-menu-wrap" class="main-menu-wrap cb-nav-bar-wrap clearfix font-h main-nav-wrap vertical-c  wrap">
+			<div class="logo-menu-wrap logo-menu-wrap-placeholder"></div>			<ul id="menu-main-menu" class="main-menu nav cb-main main-nav main-nav clearfix tipi-flex horizontal-menu">
+				<li id="menu-item-14088" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home dropper standard-drop mm-color menu-item-14088"><a title="Home" href="https://letagemagazine.com/">Home</a></li>
+<li id="menu-item-14102" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14102"><a href="https://letagemagazine.com/category/sports/" data-ppp="7" data-tid="569"  data-term="category">SPORTS</a><div class="menu mm-31 tipi-row" data-mm="31"><div class="menu-wrap menu-wrap-more-10 tipi-flex"><div id="block-wrap-14102" class="block-wrap block-wrap-22 block-to-see block-wrap-classic clearfix ppl-m-2 ppl-s-2 block-css-14102 side-spacing--boxed " data-id="14102"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">SPORTS</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48120 post type-post status-publish format-standard has-post-thumbnail hentry category-lifestyle category-sports tag-2026-us-open tag-arthur-ashe tag-davinchi tag-espn tag-gayle-king tag-justin-tuck tag-kate-walsh tag-katie-couric tag-lindsey-vonn tag-new-york tag-orlando-bloom tag-sloane-stephens tag-sloane-stephens-foundation tag-us-open tag-usta-foundation tag-usta-foundation-opening-night-gala tag-vera-wang">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/2026-us-open-gala-usta-foundation-sloane-stephens/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/Photo-by-Michael-Le-Brecht-II_USTA-copy-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/Photo-by-Michael-Le-Brecht-II_USTA-copy-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/09/Photo-by-Michael-Le-Brecht-II_USTA-copy-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/2026-us-open-gala-usta-foundation-sloane-stephens/">Opening Night Gala at the 2026 US Open Honors Sloane Stephens</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/sports/" class="cat">SPORTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-02T23:49:14-04:00">September 2, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47781 post type-post status-publish format-standard has-post-thumbnail hentry category-fashion category-sports tag-asnieres-sur-seine tag-coffret-8-montres tag-collectible-trunks tag-cotteville-16-montres tag-fashion-and-football tag-fifa-final-ceremony tag-fifa-trophy-trunk tag-fifa-world-cup-2026-2 tag-fifa-world-cup-2026-final tag-fifa-world-cup-trophy tag-football tag-limited-edition-louis-vuitton tag-louis-vuitton tag-louis-vuitton-fifa tag-louis-vuitton-monogram tag-louis-vuitton-trophy-trunk tag-luxury-brand-partnership tag-luxury-fashion tag-luxury-lifestyle tag-malle-courrier-lozine-110 tag-official-branded-licensee-fifa tag-official-supplier-fifa-world-cup-2026 tag-pietro-beccari tag-romy-gai tag-soccer tag-victory-travels-in-louis-vuitton tag-world-cup-final">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/louis-vuitton-unveils-official-fifa-world-cup-2026-trophy-trunk-for-the-final/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/07/lvfifaCapture-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/07/lvfifaCapture-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/07/lvfifaCapture-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/louis-vuitton-unveils-official-fifa-world-cup-2026-trophy-trunk-for-the-final/">Louis Vuitton Unveils Official FIFA World Cup 2026™ Trophy Trunk for the Final</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/fashion/" class="cat">FASHION</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-07-08T22:21:09-04:00">July 8, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47115 post type-post status-publish format-standard has-post-thumbnail hentry category-entertainment category-sports tag-59th-prairie-entertainment tag-ballertv tag-dwayne-wade tag-gabrielle-union tag-gabrielle-union-wade tag-jenna-bush-hager tag-miami-heat tag-mission tag-new-york tag-new-york-city tag-okx-theater tag-proudly tag-social-change-united-fund tag-tmrw-sports tag-tribeca-festival tag-tribeca-festival-2026 tag-tribeca-storytellign-summit tag-wade-cellars tag-wade-family-foundation">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/miami-dwyane-wade-tribeca-festival-2026/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/06/Dwayne-Wade-Tribeca-LEtage-Magazine-Storytellers-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/06/Dwayne-Wade-Tribeca-LEtage-Magazine-Storytellers-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/06/Dwayne-Wade-Tribeca-LEtage-Magazine-Storytellers-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/miami-dwyane-wade-tribeca-festival-2026/">Dwyane Wade Joins Tribeca Festival 2026 Storytellers Series </a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/sports/" class="cat">SPORTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-06-07T23:41:34-04:00">June 7, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47018 post type-post status-publish format-standard has-post-thumbnail hentry category-featured category-sports tag-fifa-world-cup-2026-host-committee tag-fifa-world-cup-2026-miami tag-fifa-world-cup-2026-miami-host-committee tag-fifa-world-cup-2026-south-florida tag-griffin-catalyst-community-initiatives tag-griffin-catalyst-miami tag-kenneth-c-griffin-fifa-world-cup-2026 tag-kenneth-griffin-miami-initiatives tag-miami-host-city-supporter tag-miami-soccer-community-programs tag-miami-sports-philanthropy tag-miami-world-cup-community-impact tag-miami-dade-youth-sports-programs tag-u-s-soccer-foundation-miami">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/griffin-catalyst-joins-miamis-fifa-world-cup-2026-as-official-host-city-supporter/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/01/fwc2026_hcl_mia_rgbt_pat_xl2036-150x150.png" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/01/fwc2026_hcl_mia_rgbt_pat_xl2036-150x150.png 150w, https://letagemagazine.com/wp-content/uploads/2026/01/fwc2026_hcl_mia_rgbt_pat_xl2036-125x125.png 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/griffin-catalyst-joins-miamis-fifa-world-cup-2026-as-official-host-city-supporter/">Griffin Catalyst Joins Miami’s FIFA World Cup 2026™ as Official Host City Supporter</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/" class="cat">FEATURED</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-05-26T04:15:55-04:00">May 26, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-46746 post type-post status-publish format-standard has-post-thumbnail hentry category-entertainment category-sports tag-afrobeats-global-crossover tag-burna-boy tag-dai-dai tag-fifa-world-cup-2026-2 tag-fifa-world-cup-2026-song tag-football-anthem tag-global-citizen-education-fund tag-global-citizen-fifa-partnership tag-global-music-collaboration tag-hakira tag-international-music-release tag-latin-music-news tag-music-news-2026 tag-official-fifa-song tag-soccer-anthem tag-sony-music-latin tag-sony-music-releases tag-world-cup-anthem-2026 tag-world-cup-soundtrack-2026">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/shakira-teams-with-burna-boy-for-fifa-world-cup-2026-anthem-dai-dai/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/05/FIFA-26--150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/05/FIFA-26--150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/05/FIFA-26--125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/shakira-teams-with-burna-boy-for-fifa-world-cup-2026-anthem-dai-dai/">Shakira Teams With Burna Boy for FIFA World Cup 2026™ Anthem “Dai Dai”</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/entertainment/" class="cat">ENTERTAINMENT</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-05-15T03:04:39-04:00">May 15, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-46741 post type-post status-publish format-standard has-post-thumbnail hentry category-sports tag-bts-fifa-world-cup-2026 tag-bts-halftime-show tag-chris-martin-fifa-halftime-show tag-coldplay-fifa-world-cup tag-fifa-2026-music-performance tag-fifa-global-citizen-education-fund tag-fifa-world-cup-2026-final tag-fifa-world-cup-2026-halftime-show tag-fifa-world-cup-celebrity-performance tag-fifa-world-cup-culture tag-fifa-world-cup-entertainment tag-fifa-world-cup-final-halftime-show tag-fifa-world-cup-final-performers tag-fifa-world-cup-live-performance tag-fifa-world-cup-news tag-fifa-world-cup-opening-entertainment tag-first-fifa-world-cup-halftime-show tag-football-and-music-collaboration tag-global-citizen-fifa-partnership tag-madonna-fifa-world-cup-2026 tag-madonna-halftime-show tag-madonna-shakira-bts tag-new-york-new-jersey-stadium tag-shakira-dai-dai tag-shakira-fifa-world-cup-2026 tag-soccer-and-music-event tag-sports-entertainment-news tag-world-cup-2026-new-jersey tag-world-cup-2026-performers">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/madonna-shakira-bts-join-first-ever-halftime-show-at-fifa-world-cup-2026-final/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/05/Fifa-2026--150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/05/Fifa-2026--150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/05/Fifa-2026--125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/madonna-shakira-bts-join-first-ever-halftime-show-at-fifa-world-cup-2026-final/">Madonna, Shakira &amp; BTS Join First-Ever Halftime Show at FIFA World Cup 2026™ Final</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/sports/" class="cat">SPORTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-05-15T02:04:04-04:00">May 15, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div><div id="block-wrap-114102" class="block-wrap block-wrap-g-81 block-to-see block-wrap-classic clearfix block-css-114102 side-spacing--boxed " data-id="114102"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">Random</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class=" preview-grid title-s tile-design tile-design-1 stack ani-base tipi-xs-12 preview-81 post-33203 post type-post status-publish format-standard has-post-thumbnail hentry category-events category-featured category-sports tag-abriella-sammy tag-amare-stoudemire tag-art-basel tag-art-collector tag-art-week tag-bradley-theodore tag-brandon-marshall tag-brent-stevens tag-ceo-of-lion-order tag-chotto-matte tag-close-up-360 tag-closeup360 tag-dallas-mavericks tag-deron-guidrey tag-elsie-remy tag-erika-skykes tag-evan-turner tag-flower-mill tag-hapoel-jerusalem tag-jared-zwerling tag-jojo-anavim tag-journey-sauvignon-blanc tag-kirby-porter tag-kosher tag-melech-collection tag-miami-heat tag-nba tag-new-york-knicks tag-nico-marley tag-paso-robles-cabernet-sauvignon tag-phoenix-suns tag-players-tv tag-playerstv tag-reserve-cabernet-sauvignon tag-rohan-marley tag-sabrina-boasman tag-saint-jhn tag-statosphere-podcast tag-stoudemire-wine tag-the-melech-collection tag-wale-ogunleye tag-wine-maker tag-yg-marley">
+            <div class="preview-mini-wrap clearfix">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/amare-stoudemires-statosphere-a-new-voice-in-podcasting-emerges-during-art-basel-miami-with-closeup360-and-playerstv/" class="mask-img">
+            <img width="472" height="320" src="https://letagemagazine.com/wp-content/uploads/2023/12/5757.JEG-1.jpeg" class="attachment-valenti-480-320 size-valenti-480-320 wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://letagemagazine.com/wp-content/uploads/2023/12/5757.JEG-1.jpeg 1024w, https://letagemagazine.com/wp-content/uploads/2023/12/5757.JEG-1-300x203.jpeg 300w, https://letagemagazine.com/wp-content/uploads/2023/12/5757.JEG-1-768x521.jpeg 768w" sizes="(max-width: 472px) 100vw, 472px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/amare-stoudemires-statosphere-a-new-voice-in-podcasting-emerges-during-art-basel-miami-with-closeup360-and-playerstv/">Amar’e Stoudemire’s ‘STATosphere’: Art Collector, Wine Brand Owner, and Podcast Host Emerges at Art Basel Miami with CloseUp360 and PlayersTV</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/saabella/"><i class="valenti-i-user" aria-hidden="true"></i> Sabrina Boasman</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/" class="cat">FEATURED</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2023-12-14T03:20:18-05:00">December 14, 2023</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div></div></div></li>
+<li id="menu-item-14077" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children dropper drop-it mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14077"><a href="https://letagemagazine.com/category/lifestyle/" data-ppp="4" data-tid="550"  data-term="category">LIFESTYLE</a><div class="menu mm-31 tipi-row" data-mm="31"><div class="menu-wrap menu-wrap-more-10 tipi-flex"><div id="block-wrap-14077" class="block-wrap block-wrap-22 block-to-see block-wrap-classic clearfix block-css-14077 side-spacing--boxed " data-id="14077"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">LIFESTYLE</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48808 post type-post status-publish format-standard has-post-thumbnail hentry category-art-culture tag-art-basel-miami-beach-2026 tag-art-collectors tag-art-of-the-party-2026 tag-art-philanthropy tag-berggruen-collection tag-berggruen-family tag-berggruen-institute tag-contemporary-art tag-franklin-sirmans tag-heinz-berggruen tag-miami-art-events tag-miami-art-scene tag-modern-art tag-museum-berggruen tag-nicolas-berggruen tag-olivier-berggruen tag-pamm tag-pamm-art-of-the-party tag-perez-art-museum-miami tag-perez-prize tag-picasso-klee-matisse-exhibition tag-sabrina-boasman">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/perez-art-museum-miamis-13th-annual-art-of-the-party-honors-nicolas-berggruen-and-the-berggruen-family/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/11/A91ssjufu_1504kb2_hcw-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/11/A91ssjufu_1504kb2_hcw-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/11/A91ssjufu_1504kb2_hcw-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/perez-art-museum-miamis-13th-annual-art-of-the-party-honors-nicolas-berggruen-and-the-berggruen-family/">Pérez Art Museum Miami’s 13th Annual Art of the Party Honors Nicolas Berggruen and the Berggruen Family</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/lifestyle/art-culture/" class="cat">ART + CULTURE</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-11-01T05:11:06-05:00">November 1, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48881 post type-post status-publish format-standard has-post-thumbnail hentry category-food-drink tag-apotheke-miami tag-apotheke-mixology tag-apotheke-south-beach tag-botanical-cocktails-miami tag-eyal-shani tag-miami-beach-cocktail-bar tag-miami-cocktail-menu tag-moxy-south-beach tag-naked-tomato-miami tag-original-formula-menu tag-south-beach-nightlife tag-washington-avenue-miami-beach">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/apotheke-south-beach-opens-in-miami-with-a-botanical-cocktail-program/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/10/DSC_2871-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/10/DSC_2871-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/10/DSC_2871-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/apotheke-south-beach-opens-in-miami-with-a-botanical-cocktail-program/">Apotheke South Beach Opens in Miami With a Botanical Cocktail Program</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/lifestyle/food-drink/" class="cat">FOOD + DRINK</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-10-31T23:23:27-04:00">October 31, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48666 post type-post status-publish format-standard has-post-thumbnail hentry category-art-culture tag-alberto-giacometti tag-art-and-culture tag-cubism tag-european-modernism tag-heinz-berggruen tag-henri-matisse tag-letage-magazine-2 tag-miami-art-exhibitions tag-miami-museums tag-modern-art tag-museum-berggruen tag-nicolas-berggruen tag-pablo-picasso tag-pamm-miami tag-paul-cezanne tag-paul-klee tag-perez-art-museum-miami tag-perez-museum tag-picasso-klee-matisse tag-sabrina-boasman">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/perez-art-museum-miami-welcomes-masterpieces-from-museum-berggruen-in-landmark-picasso-klee-and-matisse-exhibition/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/10/Picasso_La-Lecture_00022448-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/10/Picasso_La-Lecture_00022448-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/10/Picasso_La-Lecture_00022448-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/perez-art-museum-miami-welcomes-masterpieces-from-museum-berggruen-in-landmark-picasso-klee-and-matisse-exhibition/">Pérez Art Museum Miami Welcomes Masterpieces from Museum Berggruen in Landmark Picasso, Klee, and Matisse Exhibition</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/lifestyle/art-culture/" class="cat">ART + CULTURE</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-10-22T04:01:17-04:00">October 22, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div><div id="block-wrap-114077" class="block-wrap block-wrap-g-81 block-to-see block-wrap-classic clearfix block-css-114077 side-spacing--boxed " data-id="114077"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">Featured</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class=" preview-grid title-s tile-design tile-design-1 stack ani-base tipi-xs-12 preview-81 post-19418 post type-post status-publish format-standard has-post-thumbnail hentry category-food-drink category-letage-picks tag-worldclass2017 tag-best-bartender tag-diageo-global-travel tag-marc-mcarthur tag-norwegian-cruise-line tag-world-class-global-travel-semi-final">
+            <div class="preview-mini-wrap clearfix">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/norwegian-cruise-line-wins-best-bartender-competition/" class="mask-img">
+            <img width="480" height="271" src="https://letagemagazine.com/wp-content/uploads/2017/07/Screen-Shot-2017-07-05-at-3.35.07-PM.png" class="attachment-valenti-480-320 size-valenti-480-320 wp-post-image" alt="#WorldClass2017, best bartender, Diageo Global Travel, Marc McArthur, Norwegian Cruise Line" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2017/07/Screen-Shot-2017-07-05-at-3.35.07-PM.png 894w, https://letagemagazine.com/wp-content/uploads/2017/07/Screen-Shot-2017-07-05-at-3.35.07-PM-300x169.png 300w, https://letagemagazine.com/wp-content/uploads/2017/07/Screen-Shot-2017-07-05-at-3.35.07-PM-768x434.png 768w" sizes="(max-width: 480px) 100vw, 480px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/norwegian-cruise-line-wins-best-bartender-competition/">Norwegian Cruise Line Wins Semi-Finals in Best Bartender Competition</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/carla/"><i class="valenti-i-user" aria-hidden="true"></i> Carla St. Louis</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/lifestyle/food-drink/" class="cat">FOOD + DRINK</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2017-06-22T08:00:43-04:00">June 22, 2017</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div>
+<ul class="sub-menu">
+	<li id="menu-item-14098" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14098"><a href="https://letagemagazine.com/category/lifestyle/art-culture/" class="block-more block-mm-init block-changer block-mm-changer" data-title="ART + CULTURE" data-url="https://letagemagazine.com/category/lifestyle/art-culture/" data-count="367" data-tid="567"  data-term="category">ART + CULTURE</a></li>
+	<li id="menu-item-14078" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14078"><a href="https://letagemagazine.com/category/lifestyle/wellness-fitness/" class="block-more block-mm-init block-changer block-mm-changer" data-title="WELLNESS + FITNESS" data-url="https://letagemagazine.com/category/lifestyle/wellness-fitness/" data-count="22" data-tid="556"  data-term="category">WELLNESS + FITNESS</a></li>
+	<li id="menu-item-14099" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14099"><a href="https://letagemagazine.com/category/lifestyle/food-drink/" class="block-more block-mm-init block-changer block-mm-changer" data-title="FOOD + DRINK" data-url="https://letagemagazine.com/category/lifestyle/food-drink/" data-count="116" data-tid="555"  data-term="category">FOOD + DRINK</a></li>
+</ul></div></div>
+</li>
+<li id="menu-item-14089" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children dropper drop-it mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14089"><a href="https://letagemagazine.com/category/entertainment/" data-ppp="4" data-tid="568"  data-term="category">ENTERTAINMENT</a><div class="menu mm-31 tipi-row" data-mm="31"><div class="menu-wrap menu-wrap-more-10 tipi-flex"><div id="block-wrap-14089" class="block-wrap block-wrap-22 block-to-see block-wrap-classic clearfix block-css-14089 side-spacing--boxed " data-id="14089"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">ENTERTAINMENT</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48812 post type-post status-publish format-standard hentry category-entertainment category-film tag-14th-amendment tag-14th-documentary tag-14th-film-premiere tag-14th-netflix tag-array tag-ava-duvernay tag-civil-rights tag-constitutional-equality tag-critics-choice-documentary-awards tag-dj-trauma tag-lawrence-odonnell tag-letage-magazine tag-lil-rel-howry tag-los-angeles-film-screening tag-melissa-micheals tag-netflix-documentaries-2026 tag-robert-s-chang tag-the-ford-los-angeles tag-van-lathan tag-yasmine-cader">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+                        <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/ava-duvernays-14th-draws-more-than-1000-to-free-los-angeles-screening/">Ava DuVernay&#8217;s 14TH Draws More Than 1,000 to Free Los Angeles Screening</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/entertainment/" class="cat">ENTERTAINMENT</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-11-01T20:00:00-05:00">November 1, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48708 post type-post status-publish format-standard has-post-thumbnail hentry category-entertainment tag-amazonico-miami tag-brickell-nightlife tag-dark-side-of-the-jungle tag-dj-matteo tag-gudfella-miami tag-halloween-weekend-miami tag-miami-halloween-parties-2026 tag-miami-house-music-events tag-selva-halloween-2026 tag-selva-miami tag-tony-romera-miami">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/selva-miami-enters-the-dark-side-of-the-jungle-for-three-nights-of-halloween-revelry/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/10/@litovidaurre-20-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/10/@litovidaurre-20-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/10/@litovidaurre-20-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/selva-miami-enters-the-dark-side-of-the-jungle-for-three-nights-of-halloween-revelry/">Selva Miami Enters the Dark Side of the Jungle for Three Nights of Halloween Revelry</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/entertainment/" class="cat">ENTERTAINMENT</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-10-26T22:07:03-04:00">October 26, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48339 post type-post status-publish format-standard has-post-thumbnail hentry category-art-culture category-entertainment tag-exposition-park tag-george-lucas tag-los-angeles tag-los-angeles-city-college tag-los-angeles-technology-center tag-lucas-museum-of-narrative-art tag-lucas-museum-park-and-gardens tag-ma-yansong tag-mellody-hobson tag-otis-college-of-art-and-design tag-raiders-of-the-lots-ark tag-skywalker-grill tag-star-wars tag-star-wars-in-motion tag-studio-mla">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/lucas-museum-of-narrative-art-celebrates-grand-opening/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/2296615750-scaled-e1790305059491-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/2296615750-scaled-e1790305059491-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/09/2296615750-scaled-e1790305059491-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/lucas-museum-of-narrative-art-celebrates-grand-opening/">Lucas Museum of Narrative Art Celebrates Grand Opening</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/lifestyle/art-culture/" class="cat">ART + CULTURE</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-24T23:47:21-04:00">September 24, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div><div id="block-wrap-114089" class="block-wrap block-wrap-g-81 block-to-see block-wrap-classic clearfix block-css-114089 side-spacing--boxed " data-id="114089"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">Random</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class=" preview-grid title-s tile-design tile-design-1 stack ani-base tipi-xs-12 preview-81 post-16854 post type-post status-publish format-standard has-post-thumbnail hentry category-entertainment category-music">
+            <div class="preview-mini-wrap clearfix">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/madonna-honor-prince-2016-billboard-music-award/" class="mask-img">
+            <img width="436" height="320" src="https://letagemagazine.com/wp-content/uploads/2016/05/prince-madonna.jpg" class="attachment-valenti-480-320 size-valenti-480-320 wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2016/05/prince-madonna.jpg 612w, https://letagemagazine.com/wp-content/uploads/2016/05/prince-madonna-300x220.jpg 300w, https://letagemagazine.com/wp-content/uploads/2016/05/prince-madonna-80x60.jpg 80w" sizes="(max-width: 436px) 100vw, 436px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/madonna-honor-prince-2016-billboard-music-award/">Madonna to Honor Prince at 2016 Billboard Music Award</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/sfedorova/"><i class="valenti-i-user" aria-hidden="true"></i> Serafima Fedorova</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/entertainment/" class="cat">ENTERTAINMENT</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2016-05-12T18:13:53-04:00">May 12, 2016</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div>
+<ul class="sub-menu">
+	<li id="menu-item-14091" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14091"><a href="https://letagemagazine.com/category/featured/" class="block-more block-mm-init block-changer block-mm-changer" data-title="FEATURED" data-url="https://letagemagazine.com/category/featured/" data-count="251" data-tid="553"  data-term="category">FEATURED</a></li>
+	<li id="menu-item-14090" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14090"><a href="https://letagemagazine.com/category/entertainment/film/" class="block-more block-mm-init block-changer block-mm-changer" data-title="FILM" data-url="https://letagemagazine.com/category/entertainment/film/" data-count="81" data-tid="570"  data-term="category">FILM</a></li>
+</ul></div></div>
+</li>
+<li id="menu-item-14093" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children dropper drop-it mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14093"><a href="https://letagemagazine.com/category/leisure/" data-ppp="4" data-tid="558"  data-term="category">LEISURE</a><div class="menu mm-31 tipi-row" data-mm="31"><div class="menu-wrap menu-wrap-more-10 tipi-flex"><div id="block-wrap-14093" class="block-wrap block-wrap-22 block-to-see block-wrap-classic clearfix block-css-14093 side-spacing--boxed " data-id="14093"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">LEISURE</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48438 post type-post status-publish format-standard has-post-thumbnail hentry category-autos category-luxury-living category-real-estate tag-dallas tag-florida tag-gensler tag-newgard-development-group tag-palm-beach tag-porsche tag-porsche-design tag-porsche-design-concours tag-private-automotive-studios tag-texas tag-urban-robot-associates tag-west-palm-beach">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/porsche-design-concours-a-new-kind-of-private-car-club-comes-to-west-palm-beach/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/img_3-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/img_3-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/09/img_3-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/porsche-design-concours-a-new-kind-of-private-car-club-comes-to-west-palm-beach/">Porsche Design Concours: A New Kind of Private Car Club Comes to West Palm Beach</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/leisure/autos/" class="cat">AUTOS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-30T05:09:46-04:00">September 30, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48412 post type-post status-publish format-standard has-post-thumbnail hentry category-autos tag-16-morton-street tag-cart-department tag-cart-dept tag-chicago-bulls tag-ferrari tag-ferrari-550-maranello tag-joopiter tag-kaws tag-michael-jordan tag-new-york tag-pharrell-williams tag-west-village">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/michael-jordan-ferrari-550-maranello-joopiter/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/MJ-Ferrari-Driven-to-Greatness-e1790750455816-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/MJ-Ferrari-Driven-to-Greatness-e1790750455816-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/09/MJ-Ferrari-Driven-to-Greatness-e1790750455816-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/michael-jordan-ferrari-550-maranello-joopiter/">Pharrell and JOOPITER Preview Michael Jordan’s Championship Ferrari 550 Maranello</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/leisure/autos/" class="cat">AUTOS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-30T02:42:34-04:00">September 30, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48265 post type-post status-publish format-standard has-post-thumbnail hentry category-autos category-luxury-living tag-bridge-x tag-bridghampton tag-hamptons tag-mercedes-benz tag-the-bridge tag-the-bridge-x tag-topping-rose-house">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/the-bridge-x-mercedes-benz-bridgehampton-racing-heritage/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/Topping-Rose-House-The-Bridge-LEtgage-Magazine-e1789774075766-150x150.webp" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/Topping-Rose-House-The-Bridge-LEtgage-Magazine-e1789774075766-150x150.webp 150w, https://letagemagazine.com/wp-content/uploads/2026/09/Topping-Rose-House-The-Bridge-LEtgage-Magazine-e1789774075766-125x125.webp 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/the-bridge-x-mercedes-benz-bridgehampton-racing-heritage/">The Bridge X, Presented by Mercedes-Benz, Honors Bridgehampton’s Racing Heritage at Topping Rose House</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/leisure/autos/" class="cat">AUTOS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-18T16:55:38-04:00">September 18, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div><div id="block-wrap-114093" class="block-wrap block-wrap-g-81 block-to-see block-wrap-classic clearfix block-css-114093 side-spacing--boxed " data-id="114093"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">Random</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class=" preview-grid title-s tile-design tile-design-1 stack ani-base tipi-xs-12 preview-81 post-30529 post type-post status-publish format-standard has-post-thumbnail hentry category-featured category-leisure category-lifestyle">
+            <div class="preview-mini-wrap clearfix">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/on-the-shores-of-magical-lake-maggiore-ascona-locarno-await-swiss-villages-worth-a-visit/" class="mask-img">
+            <img width="480" height="320" src="https://letagemagazine.com/wp-content/uploads/2013/01/6_Tramonto-su-Lugano-Copyright-Enrico-Boggia.jpg" class="attachment-valenti-480-320 size-valenti-480-320 wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2013/01/6_Tramonto-su-Lugano-Copyright-Enrico-Boggia.jpg 1024w, https://letagemagazine.com/wp-content/uploads/2013/01/6_Tramonto-su-Lugano-Copyright-Enrico-Boggia-300x200.jpg 300w, https://letagemagazine.com/wp-content/uploads/2013/01/6_Tramonto-su-Lugano-Copyright-Enrico-Boggia-768x512.jpg 768w, https://letagemagazine.com/wp-content/uploads/2013/01/6_Tramonto-su-Lugano-Copyright-Enrico-Boggia-360x240.jpg 360w, https://letagemagazine.com/wp-content/uploads/2013/01/6_Tramonto-su-Lugano-Copyright-Enrico-Boggia-600x400.jpg 600w" sizes="(max-width: 480px) 100vw, 480px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/on-the-shores-of-magical-lake-maggiore-ascona-locarno-await-swiss-villages-worth-a-visit/">On The Shores Of Magical Lake Maggiore Ascona &#038; Locarno Await &#8211; Swiss Villages Worth a Visit</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/hopeg/"><i class="valenti-i-user" aria-hidden="true"></i> Hope Gainer</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/leisure/" class="cat">LEISURE</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2023-06-20T23:50:13-04:00">June 20, 2023</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div>
+<ul class="sub-menu">
+	<li id="menu-item-14095" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14095"><a href="https://letagemagazine.com/category/leisure/aviation/" class="block-more block-mm-init block-changer block-mm-changer" data-title="AVIATION" data-url="https://letagemagazine.com/category/leisure/aviation/" data-count="1" data-tid="560"  data-term="category">AVIATION</a></li>
+	<li id="menu-item-14094" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14094"><a href="https://letagemagazine.com/category/leisure/autos/" class="block-more block-mm-init block-changer block-mm-changer" data-title="AUTOS" data-url="https://letagemagazine.com/category/leisure/autos/" data-count="36" data-tid="561"  data-term="category">AUTOS</a></li>
+	<li id="menu-item-14096" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14096"><a href="https://letagemagazine.com/category/leisure/boating/" class="block-more block-mm-init block-changer block-mm-changer" data-title="BOATING" data-url="https://letagemagazine.com/category/leisure/boating/" data-count="24" data-tid="559"  data-term="category">BOATING</a></li>
+</ul></div></div>
+</li>
+<li id="menu-item-14092" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14092"><a href="https://letagemagazine.com/category/featured/events/" data-ppp="7" data-tid="557"  data-term="category">EVENTS</a><div class="menu mm-31 tipi-row" data-mm="31"><div class="menu-wrap menu-wrap-more-10 tipi-flex"><div id="block-wrap-14092" class="block-wrap block-wrap-22 block-to-see block-wrap-classic clearfix ppl-m-2 ppl-s-2 block-css-14092 side-spacing--boxed " data-id="14092"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">EVENTS</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48427 post type-post status-publish format-standard has-post-thumbnail hentry category-events tag-41st-annual-great-sports-legends-dinner tag-buoniconti-fund tag-buoniconti-fund-great-sports-legends-dinner tag-buoniconti-fund-to-cure-paralysis tag-great-sports-legends-dinner tag-new-york tag-new-york-hilton-midtown tag-the-buoniconti-fund-to-cure-paralysis tag-the-miami-project-to-cure-paralysis tag-university-of-miami tag-university-of-miami-miller-school-of-medicine">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/great-sports-legends-dinner-2026-gloria-estefan-new-york/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/The-Buoniconti-Fund-To-Cure-Paralysis-Gloria-Estefan-photo-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/The-Buoniconti-Fund-To-Cure-Paralysis-Gloria-Estefan-photo-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/09/The-Buoniconti-Fund-To-Cure-Paralysis-Gloria-Estefan-photo-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/great-sports-legends-dinner-2026-gloria-estefan-new-york/">Buoniconti Fund and Gloria Estefan Bring Great Sports Legends Dinner Back to New York</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/events/" class="cat">EVENTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-30T03:43:48-04:00">September 30, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47893 post type-post status-publish format-standard has-post-thumbnail hentry category-business category-events tag-gooding-christies tag-gooding-christies-pebble-beach-auctions tag-gooding-christies-pebble-beach-auctions-2026 tag-monterey-car-week tag-monterey-car-week-2026 tag-pebble-beach-autions tag-pebble-beach-concours-delegance tag-shelby-cobra">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/1964-shelby-cobra-daytona-coupe-auction-record/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/08/39_8-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/08/39_8-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/08/39_8-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/1964-shelby-cobra-daytona-coupe-auction-record/">1964 Shelby Cobra Daytona Coupe Sets American Auction Record at $42.905 Million</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/business/" class="cat">Business</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-08-15T05:09:04-04:00">August 15, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47499 post type-post status-publish format-standard has-post-thumbnail hentry category-events category-fashion">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/beatriz-de-la-camara-the-shape-of-silence-collection-walks-the-runway-with-poise-and-precision-during-miami-fashion-week/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/06/575A0304-1024x786-1-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/06/575A0304-1024x786-1-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/06/575A0304-1024x786-1-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/beatriz-de-la-camara-the-shape-of-silence-collection-walks-the-runway-with-poise-and-precision-during-miami-fashion-week/">Beatriz de la Cámara The Shape of Silence Collection Walks the Runway with Poise and Precision During Miami Fashion Week</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/fashion/" class="cat">FASHION</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-06-28T17:15:23-04:00">June 28, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47489 post type-post status-publish format-standard has-post-thumbnail hentry category-entertainment category-events category-fashion category-food-drink category-uncategorized">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/sexy-fish-miami-showcases-soccer-inspired-mermaid-couture/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/06/4D7A0803-1024x786-1-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/06/4D7A0803-1024x786-1-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/06/4D7A0803-1024x786-1-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/sexy-fish-miami-showcases-soccer-inspired-mermaid-couture/">Sexy Fish Miami Showcases Soccer-Inspired  Mermaid Couture </a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/events/" class="cat">EVENTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-06-28T16:33:14-04:00">June 28, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47521 post type-post status-publish format-standard has-post-thumbnail hentry category-events tag-authentic-live tag-daer-nightclub tag-fifa-world-cup-2026-2 tag-football-culture tag-lenovo tag-live-music-miami tag-medium-rare tag-miami-events tag-nautica tag-seminole-hard-rock-hotel-casino tag-si-beyond-the-pitch tag-si-beyond-the-pitch-miami tag-sports-illustrated tag-the-chainsmokers tag-verizon tag-world-cup-fan-events tag-world-cup-miami">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/the-chainsmokers-lead-miamis-si-beyond-the-pitch-world-cup-celebration/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/06/The-Chainsmokers--150x150.jpeg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/06/The-Chainsmokers--150x150.jpeg 150w, https://letagemagazine.com/wp-content/uploads/2026/06/The-Chainsmokers--125x125.jpeg 125w, https://letagemagazine.com/wp-content/uploads/2026/06/The-Chainsmokers--640x640.jpeg 640w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/the-chainsmokers-lead-miamis-si-beyond-the-pitch-world-cup-celebration/">The Chainsmokers Lead Miami&#8217;s SI Beyond the Pitch World Cup Celebration</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/events/" class="cat">EVENTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-06-27T04:10:18-04:00">June 27, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47540 post type-post status-publish format-standard has-post-thumbnail hentry category-events tag-aeropostale tag-andreina-santos tag-angel-mccoughtry tag-authentic-live tag-boss tag-champion tag-fifa-world-cup-2026-2 tag-harry-jowsey tag-hollywood-palladium tag-joey-zauzig tag-kristin-juszczyk tag-lenovo tag-live-music tag-los-angeles-events tag-medium-rare tag-michael-blackson tag-nelly tag-ryan-garcia tag-si-beyond-the-pitch tag-si-beyond-the-pitch-la tag-sports-illustrated tag-twinsick tag-verizon tag-world-cup-los-angeles tag-yung-gravy">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/nelly-opens-sports-illustrateds-si-beyond-the-pitch-la-during-the-world-cup/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2024/06/Nelly-on-stage-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2024/06/Nelly-on-stage-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2024/06/Nelly-on-stage-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/nelly-opens-sports-illustrateds-si-beyond-the-pitch-la-during-the-world-cup/">Nelly Opens Sports Illustrated&#8217;s SI Beyond the Pitch LA During the World Cup</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/events/" class="cat">EVENTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-06-13T03:53:25-04:00">June 13, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div><div id="block-wrap-114092" class="block-wrap block-wrap-g-81 block-to-see block-wrap-classic clearfix block-css-114092 side-spacing--boxed " data-id="114092"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">Random</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class=" preview-grid title-s tile-design tile-design-1 stack ani-base tipi-xs-12 preview-81 post-15187 post type-post status-publish format-standard has-post-thumbnail hentry category-events">
+            <div class="preview-mini-wrap clearfix">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/15187-2/" class="mask-img">
+            <img width="480" height="320" src="https://letagemagazine.com/wp-content/uploads/2016/01/592368945YT00035_New_Year_s.jpg" class="attachment-valenti-480-320 size-valenti-480-320 wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2016/01/592368945YT00035_New_Year_s.jpg 1024w, https://letagemagazine.com/wp-content/uploads/2016/01/592368945YT00035_New_Year_s-300x200.jpg 300w, https://letagemagazine.com/wp-content/uploads/2016/01/592368945YT00035_New_Year_s-768x512.jpg 768w, https://letagemagazine.com/wp-content/uploads/2016/01/592368945YT00035_New_Year_s-360x240.jpg 360w, https://letagemagazine.com/wp-content/uploads/2016/01/592368945YT00035_New_Year_s-600x400.jpg 600w" sizes="(max-width: 480px) 100vw, 480px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/15187-2/">TOSHIBA VISION Times Square &#038;  New York Times Square New Year’s Celebration 2016</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/sabrina/"><i class="valenti-i-user" aria-hidden="true"></i> L'Etage Magazine</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/featured/events/" class="cat">EVENTS</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2016-01-02T07:44:31-05:00">January 2, 2016</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div></div></div></li>
+<li id="menu-item-14103" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children dropper drop-it mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14103"><a href="https://letagemagazine.com/category/style-beauty/" data-ppp="4" data-tid="552"  data-term="category">STYLE + BEAUTY</a><div class="menu mm-31 tipi-row" data-mm="31"><div class="menu-wrap menu-wrap-more-10 tipi-flex"><div id="block-wrap-14103" class="block-wrap block-wrap-22 block-to-see block-wrap-classic clearfix block-css-14103 side-spacing--boxed " data-id="14103"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">STYLE + BEAUTY</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-48325 post type-post status-publish format-standard has-post-thumbnail hentry category-fashion category-watches-jewelry tag-africa tag-federer-foundation tag-jean-frederic-dufour tag-leonardo-dicaprio tag-phillips tag-phillips-auction-house tag-rewild tag-roger-federer tag-rolex tag-rolex-cosmograph-daytona tag-rolex-four-seasons-auction tag-rolex-perpetual-planet-initiative tag-rolex-sa tag-switzerland">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/rolex-four-seasons-cosmograph-daytona-phillips-auction/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/rolex-four-seasons-cosmograph-daytona-phillips-auction/">Rolex Creates One-of-a-Kind Cosmograph Daytonas Inspired by the Seasons</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/style-beauty/watches-jewelry/" class="cat">WATCHES + JEWELRY</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-18T20:25:26-04:00">September 18, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-47196 post type-post status-publish format-standard has-post-thumbnail hentry category-style-beauty tag-beauty-brands-miami-swim-week tag-celebrity-sightings-miami-swim-week tag-cld-pr-miami-swim-week-2026 tag-hotel-greystone-miami-beach tag-luxe-du-jour-hermes-giveaway tag-luxury-fashion-miami tag-miami-beach-swim-week tag-miami-fashion-events-2026 tag-miami-swim-week-celebrities tag-miami-swim-week-industry-event tag-miami-swim-week-influencers tag-miami-swim-week-opening-event tag-miyana-afgy-resortwear tag-resort-fashion-2026 tag-steve-madden-swimwear-launch tag-swim-week-opening-party tag-wellness-activations-miami-swim-week">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/cld-pr-brings-celebrities-and-fashion-insiders-together-for-miami-swim-week-kickoff/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2024/06/2278675875-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2024/06/2278675875-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2024/06/2278675875-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/cld-pr-brings-celebrities-and-fashion-insiders-together-for-miami-swim-week-kickoff/">CLD PR Brings Celebrities and Fashion Insiders Together for Miami Swim Week Kickoff</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/style-beauty/" class="cat">STYLE + BEAUTY</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-05-29T14:41:42-04:00">May 29, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+                <article class="preview-thumbnail split ani-base split-1 split-design-1 tipi-xs-12 preview-22 post-46920 post type-post status-publish format-standard has-post-thumbnail hentry category-fashion category-style-beauty tag-anne-hathaway tag-cindy-crawford tag-cruise-2027 tag-emma-stone tag-gucci tag-gucci-core tag-gucci-core-runway-2027 tag-gucci-cruise-collection tag-keith-haring tag-keith-haring-foundation tag-kim-kardashian tag-louis-vuitton tag-louis-vuitton-cruise tag-new-york tag-new-york-city tag-paris-hilton tag-the-frick tag-the-frick-collection tag-times-square tag-times-square-new-york tag-tom-brady tag-zendaya">
+            <div class="preview-mini-wrap clearfix tipi-flex">
+        <div class="cb-mask mask" style="background:#eb9812">            <a href="https://letagemagazine.com/louis-vuitton-honors-keith-haring-gucci-takes-over-times-square-for-cruise-2027/" class="mask-img">
+            <img width="150" height="150" src="https://letagemagazine.com/wp-content/uploads/2026/05/Cover-Louis-Vuitton-Keith-Haring-Look-2-LEtage-Magazine-copy-150x150.jpg" class="attachment-thumbnail size-thumbnail wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2026/05/Cover-Louis-Vuitton-Keith-Haring-Look-2-LEtage-Magazine-copy-150x150.jpg 150w, https://letagemagazine.com/wp-content/uploads/2026/05/Cover-Louis-Vuitton-Keith-Haring-Look-2-LEtage-Magazine-copy-125x125.jpg 125w" sizes="(max-width: 150px) 100vw, 150px" />            </a>
+        </div>
+                            <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/louis-vuitton-honors-keith-haring-gucci-takes-over-times-square-for-cruise-2027/">Louis Vuitton Honors Keith Haring &amp; Gucci Takes Over Times Square for Cruise 2027</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/fashion/" class="cat">FASHION</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-05-26T02:26:33-04:00">May 26, 2026</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div><div id="block-wrap-114103" class="block-wrap block-wrap-g-81 block-to-see block-wrap-classic clearfix block-css-114103 side-spacing--boxed " data-id="114103"><div class="block-inner-style"><div class="block-inner-box contents"><div class="block-title-wrap cb-module-header block-title-2 block-title-border-2"><div class="block-title-inner"><div class="block-title"><h2 class="title" style="border-bottom-color:#eb9812;">Random</h2></div><p class="block-subtitle"></p></div></div><div class="block">        <article class=" preview-grid title-s tile-design tile-design-1 stack ani-base tipi-xs-12 preview-81 post-12835 post type-post status-publish format-standard hentry category-watches-jewelry">
+            <div class="preview-mini-wrap clearfix">
+                        <div class="cb-meta cb-article-meta meta">
+        <div class="title-wrap"><h2 class="title"><a href="https://letagemagazine.com/bar-refaeli-lapo-elkann-and-pele-the-brands-ambassadors-attended-the-inauguration-of-hublots-second-manufacturing-building/">Bar Refaeli, Lapo Elkann and Pelé, the Brand&#8217;s Ambassadors, Attended the Inauguration of Hublot&#8217;s Second Manufacturing Building</a></h2></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/sabrina/"><i class="valenti-i-user" aria-hidden="true"></i> L'Etage Magazine</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/style-beauty/watches-jewelry/" class="cat">WATCHES + JEWELRY</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2015-09-29T11:57:35-04:00">September 29, 2015</time></span></div>                </div>
+                    </div>
+        </article>
+        </div></div></div></div>
+<ul class="sub-menu">
+	<li id="menu-item-14104" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14104"><a href="https://letagemagazine.com/category/style-beauty/watches-jewelry/" class="block-more block-mm-init block-changer block-mm-changer" data-title="WATCHES + JEWELRY" data-url="https://letagemagazine.com/category/style-beauty/watches-jewelry/" data-count="20" data-tid="554"  data-term="category">WATCHES + JEWELRY</a></li>
+</ul></div></div>
+</li>
+<li id="menu-item-14101" class="menu-item menu-item-type-taxonomy menu-item-object-category dropper drop-it mm-color menu-item-14101"><a href="https://letagemagazine.com/category/real-estate/" data-ppp="7" data-tid="551"  data-term="category">REAL ESTATE</a></li>
+			</ul>
+			<ul class="menu-icons horizontal-menu tipi-flex-eq-height">
+				<li class="valenti-icon cb-icon-search cb-menu-icon vertical-c"><a href="#" data-title="Search" class="tipi-tip tipi-tip-b vertical-c modal-tr" data-type="search"><i class="valenti-i-search" aria-hidden="true"></i></a></li>			</ul>
+		</div>
+	</div>
+</nav>
+<div id="cb-content" class="content-area clearfix">
+	<div class="post-wrap clearfix title-middle meta__over-hero hero-l sidebar-off hero-core-21 post-14728 post type-post status-publish format-standard has-post-thumbnail hentry category-style-beauty tag-beauty tag-latina tag-makeup tag-makeuplocalypse tag-mariale tag-marrero tag-youtuber">
+		<div class="breadcrumbs-wrap wrap">		<div class="breadcrumbs side-spacing">
+											<div class="crumb">
+									<a href="https://letagemagazine.com">
+									<span>Home</span>
+									</a>
+								</div>
+											<i class="valenti-i-chevron-right"></i>				<div class="crumb">
+									<a href="https://letagemagazine.com/category/style-beauty/">
+									<span>STYLE + BEAUTY</span>
+									</a>
+								</div>
+									</div>
+	</div>
+	<div class="hero-wrap cb-fis clearfix hero-21 cover-1 no-par"><div class="hero"><img width="1156" height="1031" src="https://letagemagazine.com/wp-content/uploads/2015/12/1.jpg" class="flipboard-image wp-post-image" alt="" decoding="async" srcset="https://letagemagazine.com/wp-content/uploads/2015/12/1.jpg 1156w, https://letagemagazine.com/wp-content/uploads/2015/12/1-300x268.jpg 300w, https://letagemagazine.com/wp-content/uploads/2015/12/1-768x685.jpg 768w, https://letagemagazine.com/wp-content/uploads/2015/12/1-1024x913.jpg 1024w" sizes="(max-width: 1156px) 100vw, 1156px" /></div><span class="mask-overlay"></span><div class="meta-wrap hero-meta tipi-l-typo elements-design-3 clearfix"><div class="meta"><div class="title-wrap"><h1 class="entry-title title flipboard-title">One-On-One With Mariale</h1></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/orianna/"><i class="valenti-i-user" aria-hidden="true"></i> Orianna Serrano</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/style-beauty/" class="cat">STYLE + BEAUTY</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2015-12-18T19:19:38-05:00">December 18, 2015</time></span></div></div></div><!-- .meta-wrap --></div>		<div class="single-content contents-wrap wrap side-spacing content-bg clearfix article-layout-31">
+			<div class="tipi-cols clearfix">
+					<div id="main" class="cb-main main tipi-col tipi-xs-12 clearfix site-main main-block-wrap tipi-m-8">
+		<article>
+									<div class="entry-content-wrap clearfix">
+																	<div class="entry-content clearfix body-color link-color-wrap">																										<p>With nearly three million followers on social media and obtaining major collaborations with elite beauty brands such as <a href="https://youtu.be/Jr7WM8X8Sls" target="_blank">Maybelline</a>, CoverGirl, MAC Cosmetics, and Pantene, just to name a few, it is needless to say that <strong>Mariale Marrero </strong>is taking the beauty world by storm. The native Venezuelan first sought YouTube as a way to connect with other like-minded individuals and represent Latinas in the beauty spectrum of social media, yet her initial intentions have drastically evolved since 2010. Not only has she become one of the leading beauty gurus, but <a href="http://youtube.com/mariale" target="_blank">Mariale</a> has also developed into a lifestyle brand that encourages women to live their lives to the fullest, and most importantly – love themselves. Through her easy step-by-step makeup tutorials, fashion tips, DIY projects, and motivational messages as well as <a href="https://lovoirbeauty.com/" alt="" title="">Beauty Spa</a> for those who are interested in them, it is difficult not to fall in love with Mariale’s approachable demeanor as well as inspiring personality.</p>
+<p>By Mariale letting us in on her personal self-confidence boosters and impressive career journey, it is easy to see why she has become an Internet sensation.</p>
+<p>Many people know you as this incredible makeup guru, but many don&#8217;t know that makeup wasn&#8217;t your initial career path. You have a degree in biology. There&#8217;s no doubt you have an amazing talent for makeup, when did you first realize it and what motivated you to pursue makeup rather than continuing in biology?</p>
+<p>&#8220;Makeup has always been a passion for me. The funny thing is that I wasn’t allowed to wear any until I turned 15, my parents were very strict. So after my 15<sup>th</sup> birthday I was really able to play with makeup and completely fell in love. When I started YouTube I didn’t know this could turn into a career, I was still in school for biology, but by the time I graduated I was doing so well on YouTube and having so much fun I didn’t want to stop.&#8221;</p>
+<p>What particular aspect of YouTube intrigued you to begin filming videos and specifically tutorials?</p>
+<p>&#8220;I always thought we needed more Latin girls on YouTube, especially years ago when I started making videos. I started creating content because I thought this way I could meet similar people with similar interests and create an amazing community.&#8221;</p>
+<p>Based on your <a href="https://www.instagram.com/mariale/" target="_blank">Instagram</a> account, I see you have had the opportunity to travel to many countries. Are there any unique beauty trends that you have discovered by visiting new cultures, and if so which one has inspired you the most?</p>
+<p>&#8220;I love traveling and I think you can learn so much from visiting different countries. I think the beauty trend that got me the most was when we visited Qatar, every girl had the most incredible brows I had ever seen. I mean, Instagram worthy brows, everywhere you looked! Ever since I’ve been trying to get my brows to look like that, but I guess I&#8217;m not so blessed.&#8221;</p>
+<p>Seeing how much you love fashion is there a specific designer or fashion icon that has influenced your sense of style?</p>
+<p>&#8220;I think I find inspiration and am influenced by everyone and everything. It can be a picture I see online or just another girl walking down the street.&#8221;</p>
+<p><a href="https://letagemagazine.com/wp-content/uploads/2015/12/unnamed-10-e1450466963334.jpg" rel="attachment wp-att-14740"><img loading="lazy" decoding="async" class="aligncenter wp-image-14740" src="https://letagemagazine.com/wp-content/uploads/2015/12/unnamed-10-e1450466963334.jpg" alt="unnamed (10)" width="450" height="611" srcset="https://letagemagazine.com/wp-content/uploads/2015/12/unnamed-10-e1450466963334.jpg 600w, https://letagemagazine.com/wp-content/uploads/2015/12/unnamed-10-e1450466963334-221x300.jpg 221w" sizes="auto, (max-width: 450px) 100vw, 450px" /></a></p>
+<p> </p>
+<p>Since you are a beauty guru and have been given the opportunity to work with major beauty brands, what would you consider being your Holy Grail beauty product and why?</p>
+<p>&#8220;That&#8217;s a difficult question. I love so many beauty products! But if I have to pick one I will go with the tinted sunscreen by Shiseido. I’m very careful about my skin, so I wear this everyday and I love that it doesn’t make my face look white, but rather, it covers up any imperfections.&#8221;</p>
+<p>Latinas are known for their timeless beauty and exuding self-confidence, do you have a personal beauty trend from your native country that help you convey these characteristics?</p>
+<p>&#8220;Wow, thank you! In Venezuela we are obsessed with beauty, you can walk into a beauty salon and see three-year olds getting blow outs, manis and pedis. That’s just the way we grow up. I think more than beauty trends, Venezuela has given me a certain attitude and a way to approach life that just makes you feel and look beautiful.&#8221;</p>
+<p>A quality that makes your videos relatable is your ability to create easy to follow makeup tutorials, what is one makeup technique you believe women should know and apply?</p>
+<p>&#8220;I think the number one thing you need to know in make up is blending. It doesn’t matter what product you are using, you need to blend it like it’s a part of you, harsh lines are really a make up killer!&#8221;</p>
+<p>You recently posted a video discussing how you obtain your bikini body, what lifestyle change do you believe has improved your health and physique the most?</p>
+<p>&#8220;I think the very first thing that needs to change is your mind. If you feel motivated to make a change, then you will. I never really wanted to look like a model or anything, I just wanted to feel comfortable in my own skin so small changes were the way to go for me. First, I would change soda for water, then try to opt out of dessert, it’s the little things that can really add up.&#8221;</p>
+<p>Makeup has the power of giving women that extra boost of self-assurance; do you have a certain makeup look that you feel gives you that extra boost of confidence?</p>
+<p>&#8220;Absolutely! I love a very natural look but with just a touch of color on the cheeks and very big lashes. For me, lashes are a strong part of my face, so what I suggest is to make the part you like the most about you, stand out.&#8221;</p>
+<p>With the platform that you have achieved through your YouTube channel, where do you see your brand in ten years time?</p>
+<p>&#8220;That&#8217;s too difficult to predict. I could never have imagined we would be here now so it’s really impossible for me to say. I just know that while people are still watching, I will continue to create content, it’s what I love to do!&#8221;</p>
+<p>Don’t be surprised when you start seeing more of Mariale, she is one of the top Latina beauty YouTubers and is highly sought after by beauty brands. &#8220;I&#8217;m really looking forward to bright colors, just a pop of bright liner on the eyes looks so great,&#8221; says Mariale, as she fondly expresses her hopes for next season&#8217;s beauty and fashion trends. Mariale shares the most rewarding part of her YouTube experience saying, &#8220;Definitely all the amazing people I have gotten to meet along the way, I don’t know what life would be like without them!&#8221;</p>
+									</div>
+			</div>
+
+			<footer class="cb-article-footer entry-footer tipi-xs-12">
+				<p class="cb-tags tags cb-post-footer-block post-footer-block"> <a href="https://letagemagazine.com/tag/beauty/" rel="tag">beauty</a><a href="https://letagemagazine.com/tag/latina/" rel="tag">Latina</a><a href="https://letagemagazine.com/tag/makeup/" rel="tag">makeup</a><a href="https://letagemagazine.com/tag/makeuplocalypse/" rel="tag">Makeuplocalypse</a><a href="https://letagemagazine.com/tag/mariale/" rel="tag">Mariale</a><a href="https://letagemagazine.com/tag/marrero/" rel="tag">Marrero</a><a href="https://letagemagazine.com/tag/youtuber/" rel="tag">youtuber</a></p><div class="sharing-block-wrap font-h vertical-c share-1"><a href="https://www.facebook.com/sharer/sharer.php?u=https://letagemagazine.com/one-on-one-with-mariale/" target="_blank" rel="noopener nofollow"  class="share-button all-c share-button-fb tipi-tip tipi-tip-b" data-title="Share"><i class="valenti-i-facebook" aria-hidden="true"></i><span class="title">Facebook</span></a><a href="https://twitter.com/share?url=https://letagemagazine.com/one-on-one-with-mariale/" target="_blank" rel="noopener nofollow"  class="share-button all-c share-button-tw tipi-tip tipi-tip-b" data-title="Tweet"><i class="valenti-i-twitter" aria-hidden="true"></i><span class="title">Twitter</span></a><a href="//www.pinterest.com/pin/create/button/?url=https://letagemagazine.com/one-on-one-with-mariale/&description=One-On-One%20With%20Mariale&media=https%3A%2F%2Fletagemagazine.com%2Fwp-content%2Fuploads%2F2015%2F12%2F1.jpg" target="_blank" rel="noopener nofollow"  class="share-button all-c share-button-pin tipi-tip tipi-tip-b" data-title="Pin it"><i class="valenti-i-pinterest" aria-hidden="true"></i><span class="title">Pinterest</span></a><a href="mailto:?body=https://letagemagazine.com/one-on-one-with-mariale/" class="share-button all-c share-button-em tipi-tip tipi-tip-b" data-title="Email"><i class="valenti-i-mail" aria-hidden="true"></i><span class="title">Email</span></a></div>	<div class="next-prev-posts clearfix next-prev__design-1 preview-classic tipi-flex flex-wrap">
+					<div class="prev-block prev-next-block clearfix">
+
+				<div class="meta font-h">
+					<a href="https://letagemagazine.com/eddy-bogaert-painting-in-chaotic-balance/" class="previous-title title">
+						<span>Previous</span>
+						Eddy Bogaert: Painting in Chaotic Balance					</a>
+				</div>
+			</div>
+							<div class="next-block prev-next-block clearfix">
+				<div class="meta font-h">
+					<a href="https://letagemagazine.com/spotlight-eddy-bogaert-sobeautifullifestyle-com-1st-annual-kittiesandkiddies-holiday-party-toy-drive/" class="next-title title">
+						<span>Next</span>
+						Spotlight: Eddy Bogaert &#038; SoBeautifulLifestyle.com 1st annual KittiesAndKiddies Holiday Party &#038; Toy Drive					</a>
+				</div>
+			</div>
+			</div>
+		<div id="cb-author-box" class="author-box post-footer-block tipi-flex clearfix"><div class="mask"><a href="https://letagemagazine.com/author/orianna/"><img alt='' src='https://secure.gravatar.com/avatar/e2b225112b2a72bfa741db95e422dee3f8c933e638c61b0c53b4c0d56bee5844?s=120&#038;r=g' srcset='https://secure.gravatar.com/avatar/e2b225112b2a72bfa741db95e422dee3f8c933e638c61b0c53b4c0d56bee5844?s=240&#038;r=g 2x' class='avatar avatar-120 photo' height='120' width='120' loading='lazy' decoding='async'/></a></div><div class="meta"><div class="title-wrap font-h vertical-c"><div class="cb-title title"><a href="https://letagemagazine.com/author/orianna/"><span>Orianna Serrano</span></a></div></div>		<div class="cb-author-bio biography">Orianna Serrano is a former pre-professional student with Miami City Ballet School, she studied in the elite ballet school for nine years. She is currently attending Miami Dade College and one day hopes to work in the fashion industry.</div>
+		<div class="contact-details vertical-c"></div></div></div><div class="related-posts-wrap clearfix post-footer-block"><h3 class="post-footer-block-title">Related Posts</h3><div id="block-wrap-21458" class="block-wrap block-wrap-g-82 block-to-see block-wrap-grid cb-grid-block cb-module-block clearfix block-css-21458 side-spacing--boxed " data-id="21458"><div class="block-inner-style"><div class="block-inner-box contents"><div class="clearfix tipi-flex block">				<article class="preview-grid grid-spacing cb-grid-entry cb-meta-style-4 tile-overlay--1 title-loc-bl img-ani-base img-ani-1 tile-design tipi-s-6 tipi-xs-12 review-box--s title-base title-xs clearfix post-48325 post type-post status-publish format-standard has-post-thumbnail hentry category-fashion category-watches-jewelry tag-africa tag-federer-foundation tag-jean-frederic-dufour tag-leonardo-dicaprio tag-phillips tag-phillips-auction-house tag-rewild tag-roger-federer tag-rolex tag-rolex-cosmograph-daytona tag-rolex-four-seasons-auction tag-rolex-perpetual-planet-initiative tag-rolex-sa tag-switzerland">
+					<div class="cb-mask mask">            <a href="https://letagemagazine.com/rolex-four-seasons-cosmograph-daytona-phillips-auction/" class="mask-img">
+            <img width="750" height="400" src="https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-750x400.jpg" class="attachment-valenti-750-400 size-valenti-750-400 wp-post-image" alt="" decoding="async" loading="lazy" srcset="https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-750x400.jpg 750w, https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-480x256.jpg 480w, https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-600x320.jpg 600w, https://letagemagazine.com/wp-content/uploads/2026/09/four-seasons-newsroom-large-1200x640.jpg 1200w" sizes="auto, (max-width: 750px) 100vw, 750px" />            </a>
+        </div>
+            					<div class="cb-article-meta meta">
+						<div class="title-wrap"><h3 class="title"><a href="https://letagemagazine.com/rolex-four-seasons-cosmograph-daytona-phillips-auction/">Rolex Creates One-of-a-Kind Cosmograph Daytonas Inspired by the Seasons</a></h3></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/cocoworthe/"><i class="valenti-i-user" aria-hidden="true"></i> Coco Worthe</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/style-beauty/watches-jewelry/" class="cat">WATCHES + JEWELRY</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-09-18T20:25:26-04:00">September 18, 2026</time></span></div>					</div>
+				</article>
+								<article class="preview-grid grid-spacing cb-grid-entry cb-meta-style-4 tile-overlay--1 title-loc-bl img-ani-base img-ani-1 tile-design tipi-s-6 tipi-xs-12 review-box--s title-base title-xs clearfix post-47196 post type-post status-publish format-standard has-post-thumbnail hentry category-style-beauty tag-beauty-brands-miami-swim-week tag-celebrity-sightings-miami-swim-week tag-cld-pr-miami-swim-week-2026 tag-hotel-greystone-miami-beach tag-luxe-du-jour-hermes-giveaway tag-luxury-fashion-miami tag-miami-beach-swim-week tag-miami-fashion-events-2026 tag-miami-swim-week-celebrities tag-miami-swim-week-industry-event tag-miami-swim-week-influencers tag-miami-swim-week-opening-event tag-miyana-afgy-resortwear tag-resort-fashion-2026 tag-steve-madden-swimwear-launch tag-swim-week-opening-party tag-wellness-activations-miami-swim-week">
+					<div class="cb-mask mask">            <a href="https://letagemagazine.com/cld-pr-brings-celebrities-and-fashion-insiders-together-for-miami-swim-week-kickoff/" class="mask-img">
+            <img width="683" height="400" src="https://letagemagazine.com/wp-content/uploads/2024/06/2278675875-683x400.jpg" class="attachment-valenti-750-400 size-valenti-750-400 wp-post-image" alt="" decoding="async" loading="lazy" />            </a>
+        </div>
+            					<div class="cb-article-meta meta">
+						<div class="title-wrap"><h3 class="title"><a href="https://letagemagazine.com/cld-pr-brings-celebrities-and-fashion-insiders-together-for-miami-swim-week-kickoff/">CLD PR Brings Celebrities and Fashion Insiders Together for Miami Swim Week Kickoff</a></h3></div><div class="cb-byline byline byline-3 byline-cats-design-1"><span class="byline-part author"><a class="url fn n" href="https://letagemagazine.com/author/saabella/"><i class="valenti-i-user" aria-hidden="true"></i> Sabrina Boasman</a></span><div class="byline-part cats"><i class="valenti-i-folder" aria-hidden="true"></i> <a href="https://letagemagazine.com/category/style-beauty/" class="cat">STYLE + BEAUTY</a></div><span class="byline-part cb-date date"><i class="valenti-i-clock" aria-hidden="true"></i> <time class="entry-date published dateCreated flipboard-date" datetime="2026-05-29T14:41:42-04:00">May 29, 2026</time></span></div>					</div>
+				</article>
+				</div></div></div></div></div><div id="comments" class="comments-area cb-post-footer-block post-footer-block clearfix singular-block-header">
+</div><!-- #comments -->
+			</footer>
+		</article>
+	</div>
+				</div>
+		</div>
+			</div>
+	</div>
+<footer id="cb-footer" class="site-footer wrap">
+	<div class="bg-area">
+		<div id="cb-widgets" class="cb-footer-wrap clearfix footer-widget-area footer-widget-area-3 footer-widgets-skin-3 site-img-1 widgets-area-bg--dark wrap">
+			<div class="footer-widget-bg-area-inner tipi-flex">
+													<div class="tipi-xs-12 footer-widget-wrap footer-widget-wrap-2 clearfix">
+						<div id="text-8" class="footer-widget cb-footer-widget valenti-widget widget_text"><h3 class="widget-title title"><span>CONNECT</span></h3>			<div class="textwidget"><p style="text-align: center;"><a href="https://letagemagazine.com/contact-us/">CONTACT US</a></p>
+<p style="text-align: center;"><a href="https://letagemagazine.com/masthead/">MASTHEAD</a></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"><a href="https://letagemagazine.com/submissions/">SUBMISSIONS</a></p></div>
+		</div>					</div>
+																<div class="background"></div>			</div>
+		</div>
+							<div class="footer-lower cb-footer-lower clearfix site-skin-3">
+				<div class="tipi-row tipi-flex flex-wrap wrap side-spacing clearfix">
+					<div class="logo-copyright-block">
+						<div class="cb-copyright copyright"></div>
+					</div>
+											<div class="tipi-flex-right tipi-vertical-c">
+													<nav id="footer-navigation" class="footer-navigation clearfix">
+								<ul id="menu-footer-menu" class="footer-menu horizontal-menu"><li id="menu-item-14105" class="menu-item menu-item-type-post_type menu-item-object-page dropper standard-drop mm-color menu-item-14105"><a href="https://letagemagazine.com/disclaimerprivacy-policy/">Disclaimer/Privacy Policy</a></li>
+<li id="menu-item-14309" class="menu-item menu-item-type-custom menu-item-object-custom dropper standard-drop mm-color menu-item-14309"><a href="http://genevabell.com">Site Designed by Geneva Bell</a></li>
+</ul>							</nav><!-- .footer-navigation -->
+																								</div>
+				</div>
+			</div>
+		</div>
+	</footer>
+</div>
+</div>
+<div id="mob-menu-wrap" class="mob-menu-wrap mobile-navigation-dd tipi-l-0 site-skin-2 site-img-1">
+	<div class="bg-area">
+		<div class="content-wrap">
+			<div class="content">
+				<div class="logo-x-wrap tipi-flex vertical-c">
+										<a href="#" class="mob-tr-close tipi-close-icon"><i class="valenti-i-x" aria-hidden="true"></i></a>
+				</div>
+				<nav class="mobile-navigation mobile-navigation-1"><ul id="menu-mobile" class="menu-mobile vertical-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home dropper standard-drop mm-color menu-item-14088"><a href="https://letagemagazine.com/">Home</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14102"><a href="https://letagemagazine.com/category/sports/">SPORTS</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children dropper standard-drop mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14077"><a href="https://letagemagazine.com/category/lifestyle/">LIFESTYLE</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14098"><a href="https://letagemagazine.com/category/lifestyle/art-culture/">ART + CULTURE</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14078"><a href="https://letagemagazine.com/category/lifestyle/wellness-fitness/">WELLNESS + FITNESS</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14099"><a href="https://letagemagazine.com/category/lifestyle/food-drink/">FOOD + DRINK</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children dropper standard-drop mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14089"><a href="https://letagemagazine.com/category/entertainment/">ENTERTAINMENT</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14091"><a href="https://letagemagazine.com/category/featured/">FEATURED</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14090"><a href="https://letagemagazine.com/category/entertainment/film/">FILM</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children dropper standard-drop mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14093"><a href="https://letagemagazine.com/category/leisure/">LEISURE</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14095"><a href="https://letagemagazine.com/category/leisure/aviation/">AVIATION</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14094"><a href="https://letagemagazine.com/category/leisure/autos/">AUTOS</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14096"><a href="https://letagemagazine.com/category/leisure/boating/">BOATING</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14092"><a href="https://letagemagazine.com/category/featured/events/">EVENTS</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children dropper standard-drop mm-color mm-art mm-wrap-31 mm-wrap mm-sb-left menu-item-14103"><a href="https://letagemagazine.com/category/style-beauty/">STYLE + BEAUTY</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14104"><a href="https://letagemagazine.com/category/style-beauty/watches-jewelry/">WATCHES + JEWELRY</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category dropper standard-drop mm-color menu-item-14101"><a href="https://letagemagazine.com/category/real-estate/">REAL ESTATE</a></li>
+</ul></nav><!-- .mobile-navigation -->				<ul class="menu-icons horizontal-menu">
+					<li class="valenti-icon cb-icon-search cb-menu-icon vertical-c"><a href="#" data-title="Search" class="tipi-tip tipi-tip-b vertical-c modal-tr" data-type="search"><i class="valenti-i-search" aria-hidden="true"></i></a></li>				</ul>
+			</div>
+		</div>
+		<div class="background"></div>	</div>
+</div>
+<div id="modal" class="modal-wrap inactive dark-overlay">
+	<span class="tipi-overlay tipi-overlay-modal"></span>
+	<div class="content tipi-vertical-c wrap">
+		<div class="content-search search-form-wrap content-block tipi-xs-12 tipi-m-8">
+			<form method="get" class="search tipi-flex" action="https://letagemagazine.com/">
+	<input type="search" class="search-field font-h" placeholder="Search" value="" name="s" autocomplete="off" aria-label="search form">
+	<button class="tipi-i-search-thin search-submit" type="submit" value="" aria-label="search"><i class="valenti-i-search"></i></button>
+</form>
+			<div class="search-hints">
+				<span class="search-hint">
+					Type to search or hit ESC to close				</span>
+			</div>
+			<div class="content-found-wrap"><div class="content-found"></div><div class="button-wrap"><a class="search-all-results button-arrow-r button-arrow tipi-button" href="#"><span class="button-title">See all results</span><i class="valenti-i-chevron-right"></i></a></div></div>		</div>
+		<div class="content-lwa content-block site-img-1 site-skin-2">
+					<div class="tipi-modal-bg bg-area">
+				<div class="tipi-logged-out-wrap lwa-active-1">
+			<div class="tipi-lwa-login tipi-logged-out">
+				<form class="lwa-form lwa-form-base" action="https://letagemagazine.com/wp-login.php?template=default" method="post">
+			<div class="lwa-username lwa-input-wrap">
+				Username				<input type="text" name="log" class="input" tabindex="1" />
+			</div>
+			<div class="lwa-password lwa-input-wrap">
+				Password				<input type="password" name="pwd" class="input" autocomplete="current-password" tabindex="2" />
+			</div>
+			<div class="lwa-login_form">
+						<div hidden class="wpsec_captcha_wrapper">
+			<div class="wpsec_captcha_image"></div>
+			<label for="wpsec_captcha_answer">
+			Type in the text displayed above			</label>
+			<input type="text" class="wpsec_captcha_answer" name="wpsec_captcha_answer" value=""/>
+		</div>
+					</div>
+			<span class="lwa-status"></span>
+			<div class="lwa-rememberme valenti-checkbox clearfix">
+				<label class="tipi-vertical-c">
+					<input name="rememberme" tabindex="3" type="checkbox"  value="forever" />
+				  <span class="valenti-i"></span>
+				</label>
+				Remember Me			</div>
+			<div class="lwa-submit-button font-b">
+				<button type="submit" name="wp-submit" class="tipi-button button-arrow-r button-arrow" tabindex="4">
+					<span class="button-title">Sign In</span><i class="valenti-i-log-in"></i>
+				</button>
+				<input type="hidden" name="lwa_profile_link" value="1" />
+				<input type="hidden" name="login-with-ajax" value="login" />
+							</div>
+					</form>
+	</div>
+	<div class="tipi-lwa-register tipi-logged-out">
+			</div>
+	<div class="tipi-lwa-remember tipi-logged-out">
+					<form class="lwa-form lwa-remember" action="https://letagemagazine.com/wp-login.php?action=lostpassword&#038;template=default" method="post">
+				<div class="lwa-remember-email lwa-input-wrap">
+					Enter username or email					<input type="text" name="user_login"  value="">
+									</div>
+				<span class="lwa-status"></span>
+				<div class="lwa-submit-button font-b">
+					<input type="submit" class="tipi-button" value="Reset Password" tabindex="100" />
+					<input type="hidden" name="login-with-ajax" value="remember" />
+				</div>
+				<div class="bottom-options clearfix">
+				<div class="lwa-cancel-wrap">
+					<a class="lwa-cancel" href="#">Cancel</a>
+				</div>
+			</div>
+			</form>
+			</div>
+</div>
+				<div class="background"></div>			</div>
+				</div>
+		<div class="content-custom content-block">
+		</div>
+	</div>
+	<a href="#" class="close tipi-x-wrap tipi-x-outer"><i class="valenti-i-x"></i></a>
+
+</div>
+<span id="tipi-overlay" class="tipi-overlay tipi-overlay-base tipi-overlay-dark"><a href="#" class="close tipi-x-wrap"><i class="valenti-i-x"></i></a></span>
+	<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/valenti/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<span id="lr-check"></span><script type="application/ld+json">{"@context": "http://schema.org",
+	"@type": "WebPage",
+	"name": "L&#039;Etage Magazine",
+	"description": "Entertainment | Magazine | Interviews | Art | Fashion | Film",
+	"url": "https://letagemagazine.com/","datePublished": "2015-12-18T19:19:38-05:00","dateCreated": "2015-12-18T19:19:38-05:00","dateModified": "2015-12-18T20:11:11-05:00","potentialAction": {
+		"@type": "SearchAction",
+		"target": "https://letagemagazine.com/?s=&#123;search_term&#125;",
+		"query-input": "required name=search_term"},"breadcrumb":{ "@type": "BreadcrumbList","itemListElement": [{"@type": "ListItem",	"position": 1, "item": {
+					"@id": "https://letagemagazine.com",
+					"name": "Home"
+				}
+			},{"@type": "ListItem",	"position": 2, "item": {
+					"@id": "https://letagemagazine.com/category/style-beauty/",
+					"name": "STYLE + BEAUTY"
+				}
+			}]}}</script><div id="to-top-wrap" class="to-top accent--color tipi-xs-0"><a href="#" id="to-top-a"><i class="valenti-i-long-arrow-up"></i></a></div><script id="cb-cookie-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/cookie.min.js?ver=5.7.0"></script>
+<script id="swipebox-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/swipebox.min.js?ver=1.4.4.1"></script>
+<script id="tween-lite-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/gsap/TweenLite.min.js?ver=1.20.5"></script>
+<script id="css-plugin-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/gsap/CSSPlugin.min.js?ver=1.20.5"></script>
+<script id="scroll-magic-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/scrollmagic.min.js?ver=2.0.5"></script>
+<script id="sticky-kit-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/sticky-kit.min.js?ver=2.2.3"></script>
+<script id="flickity-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/flickity.pkgd.min.js?ver=2.1.2"></script>
+<script id="flickity-full-screen-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/flickity-full-screen.min.js?ver=1.1.0"></script>
+<script id="flickity-fade-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/flickity-fade.min.js?ver=1.0.0"></script>
+<script id="menu-aim-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/menu-aim.min.js?ver=1.9.0"></script>
+<script id="jquery-totemticker-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/jquery.totemticker.min.js?ver=5.7.0"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://letagemagazine.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-tabs-js" src="https://letagemagazine.com/wp-includes/js/jquery/ui/tabs.min.js?ver=1.14.2"></script>
+<script id="valenti-functions-js-extra">
+var valentiJS = {"cbUrl":"https://letagemagazine.com/wp-admin/admin-ajax.php","cbPostID":"14728","args":{"path":"/","slider":"7000","disqus":false,"iplCached":true,"iplMob":true,"lazy":false,"lightbox":true,"pluginsUrl":"https://letagemagazine.com/wp-content/plugins","cookieDuration":90,"frontpage":false,"ipl":["lets-review/assets/js/functions.min.js"]},"root":"https://letagemagazine.com/wp-json/codetipi-valenti/v1/","nonce":"095fc846e1","i18n":{"embedError":"There was a problem with your embed code. Please refer to the documentation for help.","loadMore":"Load More","noMore":"No More Content"},"qry":{"page":0,"name":"one-on-one-with-mariale","error":"","m":"","p":0,"post_parent":"","subpost":"","subpost_id":"","attachment":"","attachment_id":0,"pagename":"","page_id":0,"second":"","minute":"","hour":"","day":0,"monthnum":0,"year":0,"w":0,"category_name":"","tag":"","cat":"","tag_id":"","author":"","author_name":"","feed":"","tb":"","paged":0,"meta_key":"","meta_value":"","preview":"","s":"","sentence":"","title":"","fields":"all","menu_order":"","embed":"","category__in":[],"category__not_in":[],"category__and":[],"post__in":[],"post__not_in":[],"post_name__in":[],"tag__in":[],"tag__not_in":[],"tag__and":[],"tag_slug__in":[],"tag_slug__and":[],"post_parent__in":[],"post_parent__not_in":[],"author__in":[],"author__not_in":[],"search_columns":[],"ignore_sticky_posts":false,"suppress_filters":false,"cache_results":true,"update_post_term_cache":true,"update_menu_item_cache":false,"lazy_load_term_meta":true,"update_post_meta_cache":true,"post_type":"","posts_per_page":10,"nopaging":false,"comments_per_page":"50","no_found_rows":false,"order":"DESC"}};
+//# sourceURL=valenti-functions-js-extra
+</script>
+<script id="valenti-functions-js" src="https://letagemagazine.com/wp-content/themes/valenti/assets/js/functions.min.js?ver=5.7.0"></script>
+<script id="valenti-functions-js-after">
+	var valenti_14102 = {
+		id: 14102,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 22,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 6,
+		args: {"cat":"569","post_type":{"post":"post"},"posts_per_page":6,"ignore_sticky_posts":1}	};
+	
+	var valenti_114102 = {
+		id: 114102,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"569","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"meta_key":"cb_featured_post_menu","meta_value":"featured"}	};
+	
+	var valenti_114102 = {
+		id: 114102,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"569","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"orderby":"rand"}	};
+	
+	var valenti_14077 = {
+		id: 14077,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 22,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 3,
+		args: {"cat":"550","post_type":{"post":"post"},"posts_per_page":3,"ignore_sticky_posts":1}	};
+	
+	var valenti_114077 = {
+		id: 114077,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"550","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"meta_key":"cb_featured_post_menu","meta_value":"featured"}	};
+	
+	var valenti_14089 = {
+		id: 14089,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 22,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 3,
+		args: {"cat":"568","post_type":{"post":"post"},"posts_per_page":3,"ignore_sticky_posts":1}	};
+	
+	var valenti_114089 = {
+		id: 114089,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"568","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"meta_key":"cb_featured_post_menu","meta_value":"featured"}	};
+	
+	var valenti_114089 = {
+		id: 114089,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"568","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"orderby":"rand"}	};
+	
+	var valenti_14093 = {
+		id: 14093,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 22,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 3,
+		args: {"cat":"558","post_type":{"post":"post"},"posts_per_page":3,"ignore_sticky_posts":1}	};
+	
+	var valenti_114093 = {
+		id: 114093,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"558","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"meta_key":"cb_featured_post_menu","meta_value":"featured"}	};
+	
+	var valenti_114093 = {
+		id: 114093,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"558","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"orderby":"rand"}	};
+	
+	var valenti_14092 = {
+		id: 14092,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 22,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 6,
+		args: {"cat":"557","post_type":{"post":"post"},"posts_per_page":6,"ignore_sticky_posts":1}	};
+	
+	var valenti_114092 = {
+		id: 114092,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"557","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"meta_key":"cb_featured_post_menu","meta_value":"featured"}	};
+	
+	var valenti_114092 = {
+		id: 114092,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"557","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"orderby":"rand"}	};
+	
+	var valenti_14103 = {
+		id: 14103,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 22,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 3,
+		args: {"cat":"552","post_type":{"post":"post"},"posts_per_page":3,"ignore_sticky_posts":1}	};
+	
+	var valenti_114103 = {
+		id: 114103,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"552","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"meta_key":"cb_featured_post_menu","meta_value":"featured"}	};
+	
+	var valenti_114103 = {
+		id: 114103,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 81,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "off",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 4,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 1,
+		args: {"cat":"552","post_type":{"post":"post"},"posts_per_page":1,"ignore_sticky_posts":1,"orderby":"rand"}	};
+	
+	var valenti_21458 = {
+		id: 21458,
+		next: 2,
+		prev: 0,
+		target: 0,
+		mnp: 0,
+		p: 82,
+		is110: 0,
+		counter: 0,
+		counter_class: "",
+		post_subtitle: "",
+		excerpt_off: 1,
+		excerpt_length: 0,
+		excerpt_full: 0,
+		review_size: 5,
+		img_shape: 0,
+		byline_off: 0,
+		fi_off: 0,
+		ppp: 2,
+		args: {"post__not_in":[14728],"post_type":"post","posts_per_page":"2","tag":"","cat":"552,"}	};
+	
+//# sourceURL=valenti-functions-js-after
+</script>
+<script id="wpsec_show_captcha-js" src="https://captcha.wpsecurity.godaddy.com/api/v1/captcha/script?trigger=wp_login"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://letagemagazine.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.4"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://letagemagazine.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+		<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),
+                _trfd.push({'tccl.baseHost':'secureserver.net'}),
+                _trfd.push({'ap':'wpaas_v2'},
+                    {'server':'33a547201cb9'},
+                    {'pod':'c16-prod-p3-us-west-2'},
+                                        {'xid':'44139362'},
+                    {'wp':'7.1.4'},
+                    {'php':'8.3.36'},
+                    {'loggedin':'0'},
+                    {'cdn':'1'},
+                    {'builder':''},
+                    {'theme':'valenti'},
+                    {'wds':'0'},
+                    {'wp_alloptions_count':'690'},
+                    {'wp_alloptions_bytes':'1058043'},
+                    {'gdl_coming_soon_page':'0'}
+                    , {'appid':'541288'}                 );
+            var trafficScript = document.createElement('script'); trafficScript.src = 'https://img1.wsimg.com/signals/js/clients/scc-c2/scc-c2.min.js'; window.document.head.appendChild(trafficScript);</script>
+		<script>window.addEventListener('click', function (elem) { var _elem$target, _elem$target$dataset, _window, _window$_trfq; return (elem === null || elem === void 0 ? void 0 : (_elem$target = elem.target) === null || _elem$target === void 0 ? void 0 : (_elem$target$dataset = _elem$target.dataset) === null || _elem$target$dataset === void 0 ? void 0 : _elem$target$dataset.eid) && ((_window = window) === null || _window === void 0 ? void 0 : (_window$_trfq = _window._trfq) === null || _window$_trfq === void 0 ? void 0 : _window$_trfq.push(["cmdLogEvent", "click", elem.target.dataset.eid]));});</script>
+		<script src='https://img1.wsimg.com/traffic-assets/js/tccl-tti.min.js' onload="window.tti.calculateTTI()"></script>
+		</body>
+</html><!-- The End. what a ride! -->

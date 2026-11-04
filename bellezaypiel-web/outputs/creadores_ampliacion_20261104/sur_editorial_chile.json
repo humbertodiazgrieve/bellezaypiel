@@ -1,0 +1,169 @@
+{
+  "claudipia": {
+    "slug": "claudipia",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Productos"
+    ],
+    "role": "Creadora de belleza",
+    "countryConnection": "Chilena de Arica; ha desarrollado su carrera en varios países. La fuente no permite fijar una residencia única actual.",
+    "cardSummary": "Belleza y maquillaje con referencias culturales, humor y pruebas de tendencias.",
+    "intro": "Claudipia publica belleza, maquillaje y estilo con un componente de entretenimiento. Su trayectoria está documentada por Rolling Stone y Forbes Chile, que describen sus tutoriales y su experiencia fuera de Chile. Es una propuesta para descubrir tendencias y referencias visuales desde una creadora cuya vida y trabajo se han desarrollado entre varios países.",
+    "why": "Puede ampliar tus referencias si te interesa una belleza atravesada por distintas culturas. Sus tutoriales y trucos conviven con humor y vida cotidiana, lo que facilita acercarse a una tendencia antes de intentar recrearla. El interés está en las ideas y la experimentación; conviene seleccionar los contenidos que expliquen el proceso.",
+    "idealFor": "Quieres inspiración de maquillaje y tendencias presentadas en un tono de entretenimiento, con referencias de distintos países.",
+    "whatToExpect": [
+      {
+        "title": "Tutoriales de belleza",
+        "text": "Propuestas de maquillaje y recursos que forman parte de su trayectoria."
+      },
+      {
+        "title": "Tendencias y pruebas",
+        "text": "Ideas virales y novedades cosméticas mezcladas con humor."
+      },
+      {
+        "title": "Estilo y vida cotidiana",
+        "text": "Moda, viajes y experiencias que acompañan su contenido de belleza."
+      }
+    ],
+    "editorialNote": "Se presenta como creadora de belleza. No se le atribuye autoridad sanitaria ni se evalúa la eficacia de los cosméticos que muestra.",
+    "reviewLimitations": [
+      "Se revisaron perfiles periodísticos y el perfil social de la base. No se reprodujeron diez publicaciones recientes ni se acreditó exhaustivamente actividad de los últimos 90 días."
+    ]
+  },
+  "andresperfumeman": {
+    "slug": "andres-croxatto",
+    "primaryTopic": "Perfumes",
+    "topics": [
+      "Perfumes",
+      "Reseñas",
+      "Productos"
+    ],
+    "role": "Creador de reseñas de perfumería",
+    "countryConnection": "Chileno radicado en Valencia, España, según T13/Ex-Ante; Chile corresponde a su origen.",
+    "cardSummary": "Reseñas de fragancias para construir vocabulario y comparar estilos antes de elegir.",
+    "intro": "Andrés Croxatto, conocido como Andrés Perfume-Man, publica reseñas y análisis de fragancias en español. Es chileno y desarrolla su actividad desde Valencia, según la prensa consultada. Su trayectoria incluye el lanzamiento de una fragancia propia, una circunstancia relevante para entender la relación entre divulgación, gusto personal y trabajo comercial.",
+    "why": "Puede ayudarte a poner palabras a lo que buscas en un perfume y a distinguir estilos antes de ir a probarlos. La utilidad de una reseña olfativa está en construir referencias, no en reemplazar la experiencia sobre tu piel. Su especialización ofrece una entrada enfocada al tema dentro de un directorio amplio de belleza.",
+    "idealFor": "Quieres aprender a describir perfumes, comparar familias o estilos y preparar una lista de fragancias para probar personalmente.",
+    "whatToExpect": [
+      {
+        "title": "Reseñas de fragancias",
+        "text": "Comentarios y análisis que ayudan a conocer propuestas de perfumería."
+      },
+      {
+        "title": "Lenguaje olfativo",
+        "text": "Referencias para relacionar aromas, preferencias y ocasiones de uso."
+      },
+      {
+        "title": "Proyecto propio",
+        "text": "Contenido vinculado a sus colaboraciones y su propia fragancia."
+      }
+    ],
+    "editorialNote": "Las percepciones olfativas son personales. Su perfil incluye productos propios; no se presenta como una fuente comercialmente independiente.",
+    "reviewLimitations": [
+      "Se contrastó su identidad y origen con T13/Ex-Ante de julio de 2025. No se revisaron diez publicaciones recientes ni la actividad completa de 90 días."
+    ]
+  },
+  "vaimonroe": {
+    "slug": "vai-monroe",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Tutoriales",
+      "Transformaciones"
+    ],
+    "role": "Maquilladora y creadora de contenido",
+    "countryConnection": "Vaitiare Alarcón es chilena, según perfiles de medios chilenos.",
+    "cardSummary": "Maquillaje expresivo y tendencias en videos que mezclan belleza y entretenimiento.",
+    "intro": "Vai Monroe es el nombre público de Vaitiare Alarcón, maquilladora chilena y creadora de videos. Los medios consultados destacan sus consejos de maquillaje y su presencia en TikTok. Su propuesta mezcla belleza, expresión personal y entretenimiento; puede interesarte si buscas referencias visuales con un tono menos formal que una clase de técnica.",
+    "why": "Ofrece una vía para descubrir maquillaje como parte de un estilo personal. La evidencia consultada respalda sus tips y su actividad como maquilladora, pero no permite evaluar cada tendencia que comparte. Puedes tomar un look como referencia de color o forma y buscar una explicación detallada antes de probar procedimientos o productos nuevos.",
+    "idealFor": "Te atraen los looks expresivos y el maquillaje compartido en formatos breves y de entretenimiento.",
+    "whatToExpect": [
+      {
+        "title": "Tips de maquillaje",
+        "text": "Consejos de aplicación dentro de su propuesta de belleza."
+      },
+      {
+        "title": "Looks y expresión",
+        "text": "Referencias visuales que combinan maquillaje e identidad personal."
+      },
+      {
+        "title": "Entretenimiento",
+        "text": "Videos y tendencias que conviven con sus publicaciones de maquillaje."
+      }
+    ],
+    "editorialNote": "Su trabajo como maquilladora está documentado en medios. No se le atribuye una especialidad médica.",
+    "reviewLimitations": [
+      "Se revisaron los perfiles de Mega y Más allá del Rosa. Las fuentes de trayectoria son antiguas; no se reprodujeron diez publicaciones actuales ni se auditó el periodo de 90 días."
+    ]
+  },
+  "cataponcer": {
+    "slug": "catalina-ponce",
+    "primaryTopic": "Maquillaje",
+    "topics": [
+      "Maquillaje",
+      "Skincare",
+      "Novias"
+    ],
+    "role": "Maquilladora, según la biografía de su perfil",
+    "countryConnection": "Su biografía indica Santiago, Chile; no se infiere origen distinto de su actividad local.",
+    "cardSummary": "Maquillaje social y referencias de belleza desde una profesional con actividad en Santiago.",
+    "intro": "Catalina Ponce Riquelme se presenta como maquilladora en Santiago y combina su actividad con interés por el skincare y contenido personal. La biografía consultada destaca el maquillaje social. Su ficha permite localizar una referencia de belleza vinculada a Chile, manteniendo clara la diferencia entre su trabajo de maquillaje y sus publicaciones de vida cotidiana.",
+    "why": "Puede servir como punto de partida si buscas inspiración para un maquillaje de ocasión y quieres explorar trabajos de una creadora local. La muestra accesible no permite describir un método propio ni asegurar una frecuencia didáctica. Conviene recorrer su portafolio y elegir referencias que expliquen el acabado o el proceso que te interesa.",
+    "idealFor": "Buscas referencias de maquillaje social en Santiago y te interesa explorar el trabajo de una maquilladora local.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje social",
+        "text": "Actividad profesional de maquillaje anunciada en su perfil."
+      },
+      {
+        "title": "Interés por el skincare",
+        "text": "Cuidado personal como tema secundario de su biografía."
+      },
+      {
+        "title": "Contenido personal",
+        "text": "Experiencias y vida cotidiana junto a su actividad de belleza."
+      }
+    ],
+    "editorialNote": "El rol se cita desde su presentación pública. No se verificó una titulación independiente ni se atribuyen credenciales sanitarias.",
+    "reviewLimitations": [
+      "Se reabrió Modash el 04/11/2026; la página ofrece una biografía y fecha 29/10/2026, pero sus publicaciones destacadas son personales. No se vieron diez videos ni se confirmó actividad didáctica reciente."
+    ],
+    "pendingReason": "La evidencia temática reciente es insuficiente para justificarla como destacada; falta portafolio o muestra de maquillaje accesible."
+  },
+  "isiortrippp": {
+    "slug": "isidora",
+    "primaryTopic": "Maquillaje creativo",
+    "topics": [
+      "Maquillaje",
+      "Skincare",
+      "Tutoriales"
+    ],
+    "role": "Creadora de belleza y estilo",
+    "countryConnection": "Una publicación de la plataforma chilena InfluCheap la identifica como creadora chilena.",
+    "cardSummary": "Maquillaje creativo y referencias visuales con una identidad personal marcada.",
+    "intro": "Isidora, detrás de isiortrippp, combina maquillaje, skincare y estilo. La cobertura específica de InfluCheap describe propuestas de maquillaje artístico y un ejemplo de diseño azul. Su contenido también incluye viajes y ropa, de modo que el interés editorial se concentra en el uso del maquillaje como recurso visual y de expresión.",
+    "why": "Puede aportar ideas para salir de las combinaciones habituales. El ejemplo descrito por la fuente muestra intención en el diseño y en el color, dos aspectos que puedes trasladar a un proyecto propio. La muestra es limitada: interesa como referencia creativa, sin atribuirle técnicas profesionales que no se pudieron comprobar.",
+    "idealFor": "Quieres explorar maquillaje de color y buscas referencias creativas de una creadora vinculada a Chile.",
+    "whatToExpect": [
+      {
+        "title": "Maquillaje artístico",
+        "text": "Diseños de color y propuestas visuales más allá del maquillaje neutro."
+      },
+      {
+        "title": "Belleza y estilo",
+        "text": "Skincare y ropa como temas que acompañan su propuesta."
+      },
+      {
+        "title": "Experiencias personales",
+        "text": "Viajes y vida cotidiana dentro de una cuenta de belleza y lifestyle."
+      }
+    ],
+    "editorialNote": "No se le atribuye formación profesional ni sanitaria. La recomendación se basa en el contenido creativo documentado.",
+    "reviewLimitations": [
+      "Se revisó la nota específica de InfluCheap del 25/07/2026 y la biografía de Modash. No se reprodujeron diez publicaciones recientes ni se confirmó actividad de 90 días.",
+      "El avatar del directorio era una muñeca y fue rechazado como retrato real."
+    ]
+  }
+}

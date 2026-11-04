@@ -4,6 +4,8 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import Directory from '../../components/creadores/Directory.astro';
 import '../../styles/creadores.css';
+import creators from '../../data/creadores.json';
+const countries = new Set(creators.map(c => c.countrySlug));
 ---
 <Layout title="Creadores de belleza — Bellezaypiel" canonical="https://bellezaypiel.com/creadores/" description="Una selección editorial de creadores latinoamericanos de maquillaje y cuidado de la piel, con enlaces directos a sus redes.">
  <Header active="creadores" />
@@ -11,6 +13,6 @@ import '../../styles/creadores.css';
   <nav class="creator-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><span>Creadores</span></nav>
   <div class="creator-heading"><p class="creator-kicker">Voces de Latinoamérica</p><h1>Creadores de belleza que vale la pena seguir</h1><p>Personas, técnicas y maneras de mirar la belleza. Te contamos qué puedes encontrar en cada perfil para que elijas a quién seguir, con sus redes a un clic.</p></div>
   <Directory />
-  <section class="creator-method"><h2>Una selección con contexto</h2><p>Empezamos con cinco creadores de cinco países. Miramos su especialidad y la utilidad de su contenido; esta selección no es un ranking nacional. Cada ficha explica el vínculo con su país, cita sus fuentes y distingue experiencia personal de formación profesional.</p><p>Los seguidores son una referencia secundaria y llevan el contexto de su medición. Seguir a un creador no sustituye una consulta dermatológica ni implica que Bellezaypiel avale todos los productos que muestra.</p><a href="/estudios/">Para explorar la evidencia, visita Estudios →</a></section>
+  <section class="creator-method"><h2>Una selección con contexto</h2><p>Explora {creators.length} creadores de {countries.size} países. Miramos su especialidad y la utilidad de su contenido; esta selección no es un ranking nacional. Cada ficha explica el vínculo con su país, cita sus fuentes y distingue experiencia personal de formación profesional.</p><p>Los seguidores son una referencia secundaria y llevan el contexto de su medición. Seguir a un creador no sustituye una consulta dermatológica ni implica que Bellezaypiel avale todos los productos que muestra.</p><a href="/estudios/">Para explorar la evidencia, visita Estudios →</a></section>
  </main><Footer />
 </Layout>
