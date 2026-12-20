@@ -1,6 +1,6 @@
 [
   {
-    "afirmacion": "16 participantes a20semanas; frente reposo0,6a0,8 y dinámica1,7a2,2 sin significación, escala0–4.",
+    "afirmacion": "16 participantes a 20 semanas; frente reposo 0,6 a 0,8 y dinámica 1,7 a 2,2 sin significación, escala 0–4.",
     "fuente": "alam",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
     "fragmento": "0.6 (0.5)"
@@ -12,7 +12,7 @@
     "fragmento": "no control group"
   },
   {
-    "afirmacion": "12mujeres8semanas con medidas del frontal y programa combinado, sin resultado clínico estético establecido.",
+    "afirmacion": "12 mujeres 8 semanas con medidas del frontal y programa combinado, sin resultado clínico estético establecido.",
     "fuente": "yoga2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
     "fragmento": "The primary outcome of the study was the tonus of the facial muscles"
@@ -24,13 +24,13 @@
     "fragmento": "a significant decrease was observed in the tonus values of the frontalis"
   },
   {
-    "afirmacion": "Revisión2014 insuficiente para concluir rejuvenecimiento.",
+    "afirmacion": "Revisión 2014 insuficiente para concluir rejuvenecimiento.",
     "fuente": "revision",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
     "fragmento": "insufficient to determine"
   },
   {
-    "afirmacion": "Revisión2025:12estudios321mujeres,3a24semanas y heterogeneidad.",
+    "afirmacion": "Revisión 2025:12 estudios 321 mujeres,3 a 24 semanas y heterogeneidad.",
     "fuente": "revision2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
     "fragmento": "Intervention durations ranged between 3 and 24 weeks"
@@ -46,5 +46,17 @@
     "fuente": "mayo",
     "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
     "fragmento": "Repeated facial expressions"
+  },
+  {
+    "afirmacion": "Valores de líneas frontales en reposo inicial,semana 8 ysemana 20,p 0,38",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Forehead lines at rest"
+  },
+  {
+    "afirmacion": "Valores de líneas frontales dinámicas inicial,semana 8 ysemana 20,p 0,20",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Forehead lines dynamic"
   }
 ]

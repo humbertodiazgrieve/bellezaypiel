@@ -24,7 +24,7 @@
     "fragmento": "not for use when pregnant"
   },
   {
-    "afirmacion": "903 adultos menores de 55 años; 4,5 años; 24 % relativo y odds 0,76 (IC95% 0,59–0,98).",
+    "afirmacion": "903 adultos menores de 55 años; 4,5 años; 24 % relativo y odds 0,76 (IC 95% 0,59–0,98).",
     "fuente": "solar",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
     "fragmento": "24% less in the daily sunscreen group"
@@ -76,5 +76,41 @@
     "fuente": "revision2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
     "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "903 adultos",
+    "fuente": "solar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "903 adults younger than 55 years"
+  },
+  {
+    "afirmacion": "4,5 años",
+    "fuente": "solar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "after 4.5 years"
+  },
+  {
+    "afirmacion": "odds relativas 0,76 e IC 95%0,59–0,98",
+    "fuente": "solar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "relative odds, 0.76 [95% CI, 0.59 to 0.98]"
+  },
+  {
+    "afirmacion": "Recomendación de protector de amplio espectro FPS≥30",
+    "fuente": "mayo",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "SPF of at least 30"
+  },
+  {
+    "afirmacion": "La toxina actúa limitando movimiento muscular",
+    "fuente": "opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "Botox prevents the muscles from moving."
+  },
+  {
+    "afirmacion": "Los siete ensayos de tretinoína reunieron 739 sujetos y 113 abandonos; se utiliza la muestra total para contextualizar la revisión.",
+    "fuente": "tretinoina",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "Sample sizes varied with a total of 739 subjects and 113 dropouts."
   }
 ]

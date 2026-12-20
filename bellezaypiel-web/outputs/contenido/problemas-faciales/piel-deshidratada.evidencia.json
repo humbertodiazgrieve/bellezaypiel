@@ -1,0 +1,119 @@
+[
+  {
+    "afirmacion": "Limpieza suave, evitar agua caliente y productos irritantes; valoración si persiste.",
+    "fuente": "aad-sequedad",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "fragmento": "Wash your skin with a gentle cleanser.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "skin hydration moisturizers systematic review healthy adults",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=skin%20hydration%20moisturizers%20systematic%20review%20healthy%20adults",
+          "pmids": [
+            "43047141",
+            "35719159"
+          ]
+        },
+        {
+          "consulta": "water intake skin hydration systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=water%20intake%20skin%20hydration%20systematic%20review",
+          "pmids": [
+            "41897448",
+            "41174715",
+            "37599694",
+            "30609670",
+            "29392767"
+          ]
+        },
+        {
+          "consulta": "facial skin hydration glycerol randomized controlled trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20skin%20hydration%20glycerol%20randomized%20controlled%20trial",
+          "pmids": [
+            "40304039",
+            "22385030",
+            "19735515"
+          ]
+        },
+        {
+          "consulta": "skin barrier dehydration corneometry transepidermal water loss review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=skin%20barrier%20dehydration%20corneometry%20transepidermal%20water%20loss%20review",
+          "pmids": []
+        },
+        {
+          "consulta": "moisturizers humectants emollients occlusives review barrier 2018[dp]",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=moisturizers%20humectants%20emollients%20occlusives%20review%20barrier%202018%5Bdp%5D",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "Ducha tibia limitada a 5–10 minutos.",
+    "fuente": "aad-sequedad",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "fragmento": "Limit baths and showers to five to ten minutes, using warm water."
+  },
+  {
+    "afirmacion": "Hidratar sobre piel húmeda; crema/pomada e ingredientes indicados.",
+    "fuente": "aad-sequedad",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "fragmento": "Be sure to apply your moisturizer when your skin is still damp after taking a shower or bath"
+  },
+  {
+    "afirmacion": "Seis estudios de adultos sanos y evidencia débil sobre más agua.",
+    "fuente": "pm29392767",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29392767/",
+    "fragmento": "six were included. The mean age of the samples ranged from 24 to 56 years. Overall the evidence is weak in terms of quantity and methodological quality."
+  },
+  {
+    "afirmacion": "Pequeños cambios sobre todo con menor consumo previo; sin cantidad universal.",
+    "fuente": "pm29392767",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29392767/",
+    "fragmento": "a slight increase in stratum corneum and deep skin hydration was observed after additional water intake, particularly in individuals with lower prior water consumption."
+  },
+  {
+    "afirmacion": "66 participantes,3 meses, gel-crema frente vehículo durante isotretinoína.",
+    "fuente": "pm19735515",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19735515/",
+    "fragmento": "Follow-up lasted 3 months. Sixty-six patients were included. Thirty-four were administered the active product, and 32 placebo."
+  },
+  {
+    "afirmacion": "Hidratación y sebo no son la misma variable; no extrapolar a población sana.",
+    "fuente": "pm19735515",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19735515/",
+    "fragmento": "Seborrhoea decreased significantly in both groups; there were no differences between them."
+  },
+  {
+    "afirmacion": "Turgencia es elasticidad y prueba de pliegue clínico, no diagnóstico cosmético.",
+    "fuente": "med-turgor",
+    "url": "https://medlineplus.gov/ency/article/003281.htm",
+    "fragmento": "Skin turgor is the skin’s elasticity. It is the ability of skin to change shape and then return to normal."
+  },
+  {
+    "afirmacion": "Profesional eleva pliegue unos segundos en antebrazo o abdomen.",
+    "fuente": "med-turgor",
+    "url": "https://medlineplus.gov/ency/article/003281.htm",
+    "fragmento": "Commonly the lower arm or abdomen is checked. The skin is held for a few seconds and then released."
+  },
+  {
+    "afirmacion": "Trastornos del tejido conectivo alteran elasticidad sin relación con agua corporal.",
+    "fuente": "med-turgor",
+    "url": "https://medlineplus.gov/ency/article/003281.htm",
+    "fragmento": "Connective tissue disorders such as scleroderma and Ehlers-Danlos syndrome can affect the elasticity of the skin, but this is not related to the amount of fluid in the body."
+  },
+  {
+    "afirmacion": "Mala turgencia con vómitos, diarrea, fiebre o imposibilidad de beber requiere consulta.",
+    "fuente": "med-turgor",
+    "url": "https://medlineplus.gov/ency/article/003281.htm",
+    "fragmento": "Poor skin turgor occurs with vomiting, diarrhea, or fever."
+  },
+  {
+    "afirmacion": "Consultar si no mejora o incluso hidratante arde.",
+    "fuente": "aad-sequedad",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "fragmento": "Does anything you apply to your skin (including moisturizer) cause burning, stinging, or irritation? Tell your dermatologist."
+  }
+]

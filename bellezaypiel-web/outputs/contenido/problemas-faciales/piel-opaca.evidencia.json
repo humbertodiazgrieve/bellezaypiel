@@ -1,0 +1,92 @@
+[
+  {
+    "afirmacion": "Revisión de siete publicaciones y139voluntarios: mejoras de textura y pigmentación; hidratación igual placebo.",
+    "fuente": "pm37128827",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37128827/",
+    "fragmento": "Seven publications were included, with 139 volunteers in total.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "topical vitamin C photoaging systematic review clinical trials",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=topical%20vitamin%20C%20photoaging%20systematic%20review%20clinical%20trials",
+          "pmids": []
+        },
+        {
+          "consulta": "niacinamide facial skin sallowness randomized trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=niacinamide%20facial%20skin%20sallowness%20randomized%20trial",
+          "pmids": [
+            "19017042",
+            "16029679"
+          ]
+        },
+        {
+          "consulta": "sleep quality skin ageing barrier function clinical study",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=sleep%20quality%20skin%20ageing%20barrier%20function%20clinical%20study",
+          "pmids": []
+        },
+        {
+          "consulta": "skin dullness exfoliation adverse effects systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=skin%20dullness%20exfoliation%20adverse%20effects%20systematic%20review",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "La hidratación mejoró igual en vitamina C y placebo.",
+    "fuente": "pm37128827",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37128827/",
+    "fragmento": "Hydration improved equally in the vitamin C and placebo-treated sites."
+  },
+  {
+    "afirmacion": "50 mujeres blancas; comparación doble ciega de mitad facial,12semanas y5%niacinamida.",
+    "fuente": "pm16029679",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16029679/",
+    "fragmento": "Female white subjects (N = 50) with clinical signs of facial photoaging"
+  },
+  {
+    "afirmacion": "Mejoría de tono amarillento y otros signos; no luminosidad universal.",
+    "fuente": "pm16029679",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16029679/",
+    "fragmento": "reductions in fine lines and wrinkles, hyperpigmented spots, red blotchiness, and skin sallowness (yellowing)."
+  },
+  {
+    "afirmacion": "60mujeres observacional;30%mejor recuperación72horas tras cinta entre buenas durmientes.",
+    "fuente": "pm25266053",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25266053/",
+    "fragmento": "At 72 h after tape stripping, good sleepers had 30% greater barrier recovery compared with poor sleepers."
+  },
+  {
+    "afirmacion": "Exfoliar no conviene a todos; puede irritar y pigmentar, sobre todo en pieles oscuras.",
+    "fuente": "aad-exfoliar",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home",
+    "fragmento": "For some people, especially those with darker skin tones, more aggressive forms of exfoliation may can lead to increased pigmentation, or dark spots, on the skin."
+  },
+  {
+    "afirmacion": "No heridas ni quemaduras; adaptar frecuencia y evitar combinaciones irritantes.",
+    "fuente": "aad-exfoliar",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home",
+    "fragmento": "Never exfoliate if you have open cuts or wounds or if your skin is sunburned."
+  },
+  {
+    "afirmacion": "Hidratación sobre piel húmeda y consulta si persiste o arde hidratante.",
+    "fuente": "aad-sequedad",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+    "fragmento": "Be sure to apply your moisturizer when your skin is still damp"
+  },
+  {
+    "afirmacion": "Radiación y tabaco aceleran envejecimiento; fotoprotección y no fumar ayudan.",
+    "fuente": "mayo-arrugas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Using sunscreen every day and quitting smoking help prevent some wrinkling."
+  },
+  {
+    "afirmacion": "Anemia puede causar fatiga,mareo,frío o disnea; requiere exploración y análisis.",
+    "fuente": "med-anemia",
+    "url": "https://medlineplus.gov/anemia.html",
+    "fragmento": "Your doctor will diagnose anemia with a physical exam and blood tests. Treatment depends on the kind of anemia you have."
+  }
+]

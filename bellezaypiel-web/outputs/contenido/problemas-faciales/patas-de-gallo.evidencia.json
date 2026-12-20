@@ -1,0 +1,130 @@
+[
+  {
+    "afirmacion": "Expresiones, edad, radiación UV, tabaco y genética contribuyen a arrugas.",
+    "fuente": "mayo-arrugas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Facial movements and expressions lead to fine lines and wrinkles.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "crow feet lines treatment systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=crow%20feet%20lines%20treatment%20systematic%20review",
+          "pmids": [
+            "36099476",
+            "34221231",
+            "33532814",
+            "27495260"
+          ]
+        },
+        {
+          "consulta": "lateral canthal lines onabotulinumtoxinA randomized placebo 30 days",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=lateral%20canthal%20lines%20onabotulinumtoxinA%20randomized%20placebo%2030%20days",
+          "pmids": [
+            "30096106",
+            "26218728"
+          ]
+        },
+        {
+          "consulta": "periocular photoaging sunscreen retinoid randomized trial adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=periocular%20photoaging%20sunscreen%20retinoid%20randomized%20trial%20adverse%20effects",
+          "pmids": []
+        },
+        {
+          "consulta": "crow feet lines botulinum toxin duration systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=crow%20feet%20lines%20botulinum%20toxin%20duration%20systematic%20review",
+          "pmids": [
+            "36099476"
+          ]
+        },
+        {
+          "consulta": "onabotulinumtoxinA crow feet 2013[dp] placebo",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=onabotulinumtoxinA%20crow%20feet%202013%5Bdp%5D%20placebo",
+          "pmids": []
+        },
+        {
+          "consulta": "lateral canthal lines placebo 2014[dp]",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=lateral%20canthal%20lines%20placebo%202014%5Bdp%5D",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC9112391",
+        "PMC12658320"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "Hidratación retiene agua y FPS30 es el umbral recomendado.",
+    "fuente": "mayo-arrugas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Choose a broad-spectrum sunscreen with an SPF of at least 30, even on cloudy days."
+  },
+  {
+    "afirmacion": "Siete ensayos de 3–24 meses, fórmulas y zonas distintas.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "Only 1 study used tretinoin 5% as a peeling agent."
+  },
+  {
+    "afirmacion": "Un estudio se aplicó en antebrazos; no trasladar todos los resultados a contorno.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "However, treatments were applied on the forearms, and the frequency of application was different for each treatment."
+  },
+  {
+    "afirmacion": "Irritación: sequedad, ardor, eritema y descamación.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "The commonly observed side effects included dryness, burning sensation, erythema, and scaling."
+  },
+  {
+    "afirmacion": "14 ensayos y 8369 sujetos; 182 días de duración estimada para tratamiento combinado superior.",
+    "fuente": "pm36099476",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36099476/",
+    "fragmento": "Fourteen randomized controlled trials were eligible for quantitative analysis. A total of 8369 subjects were recruited across the trials."
+  },
+  {
+    "afirmacion": "182 días hasta no respondedor en tratamiento simultáneo; no duración aislada garantizada.",
+    "fuente": "pm36099476",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36099476/",
+    "fragmento": "simultaneous treatment of GLs, CFLs, and FHLs requires 182 days (95% CI = 179, 215 days)"
+  },
+  {
+    "afirmacion": "Evitar ojo y boca, no pulverizar directamente cara y acompañar protección física.",
+    "fuente": "fda-solar",
+    "url": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun",
+    "fragmento": "spray sunscreens should never be applied directly to your face."
+  },
+  {
+    "afirmacion": "FPS no es tiempo disponible al sol; repetir aplicación según exposición.",
+    "fuente": "fda-solar",
+    "url": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun",
+    "fragmento": "SPF is not directly related to time of solar exposure but to amount of solar exposure."
+  },
+  {
+    "afirmacion": "Evitar retinoides medicinales tópicos en embarazo y planificación.",
+    "fuente": "ema-retinoides",
+    "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+    "fragmento": "Topical retinoids (those applied to the skin) must also not be used during pregnancy, and by women planning to have a baby."
+  },
+  {
+    "afirmacion": "Toxina temporal, posibles cefalea, ptosis y molestias locales.",
+    "fuente": "mayo-opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "Possible side effects are headache, droopy eyelids, and pain, swelling, or bruising at the injection site."
+  },
+  {
+    "afirmacion": "Láser: cicatriz, infección y cambios de pigmentación, más riesgo en piel morena y negra.",
+    "fuente": "mayo-opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "Laser resurfacing risks include scarring, infection and skin color changes in the treated area."
+  },
+  {
+    "afirmacion": "No eficacia establecida de ejercicio o masaje rejuvenecedor.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  }
+]

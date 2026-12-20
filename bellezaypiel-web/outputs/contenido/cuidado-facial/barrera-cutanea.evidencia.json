@@ -30,18 +30,6 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/40408261/"
   },
   {
-    "afirmacion": "Estrato córneo y lípidos principales.",
-    "fuente": "estructura",
-    "fragmento": "lipids that include principally ceramides, cholesterol, and free fatty acids.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/33852254/"
-  },
-  {
-    "afirmacion": "La barrera limita pérdida de agua y agresores.",
-    "fuente": "estructura",
-    "fragmento": "protecting against external aggressors and preventing water loss from within.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/33852254/"
-  },
-  {
     "afirmacion": "Rehidratación y reposición lipídica en cuidados de xerosis.",
     "fuente": "xerosis",
     "fragmento": "They should therefore contain both rehydrating and lipid-replenishing components.",
@@ -70,5 +58,23 @@
     "fuente": "suavidad",
     "fragmento": "Does anything you apply to your skin (including moisturizer) cause burning, stinging, or irritation? Tell your dermatologist.",
     "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "El estrato córneo contiene la estructura y lípidos de barrera.",
+    "fuente": "estructura",
+    "fragmento": "Your skin barrier is part of your stratum corneum, your top layer of skin.",
+    "url": "https://health.clevelandclinic.org/skin-barrier"
+  },
+  {
+    "afirmacion": "Ceramidas, colesterol y ácidos grasos forman parte de los lípidos.",
+    "fuente": "estructura",
+    "fragmento": "These same lipids — like ceramides, cholesterol and fatty acids — are important ingredients in skin care products.",
+    "url": "https://health.clevelandclinic.org/skin-barrier"
+  },
+  {
+    "afirmacion": "Limita pérdida de agua y entrada de irritantes.",
+    "fuente": "estructura",
+    "fragmento": "It works to keep water in and to keep chemicals and infectious bacteria out",
+    "url": "https://health.clevelandclinic.org/skin-barrier"
   }
 ]

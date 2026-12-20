@@ -1,0 +1,80 @@
+[
+  {
+    "afirmacion": "SPF 30 o mayor, amplio espectro y resistente al agua.",
+    "fuente": "aplicacion",
+    "fragmento": "Choose a sunscreen that has an SPF of 30 or higher, is water resistant, and provides broad-spectrum (UVA and UVB rays) coverage.",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "Aplicar quince minutos antes de exposición solar.",
+    "fuente": "etiqueta",
+    "fragmento": "Apply 15 minutes before sun exposure.",
+    "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+  },
+  {
+    "afirmacion": "Reaplicar cada dos horas en exterior y tras nadar o sudar.",
+    "fuente": "aplicacion",
+    "fragmento": "To remain protected when outdoors, reapply sunscreen every two hours, and immediately after swimming or sweating.",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "Orden medicamentos, hidratante, protector y maquillaje.",
+    "fuente": "aplicacion",
+    "fragmento": "Medication first, moisturizer next, and then sunscreen. Apply makeup last.",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "Referencia aproximada de dedos para cantidad facial.",
+    "fuente": "aplicacion",
+    "fragmento": "about the amount needed to cover the length of your index and middle fingers",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "SPF se refiere principalmente a quemadura UVB y no es multiplicador de tiempo.",
+    "fuente": "etiqueta",
+    "fragmento": "SPF is not directly related to time of solar exposure but to amount of solar exposure.",
+    "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+  },
+  {
+    "afirmacion": "Ningún protector es impermeable.",
+    "fuente": "etiqueta",
+    "fragmento": "There’s no such thing as \"waterproof\" sunscreen.",
+    "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+  },
+  {
+    "afirmacion": "No aplicar aerosoles directamente en la cara.",
+    "fuente": "etiqueta",
+    "fragmento": "spray sunscreens should never be applied directly to your face.",
+    "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+  },
+  {
+    "afirmacion": "Limpieza matinal adaptable y evitar exceso de productos.",
+    "fuente": "base",
+    "fragmento": "use water or a gentle cleanser in the morning before applying skin care products.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  },
+  {
+    "afirmacion": "Probar novedades localmente y suspender ante reacción.",
+    "fuente": "tolerancia",
+    "fragmento": "gently wash the product off as soon as possible, and don’t use it again.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Ensayo con 903 adultos menores de 55 durante 4,5 años.",
+    "fuente": "fotoproteccion",
+    "fragmento": "903 adults younger than 55 years",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Duración.",
+    "fuente": "fotoproteccion",
+    "fragmento": "The daily sunscreen group showed no detectable increase in skin aging after 4.5 years.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Desenlace en mano, según registro de estudios.json leído.",
+    "fuente": "fotoproteccion",
+    "fragmento": "La progresión del fotoenvejecimiento medido en el dorso de la mano fue menor con uso diario",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  }
+]

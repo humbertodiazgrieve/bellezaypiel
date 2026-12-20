@@ -1,0 +1,80 @@
+[
+  {
+    "afirmacion": "Residuos 36,8 % con espumoso y 5,8 % con aceite para protector resistente al agua, 20 participantes.",
+    "fuente": "limpieza",
+    "fragmento": "For the waterproof sunscreen, the residue rate of water, cleanser, and cleansing oil group were 59.3% ± 10.4%, 36.8% ± 8.8%, 5.8% ± 3.3%, respectively.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31157512/"
+  },
+  {
+    "afirmacion": "Tamaño de muestra y comparación fotográfica tras lavado.",
+    "fuente": "limpieza",
+    "fragmento": "Photos of 20 participants were taken by VISIA prior and subsequent to application of the sunscreen",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31157512/"
+  },
+  {
+    "afirmacion": "Ocho reportes de sequedad con limpiador y uno con aceite.",
+    "fuente": "limpieza",
+    "fragmento": "eight participants in cleanser group and one participant in cleansing oil group reported dry skin after face washing.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31157512/"
+  },
+  {
+    "afirmacion": "Métodos separados; no ensayo de doble limpieza; protector no resistente retirado por ambos métodos.",
+    "fuente": "limpieza",
+    "fragmento": "No significant difference was found between the cleanser group and the negative control group",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31157512/"
+  },
+  {
+    "afirmacion": "44 personas, doce semanas, bakuchiol 0,5 % dos veces al día versus retinol 0,5 % diario.",
+    "fuente": "comparacion",
+    "fragmento": "a randomized, double-blind, 12-week study in which 44 patients were asked to apply either bakuchiol 0·5% cream twice daily or retinol 0·5% cream daily.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29947134/"
+  },
+  {
+    "afirmacion": "Mejoría sin diferencia estadística; más descamación y escozor con retinol.",
+    "fuente": "comparacion",
+    "fragmento": "The retinol users reported more facial skin scaling and stinging.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29947134/"
+  },
+  {
+    "afirmacion": "Ausencia de diferencia estadística no es prueba de equivalencia universal.",
+    "fuente": "comparacion",
+    "fragmento": "with no statistical difference between the compounds.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29947134/"
+  },
+  {
+    "afirmacion": "Limitaciones de evidencia cosmética de retinol facial.",
+    "fuente": "revision",
+    "fragmento": "The remaining five trials provide weak evidence for retinol potentially having a mild ameliorating effect on fine facial skin wrinkle lines only.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/"
+  },
+  {
+    "afirmacion": "No se traslada equivalencia con tretinoína.",
+    "fuente": "revision",
+    "fragmento": "equivalence can only be established through active-control trials with a noninferiority design",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/"
+  },
+  {
+    "afirmacion": "Evitar retinoides durante embarazo y planificación.",
+    "fuente": "embarazo",
+    "fragmento": "topical retinoids are contraindicated in pregnant women and in women planning a pregnancy.",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products"
+  },
+  {
+    "afirmacion": "Lavado con yemas y agua tibia; sin fricción.",
+    "fuente": "suavidad",
+    "fragmento": "Wet your face with lukewarm water and use your fingertips to apply cleanser.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101"
+  },
+  {
+    "afirmacion": "Lavar y suspender ante reacción.",
+    "fuente": "prueba",
+    "fragmento": "If you develop a skin reaction, gently wash the product off as soon as possible, and don’t use it again.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Consultar si la reacción es intensa y valorar pruebas médicas si se repite.",
+    "fuente": "prueba",
+    "fragmento": "You may need a medical test called patch testing to help find out what is causing your irritation.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  }
+]

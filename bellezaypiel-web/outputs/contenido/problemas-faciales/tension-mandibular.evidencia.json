@@ -60,13 +60,13 @@
     "fragmento": "conditional recommendations against reversible occlusal splints"
   },
   {
-    "afirmacion": "153 ensayos, 8.713 personas, 59 intervenciones; movilización RD36 IC31–40 y umbral 1cm/10cm.",
+    "afirmacion": "153 ensayos, 8.713 personas, 59 intervenciones; movilización RD 36 IC 31–40 y umbral 1 cm/10 cm.",
     "fuente": "redtmd",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
     "fragmento": "therapist-assisted jaw mobilisation (RD 36% (95% CI 31 to 40))"
   },
   {
-    "afirmacion": "Ejercicio supervisado: RD43 IC33–51 para umbral funcional SF36 de 5 puntos.",
+    "afirmacion": "Ejercicio supervisado: RD 43 IC 33–51 para umbral funcional SF 36 de 5 puntos.",
     "fuente": "redtmd",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
     "fragmento": "RD for achieving the MID of 5 points on the short form-36 physical component summary score: 43% (95% CI 33 to 51)"
@@ -94,5 +94,23 @@
     "fuente": "tmd",
     "url": "https://www.nidcr.nih.gov/health-info/tmd",
     "fragmento": "Stop using it"
+  },
+  {
+    "afirmacion": "Red de 153 ensayos con 8.713 participantes y 59 intervenciones",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "153-enrolling 8713 participants and exploring 59 interventions or combinations of interventions"
+  },
+  {
+    "afirmacion": "Umbral de alivio 1 cm en escala 10 cm",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "MID) in pain relief of 1 cm on a 10 cm visual analogue scale"
+  },
+  {
+    "afirmacion": "LímiteIC 95%31–40 deRD 36 para movilización asistida",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "therapist-assisted jaw mobilisation (RD 36% (95% CI 31 to 40))"
   }
 ]

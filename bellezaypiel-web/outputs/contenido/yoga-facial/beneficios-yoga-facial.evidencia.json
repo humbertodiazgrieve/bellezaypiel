@@ -6,13 +6,13 @@
     "fragmento": "48.1"
   },
   {
-    "afirmacion": "Escala 0–4; mejilla superior 1,8 a1,1 e inferior1,6 a0,9; resultado fotográfico, no volumen porcentual.",
+    "afirmacion": "Escala 0–4; mejilla superior 1,8 a 1,1 e inferior 1,6 a 0,9; resultado fotográfico, no volumen porcentual.",
     "fuente": "alam",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
     "fragmento": "0-4"
   },
   {
-    "afirmacion": "32 ejercicios y práctica de30min durante20semanas; abandonos importantes.",
+    "afirmacion": "32 ejercicios y práctica de 30 min durante 20 semanas; abandonos importantes.",
     "fuente": "alam",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
     "fragmento": "11 dropped out"
@@ -24,7 +24,7 @@
     "fragmento": "Forehead lines at rest"
   },
   {
-    "afirmacion": "12mujeres durante8semanas,2días presenciales y5domiciliarios,30min/sesión.",
+    "afirmacion": "12 mujeres durante 8 semanas,2 días presenciales y 5 domiciliarios,30 min/sesión.",
     "fuente": "yoga2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
     "fragmento": "each session lasting an average of 30 min."
@@ -48,13 +48,13 @@
     "fragmento": "there was no further discussion of the observed changes’ clinical significance or practical relevance."
   },
   {
-    "afirmacion": "Revisión2014 sin control ni aleatorización y evidencia insuficiente.",
+    "afirmacion": "Revisión 2014 sin control ni aleatorización y evidencia insuficiente.",
     "fuente": "revision",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
     "fragmento": "none of the studies used a control group"
   },
   {
-    "afirmacion": "Revisión2025 con técnicas heterogéneas, mejoras regionales y límites para concluir eficacia.",
+    "afirmacion": "Revisión 2025 con técnicas heterogéneas, mejoras regionales y límites para concluir eficacia.",
     "fuente": "revision2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
     "fragmento": "Reported improvements were confined to localized regions"
@@ -64,5 +64,35 @@
     "fuente": "revision2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
     "fragmento": "No adverse events were reported"
+  },
+  {
+    "afirmacion": "Escala fotográfica 0–4:0 es mejor y 4 peor",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Five-point scale (0-4)"
+  },
+  {
+    "afirmacion": "Edad media percibida 50,8 a 48,1",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "50.8 [4.8] y vs 48.1 [5.5] y"
+  },
+  {
+    "afirmacion": "Mejilla superior 1,8 a 1,1 e inferior 1,6 a 0,9",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "1.1 [0.6] vs 1.8 [0.7]"
+  },
+  {
+    "afirmacion": "Muestra 12 participantes durante 8 semanas,2 díaspresencialesy 5 domiciliarios",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "Twelve female participants"
+  },
+  {
+    "afirmacion": "Frecuencia 2 díaspresencialesy 5 domiciliariosdurante 8 semanas",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "for 8 weeks, 2 days a week face-to-face, and 5 days a week as a home program."
   }
 ]

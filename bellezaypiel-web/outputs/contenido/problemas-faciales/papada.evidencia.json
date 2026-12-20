@@ -1,0 +1,104 @@
+[
+  {
+    "afirmacion": "La grasa submentoniana puede situarse superficial o profunda al platisma.",
+    "fuente": "pm37806137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37806137/",
+    "fragmento": "accumulation of fat in the superficial (preplatysmal) and deep (postplatysmal) regions of the platysma muscle.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "submental fat deoxycholic acid systematic review meta analysis",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=submental%20fat%20deoxycholic%20acid%20systematic%20review%20meta%20analysis",
+          "pmids": [
+            "37806137",
+            "33523775"
+          ]
+        },
+        {
+          "consulta": "submental fullness anatomy skin laxity prevalence",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=submental%20fullness%20anatomy%20skin%20laxity%20prevalence",
+          "pmids": []
+        },
+        {
+          "consulta": "submental fat cryolipolysis systematic review adverse events",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=submental%20fat%20cryolipolysis%20systematic%20review%20adverse%20events",
+          "pmids": [
+            "43047006",
+            "41296813"
+          ]
+        },
+        {
+          "consulta": "submental fat exercise randomized trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=submental%20fat%20exercise%20randomized%20trial",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC10570630",
+        "PMC12658320"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "RR2,28 para mejora clínica de un grado en un protocolo frente placebo; no porcentaje de grasa.",
+    "fuente": "pm37806137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37806137/",
+    "fragmento": "CR-SMFRS ≥1-point improvement (ATX 2 mg/cm2 vs. Placebo – RR = 2.28 [95% CI 2.04; 2.54]"
+  },
+  {
+    "afirmacion": "Cinco estudios, certeza limitada y patrocinio industrial en todos.",
+    "fuente": "pm37806137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37806137/",
+    "fragmento": "All studies reported having received company funding or sponsorship"
+  },
+  {
+    "afirmacion": "Hasta cuatro o seis sesiones según ensayo; no pauta recomendada.",
+    "fuente": "pm37806137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37806137/",
+    "fragmento": "The other three studies had up to six treatment sessions"
+  },
+  {
+    "afirmacion": "Cinco estudios, 1838 participantes; abandonos por efectos adversos 6,8–9,9 %.",
+    "fuente": "pm33523775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33523775/",
+    "fragmento": "Withdrawals due to AEs were low with 1 and 2 mg/cm2 of DOC (6.8% vs. 9.9%, respectively)"
+  },
+  {
+    "afirmacion": "Dolor, hematoma, anestesia, enrojecimiento e hinchazón frecuentes.",
+    "fuente": "pm33523775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33523775/",
+    "fragmento": "Injection site pain, hematoma, anesthesia/numbness, erythema, and swelling/edema were the most common AEs."
+  },
+  {
+    "afirmacion": "12 estudios y 321 mujeres; evidencia insuficiente para rejuvenecimiento.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "Twelve studies comprising 321 women aged 30 to 70 met the inclusion criteria."
+  },
+  {
+    "afirmacion": "Cremas dan cambios sutiles; peso estable y no fumar en selección.",
+    "fuente": "aad-flacidez",
+    "url": "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin",
+    "fragmento": "If you’re looking for facelift-like results from a jar, you’ll likely be disappointed."
+  },
+  {
+    "afirmacion": "No sustituye pérdida de peso; indicación depende de zona y equipo.",
+    "fuente": "fda-contorno",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/non-invasive-body-contouring-technologies",
+    "fragmento": "Non-invasive body contouring does not treat obesity or improve your health."
+  },
+  {
+    "afirmacion": "Criolipólisis puede dañar nervio bajo mandíbula y producir crecimiento paradójico.",
+    "fuente": "fda-contorno",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/non-invasive-body-contouring-technologies",
+    "fragmento": "Damage to a nerve that causes a temporary change in the position of the lip or tongue, if used under the jawline"
+  },
+  {
+    "afirmacion": "Cirugía de cuello modifica tejidos y tiene riesgo de infección, sangrado y hematoma.",
+    "fuente": "mayo-opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "Risks include bleeding, infection and a collection of blood under the skin, which is called a hematoma."
+  }
+]
