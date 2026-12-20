@@ -1,0 +1,142 @@
+[
+  {
+    "afirmacion": "Ojeras multifactoriales: hueso, tejidos, vasos y piel.",
+    "fuente": "pm27398005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27398005/",
+    "fragmento": "Various anatomic factors may contribute to the appearance of periocular dark circles including the facial ligamentous architecture, the bony structure",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "periorbital hyperpigmentation treatment systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=periorbital%20hyperpigmentation%20treatment%20systematic%20review",
+          "pmids": [
+            "42875609",
+            "42392651",
+            "41615388",
+            "41190633",
+            "40384140"
+          ]
+        },
+        {
+          "consulta": "infraorbital dark circles prevalence classification pigment vascular structural",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=infraorbital%20dark%20circles%20prevalence%20classification%20pigment%20vascular%20structural",
+          "pmids": []
+        },
+        {
+          "consulta": "dark circles caffeine randomized trial adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=dark%20circles%20caffeine%20randomized%20trial%20adverse%20effects",
+          "pmids": []
+        },
+        {
+          "consulta": "tear trough hyaluronic acid filler complications systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=tear%20trough%20hyaluronic%20acid%20filler%20complications%20systematic%20review",
+          "pmids": [
+            "37684413",
+            "34666405",
+            "34192769",
+            "33693530",
+            "23164066"
+          ]
+        },
+        {
+          "consulta": "\"Treatments of Periorbital Hyperpigmentation\"",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=%22Treatments%20of%20Periorbital%20Hyperpigmentation%22",
+          "pmids": [
+            "43133100",
+            "43047241",
+            "43047009",
+            "43046986",
+            "43004725"
+          ]
+        },
+        {
+          "consulta": "\"Infraorbital Dark Circles\" 2016[dp]",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=%22Infraorbital%20Dark%20Circles%22%202016%5Bdp%5D",
+          "pmids": [
+            "27522505",
+            "27398005",
+            "26967571"
+          ]
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC4924417",
+        "PMC4300604"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "La sombra cambia con iluminación, sin diagnóstico casero.",
+    "fuente": "pm27398005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27398005/",
+    "fragmento": "Overhead lighting can worsen the appearance of periorbital dark circles, while direct light may mask the appearance"
+  },
+  {
+    "afirmacion": "Fatiga, genética, dermatitis, frotamiento, sol y envejecimiento contribuyen.",
+    "fuente": "mayo-ojeras",
+    "url": "https://www.mayoclinic.org/symptoms/dark-circles-under-eyes/basics/causes/sym-20050624",
+    "fragmento": "Rubbing or scratching your eyes. Skin changes that happen with aging."
+  },
+  {
+    "afirmacion": "Descanso y cuidado de causas; cambio unilateral progresivo requiere consulta.",
+    "fuente": "mayo-ojeras",
+    "url": "https://www.mayoclinic.org/symptoms/dark-circles-under-eyes/basics/causes/sym-20050624",
+    "fragmento": "If you notice changes under just one eye that get worse over time, talk to a healthcare professional."
+  },
+  {
+    "afirmacion": "Piloto de 11 mujeres, cuatro semanas, lado activo derecho fijo y agua izquierda.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "Eleven volunteers were chosen randomly and in a single blind manner; they were advised to apply the pad in jar A around the right eye and B around the left eye"
+  },
+  {
+    "afirmacion": "16 % reducción respecto basal, sin aislar ingrediente.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "Reduction in dark circle around the eye (%) was significant, with a response rate of 16% (from the baseline)."
+  },
+  {
+    "afirmacion": "Embarazo y lactancia excluidos; no extrapolar seguridad.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "Pregnant and lactating women were also excluded from the test."
+  },
+  {
+    "afirmacion": "31 informes, 2556 personas y satisfacción agrupada 91 %.",
+    "fuente": "pm37684413",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37684413/",
+    "fragmento": "This meta-analysis comprised 31 reports involving 2556 participants. The pooled overall satisfaction rate was 91.0% (95% CI 84.9-95.7%)."
+  },
+  {
+    "afirmacion": "Edema 19,2 %, IC95 % 10,4–29,9 y hematomas 18,4 %.",
+    "fuente": "pm37684413",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37684413/",
+    "fragmento": "The pooled rates of swelling/edema and bruising/ecchymosis were 19.2% (95% CI 10.4-29.9%) and 18.4% (95% CI 10.1-28.4%), respectively."
+  },
+  {
+    "afirmacion": "Inyección vascular puede causar necrosis, ceguera o ictus.",
+    "fuente": "fda-rellenos",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "fragmento": "Complications reported include necrosis (death of tissue), vision abnormalities including blindness, and stroke."
+  },
+  {
+    "afirmacion": "Duración depende de material y lugar de inyección.",
+    "fuente": "fda-rellenos",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "fragmento": "The time that the effect lasts depends on the filler material and the area where it is injected."
+  },
+  {
+    "afirmacion": "Dolor, cambio visual o de color tras relleno requiere atención inmediata.",
+    "fuente": "fda-rellenos",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "fragmento": "Seek immediate medical attention if you experience unusual pain, vision changes, a white, gray, or blue appearance of skin near the injection site"
+  },
+  {
+    "afirmacion": "Dolor, calor, rojez, fotosensibilidad y visión alterada requieren atención urgente.",
+    "fuente": "nhs-parpados",
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "fragmento": "your swollen eyelid is red, hot, painful, tender or blistered"
+  }
+]

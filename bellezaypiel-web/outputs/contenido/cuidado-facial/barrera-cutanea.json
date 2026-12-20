@@ -1,0 +1,319 @@
+{
+  "slug": "barrera-cutanea",
+  "titulo": "Barrera cutánea: señales de daño y cómo cuidarla",
+  "excerpt": "Reconoce irritación y sequedad, simplifica los productos y reintroduce activos según la tolerancia, sin prometer un plazo universal de reparación.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Qué es la barrera cutánea y dónde está",
+      "parrafos": [
+        [
+          "La barrera de permeabilidad se localiza principalmente en el estrato córneo, la parte más externa de la epidermis. Sus células y lípidos forman una estructura que limita la salida de agua y el contacto con agresores externos. No es una película que pueda medirse por cuánto brilla tu cara después de aplicar crema.",
+          {
+            "cita": "estructura"
+          }
+        ],
+        [
+          "Las ceramidas, el colesterol y los ácidos grasos libres son componentes principales de los lípidos de esa estructura. Funcionan como conjunto organizado, por lo que no tiene sentido buscar un ingrediente aislado como llave universal de reparación. La ",
+          {
+            "texto": "ficha de ceramidas",
+            "href": "/ingredientes/ceramidas/"
+          },
+          " explica su papel sin equiparar todas las cremas que las contienen.",
+          {
+            "cita": "estructura"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo reconocer una barrera alterada sin autodiagnosticarte",
+      "parrafos": [
+        [
+          "La tirantez, la descamación y la irritación pueden acompañar una función de barrera alterada, pero no identifican por sí solas su causa. La ",
+          {
+            "texto": "piel seca",
+            "href": "/diario/cuidado-facial/piel-seca/"
+          },
+          " puede necesitar hidratación y reposición lipídica; una dermatitis puede requerir además diagnóstico y tratamiento específico. El mismo síntoma no obliga a la misma solución.",
+          {
+            "cita": "xerosis"
+          }
+        ]
+      ],
+      "lista": [
+        [
+          "Tirantez después de limpiar: revisa si el agua, el limpiador o la fricción están dejando incomodidad."
+        ],
+        [
+          "Descamación y aspereza: no intentes pulirlas con más exfoliación."
+        ],
+        [
+          "Escozor con una crema antes tolerada: pausa novedades y observa si el problema persiste."
+        ],
+        [
+          "Picor, placas o grietas que se repiten: pide valoración en lugar de atribuirlo todo a una barrera dañada.",
+          {
+            "cita": "suavidad"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué puede empeorar la función de barrera",
+      "parrafos": [
+        [
+          "El lavado agresivo, el agua muy caliente y el frotamiento pueden empeorar la sequedad. Los retinoides y exfoliantes también pueden irritar, especialmente si se introducen cuando la piel ya está incómoda. Revisa qué cambió antes de añadir otro producto reparador.",
+          {
+            "cita": "suavidad"
+          },
+          {
+            "cita": "reintroduccion"
+          }
+        ],
+        [
+          "El ambiente seco y algunas enfermedades contribuyen al problema; no todo brote es consecuencia de usar demasiados cosméticos. La ",
+          {
+            "texto": "piel con sensibilidad",
+            "href": "/diario/cuidado-facial/piel-sensible/"
+          },
+          " puede presentar molestias por mecanismos y condiciones diferentes. Si sigues irritada pese a retirar el desencadenante aparente, conviene comprobar la causa.",
+          {
+            "cita": "xerosis"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo cuidar la barrera: parar, calmar y reintroducir",
+      "parrafos": [
+        [
+          "El cuidado de la barrera se organiza por la evolución de los síntomas, sin un número fijo de días para cada fase. La siguiente tabla es orientativa y no procede de un ensayo de recuperación facial. Avanza cuando la base sea cómoda; retrocede si reaparecen molestias."
+        ]
+      ],
+      "tabla": {
+        "titulo": "Plan práctico por fases",
+        "encabezados": [
+          "Fase",
+          "Qué hacer",
+          "Cuándo avanzar"
+        ],
+        "filas": [
+          [
+            [
+              "Parar"
+            ],
+            [
+              "Retirar el cosmético que irrita y pausar exfoliación."
+            ],
+            [
+              "Cuando el contacto habitual no siga empeorando síntomas."
+            ]
+          ],
+          [
+            [
+              "Calmar"
+            ],
+            [
+              "Limpieza suave y crema tolerada sobre piel ligeramente húmeda."
+            ],
+            [
+              "Cuando recuperes comodidad sin ardor repetido."
+            ]
+          ],
+          [
+            [
+              "Proteger"
+            ],
+            [
+              "Mantener fotoprotección tolerada, sombra y evitar fricción."
+            ],
+            [
+              "Es un cuidado continuo."
+            ]
+          ],
+          [
+            [
+              "Probar"
+            ],
+            [
+              "Introducir una sola novedad con prueba localizada."
+            ],
+            [
+              "Si no aparece reacción y según sus instrucciones."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Qué aporta una crema con lípidos y humectantes",
+      "parrafos": [
+        [
+          "Una crema para sequedad puede combinar humectantes que ayudan a retener agua con componentes lipídicos que apoyan la función de barrera. El consenso de xerosis recomienda ambas funciones y adaptar la fórmula a síntomas y zona. La ",
+          {
+            "texto": "glicerina como humectante",
+            "href": "/ingredientes/glicerina/"
+          },
+          " no cumple exactamente el mismo papel que el conjunto de lípidos del estrato córneo.",
+          {
+            "cita": "xerosis"
+          },
+          {
+            "cita": "estructura"
+          }
+        ],
+        [
+          "El ",
+          {
+            "texto": "ensayo de lípidos fisiológicos y glicerina",
+            "href": "/estudios/ceramidas-barrera-cutanea/"
+          },
+          " comparó dos formulaciones concretas, no ceramidas puras contra nada. Ambas mejoraron sequedad, mientras que la que incluía lípidos también mejoró medidas de integridad y resistencia al irritante. Ese resultado no convierte cualquier producto con ceramidas en equivalente ni demuestra reparación de la cara en una fecha fija.",
+          {
+            "cita": "lipidos"
+          }
+        ],
+        [
+          "No reproduzcas en casa las pruebas con cinta o detergentes usadas para medir resistencia. Son métodos experimentales, no formas de retirar piel dañada. Para seguimiento cotidiano basta registrar comodidad, descamación, productos aplicados y si las molestias interfieren con el sueño o la actividad."
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuánto tarda en recuperarse y cómo volver a los activos",
+      "parrafos": [
+        [
+          "La recuperación de la barrera no tiene un plazo universal deducible del ensayo de cuatro semanas. Una irritación leve y una dermatitis activa no son situaciones equivalentes. Si aparecen dolor, sangrado o heridas, no esperes a cumplir un calendario cosmético.",
+          {
+            "cita": "lipidos"
+          },
+          {
+            "cita": "suavidad"
+          }
+        ],
+        [
+          "Reintroduce solo un producto cuando la piel esté cómoda y realiza una prueba localizada si es una novedad. La AAD describe probar durante siete a diez días en el brazo, manteniendo el uso indicado; esa prueba orienta tolerancia y no descarta una alergia. La ",
+          {
+            "texto": "rutina nocturna con descansos",
+            "href": "/diario/cuidado-facial/rutina-facial-de-noche/"
+          },
+          " permite mantener la base mientras valoras si un activo encaja.",
+          {
+            "cita": "reintroduccion"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuándo consultar por piel que arde o se agrieta",
+      "parrafos": [
+        [
+          "La irritación persistente, el dolor, las grietas o el picor importante requieren valoración sanitaria. La AAD aconseja consultar si los cuidados suaves no mejoran la sequedad o si incluso la hidratante provoca ardor. Puede haber dermatitis u otra condición que no se resolverá añadiendo capas de crema.",
+          {
+            "cita": "suavidad"
+          }
+        ],
+        [
+          "Vuelve a una ",
+          {
+            "texto": "rutina facial mínima tolerada",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " y conserva los envases de los productos que coincidieron con el inicio. Una lesión que cambia, sangra o no mejora necesita revisión específica. El objetivo no es soportar el escozor hasta que la piel se acostumbre, sino identificar lo que está ocurriendo."
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/cuidado-facial/piel-sensible/",
+    "/diario/problemas-faciales/piel-deshidratada/",
+    "/diario/guias/acido-hialuronico-vs-colageno/"
+  ],
+  "actualizado": "2026-12-20",
+  "tituloSEO": "Barrera cutánea: síntomas y cuidados para recuperarla",
+  "descripcionSEO": "Reconoce señales de una barrera cutánea alterada, organiza una recuperación por fases y entiende qué prueban los estudios de lípidos y ceramidas.",
+  "respuestaInicial": [
+    "La barrera cutánea limita la pérdida de agua y la entrada de irritantes desde la superficie de la piel. Cuando notas tirantez, descamación o escozor tras un cambio de rutina, conviene simplificar y recuperar comodidad antes de añadir activos. Esos síntomas no confirman una causa única: si persisten, aparecen heridas o hay dolor, consulta para descartar dermatitis u otro problema."
+  ],
+  "fuentes": [
+    {
+      "id": "lipidos",
+      "titulo": "Topical supplementation with physiological lipids rebalances the stratum corneum ceramide profile and strengthens skin barrier function in adults predisposed to atopic dermatitis.",
+      "autoria": "Andrew PV, Williams SF, Brown K, Chittock J, Pinnock A, Poyner A, Cork MJ, Danby SG",
+      "publicacion": "The British journal of dermatology",
+      "anio": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40408261/",
+      "doi": "10.1093/bjd/ljaf200",
+      "pmid": "40408261",
+      "tipo": "Ensayo controlado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "estructura",
+      "titulo": "ARTICLE: Evolution of Skin Barrier Science for Healthy and Compromised Skin.",
+      "autoria": "Haftek M, Roy DC, Liao IC",
+      "publicacion": "Journal of drugs in dermatology : JDD",
+      "anio": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33852254/",
+      "doi": "10.36849/JDD.2021.589a",
+      "pmid": "33852254",
+      "tipo": "Revisión narrativa",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "xerosis",
+      "titulo": "Diagnosis and treatment of xerosis cutis - a position paper.",
+      "autoria": "Augustin M, Wilsmann-Theis D, Körber A, Kerscher M, Itschert G, Dippel M, Staubach P",
+      "publicacion": "Journal der Deutschen Dermatologischen Gesellschaft = Journal of the German Society of Dermatology : JDDG",
+      "anio": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31738016/",
+      "doi": "10.1111/ddg.13906",
+      "pmid": "31738016",
+      "tipo": "Guía clínica",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "suavidad",
+      "titulo": "Dermatologists' top tips for relieving dry skin",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "reintroduccion",
+      "titulo": "How to test skin care products",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2021,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "38,02 → 29,79 g/m²/h tras un desafío físico",
+      "texto": [
+        "En 58 adultos con antecedentes de eccema, una emulsión con lípidos fisiológicos y glicerina redujo la pérdida de agua medida después de 20 retiradas con cinta adhesiva, comparando antes y después. La emulsión con glicerina sin esos lípidos no mejoró esa medida. Se evaluaron antebrazos y piernas, no la cara."
+      ],
+      "fuente": "lipidos"
+    },
+    {
+      "valor": "35,58 → 29,54 g/m²/h tras un irritante",
+      "texto": [
+        "En el mismo ensayo, la pérdida de agua después de exposición a laurilsulfato de sodio disminuyó en las zonas tratadas con la fórmula lipídica; también bajó el eritema. Es resistencia a un desafío experimental, no un porcentaje de curación de piel sensible."
+      ],
+      "fuente": "lipidos"
+    },
+    {
+      "valor": "28 días de evaluación, no de reparación garantizada",
+      "texto": [
+        "Los participantes aplicaron ambas emulsiones en zonas opuestas dos veces al día durante 28 días. La comparación fue doble ciego y dentro de cada persona; el resumen no declara asignación aleatoria. Ese plazo no establece cuánto debe durar una irritación facial."
+      ],
+      "fuente": "lipidos"
+    }
+  ]
+}

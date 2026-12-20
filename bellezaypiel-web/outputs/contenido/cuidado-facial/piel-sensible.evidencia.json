@@ -1,0 +1,74 @@
+[
+  {
+    "afirmacion": "40 % autodeclara sensibilidad moderada o intensa, IC 32–47 %, en revisión de 26 estudios y 51.783 personas.",
+    "fuente": "prevalencia",
+    "fragmento": "40% (95% CI 32%-47%) among individuals having very or moderately sensitive skin.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31869523/"
+  },
+  {
+    "afirmacion": "Alcance de la revisión de prevalencia.",
+    "fuente": "prevalencia",
+    "fragmento": "A total of 26 studies were included representing general population in 18 countries with 51 783 individuals.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31869523/"
+  },
+  {
+    "afirmacion": "Posible sobreestimación por cuestionarios.",
+    "fuente": "prevalencia",
+    "fragmento": "the prevalence might be over-estimated in the questionnaire-based epidemiological studies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31869523/"
+  },
+  {
+    "afirmacion": "Síndrome de sensaciones desagradables ante estímulos normalmente inocuos.",
+    "fuente": "definicion",
+    "fragmento": "A syndrome defined by the occurrence of unpleasant sensations (stinging, burning, pain, pruritus, and tingling sensations) in response to stimuli that normally should not provoke such sensations.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26939643/"
+  },
+  {
+    "afirmacion": "Puede no haber enrojecimiento visible.",
+    "fuente": "definicion",
+    "fragmento": "The skin can appear normal or be accompanied by erythema.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26939643/"
+  },
+  {
+    "afirmacion": "Prueba localizada dos veces diarias durante siete a diez días.",
+    "fuente": "prueba",
+    "fragmento": "Apply the product to a test spot twice daily for seven to 10 days.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Zona propuesta para prueba doméstica.",
+    "fuente": "prueba",
+    "fragmento": "such as the underside of your arm or the bend of your elbow.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Retirar y suspender ante reacción.",
+    "fuente": "prueba",
+    "fragmento": "If you develop a skin reaction, gently wash the product off as soon as possible, and don’t use it again.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Retinol y glicólico pueden irritar especialmente piel sensible.",
+    "fuente": "prueba",
+    "fragmento": "some ingredients, such as retinol and glycolic acid, can irritate your skin, particularly if your skin is sensitive.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Perfumes ocultos y botánicos también pueden provocar reacción.",
+    "fuente": "prueba",
+    "fragmento": "these products may still have fragrance-related ingredients.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Puede requerirse prueba epicutánea médica.",
+    "fuente": "prueba",
+    "fragmento": "You may need a medical test called patch testing to help find out what is causing your irritation.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Sensibilidad puede coexistir con otros tipos y enfermedades.",
+    "fuente": "diagnostico",
+    "fragmento": "People with sensitive skin may also have underlying eczema, rosacea or allergic contact dermatitis",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  }
+]

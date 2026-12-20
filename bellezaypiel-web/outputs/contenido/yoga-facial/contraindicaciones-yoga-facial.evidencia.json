@@ -1,0 +1,74 @@
+[
+  {
+    "afirmacion": "Revisión12estudios321mujeres3a24semanas, sin eventos adversos notificados, sin prueba de seguridad universal.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "No adverse events were reported"
+  },
+  {
+    "afirmacion": "No hay protocolos estandarizados ni seguimiento suficiente para seguridad en enfermedad activa.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "a lack of male participants limited generalizability."
+  },
+  {
+    "afirmacion": "AAD:esperar2h antes de ejercicio intenso tras toxina; evitar frotar o masaje, no autoriza yoga facial.",
+    "fuente": "toxina",
+    "url": "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs",
+    "fragmento": "Wait two hours"
+  },
+  {
+    "afirmacion": "Evitar masaje tras toxina.",
+    "fuente": "toxina",
+    "url": "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs",
+    "fragmento": "Do not rub or massage"
+  },
+  {
+    "afirmacion": "FDA:instrucciones por producto; dolor inusual, cambio de visión o color blanco/gris/azul requieren atención inmediata.",
+    "fuente": "fda",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "fragmento": "Seek immediate medical attention if you experience unusual pain, vision changes"
+  },
+  {
+    "afirmacion": "Criterios de color de piel tras relleno.",
+    "fuente": "fda",
+    "url": "https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers",
+    "fragmento": "a white, gray, or blue appearance of skin"
+  },
+  {
+    "afirmacion": "Rosácea:evitar fricción y masaje.",
+    "fuente": "rosacea",
+    "url": "https://www.aad.org/public/diseases/rosacea/triggers/tips",
+    "fragmento": "Avoid rubbing, scrubbing, or massaging skin with rosacea."
+  },
+  {
+    "afirmacion": "NHS:atención precoz Bell dentro72h, no esperar ese límite; signos de ictus son emergencia.",
+    "fuente": "bell",
+    "url": "https://www.nhs.uk/conditions/bells-palsy/",
+    "fragmento": "within 72 hours"
+  },
+  {
+    "afirmacion": "Debilidad facial,brazos y habla son señales de emergencia; ojo sin cerrar precisa cuidado.",
+    "fuente": "bell",
+    "url": "https://www.nhs.uk/conditions/bells-palsy/",
+    "fragmento": "These can be signs of a stroke"
+  },
+  {
+    "afirmacion": "Dolor/bloqueo y dificultad para comer o beber cambian la necesidad de atención.",
+    "fuente": "nhs",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "fragmento": "you're unable to eat or drink"
+  },
+  {
+    "afirmacion": "Piloto2025 excluye parálisis,alteracionesATM y cirugías; no establece seguridad en esas poblaciones.",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "who had facial paralysis"
+  },
+  {
+    "afirmacion": "No se establece seguridad específica durante embarazo; no se formula contraindicación universal ni garantía.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "all 321 participants (100%) were women aged between 30 and 70."
+  }
+]

@@ -1,0 +1,326 @@
+{
+  "slug": "piel-madura",
+  "titulo": "Piel madura: cuidado realista",
+  "excerpt": "Qué cambia en la piel madura y cómo adaptar hidratación, activos y protección solar con expectativas realistas sobre los cosméticos.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Qué cambia en la piel con la edad y la menopausia",
+      "parrafos": [
+        [
+          "La piel puede retener peor el agua y cambiar de textura con la edad, sin convertirse toda en un único tipo de piel. Una hidratante más consistente puede resultar útil si aparece sequedad, mientras que otras personas siguen prefiriendo fórmulas ligeras. La ",
+          {
+            "texto": "sequedad facial",
+            "href": "/diario/cuidado-facial/piel-seca/"
+          },
+          " se aborda por sus señales, no por el nombre «antiedad» del envase.",
+          {
+            "cita": "hidratacion"
+          }
+        ],
+        [
+          "La menopausia añade un cambio hormonal que puede influir en espesor, elasticidad y colágeno. El metaanálisis sobre terapia hormonal encontró resultados favorables en algunas medidas, pero incluyó diseños distintos, sesgo y heterogeneidad importante. No permite predecir cuánto cambiará tu piel ni indica empezar hormonas solo para mejorar su aspecto.",
+          {
+            "cita": "menopausia"
+          }
+        ],
+        [
+          "La revisión no encontró una diferencia estadísticamente significativa global en sequedad entre terapia hormonal y control en el análisis correspondiente. Por eso el cuidado de una cara seca no debe aplazarse esperando que un tratamiento hormonal lo resuelva. Si hay síntomas de menopausia que afectan tu bienestar, su valoración corresponde a un profesional con tu historia clínica completa.",
+          {
+            "cita": "menopausia"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo elegir cuidados para sequedad, manchas y firmeza",
+      "parrafos": [
+        [
+          "El cuidado de piel madura funciona mejor cuando eliges un objetivo observable y evitas acumular promesas. Distingue incomodidad, textura y lesiones nuevas antes de comprar un activo. La tabla organiza decisiones cosméticas y límites que pueden requerir valoración."
+        ]
+      ],
+      "tabla": {
+        "titulo": "Prioridades según la necesidad",
+        "encabezados": [
+          "Necesidad",
+          "Primera medida",
+          "Límite"
+        ],
+        "filas": [
+          [
+            [
+              "Sequedad"
+            ],
+            [
+              "Crema cómoda y limpieza suave."
+            ],
+            [
+              "Si duele o se agrieta, consultar.",
+              {
+                "cita": "hidratacion"
+              }
+            ]
+          ],
+          [
+            [
+              "Arrugas"
+            ],
+            [
+              "Fotoprotección; valorar activo tolerado."
+            ],
+            [
+              "No prometer borrar surcos profundos."
+            ]
+          ],
+          [
+            [
+              "Manchas"
+            ],
+            [
+              "Protección solar y observar cambios."
+            ],
+            [
+              "Una lesión nueva o cambiante necesita revisión."
+            ]
+          ],
+          [
+            [
+              "Firmeza"
+            ],
+            [
+              "Mantener cuidado básico y expectativas."
+            ],
+            [
+              "Una crema no recoloca tejidos."
+            ]
+          ],
+          [
+            [
+              "Sensibilidad"
+            ],
+            [
+              "Simplificar y retirar lo que arde."
+            ],
+            [
+              "No atribuir toda molestia a la edad."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Rutina de mañana y noche para piel madura",
+      "parrafos": [
+        [
+          "La rutina para piel madura puede ser breve y usar la misma hidratante en ambos momentos si te resulta cómoda. No necesitas una crema distinta por cada década ni un sérum para cada signo visible. Este orden es una propuesta práctica que se ajusta a la etiqueta de cada producto."
+        ]
+      ],
+      "pasos": [
+        [
+          "Por la mañana realiza una limpieza ligera y sin fricción. Si tu limpiador provoca tirantez, revisa su necesidad y su fórmula."
+        ],
+        [
+          "Aplica hidratante donde haga falta, preferiblemente sobre piel ligeramente húmeda. Aumenta consistencia si la loción no mantiene comodidad.",
+          {
+            "cita": "hidratacion"
+          }
+        ],
+        [
+          "Usa protector de amplio espectro y completa con sombra y ropa. Los resultados del ",
+          {
+            "texto": "ensayo de fotoprotección regular",
+            "href": "/estudios/protector-solar-diario-envejecimiento/"
+          },
+          " respaldan el hábito, sin validar un producto concreto.",
+          {
+            "cita": "sol"
+          }
+        ],
+        [
+          "Por la noche retira maquillaje y residuos con suavidad; termina con la misma crema si funciona. La ",
+          {
+            "texto": "rutina facial esencial",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " sirve como base antes de añadir un activo."
+        ],
+        [
+          "Si decides incorporar un activo cosmético, introduce solo uno según su etiqueta y tolerancia. No aumentes frecuencia mientras haya ardor o descamación."
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué resultados tienen el protector y el retinol",
+      "parrafos": [
+        [
+          "El protector solar regular puede reducir la progresión del fotoenvejecimiento medido, aunque el ensayo destacado no estudió una crema rejuvenecedora facial en mujeres posmenopáusicas. Es evidencia de prevención de daño acumulado, no de un efecto lifting. Para las ",
+          {
+            "texto": "arrugas y sus causas",
+            "href": "/diario/problemas-faciales/arrugas/"
+          },
+          ", conviene separar prevenir nuevos cambios de tratar los ya establecidos.",
+          {
+            "cita": "sol"
+          }
+        ],
+        [
+          "El ",
+          {
+            "texto": "ensayo de retinol en piel envejecida",
+            "href": "/estudios/retinol-envejecimiento/"
+          },
+          " encontró mejoría de arrugas finas en brazos durante un seguimiento de meses. Los análisis de marcadores se hicieron en subgrupos pequeños. La ",
+          {
+            "texto": "información del retinol",
+            "href": "/ingredientes/retinol/"
+          },
+          " debe leerse con esos límites: el resultado no prueba que todos los sérums faciales ni concentraciones distintas consigan lo mismo.",
+          {
+            "cita": "retinol"
+          }
+        ],
+        [
+          "Evita retinoides durante el embarazo o si lo estás planificando; la edad no descarta esa posibilidad. En lactancia consulta antes de elegirlos. Los retinoides de receta requieren valoración profesional y no deben iniciarse siguiendo una rutina cosmética general.",
+          {
+            "cita": "seguridad"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué no puede resolver una crema antiedad",
+      "parrafos": [
+        [
+          "Una crema hidratante puede mejorar la comodidad y el aspecto de sequedad sin cambiar la posición de los tejidos. Las ",
+          {
+            "texto": "opciones ante flacidez facial",
+            "href": "/diario/problemas-faciales/flacidez-facial/"
+          },
+          " requieren distinguir piel, grasa y estructura antes de hablar de resultados. No equipares una superficie más hidratada con recuperar volumen profundo."
+        ],
+        [
+          "Las ",
+          {
+            "texto": "manchas faciales",
+            "href": "/diario/problemas-faciales/manchas-faciales/"
+          },
+          " tampoco deben tratarse todas como pigmentación cosmética. Si una zona cambia de forma, color o comportamiento, pide una valoración antes de intentar aclararla. No uses un activo irritante sobre una lesión que sangra o no cicatriza."
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuándo simplificar y cuándo consultar",
+      "parrafos": [
+        [
+          "La piel madura necesita simplificar cuando aparecen picor, ardor o sequedad por un producto nuevo. Vuelve a los cuidados tolerados y revisa la ",
+          {
+            "texto": "protección de la barrera",
+            "href": "/diario/cuidado-facial/barrera-cutanea/"
+          },
+          " en lugar de añadir otra capa activa. Una reacción no demuestra que el producto esté renovando la piel de forma beneficiosa.",
+          {
+            "cita": "hidratacion"
+          }
+        ],
+        [
+          "Consulta si la sequedad duele, se agrieta, sangra o empeora pese al cuidado suave. Pide también valoración de manchas o lunares nuevos que cambian y de cualquier lesión persistente. Lleva la lista de productos y tratamientos para ajustar el cuidado sin atribuir todos los síntomas al envejecimiento.",
+          {
+            "cita": "hidratacion"
+          }
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/cuidado-facial/piel-seca/",
+    "/diario/cuidado-facial/barrera-cutanea/",
+    "/diario/cuidado-facial/piel-sensible/"
+  ],
+  "actualizado": "2026-12-20",
+  "tituloSEO": "Piel madura: cuidados por necesidad y menopausia",
+  "descripcionSEO": "Adapta la rutina de piel madura a sequedad, manchas, arrugas y sensibilidad, con evidencia sobre fotoprotección, retinol y cambios en menopausia.",
+  "respuestaInicial": [
+    "La piel madura se cuida según sus necesidades actuales, no por una edad fija: sequedad, sensibilidad, manchas o cambios de textura pueden requerir ajustes distintos. Prioriza hidratación y fotoprotección; añade un activo solo si responde a un objetivo y lo toleras. Los cosméticos pueden mejorar aspectos superficiales, pero no sustituyen la valoración de lesiones nuevas ni levantan tejidos descolgados."
+  ],
+  "fuentes": [
+    {
+      "id": "sol",
+      "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
+      "autoria": "Hughes MC, Williams GM, Baker P, Green AC",
+      "publicacion": "Annals of internal medicine",
+      "anio": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+      "doi": "10.7326/0003-4819-158-11-201306040-00002",
+      "pmid": "23732711",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "retinol",
+      "titulo": "Improvement of naturally aged skin with vitamin A (retinol).",
+      "autoria": "Kafi R, Kwak HS, Schumacher WE, Cho S, Hanft VN, Hamilton TA, King AL, Neal JD, Varani J, Fisher GJ, Voorhees JJ, Kang S",
+      "publicacion": "Archives of dermatology",
+      "anio": 2007,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/",
+      "doi": "10.1001/archderm.143.5.606",
+      "pmid": "17515510",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "menopausia",
+      "titulo": "Skin Rejuvenation in Women using Menopausal Hormone Therapy: A Systematic Review and Meta-Analysis.",
+      "autoria": "Pivazyan L, Avetisyan J, Loshkareva M, Abdurakhmanova A",
+      "publicacion": "Journal of menopausal medicine",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38230593/",
+      "doi": "10.6118/jmm.22042",
+      "pmid": "38230593",
+      "tipo": "Metaanálisis",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "hidratacion",
+      "titulo": "How to pick the right moisturizer for your skin",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2022,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "seguridad",
+      "titulo": "Retinoid-containing medicinal products - referral",
+      "autoria": "European Medicines Agency",
+      "publicacion": "European Medicines Agency",
+      "anio": 2018,
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "24 % menos progresión, en odds relativas",
+      "texto": [
+        "En 903 adultos menores de 55 años de Australia, el uso diario de protector se comparó con uso discrecional durante 4,5 años. Las odds relativas de progresión del fotoenvejecimiento fueron 0,76, IC 95 %: 0,59–0,98. La microtopografía se midió en el dorso de la mano: no significa 24 % menos arrugas faciales."
+      ],
+      "fuente": "sol"
+    },
+    {
+      "valor": "24 semanas para evaluar una loción con retinol",
+      "texto": [
+        "En 36 personas, edad media 87 años, una loción al 0,4 % se comparó con vehículo entre brazos, hasta tres aplicaciones semanales. La puntuación de arrugas finas cambió −1,64 frente a −0,08 en una escala de 0–9. No fue un ensayo facial ni una pauta para automedicarse."
+      ],
+      "fuente": "retinol"
+    },
+    {
+      "valor": "SPF 30 o mayor",
+      "texto": [
+        "La AAD recomienda amplio espectro, sombra y ropa protectora con independencia del tono de piel. Es un umbral de fotoprotección, no un porcentaje de rejuvenecimiento ni una indicación de que baste con una aplicación para cualquier exposición."
+      ],
+      "fuente": "hidratacion"
+    }
+  ]
+}

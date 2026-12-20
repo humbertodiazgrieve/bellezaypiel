@@ -1,0 +1,68 @@
+[
+  {
+    "afirmacion": "Edad percibida media 50,8 a 48,1 en 20 semanas, 16 de 27 participantes, sin control.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "48.1"
+  },
+  {
+    "afirmacion": "Escala 0–4; mejilla superior 1,8 a1,1 e inferior1,6 a0,9; resultado fotográfico, no volumen porcentual.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "0-4"
+  },
+  {
+    "afirmacion": "32 ejercicios y práctica de30min durante20semanas; abandonos importantes.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "11 dropped out"
+  },
+  {
+    "afirmacion": "Líneas frontales y patas de gallo sin mejora estadísticamente significativa.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Forehead lines at rest"
+  },
+  {
+    "afirmacion": "12mujeres durante8semanas,2días presenciales y5domiciliarios,30min/sesión.",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "each session lasting an average of 30 min."
+  },
+  {
+    "afirmacion": "Diferente dirección de tono y rigidez según músculo.",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "Superficial facial muscles showed decreased tonus and stiffness"
+  },
+  {
+    "afirmacion": "Protocolo combinado y sin control; no permite atribuir un cambio a un solo gesto.",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "no control group was used in the study."
+  },
+  {
+    "afirmacion": "Sin evaluación de importancia clínica ni seguimiento largo.",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "there was no further discussion of the observed changes’ clinical significance or practical relevance."
+  },
+  {
+    "afirmacion": "Revisión2014 sin control ni aleatorización y evidencia insuficiente.",
+    "fuente": "revision",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
+    "fragmento": "none of the studies used a control group"
+  },
+  {
+    "afirmacion": "Revisión2025 con técnicas heterogéneas, mejoras regionales y límites para concluir eficacia.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "Reported improvements were confined to localized regions"
+  },
+  {
+    "afirmacion": "Ausencia de eventos notificados no prueba seguridad universal.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "No adverse events were reported"
+  }
+]

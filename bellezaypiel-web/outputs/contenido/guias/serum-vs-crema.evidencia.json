@@ -1,0 +1,38 @@
+[
+  {
+    "afirmacion": "En 51 voluntarios con piel seca se midieron doce horas de hidratación y pérdida de agua en antebrazo; no comparó formatos faciales.",
+    "fuente": "p31532576",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+    "fragmento": "healthy volunteers (n = 51)"
+  },
+  {
+    "afirmacion": "La combinación de glicerol y petrolato contribuyó a hidratación y barrera respectivamente.",
+    "fuente": "p31532576",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+    "fragmento": "glycerol component improving skin hydration"
+  },
+  {
+    "afirmacion": "En 17 sanos durante diez días, crema con glicerina al 20 % mejoró corneometría sin efecto significativo en TEWL o sensibilidad a SLS.",
+    "fuente": "p18498456",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+    "fragmento": "Ten days treatment"
+  },
+  {
+    "afirmacion": "La AAD recomienda prueba localizada durante siete a diez días y retirar ante reacción.",
+    "fuente": "aad-prueba",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+    "fragmento": "seven to 10 days"
+  },
+  {
+    "afirmacion": "La orientación de orden es limpiar, tratar y aplicar hidratante/protector; demasiados productos pueden irritar.",
+    "fuente": "aad-orden",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/apply-skin-care-certain-order",
+    "fragmento": "Apply medication or treatment."
+  },
+  {
+    "afirmacion": "Las cremas suelen ser más densas que geles; la elección depende de sequedad y tipo de piel.",
+    "fuente": "aad-hidratante",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer",
+    "fragmento": "A cream is thicker"
+  }
+]

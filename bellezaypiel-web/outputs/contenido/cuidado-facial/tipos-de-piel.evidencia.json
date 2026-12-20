@@ -1,0 +1,68 @@
+[
+  {
+    "afirmacion": "64 % de sensibilidad facial autodeclarada; IC 49–76 %; revisión de 26 estudios, 51.783 personas y 18 países.",
+    "fuente": "sensibilidad",
+    "fragmento": "The pooled proportion of self-diagnosed facial sensitive skin to some degree was 64% (95% CI 49%-76%).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31869523/"
+  },
+  {
+    "afirmacion": "La sensibilidad autodeclarada no equivale a un diagnóstico y puede sobreestimarse en cuestionarios.",
+    "fuente": "sensibilidad",
+    "fragmento": "the prevalence might be over-estimated in the questionnaire-based epidemiological studies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31869523/"
+  },
+  {
+    "afirmacion": "Tamaño y alcance de la revisión.",
+    "fuente": "sensibilidad",
+    "fragmento": "A total of 26 studies were included representing general population in 18 countries with 51 783 individuals.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31869523/"
+  },
+  {
+    "afirmacion": "Existen diferencias regionales en la susceptibilidad androgénica de las glándulas sebáceas.",
+    "fuente": "zonas",
+    "fragmento": "The results of in vivo analysis indicated a statistically significant increase in AR expression in the sebaceous gland T-zones compared with the U-zones.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24289322/"
+  },
+  {
+    "afirmacion": "La sensibilidad puede coexistir con piel seca, grasa o mixta.",
+    "fuente": "clasificacion",
+    "fragmento": "you can have sensitive skin that’s also dry, oily or combination.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "La observación a los 30 minutos es orientativa, no un test universal.",
+    "fuente": "clasificacion",
+    "fragmento": "there isn’t one universal skin type test.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "Tiempo descrito para observación con papel.",
+    "fuente": "clasificacion",
+    "fragmento": "After 30 minutes, gently press a blotting paper on your skin, making sure to blot along your T-zone and cheeks.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "La piel puede cambiar por estación, hormonas o medicamentos.",
+    "fuente": "clasificacion",
+    "fragmento": "Stress, diet and certain medications can also affect your skin.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "Descartar afecciones si hay síntomas persistentes.",
+    "fuente": "clasificacion",
+    "fragmento": "People with sensitive skin may also have underlying eczema, rosacea or allergic contact dermatitis",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "La base tiene tres funciones, sin exigir una colección.",
+    "fuente": "base",
+    "fragmento": "Adopting a simple, three-step approach that includes cleansing, moisturizing, and protecting your skin",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  },
+  {
+    "afirmacion": "Hidratación sobre piel húmeda y selección por etiqueta.",
+    "fuente": "base",
+    "fragmento": "Get the most from your moisturizer by applying it to damp skin.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  }
+]

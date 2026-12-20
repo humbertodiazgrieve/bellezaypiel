@@ -1,0 +1,375 @@
+{
+  "slug": "tension-mandibular",
+  "titulo": "Tensión mandibular: causas, alivio y cuándo consultar",
+  "excerpt": "La mandíbula cargada puede relacionarse con apretar dientes, bruxismo o un trastorno temporomandibular. Reconoce señales, reduce sobrecargas y prepara la consulta.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Tensión mandibular, bruxismo y ATM: qué diferencia hay",
+      "parrafos": [
+        [
+          "La tensión mandibular es una sensación; el bruxismo es actividad de apretar o rechinar, y ATM nombra la articulación temporomandibular. Un trastorno temporomandibular puede afectar a las articulaciones o a los músculos que permiten masticar. No son tres nombres intercambiables para un mismo diagnóstico.",
+          {
+            "cita": "tmd"
+          },
+          {
+            "cita": "bruxismo"
+          }
+        ],
+        [
+          "Puedes notar cansancio al despertar, rigidez durante el trabajo o dolor al comer. Esa distribución ayuda a orientar las preguntas, pero no confirma qué ocurre al dormir. El bruxismo intenso puede acompañarse de desgaste dental, sensibilidad, fatiga y cefalea; el dentista busca esas señales y las relaciona con la historia clínica.",
+          {
+            "cita": "bruxismo"
+          }
+        ],
+        [
+          "El chasquido aislado sin dolor ni limitación suele no necesitar tratamiento, según el NIDCR. No intentes silenciarlo repitiendo aperturas ni manipulando la articulación delante del oído. Si aparece dolor, bloqueo o un cambio en cómo encajan los dientes, la decisión pasa a ser clínica.",
+          {
+            "cita": "tmd"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Causas de mandíbula apretada: factores que conviene revisar",
+      "parrafos": [
+        [
+          "La tensión mandibular no siempre tiene una causa única y el estrés no explica todos los casos. El NIDCR describe contribuciones de genes, experiencias de estrés y procesamiento del dolor en los trastornos temporomandibulares. Un golpe también puede preceder a determinados problemas articulares.",
+          {
+            "cita": "tmd"
+          }
+        ],
+        [
+          "En bruxismo, revisa consumo de cafeína, alcohol y tabaco, además del momento en que empezaron los síntomas. Algunos medicamentos pueden favorecerlo; lleva esa información a consulta sin suspender una receta por tu cuenta. Una asociación temporal es una pista que debe valorar quien te atiende.",
+          {
+            "cita": "bruxismo"
+          }
+        ],
+        [
+          "Una mordida que consideras imperfecta no demuestra la causa del dolor. El NIDCR desaconseja asumir que corregir de forma irreversible dientes o mordida resolverá un trastorno temporomandibular. Si te proponen cambios permanentes, pide diagnóstico, evidencia para tu situación y alternativas conservadoras.",
+          {
+            "cita": "tmd"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Síntomas mandibulares y profesional al que consultar",
+      "parrafos": [
+        [
+          "El dolor persistente, la pérdida de apertura y el daño dental requieren evaluación, aunque un masaje alivie durante un rato. El dentista puede explorar dientes y función mandibular; el médico descarta otras causas cuando hay síntomas generales o dolor fuera del patrón habitual. La fisioterapia se incorpora con un objetivo definido.",
+          {
+            "cita": "tmd"
+          },
+          {
+            "cita": "nhs"
+          }
+        ],
+        [
+          "Lleva un registro sencillo de actividad, síntoma y limitación: por ejemplo, «dolor al masticar alimentos duros» o «cansancio al terminar videollamadas». Es más útil que apretar o abrir de nuevo para comprobar si duele. Anota también si cambia el sueño o si alguien oye rechinar los dientes."
+        ]
+      ],
+      "tabla": {
+        "titulo": "Señal y siguiente paso",
+        "encabezados": [
+          "Señal",
+          "A quién acudir",
+          "Evita"
+        ],
+        "filas": [
+          [
+            [
+              "Desgaste"
+            ],
+            [
+              "Dentista para valorar dientes y bruxismo"
+            ],
+            [
+              "Una férula elegida solo por publicidad.",
+              {
+                "cita": "bruxismo"
+              }
+            ]
+          ],
+          [
+            [
+              "Dolor"
+            ],
+            [
+              "Dentista o médico si persiste o recurre"
+            ],
+            [
+              "Atribuirlo automáticamente al estrés.",
+              {
+                "cita": "tmd"
+              }
+            ]
+          ],
+          [
+            [
+              "Bloqueo"
+            ],
+            [
+              "Valoración pronta; urgente si no puedes comer o beber"
+            ],
+            [
+              "Abrir con las manos o contra resistencia.",
+              {
+                "cita": "nhs"
+              }
+            ]
+          ],
+          [
+            [
+              "Cefalea"
+            ],
+            [
+              "Atención urgente con dolor intenso y problemas visuales"
+            ],
+            [
+              "Tratarlo como simple contractura.",
+              {
+                "cita": "nhs"
+              }
+            ]
+          ],
+          [
+            [
+              "Chasquido"
+            ],
+            [
+              "Sin dolor ni limitación, observar; consultar si cambia"
+            ],
+            [
+              "Repetir el movimiento para silenciarlo.",
+              {
+                "cita": "tmd"
+              }
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Cómo aliviar la sobrecarga mandibular en casa",
+      "parrafos": [
+        [
+          "El autocuidado mandibular empieza por reducir hábitos que cargan la zona, como masticar chicle, morder bolígrafos o mantener los dientes apretados. Si comer molesta, adapta temporalmente la textura de los alimentos y evita aperturas exageradas. No fuerces un bostezo para «desbloquear» la mandíbula.",
+          {
+            "cita": "nhs"
+          }
+        ],
+        [
+          "El frío o el calor pueden usarse envueltos en tela, eligiendo la opción que resulte cómoda. El NHS limita el frío a un máximo de cinco minutos por aplicación; retíralo antes si molesta. No apoyes hielo directamente, no presiones el hueso ni conviertas la aplicación en una prueba de resistencia.",
+          {
+            "cita": "nhs"
+          }
+        ],
+        [
+          "Para reconocer el apretamiento diurno puedes usar un recordatorio discreto y dejar los dientes separados al descansar. Eso no controla por sí solo la actividad durante el sueño. La siguiente pausa es orientativa, sin dosis terapéutica validada y solo para quien no tiene dolor ni bloqueo al hacerla.",
+          {
+            "cita": "bruxismo"
+          }
+        ]
+      ],
+      "pasos": [
+        [
+          "Siéntate con espalda apoyada, cuello cómodo y manos en los muslos. No sujetes el mentón ni presiones delante de las orejas."
+        ],
+        [
+          "Durante dos respiraciones tranquilas, comprueba si aprietas y permite que los dientes se separen sin abrir mucho. El número de respiraciones es una referencia práctica, no procede de un ensayo."
+        ],
+        [
+          "Retoma la tarea sin probar fuerza ni amplitud. El error frecuente es apretar otra vez para comparar; si aparece molestia, termina y consulta si persiste."
+        ]
+      ]
+    },
+    {
+      "titulo": "Ejercicios y masaje para la mandíbula: qué elegir",
+      "parrafos": [
+        [
+          "El ejercicio supervisado para un trastorno temporomandibular tiene un objetivo funcional y no equivale a entrenar el contorno facial. La guía clínica favorece movilización asistida, ejercicio mandibular supervisado y determinados enfoques de manejo del dolor crónico. La intensidad y la técnica se ajustan a la evaluación individual.",
+          {
+            "cita": "guia"
+          }
+        ],
+        [
+          "El ",
+          {
+            "texto": "masaje para bruxismo y sus límites",
+            "href": "/diario/masajes-faciales/masaje-para-bruxismo/"
+          },
+          " no sustituye esa valoración ni cura el bruxismo nocturno. Evita nudillos fuertes, maniobras dentro de la boca sin formación y cualquier intento de recolocar la articulación. El NHS contempla asesoramiento fisioterapéutico para ejercicios y masaje.",
+          {
+            "cita": "nhs"
+          }
+        ],
+        [
+          "Los ",
+          {
+            "texto": "ejercicios de mandíbula",
+            "href": "/diario/ejercicios-faciales/mandibula/"
+          },
+          " y los ",
+          {
+            "texto": "movimientos de cuello con precauciones",
+            "href": "/diario/ejercicios-faciales/cuello/"
+          },
+          " no deben acumularse sobre una zona dolorosa. Antes de añadir gestos estéticos, revisa las ",
+          {
+            "texto": "contraindicaciones del yoga facial",
+            "href": "/diario/yoga-facial/contraindicaciones-yoga-facial/"
+          },
+          ". Con dolor activo, solicita una pauta individual."
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué dice la evidencia sobre dolor crónico y férulas",
+      "parrafos": [
+        [
+          "La evidencia para dolor crónico mandibular favorece intervenciones que combinan movimiento y herramientas para manejar el dolor. La revisión de Yao incluyó una red de ensayos heterogéneos; sus cifras son estimaciones de cuántas personas adicionales alcanzarían umbrales de mejoría respecto a placebo, no garantías individuales.",
+          {
+            "cita": "redtmd"
+          }
+        ],
+        [
+          "La terapia cognitivo-conductual con biofeedback o relajación también estuvo entre las opciones con mayor efecto probable sobre dolor. La certeza sobre efectos adversos fue baja o muy baja en el metaanálisis. Esos resultados ayudan a comparar alternativas en consulta, pero no establecen una secuencia casera ni un plazo común para mejorar.",
+          {
+            "cita": "redtmd"
+          }
+        ],
+        [
+          "Una férula puede proteger dientes frente al daño del bruxismo sin curar todos los dolores de ATM. Para dolor crónico por trastornos temporomandibulares, la guía hace una recomendación condicional contra férulas reversibles; el NIDCR señala evidencia limitada sobre alivio del dolor. Son preguntas diferentes que debes aclarar antes de usar un dispositivo.",
+          {
+            "cita": "bruxismo"
+          },
+          {
+            "cita": "guia"
+          },
+          {
+            "cita": "tmd"
+          }
+        ],
+        [
+          "Pregunta qué se busca con la férula, cómo se revisará el ajuste y cuándo contactar si empeoras. Si provoca dolor, deja de usarla y consulta; no la recortes ni la ajustes por tu cuenta. El dispositivo no debe diseñarse para cambiar permanentemente la mordida.",
+          {
+            "cita": "tmd"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuándo parar y cuándo buscar atención urgente",
+      "parrafos": [
+        [
+          "El bloqueo mandibular o la dificultad para comer y beber requieren atención urgente, sin esperar a que una rutina funcione. También busca atención urgente ante cefalea intensa, dolor en la sien o cuero cabelludo y alteraciones visuales. Interrumpe cualquier masaje o ejercicio que aumente el dolor o reduzca la movilidad.",
+          {
+            "cita": "nhs"
+          }
+        ],
+        [
+          "Si la molestia reaparece, altera el descanso o dificulta hablar y masticar, programa una valoración aunque no sea intensa. Explica qué actividades has reducido y qué has probado. Cuando el objetivo es una práctica de bienestar, ",
+          {
+            "texto": "qué es el yoga facial",
+            "href": "/diario/yoga-facial/que-es-yoga-facial/"
+          },
+          " permite distinguirla de la rehabilitación indicada para un problema diagnosticado."
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/masajes-faciales/masaje-para-bruxismo/",
+    "/diario/ejercicios-faciales/cuello/",
+    "/diario/ejercicios-faciales/mandibula/"
+  ],
+  "tituloSEO": "Tensión mandibular: causas, alivio y consulta",
+  "descripcionSEO": "Reconoce tensión mandibular, bruxismo y problemas de ATM. Revisa cuidados en casa, evidencia sobre ejercicio y señales para pedir atención urgente.",
+  "respuestaInicial": [
+    "La tensión mandibular describe rigidez o cansancio, pero no identifica por sí sola la causa. Puede acompañar al hábito de apretar, al bruxismo o a un trastorno temporomandibular. Reduce sobrecargas y observa cuándo aparece; si persiste, limita la apertura o impide comer, consulta. Un bloqueo no se resuelve abriendo a la fuerza ni aumentando la presión del masaje.",
+    {
+      "cita": "tmd"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "3 meses definen el dolor crónico",
+      "texto": [
+        "La guía clínica de BMJ se aplica al dolor por trastornos temporomandibulares de al menos esa duración. Sus recomendaciones comparan tratamientos con placebo o procedimientos simulados; no son una pauta para todo dolor agudo ni para bruxismo sin dolor."
+      ],
+      "fuente": "guia"
+    },
+    {
+      "valor": "36 puntos porcentuales más de alivio relevante",
+      "texto": [
+        "El metaanálisis de ensayos estimó esa diferencia frente a placebo para movilización mandibular asistida por terapeutas (IC95%: 31–40). Alivio relevante significó mejorar al menos 1 cm en una escala de dolor de 10 cm; no un 36 % menos de dolor. El seguimiento varió entre ensayos."
+      ],
+      "fuente": "redtmd"
+    },
+    {
+      "valor": "43 puntos porcentuales más de mejora funcional",
+      "texto": [
+        "Para ejercicio mandibular y estiramiento supervisados, el mismo análisis estimó esa diferencia frente a placebo (IC95%: 33–51). El umbral fue 5 puntos en el componente físico SF-36. La red reunió 153 ensayos y 8.713 participantes; no evaluó una rutina estética doméstica."
+      ],
+      "fuente": "redtmd"
+    }
+  ],
+  "actualizado": "2026-12-20",
+  "fuentes": [
+    {
+      "id": "tmd",
+      "titulo": "TMD (Temporomandibular Disorders)",
+      "autoria": "National Institute of Dental and Craniofacial Research (NIDCR)",
+      "publicacion": "NIH / NIDCR",
+      "anio": 2026,
+      "url": "https://www.nidcr.nih.gov/health-info/tmd",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "bruxismo",
+      "titulo": "Bruxism",
+      "autoria": "National Institute of Dental and Craniofacial Research (NIDCR)",
+      "publicacion": "NIH / NIDCR",
+      "anio": 2025,
+      "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "guia",
+      "titulo": "Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline.",
+      "autoria": "Busse JW; Casassus R; Carrasco-Labra A; Durham J; Mock D; Zakrzewska JM; Palmer C; Samer CF; Coen M; Guevremont B; Hoppe T; Guyatt GH; Crandon HN; Yao L; Sadeghirad B; Vandvik PO; Siemieniuk RAC; Lytvyn L; Hunskaar BS; Agoritsas T",
+      "publicacion": "BMJ (Clinical research ed.)",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+      "doi": "10.1136/bmj-2023-076227",
+      "pmid": "38101929",
+      "tipo": "Guía clínica",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "nhs",
+      "titulo": "Temporomandibular disorder (TMD)",
+      "autoria": "National Health Service (NHS)",
+      "publicacion": "NHS",
+      "anio": 2023,
+      "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "redtmd",
+      "titulo": "Management of chronic pain secondary to temporomandibular disorders: a systematic review and network meta-analysis of randomised trials.",
+      "autoria": "Yao L; Sadeghirad B; Li M; Li J; Wang Q; Crandon HN; Martin G; Morgan R; Florez ID; Hunskaar BS; Wells J; Moradi S; Zhu Y; Ahmed MM; Gao Y; Cao L; Yang K; Tian J; Li J; Zhong L; Couban RJ; Guyatt GH; Agoritsas T; Busse JW",
+      "publicacion": "BMJ (Clinical research ed.)",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+      "doi": "10.1136/bmj-2023-076226",
+      "pmid": "38101924",
+      "tipo": "Metaanálisis",
+      "consultado": "2026-12-20"
+    }
+  ]
+}

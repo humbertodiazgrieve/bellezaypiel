@@ -1,0 +1,98 @@
+[
+  {
+    "afirmacion": "Tensión no diagnostica bruxismo ni TMD; ATM es articulación.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "“TMJ” refers to the temporomandibular or jaw joint itself."
+  },
+  {
+    "afirmacion": "Chasquido aislado sin dolor no requiere tratamiento.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "without pain"
+  },
+  {
+    "afirmacion": "Causas complejas y precaución con cambios permanentes de mordida.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "conservative treatments"
+  },
+  {
+    "afirmacion": "Bruxismo despierto o dormido y daño dental o fatiga posibles.",
+    "fuente": "bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "it can occur when awake or asleep."
+  },
+  {
+    "afirmacion": "Factores como sustancias y medicación deben revisarse; no suspender por cuenta propia.",
+    "fuente": "bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "Medications"
+  },
+  {
+    "afirmacion": "Recordatorio para mantener dientes separados en apretamiento diurno.",
+    "fuente": "bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "keep your teeth apart"
+  },
+  {
+    "afirmacion": "Una férula protege dientes, sin demostrar cura de todo dolor mandibular.",
+    "fuente": "bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "prevents tooth damage"
+  },
+  {
+    "afirmacion": "Guía aplicable a dolor de al menos 3 meses, no dolor agudo.",
+    "fuente": "guia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "do not apply to the management of acute TMD pain."
+  },
+  {
+    "afirmacion": "Favorece ejercicio supervisado y enfoques conservadores para dolor crónico.",
+    "fuente": "guia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "supervised jaw exercise and stretching"
+  },
+  {
+    "afirmacion": "Recomendación condicional contra férulas reversibles para dolor crónico TMD.",
+    "fuente": "guia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "conditional recommendations against reversible occlusal splints"
+  },
+  {
+    "afirmacion": "153 ensayos, 8.713 personas, 59 intervenciones; movilización RD36 IC31–40 y umbral 1cm/10cm.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "therapist-assisted jaw mobilisation (RD 36% (95% CI 31 to 40))"
+  },
+  {
+    "afirmacion": "Ejercicio supervisado: RD43 IC33–51 para umbral funcional SF36 de 5 puntos.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "RD for achieving the MID of 5 points on the short form-36 physical component summary score: 43% (95% CI 33 to 51)"
+  },
+  {
+    "afirmacion": "La certeza de efectos adversos fue baja o muy baja.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "all evidence for adverse events, was low or very low certainty."
+  },
+  {
+    "afirmacion": "Frío envuelto, no más de cinco minutos; reducir hábitos y consultar por incapacidad de comer o problemas visuales.",
+    "fuente": "nhs",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "fragmento": "for no more than 5 minutes at a time"
+  },
+  {
+    "afirmacion": "Atención urgente si no puedes comer o beber.",
+    "fuente": "nhs",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "fragmento": "unable to eat or drink"
+  },
+  {
+    "afirmacion": "Detener una férula dolorosa y consultar.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "Stop using it"
+  }
+]

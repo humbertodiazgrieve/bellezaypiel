@@ -3,8 +3,21 @@ import ejerciciosCuidado from './diario-ejercicios-cuidado.json';
 import rutinasProblemas from './diario-rutinas-problemas.json';
 import guias from './diario-guias.json';
 
-export type FragmentoArticulo = string | { texto: string; href: `/${string}` };
+export type FragmentoArticulo = string | { texto: string; href: `/${string}` } | { cita: string };
 export type TextoArticulo = FragmentoArticulo[];
+
+export interface Fuente {
+  id: string;
+  titulo: string;
+  autoria: string;
+  publicacion: string;
+  anio: number;
+  url: string;
+  doi?: string;
+  pmid?: string;
+  tipo: string;
+  consultado: string;
+}
 
 export interface TablaArticulo {
   titulo: string;
@@ -28,6 +41,8 @@ export interface Articulo {
   fecha: string;
   actualizado?: string;
   respuestaInicial?: TextoArticulo;
+  fuentes?: Fuente[];
+  datos?: { valor: string; texto: TextoArticulo; fuente: string }[];
   tituloSEO?: string;
   descripcionSEO?: string;
   relacionados?: string[];
@@ -68,7 +83,7 @@ export function getAllArticulos() {
 export const avisoArticulo = 'esto es información divulgativa, no un consejo médico individual. Si tienes una lesión que cambia, sangra o no mejora, la siguiente parada es dermatología.';
 
 export function textoArticulo(fragmentos: TextoArticulo = []): string {
-  return fragmentos.map((f) => typeof f === 'string' ? f : f.texto).join('');
+  return fragmentos.map((f) => typeof f === 'string' ? f : 'texto' in f ? f.texto : '').join('');
 }
 
 // Lista explícita de campos renderizados: nunca href, slugs ni metadatos SEO.
@@ -93,14 +108,14 @@ export function getRelacionados(articulo: Articulo) {
 
 export function getArticulosPorIngrediente(slug: string) {
   const destino = `/ingredientes/${slug}/`;
-  const enlaza = (texto: TextoArticulo = []) => texto.some((f) => typeof f !== 'string' && f.href === destino);
-  return getAllArticulos().filter(({ articulo }) => enlaza(articulo.respuestaInicial) || articulo.secciones.some((s) =>
+  const enlaza = (texto: TextoArticulo = []) => texto.some((f) => typeof f !== 'string' && 'href' in f && f.href === destino);
+  return getAllArticulos().filter(({ articulo }) => enlaza(articulo.respuestaInicial) || articulo.datos?.some((d) => enlaza(d.texto)) || articulo.secciones.some((s) =>
     [...(s.parrafos ?? []), ...(s.lista ?? []), ...(s.pasos ?? []), ...(s.tabla?.filas ?? []).flat()].some(enlaza)
   ));
 }
 
 export function getTiempoLectura(articulo: Articulo): string {
-  const texto = [articulo.titulo, articulo.excerpt, textoArticulo(articulo.respuestaInicial), ...articulo.secciones.map(textoSeccion), `Recuerda: ${avisoArticulo}`].join(' ');
+  const texto = [articulo.titulo, articulo.excerpt, textoArticulo(articulo.respuestaInicial), ...(articulo.datos?.length ? ['Datos clave'] : []), ...(articulo.datos ?? []).map((d) => `${d.valor} ${textoArticulo(d.texto)}`), ...articulo.secciones.map(textoSeccion), `Recuerda: ${avisoArticulo}`].join(' ');
   const palabras = texto.trim().split(/\s+/u).filter(Boolean).length;
   return `${Math.max(1, Math.ceil(palabras / 200))} min`;
 }

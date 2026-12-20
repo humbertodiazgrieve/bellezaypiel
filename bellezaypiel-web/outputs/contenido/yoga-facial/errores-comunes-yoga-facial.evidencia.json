@@ -1,0 +1,50 @@
+[
+  {
+    "afirmacion": "11de27abandonos y16finales en20semanas; no implica lesión como causa.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "11 dropped out"
+  },
+  {
+    "afirmacion": "30min,12mujeres8semanas y protocolo combinado sin control; no dosis validada10min.",
+    "fuente": "yoga2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+    "fragmento": "each session lasting an average of 30 min."
+  },
+  {
+    "afirmacion": "Rutinas heterogéneas: no eficacia rejuvenecedora sólida ni relación dosis-respuesta establecida.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient"
+  },
+  {
+    "afirmacion": "Rosácea: evitar frotar y masajear.",
+    "fuente": "rosacea",
+    "url": "https://www.aad.org/public/diseases/rosacea/triggers/tips",
+    "fragmento": "Avoid rubbing, scrubbing, or massaging skin with rosacea."
+  },
+  {
+    "afirmacion": "Dientes separados y recordatorios diurnos; sin promesa sobre actividad nocturna.",
+    "fuente": "bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "keep your teeth apart"
+  },
+  {
+    "afirmacion": "Acné: limpieza hasta2vecesdiarias ytras sudar; sin esponjas ni frotado.",
+    "fuente": "acne",
+    "url": "https://www.aad.org/public/diseases/acne/skin-care/tips",
+    "fragmento": "up to twice daily and after sweating"
+  },
+  {
+    "afirmacion": "Manipular granos aumenta duración y riesgo de secuelas.",
+    "fuente": "acne",
+    "url": "https://www.aad.org/public/diseases/acne/skin-care/tips",
+    "fragmento": "increase your risk for scarring"
+  },
+  {
+    "afirmacion": "No se establece eficacia añadida por presión, duración o rojez; criterio editorial de comodidad.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "The literature lacks standardized protocols"
+  }
+]

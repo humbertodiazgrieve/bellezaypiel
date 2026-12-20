@@ -1,0 +1,88 @@
+[
+  {
+    "afirmacion": "Las bolsas pueden combinar grasa desplazada, líquido y debilitamiento de tejidos.",
+    "fuente": "mayo-bolsas-causas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927",
+    "fragmento": "Fat that helps support the eyes can then move into the lower eyelids, causing them to appear puffy. Fluid may also accumulate below your eyes.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        "under eye bags treatment systematic review",
+        "lower eyelid bags caffeine randomized placebo trial",
+        "lower eyelid blepharoplasty complications systematic review",
+        "periorbital edema anatomy prevalence",
+        "caffeine gel 3% puffy eyes randomized"
+      ],
+      "textosCompletosLeidos": [
+        "PMC12456572"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "La herencia, alergias y falta de sueño pueden contribuir.",
+    "fuente": "mayo-bolsas-causas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927",
+    "fragmento": "Lack of sleep Allergies Smoking Genetics — under-eye bags can run in families"
+  },
+  {
+    "afirmacion": "Compresa fresca unos minutos con presión ligera; elevar cabeza y limitar sal.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "While sitting up, apply the damp washcloth to the skin under and around your eyes for a few minutes using light pressure."
+  },
+  {
+    "afirmacion": "Intervalo general de sueño de 7 a 9 horas.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "For most adults, 7 to 9 hours is a good amount of sleep."
+  },
+  {
+    "afirmacion": "34 voluntarios, gel al 3 %, sin superioridad significativa frente a vehículo.",
+    "fuente": "cafeina",
+    "url": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
+    "fragmento": "El gel con cafeína no redujo las bolsas significativamente más que su base."
+  },
+  {
+    "afirmacion": "El modelo es hinchazón transitoria y no bolsas grasas; fuente: registro local estudios.json.",
+    "fuente": "cafeina",
+    "url": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
+    "fragmento": "Modelo de hinchazón transitoria y muestra pequeña; no estudia bolsas grasas permanentes ni todas las causas de ojeras."
+  },
+  {
+    "afirmacion": "36 estudios: 34 observacionales y 2 ensayos prospectivos; heterogeneidad impidió metaanálisis.",
+    "fuente": "pm40995580",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40995580/",
+    "fragmento": "Among these, 34 were observational and 2 were prospective clinical trials."
+  },
+  {
+    "afirmacion": "Existen complicaciones funcionales y estéticas; no hay una técnica óptima universal.",
+    "fuente": "pm40995580",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40995580/",
+    "fragmento": "comparing outcomes across methods is difficult due to variations in study designs and surgical approaches."
+  },
+  {
+    "afirmacion": "La cirugía aborda grasa y exceso de piel de acuerdo con anatomía.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "Your surgeon will tailor your blepharoplasty to your unique anatomy and needs"
+  },
+  {
+    "afirmacion": "Párpado rojo caliente doloroso o cambios de visión exigen atención urgente.",
+    "fuente": "nhs-parpados",
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "fragmento": "your swollen eyelid is red, hot, painful, tender or blistered"
+  },
+  {
+    "afirmacion": "Visión alterada como señal de atención urgente.",
+    "fuente": "nhs-parpados",
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "fragmento": "your eyesight changes – for example, you have blurred vision"
+  },
+  {
+    "afirmacion": "Consultar ante alteración visual, irritación, cefalea o erupción.",
+    "fuente": "mayo-bolsas-causas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927",
+    "fragmento": "See your health care provider if the condition causes vision problems, irritation or headaches or is accompanied by skin rash."
+  }
+]

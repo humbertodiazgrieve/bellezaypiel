@@ -1,0 +1,80 @@
+[
+  {
+    "afirmacion": "Edad, UV, tabaco, herencia y expresión contribuyen a las arrugas.",
+    "fuente": "mayo",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Wrinkles are caused by several factors"
+  },
+  {
+    "afirmacion": "Hidratación mejora el aspecto de líneas asociadas a sequedad.",
+    "fuente": "mayo",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Moisturizing traps water in the skin."
+  },
+  {
+    "afirmacion": "FPS mínimo 30 y reaplicación cada dos horas durante exposición.",
+    "fuente": "mayo",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Reapply every two hours"
+  },
+  {
+    "afirmacion": "Evitar retinol y retinoides en embarazo.",
+    "fuente": "mayo",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "not for use when pregnant"
+  },
+  {
+    "afirmacion": "903 adultos menores de 55 años; 4,5 años; 24 % relativo y odds 0,76 (IC95% 0,59–0,98).",
+    "fuente": "solar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "24% less in the daily sunscreen group"
+  },
+  {
+    "afirmacion": "Siete ensayos de tretinoína, tratamientos de 3 a 24 meses y mejorías de fotoenvejecimiento.",
+    "fuente": "tretinoina",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "7 randomized controlled trials were included in this review."
+  },
+  {
+    "afirmacion": "Duración de los tratamientos incluidos, no una pauta al lector.",
+    "fuente": "tretinoina",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "duration of treatment ranged from 3 months up to 24 months."
+  },
+  {
+    "afirmacion": "La heterogeneidad impidió el metaanálisis.",
+    "fuente": "tretinoina",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "Owing to the heterogeneity of the studies, a meta-analysis could not be performed."
+  },
+  {
+    "afirmacion": "Eritema, descamación, picor, ardor y sequedad son efectos descritos.",
+    "fuente": "tretinoina",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "The most commonly reported adverse events after tretinoin intervention were erythema, peeling, itching, burning/stinging, and dryness."
+  },
+  {
+    "afirmacion": "Toxina actúa en movimiento muscular; rellenos en volumen.",
+    "fuente": "opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "The fillers plump and smooth lines and creases."
+  },
+  {
+    "afirmacion": "Renovación cutánea tiene riesgos de cicatriz, infección y pigmentación.",
+    "fuente": "opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "scarring, infection and changes in skin color"
+  },
+  {
+    "afirmacion": "Revisión antigua: evidencia insuficiente para rejuvenecimiento.",
+    "fuente": "revision",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
+    "fragmento": "The evidence to date is insufficient"
+  },
+  {
+    "afirmacion": "Revisión reciente: resultados limitados, no eficacia rejuvenecedora establecida.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  }
+]

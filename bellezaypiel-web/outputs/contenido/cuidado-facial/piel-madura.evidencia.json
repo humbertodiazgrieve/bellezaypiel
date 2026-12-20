@@ -1,0 +1,92 @@
+[
+  {
+    "afirmacion": "24 % menos progresión en odds relativas, 903 menores de 55 y seguimiento de 4,5 años.",
+    "fuente": "sol",
+    "fragmento": "Skin aging from baseline to the end of the trial was 24% less in the daily sunscreen group than in the discretionary sunscreen group (relative odds, 0.76 [95% CI, 0.59 to 0.98]).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Población y duración del ensayo.",
+    "fuente": "sol",
+    "fragmento": "903 adults younger than 55 years out of 1621 adults randomly selected from a community register.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Duración de 4,5 años.",
+    "fuente": "sol",
+    "fragmento": "The daily sunscreen group showed no detectable increase in skin aging after 4.5 years.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Localización en mano según registro autorizado de estudios.json.",
+    "fuente": "sol",
+    "fragmento": "La progresión del fotoenvejecimiento medido en el dorso de la mano fue menor con uso diario",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Ensayo de retinol en 36 personas, media 87 años, en brazos.",
+    "fuente": "retinol",
+    "fragmento": "The study population comprised 36 elderly subjects (mean age, 87 years)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/"
+  },
+  {
+    "afirmacion": "Loción 0,4 %, hasta tres aplicaciones semanales, 24 semanas.",
+    "fuente": "retinol",
+    "fragmento": "Topical 0.4% retinol lotion or its vehicle was applied at each visit by study personnel to either the right or the left arm, up to 3 times a week for 24 weeks.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/"
+  },
+  {
+    "afirmacion": "Cambio en puntuación −1,64 frente a −0,08.",
+    "fuente": "retinol",
+    "fragmento": "changes in fine wrinkling scores (-1.64 [95% CI, -2.06 to -1.22] vs -0.08 [95% CI, -0.17 to 0.01]",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/"
+  },
+  {
+    "afirmacion": "Escala 0–9 de valoración.",
+    "fuente": "retinol",
+    "fragmento": "Clinical assessment using a semiquantitative scale (0, none; 9, most severe)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17515510/"
+  },
+  {
+    "afirmacion": "Cambios cutáneos en menopausia.",
+    "fuente": "menopausia",
+    "fragmento": "after menopause, skin thins and there is a loss of viscoelasticity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38230593/"
+  },
+  {
+    "afirmacion": "No hay diferencia global significativa en sequedad.",
+    "fuente": "menopausia",
+    "fragmento": "there was no statistically significant difference in skin dryness between 2 groups",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38230593/"
+  },
+  {
+    "afirmacion": "No indicar terapia hormonal solo por envejecimiento cutáneo.",
+    "fuente": "menopausia",
+    "fragmento": "While not claiming that MHT can or should ever be considered as an independent treatment for skin ageing",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38230593/"
+  },
+  {
+    "afirmacion": "SPF mínimo 30.",
+    "fuente": "hidratacion",
+    "fragmento": "applying broad-spectrum sunscreen with an SPF of 30 or higher",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  },
+  {
+    "afirmacion": "Crema más consistente para retener agua.",
+    "fuente": "hidratacion",
+    "fragmento": "Creams are going to add more moisture to the skin and preserve more water than lotion",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  },
+  {
+    "afirmacion": "Retinoides tópicos contraindicados en embarazo y planificación.",
+    "fuente": "seguridad",
+    "fragmento": "topical retinoids are contraindicated in pregnant women and in women planning a pregnancy.",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products"
+  },
+  {
+    "afirmacion": "Consultar por piel dolorosa, agrietada o sangrante.",
+    "fuente": "hidratacion",
+    "fragmento": "painful, cracked, bleeding, stinging, or very irritating",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  }
+]

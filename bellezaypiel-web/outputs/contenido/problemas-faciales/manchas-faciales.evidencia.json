@@ -1,0 +1,171 @@
+[
+  {
+    "afirmacion": "Melasma adquirido, simétrico, crónico; opciones tópicas, peeling y láser.",
+    "fuente": "pm38099013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38099013/",
+    "fragmento": "Melasma is an acquired disorder which presents with symmetrical hyperpigmentation, commonly involving the face.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "melasma treatments systematic review randomized controlled trials",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=melasma%20treatments%20systematic%20review%20randomized%20controlled%20trials",
+          "pmids": [
+            "43126287",
+            "43115697",
+            "42456498",
+            "42421389",
+            "42171379"
+          ]
+        },
+        {
+          "consulta": "melasma visible light sunscreen randomized trial iron oxide",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=melasma%20visible%20light%20sunscreen%20randomized%20trial%20iron%20oxide",
+          "pmids": [
+            "24313385"
+          ]
+        },
+        {
+          "consulta": "post inflammatory hyperpigmentation skin of color treatment systematic review adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=post%20inflammatory%20hyperpigmentation%20skin%20of%20color%20treatment%20systematic%20review%20adverse%20effects",
+          "pmids": [
+            "43094815",
+            "42055294",
+            "39367526",
+            "36826381",
+            "36161591"
+          ]
+        },
+        {
+          "consulta": "niacinamide hyperpigmentation randomized 2002 Hakozaki",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=niacinamide%20hyperpigmentation%20randomized%202002%20Hakozaki",
+          "pmids": [
+            "12100180"
+          ]
+        },
+        {
+          "consulta": "melasma interventions Cochrane review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=melasma%20interventions%20Cochrane%20review",
+          "pmids": [
+            "43115697",
+            "42923877",
+            "42898099",
+            "42602406",
+            "42501242"
+          ]
+        },
+        {
+          "consulta": "melasma topical treatments systematic review 2023[dp]",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=melasma%20topical%20treatments%20systematic%20review%202023%5Bdp%5D",
+          "pmids": [
+            "38192412",
+            "38099013",
+            "38059683",
+            "37737021",
+            "37584240"
+          ]
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC10718129"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "Inflamación, lesión, irritación y cambios hormonales pueden originar marcas.",
+    "fuente": "aad-manchas",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots",
+    "fragmento": "A skin or hair care product irritates your skin."
+  },
+  {
+    "afirmacion": "ABCDE orienta consulta; melanomas pueden ser menores de 6 mm.",
+    "fuente": "aad-abcde",
+    "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+    "fragmento": "While melanomas are usually greater than 6 millimeters, or about the size of a pencil eraser, when diagnosed, they can be smaller."
+  },
+  {
+    "afirmacion": "Nueva lesión, cambio, picor o sangrado requieren evaluación.",
+    "fuente": "aad-abcde",
+    "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+    "fragmento": "If you notice any new spots on your skin, spots that are different from others, or spots that are changing, itching or bleeding, make an appointment"
+  },
+  {
+    "afirmacion": "68 aleatorizados y 61 completaron ocho semanas; ambos grupos con tratamiento médico.",
+    "fuente": "pm24313385",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+    "fragmento": "Sixty-eight patients with melasma were randomized in two groups to receive either UV-VL sunscreen or UV-only sunscreen"
+  },
+  {
+    "afirmacion": "15 % mayor mejoría MASI, 28 % colorimetría, 4 % melanina.",
+    "fuente": "pm24313385",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+    "fragmento": "At 8 weeks, the UV-VL group showed 15%, 28% and 4% greater improvements than the UV-only group in MASI scores, colorimetric values and melanin assessments, respectively."
+  },
+  {
+    "afirmacion": "El efecto se estudió acompañado de hidroquinona, no protector aislado.",
+    "fuente": "pm24313385",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+    "fragmento": "All patients received 4% hydroquinone as a depigmenting treatment."
+  },
+  {
+    "afirmacion": "18 personas con hiperpigmentación y 120 con bronceado; mujeres japonesas.",
+    "fuente": "pm12100180",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+    "fragmento": "The clinical trials included 18 subjects with hyperpigmentation who used 5% niacinamide moisturizer and vehicle moisturizer in a paired design"
+  },
+  {
+    "afirmacion": "Resultados clínicos frente vehículo tras cuatro semanas; laboratorio no equivale a efecto facial.",
+    "fuente": "pm12100180",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+    "fragmento": "In the clinical studies, niacinamide significantly decreased hyperpigmentation and increased skin lightness compared with vehicle alone after 4 weeks of use."
+  },
+  {
+    "afirmacion": "Algunas marcas superficiales desaparecen en 6–12 meses al eliminar la causa.",
+    "fuente": "aad-manchas",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots",
+    "fragmento": "A spot that is a few shades darker than your natural skin color will usually fade within 6 to 12 months."
+  },
+  {
+    "afirmacion": "Protector con óxidos de hierro, FPS30 y medidas físicas.",
+    "fuente": "aad-manchas",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots",
+    "fragmento": "use tinted sunscreen with iron oxide. Iron oxide helps to protect your skin from the sun’s visible light"
+  },
+  {
+    "afirmacion": "174 ensayos con heterogeneidad; vitamina C tiene evidencia insuficiente como monoterapia.",
+    "fuente": "pm38099013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38099013/",
+    "fragmento": "we identified 174 randomized controlled trials (RCTs) or controlled clinical trials."
+  },
+  {
+    "afirmacion": "Vitamina C sin evidencia suficiente para recomendar monoterapia en melasma.",
+    "fuente": "pm38099013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38099013/",
+    "fragmento": "Currently, there is insufficient evidence to recommend it as monotherapy or as adjuvant therapy."
+  },
+  {
+    "afirmacion": "Láser puede producir cambios de color duraderos, más riesgo en piel morena o negra.",
+    "fuente": "mayo-opciones",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+    "fragmento": "People with brown or Black skin have a higher risk of long-term skin color changes."
+  },
+  {
+    "afirmacion": "Tratar causa inflamatoria, parar cosmético irritante y no retirar medicación sin consulta.",
+    "fuente": "aad-manchas",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots",
+    "fragmento": "If a product burns or stings when you apply it, stop using it."
+  },
+  {
+    "afirmacion": "No aplicar lejía en piel.",
+    "fuente": "aad-manchas",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots",
+    "fragmento": "Liquid bleach is a harmful treatment for removing dark spots and patches. You should never apply it to your skin."
+  },
+  {
+    "afirmacion": "Evitar retinoides tópicos medicinales en embarazo y planificación.",
+    "fuente": "ema-retinoides",
+    "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+    "fragmento": "Topical retinoids (those applied to the skin) must also not be used during pregnancy, and by women planning to have a baby."
+  }
+]

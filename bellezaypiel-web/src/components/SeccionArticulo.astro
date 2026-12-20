@@ -1,24 +1,24 @@
 ---
-import type { SeccionArticulo } from '../data/diario';
+import type { SeccionArticulo, Fuente } from '../data/diario';
 import TextoArticulo from './TextoArticulo.astro';
-interface Props { seccion: SeccionArticulo; indice: number }
-const { seccion: sec, indice } = Astro.props;
+interface Props { seccion: SeccionArticulo; indice: number; fuentes?: Fuente[] }
+const { seccion: sec, indice, fuentes } = Astro.props;
 const captionId = `tabla-articulo-${indice}`;
 ---
 <section class="article-section">
   <h2>{sec.titulo}</h2>
   {sec.contenido && <p>{sec.contenido}</p>}
-  {sec.parrafos?.map((fragmentos) => <p><TextoArticulo fragmentos={fragmentos} /></p>)}
-  {sec.lista && <ul>{sec.lista.map((fragmentos) => <li><TextoArticulo fragmentos={fragmentos} /></li>)}</ul>}
-  {sec.pasos && <ol>{sec.pasos.map((fragmentos) => <li><TextoArticulo fragmentos={fragmentos} /></li>)}</ol>}
+  {sec.parrafos?.map((fragmentos) => <p><TextoArticulo fragmentos={fragmentos} fuentes={fuentes} /></p>)}
+  {sec.lista && <ul>{sec.lista.map((fragmentos) => <li><TextoArticulo fragmentos={fragmentos} fuentes={fuentes} /></li>)}</ul>}
+  {sec.pasos && <ol>{sec.pasos.map((fragmentos) => <li><TextoArticulo fragmentos={fragmentos} fuentes={fuentes} /></li>)}</ol>}
   {sec.tabla && <div class="article-table-hint"></div>}
   {sec.tabla && <div class="article-table" tabindex="0" role="region" aria-labelledby={captionId}>
     <table>
       <caption id={captionId}>{sec.tabla.titulo}</caption>
       <thead><tr>{sec.tabla.encabezados.map((encabezado) => <th scope="col">{encabezado}</th>)}</tr></thead>
       <tbody>{sec.tabla.filas.map((fila) => <tr>{fila.map((fragmentos, columna) => columna === 0
-        ? <th scope="row"><TextoArticulo fragmentos={fragmentos} /></th>
-        : <td><TextoArticulo fragmentos={fragmentos} /></td>)}</tr>)}</tbody>
+        ? <th scope="row"><TextoArticulo fragmentos={fragmentos} fuentes={fuentes} /></th>
+        : <td><TextoArticulo fragmentos={fragmentos} fuentes={fuentes} /></td>)}</tr>)}</tbody>
     </table>
   </div>}
 </section>

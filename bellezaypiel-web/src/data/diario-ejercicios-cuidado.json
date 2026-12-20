@@ -160,37 +160,185 @@
         },
         {
           "slug": "frente",
-          "titulo": "Ejercicios faciales para la frente",
-          "excerpt": "Por qué se marcan las líneas de la frente, ejercicios de relajación y cuidados complementarios con expectativas realistas.",
+          "titulo": "Ejercicios para la frente: control suave y precauciones",
+          "excerpt": "Tres gestos orientativos con apoyo de los dedos para observar la frente sin tirones ni resistencia intensa, y una explicación de lo que no han demostrado los estudios.",
           "fecha": "agosto 2026",
           "secciones": [
             {
-              "titulo": "La paradoja de la frente",
-              "contenido": "Las arrugas horizontales de la frente aparecen por la contracción repetida del músculo frontal, el que levanta las cejas. A diferencia de otras zonas, aquí más contracción puede significar más marcaje, no menos. Por eso, en la frente el objetivo realista no es fortalecer el músculo, sino aprender a relajarlo y tomar conciencia de cuánto lo usamos sin darnos cuenta. Es un matiz importante que casi ningún tutorial menciona."
-            },
-            {
-              "titulo": "Ejercicios de relajación y control",
-              "contenido": "Coloca las yemas de los dedos sobre la frente y desliza suavemente hacia arriba mientras intentas bajar las cejas, creando una resistencia leve, durante 5 segundos y repitiendo 10 veces. Otro ejercicio útil es el de concienciación: varias veces al día, comprueba si tienes la frente tensa o las cejas elevadas sin motivo y relaja la zona a propósito. Algunas personas descubren que gesticulan con la frente incluso al leer o trabajar."
-            },
-            {
-              "titulo": "Qué puedes lograr de verdad",
-              "contenido": "Con práctica, es posible reducir la tensión crónica de la frente y suavizar el aspecto de las líneas finas en reposo, especialmente en pieles jóvenes. Las arrugas profundas ya instaladas, sin embargo, no desaparecen con ejercicios: son cambios estructurales en la piel. La mejora realista es de matiz, no de borrado. Y requiere meses de constancia, no semanas."
-            },
-            {
-              "titulo": "Cuidados complementarios",
+              "titulo": "Prepara el espejo: busca comodidad, no resistencia",
               "parrafos": [
                 [
-                  "La ",
+                  "Colócate ante un espejo con luz que te permita ver el gesto sin entrecerrar los ojos. Siéntate con la cabeza cómoda y las manos limpias; el apoyo de los dedos debe ser tan ligero que puedas retirarlos sin notar presión. No necesitas herramientas ni una crema nueva para estas propuestas de contacto estático."
+                ],
+                [
+                  "Las repeticiones y los tiempos de esta página son orientativos, elegidos para describir una práctica breve. No proceden de un ensayo y no constituyen una dosis terapéutica. Si buscas una explicación general de ",
                   {
-                    "texto": "protección solar",
-                    "href": "/ingredientes/protector-solar/"
+                    "texto": "qué es el yoga facial y cómo se estudia",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
                   },
-                  " diaria es la medida con más evidencia para frenar el envejecimiento de la frente, porque la radiación UV degrada el ",
+                  ", empieza por esa guía."
+                ],
+                [
+                  "Antes de continuar, revisa las ",
                   {
-                    "texto": "colágeno",
-                    "href": "/ingredientes/colageno/"
+                    "texto": "contraindicaciones y situaciones que requieren consulta",
+                    "href": "/diario/yoga-facial/contraindicaciones-yoga-facial/"
                   },
-                  ". Mantener la piel hidratada mejora el aspecto de las líneas superficiales, aunque sea de forma temporal. Si usas gafas de sol en exteriores, además de proteger, reduces el gesto de arrugar frente y ojos por el sol."
+                  ". Con una lesión, dolor activo o un procedimiento reciente en la zona, espera indicaciones de quien te atiende. Poder mover la frente no confirma que sea el momento adecuado para practicar."
+                ]
+              ]
+            },
+            {
+              "titulo": "Tres gestos con apoyo de los dedos, paso a paso",
+              "parrafos": [
+                [
+                  "La intención es reconocer cuánto esfuerzo añades y poder volver a una expresión cómoda. No empujes las cejas hacia abajo ni intentes levantarlas contra una barrera fuerte. Si los dedos tienen que sujetar la piel para impedir un pliegue, reduce el gesto o termina."
+                ]
+              ],
+              "pasos": [
+                [
+                  "Contacto y pausa. Sentado, coloca las yemas en el centro de la frente sin presionar. No hagas un movimiento activo: observa durante dos respiraciones y deja de elevar las cejas si lo estabas haciendo; retira las manos y repite una vez si resulta cómodo. Error frecuente: deslizar o estirar la piel buscando alisarla."
+                ],
+                [
+                  "Elevar apenas y volver. Apoya las yemas planas sobre la frente como referencia, sin resistencia. Insinúa una elevación mínima de cejas y vuelve a reposo en unos tres segundos; haz dos repeticiones orientativas. Si aparecen pliegues nuevos y marcados, acorta el recorrido o sustituye el gesto por reposo. Error frecuente: abrir mucho los ojos y empujar con los dedos."
+                ],
+                [
+                  "Apoyo en el entrecejo sin fruncir. Toca suavemente el espacio sobre el inicio de las cejas, lejos de los ojos. Observa si estás frunciendo y suelta el gesto, sin masajear ni separar las cejas con las manos; permanece unos cinco segundos y repite una vez. Error frecuente: presionar hasta que moleste o frotar para «borrar» la marca."
+                ]
+              ]
+            },
+            {
+              "titulo": "Control frente al espejo: qué corregir",
+              "parrafos": [
+                [
+                  "No encadenes repeticiones para comprobar si la técnica ya funciona. Las ",
+                  {
+                    "texto": "líneas de expresión y sus causas",
+                    "href": "/diario/problemas-faciales/lineas-de-expresion/"
+                  },
+                  " tienen una explicación más amplia que el gesto de una sesión. Si aparece molestia mandibular, consulta la guía de ",
+                  {
+                    "texto": "tensión mandibular y señales de alerta",
+                    "href": "/diario/problemas-faciales/tension-mandibular/"
+                  },
+                  " antes de añadir ejercicios."
+                ]
+              ],
+              "tabla": {
+                "titulo": "Señal, ajuste y error frecuente",
+                "encabezados": [
+                  "Lo que observas",
+                  "Cómo ajustar",
+                  "Cuándo terminar"
+                ],
+                "filas": [
+                  [
+                    [
+                      "Arrugas más marcadas al ejecutar"
+                    ],
+                    [
+                      "Reduce el movimiento; los dedos solo orientan"
+                    ],
+                    [
+                      "Si necesitas tirar de la piel para seguir."
+                    ]
+                  ],
+                  [
+                    [
+                      "Piel que se desplaza bajo las manos"
+                    ],
+                    [
+                      "Sustituye el deslizamiento por contacto quieto"
+                    ],
+                    [
+                      "Si hay irritación o molestia."
+                    ]
+                  ],
+                  [
+                    [
+                      "Ojos muy abiertos o entrecerrados"
+                    ],
+                    [
+                      "Vuelve a mirar de forma cómoda y revisa la luz"
+                    ],
+                    [
+                      "Si necesitas forzar la visión."
+                    ]
+                  ],
+                  [
+                    [
+                      "Dientes apretados"
+                    ],
+                    [
+                      "Deja el gesto facial y descansa"
+                    ],
+                    [
+                      "Si hay dolor o bloqueo de mandíbula."
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "titulo": "Qué dicen los estudios sobre la frente",
+              "parrafos": [
+                [
+                  "El piloto de Alam valoró fotografías y no encontró una mejoría estadísticamente significativa de las líneas de la frente, en reposo ni con movimiento. Sus resultados favorables se concentraron en otras medidas, como la plenitud de las mejillas. Un resultado de una zona no permite anunciar el mismo beneficio en otra.",
+                  {
+                    "cita": "alam"
+                  }
+                ],
+                [
+                  "En 2025 se observaron cambios en propiedades musculares, incluido el frontal, tras un programa que combinaba varias prácticas. Los autores reconocen que faltan control y evaluación a largo plazo. No es un estudio de esta secuencia breve ni demuestra eficacia para arrugas visibles.",
+                  {
+                    "cita": "yoga2025"
+                  }
+                ],
+                [
+                  "La revisión sistemática de ejercicios faciales de 2014 tampoco permite establecer eficacia rejuvenecedora. Para comparar esos diseños, la página de ",
+                  {
+                    "texto": "beneficios del yoga facial según la evidencia",
+                    "href": "/diario/yoga-facial/beneficios-yoga-facial/"
+                  },
+                  " diferencia apariencia y medidas musculares. No conviertas una hipótesis biológica en una promesa de resultados.",
+                  {
+                    "cita": "revision"
+                  }
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuidados complementarios y expectativas realistas",
+              "parrafos": [
+                [
+                  "La exposición ultravioleta y los gestos repetidos intervienen en la formación de arrugas; Mayo Clinic recomienda fotoprotección e hidratación como parte del cuidado. Estas recomendaciones no proceden de ensayos de nuestros ejercicios. La central de ",
+                  {
+                    "texto": "arrugas: prevención y opciones",
+                    "href": "/diario/problemas-faciales/arrugas/"
+                  },
+                  " explica sus funciones y límites.",
+                  {
+                    "cita": "mayo"
+                  }
+                ],
+                [
+                  "No compares esta práctica con una intervención médica por el mero hecho de que ambas se relacionen con la frente. La guía de ",
+                  {
+                    "texto": "yoga facial frente a toxina botulínica",
+                    "href": "/diario/guias/yoga-facial-vs-botox/"
+                  },
+                  " ayuda a separar objetivos. Cualquier procedimiento o tratamiento con receta necesita valoración individual, sin sustituirla por un tutorial."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuándo parar: dolor e irritación no son objetivos",
+              "parrafos": [
+                [
+                  "Finaliza si notas dolor, escozor, enrojecimiento que no cede o molestias en ojos o mandíbula. No añadas resistencia para compensar la ausencia de cambios estéticos. Si la molestia persiste o una lesión cutánea cambia o sangra, consulta en vez de repetir sobre esa zona."
+                ],
+                [
+                  "Puedes usar esta secuencia como una observación ocasional, o decidir que no te aporta nada y dejarla. No hay un plazo demostrado para que estos gestos eliminen líneas. El criterio inmediato es que puedas hacerlos sin esfuerzo innecesario; eso describe comodidad, no eficacia antiedad."
                 ]
               ]
             }
@@ -199,6 +347,76 @@
             "/diario/problemas-faciales/lineas-de-expresion/",
             "/diario/ejercicios-faciales/patas-de-gallo/",
             "/diario/problemas-faciales/patas-de-gallo/"
+          ],
+          "tituloSEO": "Ejercicios para la frente: técnica y precauciones",
+          "descripcionSEO": "Prueba tres gestos suaves para observar y relajar la frente, con tiempos orientativos, errores frente al espejo y límites de la evidencia.",
+          "respuestaInicial": [
+            "Los ejercicios para la frente no han demostrado borrar sus arrugas. Si quieres practicarlos, orienta la sesión a observar el gesto y soltar esfuerzo, con contacto ligero y sin arrastrar la piel. A continuación encontrarás tres propuestas breves de control, no un tratamiento validado; detente si hay dolor, irritación o tensión en la mandíbula."
+          ],
+          "datos": [
+            {
+              "valor": "Sin mejora demostrada en la frente",
+              "texto": [
+                "En el piloto de 2018, las puntuaciones de líneas frontales no mostraron mejorías estadísticamente significativas entre el inicio y las 20 semanas en las 16 mujeres analizadas. No hubo grupo de control."
+              ],
+              "fuente": "alam"
+            },
+            {
+              "valor": "12 mujeres y 8 semanas",
+              "texto": [
+                "El ensayo preexperimental de 2025 midió, entre otros músculos, el frontal antes y después de un programa completo, sin grupo de control. Cambiar una medida de tono no demuestra borrar arrugas ni valida estos tres gestos aislados."
+              ],
+              "fuente": "yoga2025"
+            }
+          ],
+          "actualizado": "2026-12-20",
+          "fuentes": [
+            {
+              "id": "alam",
+              "titulo": "Association of Facial Exercise With the Appearance of Aging.",
+              "autoria": "Alam M; Walter AJ; Geisler A; Roongpisuthipong W; Sikorski G; Tung R; Poon E",
+              "publicacion": "JAMA dermatology",
+              "anio": 2018,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+              "doi": "10.1001/jamadermatol.2017.5142",
+              "pmid": "29299598",
+              "tipo": "Piloto sin grupo de control",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "yoga2025",
+              "titulo": "Effect of Intensive Face Yoga on Facial Muscles Tonus, Stiffness, and Elasticity in Middle-Aged Women: A Pre-Experimental Clinical Trial.",
+              "autoria": "Güzel HÇ; Keçelioğlu Ş; Kurtoğlu A; Elkholi SM",
+              "publicacion": "Medicina (Kaunas, Lithuania)",
+              "anio": 2025,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+              "doi": "10.3390/medicina61050840",
+              "pmid": "40428798",
+              "tipo": "Estudio preexperimental sin grupo de control",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "revision",
+              "titulo": "The effectiveness of facial exercises for facial rejuvenation: a systematic review.",
+              "autoria": "Van Borsel J; De Vos MC; Bastiaansen K; Welvaert J; Lambert J",
+              "publicacion": "Aesthetic surgery journal",
+              "anio": 2014,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
+              "doi": "10.1177/1090820X13514583",
+              "pmid": "24327764",
+              "tipo": "Revisión sistemática",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "mayo",
+              "titulo": "Wrinkles - Symptoms and causes",
+              "autoria": "Mayo Clinic",
+              "publicacion": "Mayo Clinic",
+              "anio": 2023,
+              "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+              "tipo": "Información sanitaria institucional",
+              "consultado": "2026-12-20"
+            }
           ]
         },
         {

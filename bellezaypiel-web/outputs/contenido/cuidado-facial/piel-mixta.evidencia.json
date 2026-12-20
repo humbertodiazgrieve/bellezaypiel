@@ -1,0 +1,68 @@
+[
+  {
+    "afirmacion": "Observación orientativa a los 30 minutos y ausencia de test universal.",
+    "fuente": "zonas",
+    "fragmento": "there isn’t one universal skin type test.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "Tiempo y áreas de observación.",
+    "fuente": "zonas",
+    "fragmento": "After 30 minutes, gently press a blotting paper on your skin, making sure to blot along your T-zone and cheeks.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "La combinación puede tener otras distribuciones distintas de la habitual.",
+    "fuente": "zonas",
+    "fragmento": "if you have a dry T-zone and cheeks that feel oilier, this also means you have combination skin.",
+    "url": "https://health.clevelandclinic.org/understanding-skin-types"
+  },
+  {
+    "afirmacion": "Diferencias regionales de receptores androgénicos.",
+    "fuente": "sebo",
+    "fragmento": "higher levels of AR protein and mRNA expression in T-zones.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24289322/"
+  },
+  {
+    "afirmacion": "Hidratación localizada en piel mixta.",
+    "fuente": "texturas",
+    "fragmento": "moisturize the dry spots and skip the oily areas.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  },
+  {
+    "afirmacion": "Fotoprotector SPF mínimo 30 junto con otras medidas.",
+    "fuente": "texturas",
+    "fragmento": "applying broad-spectrum sunscreen with an SPF of 30 or higher",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  },
+  {
+    "afirmacion": "Ajustar hidratación por estación.",
+    "fuente": "texturas",
+    "fragmento": "adjusting for a different season",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  },
+  {
+    "afirmacion": "Ensayos al 2 %, cuatro y seis semanas.",
+    "fuente": "niacinamida",
+    "fragmento": "Fifty subjects applied the 2% niacinamide moisturizer to the face for 4 weeks and 50 subjects used a placebo moisturizer for 4 weeks",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "30 personas en ensayo de cara dividida.",
+    "fuente": "niacinamida",
+    "fragmento": "30 Caucasian subjects were enrolled in a randomized split-face study for 6 weeks",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "Cambio de sebo superficial sin tasa significativamente menor en el ensayo de seis semanas.",
+    "fuente": "niacinamida",
+    "fragmento": "the CSL was significantly reduced, but the SER was not significantly reduced.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "Consultar por dolor, grietas, sangrado o irritación importante.",
+    "fuente": "texturas",
+    "fragmento": "if the dryness gets worse and becomes painful, cracked, bleeding, stinging, or very irritating, he says to make an appointment with a dermatologist.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer"
+  }
+]

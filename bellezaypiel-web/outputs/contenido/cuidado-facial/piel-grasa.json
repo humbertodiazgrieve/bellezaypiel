@@ -1,0 +1,352 @@
+{
+  "slug": "piel-grasa",
+  "titulo": "Piel grasa: cuidado sin agresiones",
+  "excerpt": "Limpieza suave, hidratación y activos para cuidar la piel grasa sin agresiones, con señales que aconsejan consultar por acné.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Cómo reconocer la piel grasa sin confundirla con acné",
+      "parrafos": [
+        [
+          "La piel grasa se caracteriza por brillo y exceso de sebo, pero ese aspecto no mide la gravedad del acné. Puedes tener poros visibles sin lesiones inflamadas o granos en una cara que no parece especialmente grasa. Compara la distribución con los ",
+          {
+            "texto": "tipos de piel facial",
+            "href": "/diario/cuidado-facial/tipos-de-piel/"
+          },
+          " antes de elegir un producto para toda la cara.",
+          {
+            "cita": "cuidados"
+          },
+          {
+            "cita": "poros"
+          }
+        ],
+        [
+          "El sebo y el agua cutánea son aspectos distintos: sentir tirantez no convierte una cara brillante en piel seca. Si un limpiador deja ardor, cambia la forma de limpiar antes de añadir productos para eliminar todavía más grasa. La ",
+          {
+            "texto": "barrera de la piel",
+            "href": "/diario/cuidado-facial/barrera-cutanea/"
+          },
+          " también necesita cuidado cuando hay brillo."
+        ],
+        [
+          "El objetivo práctico es que la superficie resulte cómoda, no que quede mate a cualquier precio. Un cambio de aspecto tras lavarte no demuestra que se haya modificado la producción de la glándula sebácea. El papel absorbente, por ejemplo, retira grasa que ya está sobre la superficie; no es un tratamiento del acné.",
+          {
+            "cita": "cuidados"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Rutina de mañana y noche para piel grasa",
+      "parrafos": [
+        [
+          "La rutina de piel grasa empieza con los mismos pasos básicos de otros tipos, ajustando textura y tolerancia. La AAD aconseja limpiador suave y evitar frotar; tras sudar, retira el sudor con delicadeza sin encadenar exfoliaciones. La tabla organiza cuidados orientativos y no sustituye una pauta prescrita.",
+          {
+            "cita": "cuidados"
+          }
+        ]
+      ],
+      "tabla": {
+        "titulo": "Una base que puedes mantener",
+        "encabezados": [
+          "Momento",
+          "Paso",
+          "Cómo elegir"
+        ],
+        "filas": [
+          [
+            [
+              "Mañana"
+            ],
+            [
+              "Limpieza suave"
+            ],
+            [
+              "Agua tibia, yemas y sin cepillos; no buscar sensación tirante."
+            ]
+          ],
+          [
+            [
+              "Mañana"
+            ],
+            [
+              "Hidratación según necesidad"
+            ],
+            [
+              "Gel o loción cómoda; etiqueta no comedogénica como orientación."
+            ]
+          ],
+          [
+            [
+              "Día"
+            ],
+            [
+              "Fotoprotección"
+            ],
+            [
+              "Amplio espectro, SPF 30 o mayor; completar con sombra.",
+              {
+                "cita": "cuidados"
+              }
+            ]
+          ],
+          [
+            [
+              "Noche"
+            ],
+            [
+              "Retirar residuos"
+            ],
+            [
+              "Eliminar maquillaje y protector sin arrastrar la piel."
+            ]
+          ],
+          [
+            [
+              "Noche"
+            ],
+            [
+              "Activo opcional"
+            ],
+            [
+              "Solo uno para un objetivo; seguir etiqueta y tolerancia."
+            ]
+          ],
+          [
+            [
+              "Noche"
+            ],
+            [
+              "Hidratar"
+            ],
+            [
+              "Usar la misma fórmula si funciona; no exige otra crema."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Cómo limpiar sin dejar la cara tirante",
+      "parrafos": [
+        [
+          "La limpieza de la piel grasa debe retirar residuos con suavidad y evitar la fricción que la inflama. No necesitas cepillos, gránulos abrasivos ni tónicos que ardan para que el lavado sea eficaz. La ",
+          {
+            "texto": "base de limpieza e hidratación",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " permite evaluar si el problema está en el lavado o en otro producto.",
+          {
+            "cita": "cuidados"
+          },
+          {
+            "cita": "poros"
+          }
+        ]
+      ],
+      "pasos": [
+        [
+          "Moja la cara con agua tibia y distribuye el limpiador con las yemas. Usa la cantidad indicada en su etiqueta y presión ligera, sin raspar zonas con granos."
+        ],
+        [
+          "Aclara y seca mediante toques. Si quedan restos de maquillaje resistente, revisa el producto de retirada en lugar de prolongar el frotamiento."
+        ],
+        [
+          "Aplica la hidratante que toleres cuando la necesites. Si deja una película incómoda, prueba una textura más ligera antes de eliminar toda hidratación."
+        ],
+        [
+          "Para brillo puntual, apoya papel absorbente unos segundos y retíralo sin arrastrar. No vuelvas a lavar la cara cada vez que aparezca brillo.",
+          {
+            "cita": "cuidados"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Niacinamida, salicílico y retinoides: qué objetivo tiene cada uno",
+      "parrafos": [
+        [
+          "La niacinamida se ha estudiado para algunas medidas de sebo y no debe confundirse con un tratamiento completo del acné. Los ",
+          {
+            "texto": "ensayos de niacinamida y sebo",
+            "href": "/estudios/niacinamida-sebo/"
+          },
+          " compararon formulaciones concretas: en Japón mejoró la tasa de excreción a las dos y cuatro semanas; en el ensayo de cara dividida mejoró el sebo superficial a las seis semanas, sin reducción significativa de esa tasa.",
+          {
+            "cita": "niacinamida"
+          }
+        ],
+        [
+          "La ",
+          {
+            "texto": "ficha de niacinamida",
+            "href": "/ingredientes/niacinamida/"
+          },
+          " ayuda a interpretar ese resultado: no demuestra que concentraciones más altas sean mejores ni que reduzca de manera permanente el tamaño de un poro. Si tu objetivo es solo brillo, observa si mejora la comodidad y cuánto necesitas absorberlo, sin contar cada poro como un resultado clínico."
+        ],
+        [
+          "El ",
+          {
+            "texto": "ácido salicílico",
+            "href": "/ingredientes/acido-salicilico/"
+          },
+          " puede ayudar a desobstruir poros, aunque también puede resecar o irritar. Empieza con un solo producto según etiqueta y retíralo si provoca molestias; no lo sumes automáticamente a otro exfoliante. La AAD recuerda que muchas personas con acné necesitan más que salicílico.",
+          {
+            "cita": "poros"
+          }
+        ],
+        [
+          "Los retinoides tienen aplicaciones en el acné y el aspecto de los poros, pero la elección depende del problema y de la tolerancia. No empieces un medicamento de receta por una tabla cosmética. Evita retinoides durante el embarazo o su planificación; en lactancia, consulta antes de elegirlos y ten presente que la AAD desaconseja productos con retinol en ese periodo.",
+          {
+            "cita": "retinoides"
+          },
+          {
+            "cita": "poros"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué puede mejorar el aspecto de los poros",
+      "parrafos": [
+        [
+          "Los poros pueden verse más notorios con obstrucción, grasa superficial, inflamación o pérdida de firmeza. El cuidado puede hacerlos menos visibles, pero no debe prometer que los cierre de forma definitiva. En los ",
+          {
+            "texto": "poros dilatados",
+            "href": "/diario/problemas-faciales/poros-dilatados/"
+          },
+          " conviene separar el aspecto visual de lesiones que requieren tratamiento.",
+          {
+            "cita": "poros"
+          }
+        ],
+        [
+          "Evita apretar puntos negros o insistir con tiras y fricción sobre una zona irritada. Si un producto provoca descamación intensa, reducir el brillo no compensa esa incomodidad. Una foto tomada con luz lateral tampoco permite comparar con precisión un cambio de poros entre días.",
+          {
+            "cita": "poros"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué dice la evidencia sobre quitar grasa e hidratar",
+      "parrafos": [
+        [
+          "La evidencia de niacinamida muestra cambios selectivos en mediciones instrumentales, no una eliminación total del sebo. El resumen de los ensayos no permite calcular una reducción porcentual para anunciarla ni establecer una frecuencia óptima para todos los productos. Valora el resultado de la fórmula que utilizas y no una promesa atribuida solo al ingrediente.",
+          {
+            "cita": "niacinamida"
+          }
+        ],
+        [
+          "La hidratación se elige para mantener comodidad; no hay que justificarla diciendo que toda piel deshidratada fabrica más grasa para compensar. La AAD recomienda hidratar después de limpiar, pero eso no demuestra ese mecanismo universal. Cuando frente y mejillas piden cosas distintas, la ",
+          {
+            "texto": "adaptación por zonas",
+            "href": "/diario/cuidado-facial/piel-mixta/"
+          },
+          " evita tratar toda la cara con el mismo exceso de producto.",
+          {
+            "cita": "cuidados"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuándo consultar por granos, marcas o irritación",
+      "parrafos": [
+        [
+          "Los granos persistentes, dolorosos o que dejan marcas justifican una consulta dermatológica. Busca ayuda también si el problema afecta tu ánimo o si la limpieza suave no permite controlar la incomodidad. Seguir añadiendo ácidos puede complicar la valoración de una irritación y retrasar un tratamiento adecuado.",
+          {
+            "cita": "cuidados"
+          }
+        ],
+        [
+          "Suspende un cosmético que cause ardor repetido, inflamación o descamación importante; no aumentes su frecuencia para acelerar resultados. Si hay hinchazón intensa, ampollas o dolor que progresa, busca atención sanitaria. La ",
+          {
+            "texto": "reactividad de la piel",
+            "href": "/diario/cuidado-facial/piel-sensible/"
+          },
+          " requiere revisar tolerancia incluso cuando el brillo sigue presente."
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/problemas-faciales/poros-dilatados/",
+    "/diario/cuidado-facial/piel-mixta/",
+    "/diario/cuidado-facial/tipos-de-piel/"
+  ],
+  "actualizado": "2026-12-20",
+  "tituloSEO": "Piel grasa: rutina, activos y control del brillo",
+  "descripcionSEO": "Organiza el cuidado de la piel grasa de mañana y noche, conoce los límites de niacinamida y salicílico y cuándo consultar por granos o irritación.",
+  "respuestaInicial": [
+    "La piel grasa necesita retirar el exceso de sebo sin buscar una superficie completamente desengrasada. Usa limpieza suave, hidratación ligera si la necesitas y protección solar cómoda. Si quieres añadir un activo, elígelo por objetivo: brillo no es lo mismo que acné. Los granos dolorosos, las marcas o la irritación persistente merecen valoración profesional."
+  ],
+  "fuentes": [
+    {
+      "id": "niacinamida",
+      "titulo": "The effect of 2% niacinamide on facial sebum production.",
+      "autoria": "Draelos ZD, Matsubara A, Smiles K",
+      "publicacion": "Journal of cosmetic and laser therapy : official publication of the European Society for Laser Dermatology",
+      "anio": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+      "doi": "10.1080/14764170600717704",
+      "pmid": "16766489",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "cuidados",
+      "titulo": "How to control oily skin",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2024,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "poros",
+      "titulo": "What can treat large facial pores?",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "retinoides",
+      "titulo": "Retinoid-containing medicinal products - referral",
+      "autoria": "European Medicines Agency",
+      "publicacion": "European Medicines Agency",
+      "anio": 2018,
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "2 % de niacinamida estudiada",
+      "texto": [
+        "Un trabajo evaluó una hidratante al 2 % frente a placebo en 100 participantes japoneses durante cuatro semanas y un ensayo aleatorizado de cara dividida en 30 participantes caucásicos durante seis. Mejoraron algunas medidas de sebo, no todas; el resumen no ofrece un porcentaje de reducción."
+      ],
+      "fuente": "niacinamida"
+    },
+    {
+      "valor": "Hasta 2 lavados al día",
+      "texto": [
+        "La AAD recomienda limpieza suave hasta dos veces diarias y después de sudar. Es una orientación de cuidado, no evidencia de que más lavados reduzcan mejor la producción de grasa."
+      ],
+      "fuente": "cuidados"
+    },
+    {
+      "valor": "SPF 30 como mínimo",
+      "texto": [
+        "La AAD recomienda fotoprotección de amplio espectro; elige una textura que puedas aplicar en cantidad suficiente. La piel brillante también necesita protección, sombra y ropa adecuada."
+      ],
+      "fuente": "cuidados"
+    }
+  ]
+}

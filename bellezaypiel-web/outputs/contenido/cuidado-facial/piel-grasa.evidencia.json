@@ -1,0 +1,80 @@
+[
+  {
+    "afirmacion": "Fórmula al 2 %, 100 personas durante cuatro semanas y 30 durante seis semanas; comparadores placebo y cara dividida.",
+    "fuente": "niacinamida",
+    "fragmento": "Fifty subjects applied the 2% niacinamide moisturizer to the face for 4 weeks and 50 subjects used a placebo moisturizer for 4 weeks",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "Ensayo aleatorizado de 30 participantes, seis semanas.",
+    "fuente": "niacinamida",
+    "fragmento": "30 Caucasian subjects were enrolled in a randomized split-face study for 6 weeks",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "Tasa de sebo menor a dos y cuatro semanas en población japonesa.",
+    "fuente": "niacinamida",
+    "fragmento": "the 2% niacinamide treated group demonstrated significantly lowered SER after 2 and 4 weeks of application.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "En el ensayo de cara dividida mejoró el sebo superficial pero no significativamente la tasa de excreción.",
+    "fuente": "niacinamida",
+    "fragmento": "After 6 weeks of treatment, the CSL was significantly reduced, but the SER was not significantly reduced.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/"
+  },
+  {
+    "afirmacion": "Hasta dos lavados diarios y después de sudar, sin fricción.",
+    "fuente": "cuidados",
+    "fragmento": "DO cleanse your face up to twice daily and after sweating.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  },
+  {
+    "afirmacion": "Hidratación y SPF mínimo 30.",
+    "fuente": "cuidados",
+    "fragmento": "a broad-spectrum sunscreen with an SPF of 30 or higher.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  },
+  {
+    "afirmacion": "Papel absorbente con apoyo breve, no arrastre.",
+    "fuente": "cuidados",
+    "fragmento": "Gently press the paper against your face and leave it on for a few seconds to absorb the oil.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  },
+  {
+    "afirmacion": "Los ácidos pueden irritar; detener o espaciar si hay molestias.",
+    "fuente": "cuidados",
+    "fragmento": "Stop using the product, or use it less often, if your skin becomes irritated.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  },
+  {
+    "afirmacion": "Salicílico puede desobstruir, pero no sustituye todo tratamiento del acné.",
+    "fuente": "poros",
+    "fragmento": "Many people who have acne need more than salicylic acne to control their acne.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores"
+  },
+  {
+    "afirmacion": "Obstrucción e inflamación hacen más visibles los poros.",
+    "fuente": "poros",
+    "fragmento": "When skin is inflamed, pores tend to be more noticeable.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores"
+  },
+  {
+    "afirmacion": "Evitar retinoides tópicos en embarazo y planificación.",
+    "fuente": "retinoides",
+    "fragmento": "Topical retinoids (those applied to the skin) must also not be used during pregnancy, and by women planning to have a baby.",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products"
+  },
+  {
+    "afirmacion": "Precaución de retinol durante lactancia.",
+    "fuente": "poros",
+    "fragmento": "If you’re pregnant or breastfeeding, you shouldn’t use a product containing retinol or retinyl palmitate.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores"
+  },
+  {
+    "afirmacion": "Consultar por acné o preocupación persistente con sebo.",
+    "fuente": "cuidados",
+    "fragmento": "If you are concerned about the amount of oil your skin is producing or if you’re struggling with blackheads or acne, partner with a board-certified dermatologist.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/oily-skin"
+  }
+]

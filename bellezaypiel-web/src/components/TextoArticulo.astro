@@ -1,10 +1,17 @@
 ---
-import type { TextoArticulo } from '../data/diario';
-interface Props { fragmentos: TextoArticulo }
-const { fragmentos } = Astro.props;
+import type { TextoArticulo, Fuente } from '../data/diario';
+interface Props { fragmentos: TextoArticulo; fuentes?: Fuente[] }
+const { fragmentos, fuentes = [] } = Astro.props;
 ---
-{fragmentos.map((fragmento) => typeof fragmento === 'string' ? fragmento : (
+{fragmentos.map((fragmento) => typeof fragmento === 'string' ? fragmento : 'cita' in fragmento ? (
+  <sup class="article-citation"><a href={`#fuente-${fragmento.cita}`} aria-label={`Fuente ${fuentes.findIndex((f) => f.id === fragmento.cita) + 1}`}>{fuentes.findIndex((f) => f.id === fragmento.cita) + 1}</a></sup>
+) : (
   fragmento.href.startsWith('/') && !fragmento.href.startsWith('//')
     ? <a href={fragmento.href}>{fragmento.texto}</a>
     : fragmento.texto
 ))}
+<style>
+  .article-citation { font-size:.75em;line-height:0;vertical-align:super; }
+  .article-citation a { padding-inline:3px;color:var(--color-accent2-800);text-decoration:underline; }
+  .article-citation a:focus-visible { outline:2px solid var(--color-accent2-600);outline-offset:3px; }
+</style>

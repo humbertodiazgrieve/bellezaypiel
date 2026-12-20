@@ -1,0 +1,416 @@
+{
+  "slug": "manchas-faciales",
+  "titulo": "Manchas faciales: tipos, cuidado y tratamientos",
+  "excerpt": "El origen de la pigmentación determina qué puede mejorar. La fotoprotección y evitar irritación son parte del cuidado, junto al diagnóstico.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Tipos de manchas en la cara",
+      "parrafos": [
+        [
+          "Las manchas en la cara requieren distinguir pigmentación difusa, marcas de una inflamación previa y lesiones individuales. El melasma suele presentar áreas simétricas de hiperpigmentación, mientras una marca posinflamatoria aparece donde hubo una lesión o irritación. Ni el color ni la simetría bastan para confirmar el diagnóstico.",
+          {
+            "cita": "pm38099013"
+          },
+          {
+            "cita": "aad-manchas"
+          }
+        ],
+        [
+          "Observa si había un grano, eccema, quemadura o producto irritante antes de la marca. Anota también cambios hormonales o medicamentos y si la lesión es nueva. No intentes aclarar primero una mancha dudosa para averiguar después qué era."
+        ]
+      ],
+      "tabla": {
+        "encabezados": [
+          "Tipo posible",
+          "Pista orientativa",
+          "Decisión"
+        ],
+        "filas": [
+          [
+            [
+              "Melasma"
+            ],
+            [
+              "Áreas marrones, a menudo simétricas."
+            ],
+            [
+              "Confirmar diagnóstico y plan de mantenimiento."
+            ]
+          ],
+          [
+            [
+              "Marca"
+            ],
+            [
+              "Color donde hubo inflamación o lesión."
+            ],
+            [
+              "Controlar la causa antes de intensificar activos."
+            ]
+          ],
+          [
+            [
+              "Solar"
+            ],
+            [
+              "Mancha plana en área expuesta."
+            ],
+            [
+              "Valorar si es nueva, distinta o cambiante."
+            ]
+          ],
+          [
+            [
+              "Dudosa"
+            ],
+            [
+              "Bordes, colores o evolución inusuales."
+            ],
+            [
+              "Consulta; no probar despigmentantes."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Qué hacer primero con una mancha nueva",
+      "parrafos": [
+        [
+          "Una mancha nueva o cambiante necesita valoración antes de decidir un tratamiento aclarador. La regla ABCDE recuerda asimetría, bordes irregulares, colores distintos, diámetro y evolución; los melanomas pueden medir menos de 6 milímetros. Un tamaño pequeño no permite descartarlos.",
+          {
+            "cita": "aad-abcde"
+          }
+        ],
+        [
+          "Consulta también si una lesión sangra, pica, se diferencia de las demás o cambia. Conserva los avisos de una lesión que no cierra o no mejora: no esperes a terminar un sérum. Las fotografías pueden mostrar la evolución, pero no sustituyen la exploración ni sirven para autodiagnosticar una imagen clínica.",
+          {
+            "cita": "aad-abcde"
+          }
+        ],
+        [
+          "Para una consulta útil, lleva una cronología breve: cuándo apareció, cambios observados y productos o procedimientos previos. Si hay varias manchas, señala cuál te preocupa más y por qué; el tratamiento puede ser diferente para cada una."
+        ]
+      ]
+    },
+    {
+      "titulo": "Fotoprotección para melasma y marcas oscuras",
+      "parrafos": [
+        [
+          "La fotoprotección del melasma debe tener en cuenta la radiación UV y, en determinadas pieles, la luz visible. En el ensayo de Castanedo-Cazares, el protector con óxidos de hierro mejoró más que el solo UV cuando ambos acompañaban un tratamiento despigmentante. No se estudió una crema de color cualquiera ni se aisló el protector de toda intervención.",
+          {
+            "cita": "pm24313385"
+          }
+        ],
+        [
+          "Las personas participantes usaron productos con FPS de al menos 50 durante ocho semanas; el grupo UV-visible mostró una mejoría mayor en MASI, colorimetría y evaluación de melanina. Es un ensayo relativamente pequeño y sus medidas no equivalen a una desaparición completa del melasma.",
+          {
+            "cita": "pm24313385"
+          }
+        ],
+        [
+          "La AAD recomienda para manchas un protector con color y óxidos de hierro, amplio espectro y FPS de al menos 30, además de sombrero. Reaplica durante la exposición y después de agua o sudor. La ficha del ",
+          {
+            "texto": "protector solar",
+            "href": "/ingredientes/protector-solar/"
+          },
+          " ayuda a interpretar esas funciones sin convertir el número de FPS en protección total.",
+          {
+            "cita": "aad-manchas"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué evidencia tienen los ingredientes despigmentantes",
+      "parrafos": [
+        [
+          "Los ingredientes despigmentantes tienen evidencia desigual y dependen de la fórmula y de la causa de la mancha. La investigación de niacinamida combinó experimentos celulares con protocolos clínicos; la inhibición del transporte de pigmento en laboratorio no es el porcentaje de aclarado de una cara.",
+          {
+            "cita": "pm12100180"
+          }
+        ],
+        [
+          "En uno de los protocolos clínicos se comparó hidratante con niacinamida y vehículo en las mismas personas; el otro evaluó tratamientos que incluían fotoprotección. Se observaron diferencias tras cuatro semanas, pero no todos los brazos aislaron el ingrediente. La ",
+          {
+            "texto": "evidencia de niacinamida y pigmentación",
+            "href": "/estudios/niacinamida-pigmentacion/"
+          },
+          " describe esas comparaciones.",
+          {
+            "cita": "pm12100180"
+          }
+        ],
+        [
+          "Una revisión de tratamientos de melasma identificó 174 ensayos aleatorizados o controlados y señaló diferencias de fototipo, gravedad, duración y medidas. Encontró respaldo para distintas opciones tópicas médicas, pero evidencia insuficiente para recomendar vitamina C como tratamiento aislado del melasma. Esa conclusión no significa que cualquier cosmético con otro activo sea superior.",
+          {
+            "cita": "pm38099013"
+          }
+        ],
+        [
+          "La comparación de ",
+          {
+            "texto": "vitamina C y niacinamida",
+            "href": "/diario/guias/vitamina-c-vs-niacinamida/"
+          },
+          " sirve para elegir una función y evitar duplicaciones. No añadas varios despigmentantes a la vez: si aparece ardor, vuelve a cuidar la ",
+          {
+            "texto": "barrera cutánea",
+            "href": "/diario/cuidado-facial/barrera-cutanea/"
+          },
+          " y revisa la tolerancia antes de insistir."
+        ]
+      ]
+    },
+    {
+      "titulo": "Cosmética, tratamientos recetados, peeling y láser",
+      "parrafos": [
+        [
+          "Las opciones para manchas deben compararse por diagnóstico, riesgo de irritación y recuperación. El tratamiento recetado se individualiza; no copies concentraciones o combinaciones usadas en ensayos. El melasma es crónico y puede requerir mantenimiento en lugar de una intervención única.",
+          {
+            "cita": "pm38099013"
+          }
+        ]
+      ],
+      "tabla": {
+        "encabezados": [
+          "Opción",
+          "Para qué se valora",
+          "Riesgo o límite"
+        ],
+        "filas": [
+          [
+            [
+              "Cosmética"
+            ],
+            [
+              "Cuidado y pigmentación superficial seleccionada."
+            ],
+            [
+              "Resultado variable; irritación y nuevas marcas."
+            ]
+          ],
+          [
+            [
+              "Receta"
+            ],
+            [
+              "Melasma diagnosticado o marcas seleccionadas."
+            ],
+            [
+              "Control profesional, duración y contraindicaciones."
+            ]
+          ],
+          [
+            [
+              "Peeling"
+            ],
+            [
+              "Renovación química bajo valoración."
+            ],
+            [
+              "No usar ácidos domésticos para imitarlo."
+            ]
+          ],
+          [
+            [
+              "Láser"
+            ],
+            [
+              "Objetivos específicos de pigmento o superficie."
+            ],
+            [
+              "Cambios de color, infección y cicatriz."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Cómo evitar nuevas manchas por irritación",
+      "parrafos": [
+        [
+          "La irritación puede generar nuevas marcas, especialmente en tonos medios y oscuros. La prioridad es tratar el acné, eccema u otra causa activa y evitar repetir lesiones. Frotar o tolerar ardor con la idea de acelerar el aclarado puede prolongar el problema.",
+          {
+            "cita": "aad-manchas"
+          }
+        ],
+        [
+          "Los láseres de resurfacing pueden producir cambios duraderos de pigmentación y el riesgo es mayor en piel morena o negra. Pide experiencia con tu tono y antecedentes de hiperpigmentación antes de aceptar un procedimiento. La evidencia de un dispositivo no convierte cualquier ajuste o centro en equivalente.",
+          {
+            "cita": "mayo-opciones"
+          }
+        ]
+      ],
+      "lista": [
+        [
+          "Mantén una ",
+          {
+            "texto": "rutina facial básica",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " con productos tolerados y fotoprotección. Elige un solo cambio para poder atribuir reacciones."
+        ],
+        [
+          "Evita lejía y mezclas aclaradoras sin composición fiable. Tampoco uses limón, raspado o exfoliación abrasiva como alternativa a un diagnóstico; que sean caseros no acredita seguridad.",
+          {
+            "cita": "aad-manchas"
+          }
+        ],
+        [
+          "No uses retinol ni retinoides durante el embarazo; si lo planificas, consulta antes de iniciarlos. Los retinoides tópicos medicinales están contraindicados por precaución en ambas situaciones.",
+          {
+            "cita": "ema-retinoides"
+          }
+        ],
+        [
+          "Si una marca viene después de un producto que quema o pica, suspéndelo. Si sospechas que la causa es un medicamento, consulta al prescriptor sin retirarlo por tu cuenta.",
+          {
+            "cita": "aad-manchas"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo valorar resultados sin retrasar una consulta",
+      "parrafos": [
+        [
+          "El seguimiento de las manchas debe comparar color y extensión con condiciones parecidas. Usa la misma luz, distancia y ausencia de maquillaje; anota también si aparece irritación o nuevas lesiones. Un cambio de exposición de la cámara puede aparentar una mejoría que no corresponde a la piel."
+        ],
+        [
+          "No confundas la ",
+          {
+            "texto": "piel opaca o apagada",
+            "href": "/diario/problemas-faciales/piel-opaca/"
+          },
+          " con una lesión pigmentada concreta: la textura general puede mejorar mientras una mancha necesita diagnóstico propio. Si el tratamiento no cumple lo acordado o aparecen cambios nuevos, vuelve a consulta para revisar causa, adherencia y tolerancia."
+        ],
+        [
+          "La elección de un despigmentante debe considerar embarazo, tratamientos previos, tendencia a marcas y expectativas de mantenimiento. Pide que el profesional explique qué resultado es probable y qué signo justificaría suspenderlo, sin aceptar una promesa de eliminación definitiva.",
+          {
+            "cita": "pm38099013"
+          }
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/guias/vitamina-c-vs-niacinamida/",
+    "/diario/problemas-faciales/piel-opaca/",
+    "/diario/guias/retinol-vs-bakuchiol/"
+  ],
+  "actualizado": "2026-12-20",
+  "respuestaInicial": [
+    "Las manchas faciales pueden ser melasma, marcas tras inflamación u otras lesiones que se parecen entre sí. La fotoprotección y controlar la causa ayudan, pero un despigmentante no sirve para cualquier mancha. Si una lesión cambia de forma, tamaño o color, sangra o no cierra, consulta antes de tratarla como un problema cosmético.",
+    {
+      "cita": "aad-manchas"
+    },
+    {
+      "cita": "aad-abcde"
+    }
+  ],
+  "tituloSEO": "Manchas faciales: tipos, cuidado y tratamientos",
+  "descripcionSEO": "Conoce las diferencias entre melasma y marcas de inflamación, la evidencia de los despigmentantes y qué cambios en una mancha requieren consulta.",
+  "datos": [
+    {
+      "valor": "15 % más de mejoría en una escala de melasma",
+      "texto": [
+        "En un ensayo doble ciego de 8 semanas, 68 personas fueron asignadas a protector UV-visible o solo UV y 61 terminaron. Todas recibieron hidroquinona; la ventaja en MASI no prueba que el protector solo despigmente esa cantidad."
+      ],
+      "fuente": "pm24313385"
+    },
+    {
+      "valor": "4 semanas: señal de mejoría con niacinamida",
+      "texto": [
+        "La investigación clínica incluyó 18 personas con hiperpigmentación y otro protocolo con 120 participantes con bronceado facial, en mujeres japonesas. Hubo cambios frente al vehículo; las fórmulas y comparaciones no permiten prometer el mismo resultado en todo melasma."
+      ],
+      "fuente": "pm12100180"
+    },
+    {
+      "valor": "6–12 meses para algunas marcas superficiales",
+      "texto": [
+        "La AAD describe ese intervalo habitual cuando una mancha es unos tonos más oscura y ya se ha eliminado la causa. El pigmento profundo puede tardar años; no es un plazo universal ni un motivo para esperar ante cambios sospechosos."
+      ],
+      "fuente": "aad-manchas"
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "aad-manchas",
+      "titulo": "How to fade dark spots in darker skin tones",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/fade-dark-spots",
+      "autoria": "American Academy of Dermatology",
+      "publicacion": "American Academy of Dermatology",
+      "anio": 2025,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "aad-abcde",
+      "titulo": "What to look for: ABCDEs of melanoma",
+      "url": "https://www.aad.org/public/diseases/skin-cancer/abcdes-melanoma",
+      "autoria": "American Academy of Dermatology",
+      "publicacion": "American Academy of Dermatology",
+      "anio": 2026,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "pm24313385",
+      "titulo": "Near-visible light and UV photoprotection in the treatment of melasma: a double-blind randomized trial.",
+      "autoria": "Castanedo-Cazares JP; Hernandez-Blanco D; Carlos-Ortega B; Fuentes-Ahumada C; Torres-&#xc1;lvarez B",
+      "publicacion": "Photodermatology, photoimmunology &amp; photomedicine",
+      "anio": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24313385/",
+      "pmid": "24313385",
+      "doi": "10.1111/phpp.12086",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "pm12100180",
+      "titulo": "The effect of niacinamide on reducing cutaneous pigmentation and suppression of melanosome transfer.",
+      "autoria": "Hakozaki T; Minwalla L; Zhuang J; Chhoa M; Matsubara A; Miyamoto K; Greatens A; Hillebrand GG; Bissett DL; Boissy RE",
+      "publicacion": "The British journal of dermatology",
+      "anio": 2002,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12100180/",
+      "pmid": "12100180",
+      "doi": "10.1046/j.1365-2133.2002.04834.x",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "pm38099013",
+      "titulo": "Topical and Systemic Therapies in Melasma: A Systematic Review.",
+      "autoria": "Sarkar R; Handog EB; Das A; Bansal A; Macarayo MJ; Keshavmurthy V; Narayan V; Jagadeesan S; Pipo E; Ibaviosa GM; Podder I; Bansal S",
+      "publicacion": "Indian dermatology online journal",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38099013/",
+      "pmid": "38099013",
+      "doi": "10.4103/idoj.idoj_490_22",
+      "tipo": "Revisión sistemática",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "mayo-opciones",
+      "titulo": "Wrinkles - Diagnosis and treatment",
+      "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+      "autoria": "Mayo Clinic",
+      "publicacion": "Mayo Clinic",
+      "anio": 2023,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "ema-retinoides",
+      "titulo": "Updated measures for pregnancy prevention during retinoid use",
+      "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+      "autoria": "European Medicines Agency",
+      "publicacion": "European Medicines Agency",
+      "anio": 2018,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    }
+  ]
+}

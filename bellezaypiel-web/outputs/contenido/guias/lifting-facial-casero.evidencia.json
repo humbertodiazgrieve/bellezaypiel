@@ -1,0 +1,38 @@
+[
+  {
+    "afirmacion": "Revisión de doce estudios y 321 mujeres: evidencia heterogénea, insuficiente para asegurar rejuvenecimiento general.",
+    "fuente": "p41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "321 women aged 30 to 70"
+  },
+  {
+    "afirmacion": "Ensayo gua sha/rodillo de ocho semanas, 34 asignadas y 33 completaron; distancias gua sha 2,23–2,40 mm sin control sin masaje.",
+    "fuente": "p40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "2.23 to 2.40 mm"
+  },
+  {
+    "afirmacion": "Una crema de retinol estabilizado al 0,1 % mejoró fotodaño a ocho semanas, sin demostrar un lifting.",
+    "fuente": "p19852122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19852122/",
+    "fragmento": "overall photodamage"
+  },
+  {
+    "afirmacion": "El alisado con cinta es temporal; el adhesivo puede provocar irritación, alergia y lesiones superficiales.",
+    "fuente": "cleveland-cintas",
+    "url": "https://health.clevelandclinic.org/face-tape",
+    "fragmento": "it’s a temporary fix"
+  },
+  {
+    "afirmacion": "El hielo directo o inmóvil puede irritar y producir lesión por frío; precaución con piel sensible, capilares y procedimientos.",
+    "fuente": "cleveland-frio",
+    "url": "https://health.clevelandclinic.org/facial-icing",
+    "fragmento": "even frostbite"
+  },
+  {
+    "afirmacion": "Retinoides: evitar embarazo y empezar gradualmente con protección solar.",
+    "fuente": "aad-retinoides",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
+    "fragmento": "starting slowly"
+  }
+]

@@ -1,0 +1,379 @@
+{
+  "slug": "rutina-facial-basica",
+  "titulo": "Rutina facial básica: qué comprar y cómo empezar",
+  "excerpt": "Limpiar, hidratar y proteger: qué comprar primero, qué pasos puedes omitir y cómo llevar un registro sencillo de tolerancia.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Qué comprar primero para una rutina facial básica",
+      "parrafos": [
+        [
+          "Las primeras compras deben cubrir lo que te falta, no completar una colección. Revisa el limpiador, la hidratante y el protector que ya tienes: nombre, caducidad, modo de uso y si dejan molestias. Si funcionan, no hay motivo para sustituirlos todos por una novedad.",
+          {
+            "cita": "base"
+          }
+        ],
+        [
+          "Un limpiador suave debe retirar suciedad y residuos sin necesitar cepillos ni dejar sensación tirante. La hidratante debe resultar cómoda y la protección solar permitir una aplicación generosa; una textura agradable ayuda a mantener el hábito. El precio no demuestra mejor tolerancia ni que un producto tenga más evidencia para tu necesidad.",
+          {
+            "cita": "base"
+          },
+          {
+            "cita": "lavado"
+          }
+        ],
+        [
+          "Antes de elegir texturas, compara tus señales con los ",
+          {
+            "texto": "tipos de piel y sus diferencias",
+            "href": "/diario/cuidado-facial/tipos-de-piel/"
+          },
+          ". Si ya tienes una enfermedad diagnosticada o una pauta prescrita, úsala como referencia para organizar los cuidados. No cambies un medicamento por un cosmético porque ambos anuncien un ingrediente parecido."
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo ordenar la limpieza, la crema y el protector",
+      "parrafos": [
+        [
+          "El orden básico es limpiar, hidratar según necesidad y aplicar protector antes del maquillaje durante el día. Por la noche retiras los residuos y vuelves a hidratar; un activo es opcional y su etiqueta puede exigir un orden concreto. Esta secuencia facilita la aplicación, sin probar que una rutina larga sea mejor.",
+          {
+            "cita": "protector"
+          },
+          {
+            "cita": "base"
+          }
+        ]
+      ],
+      "pasos": [
+        [
+          "Lava con agua tibia y las yemas. Distribuye el limpiador con presión ligera, aclara y seca mediante toques; frotar no convierte la limpieza en más eficaz.",
+          {
+            "cita": "lavado"
+          }
+        ],
+        [
+          "Aplica crema sobre piel todavía ligeramente húmeda si necesita hidratación. Cubre las zonas secas sin acumular capas por costumbre.",
+          {
+            "cita": "base"
+          }
+        ],
+        [
+          "Por la mañana termina el cuidado cosmético con fotoprotector y después maquillaje. Sigue las cantidades e instrucciones del producto y cubre también orejas y cuello expuestos.",
+          {
+            "cita": "protector"
+          }
+        ],
+        [
+          "Por la noche retira maquillaje y protector con un producto adecuado. Si una limpieza deja la piel limpia y cómoda, no añadas una segunda por obligación."
+        ],
+        [
+          "Mantén la base y cambia solo lo que resuelve una necesidad. El desarrollo de la ",
+          {
+            "texto": "rutina de día",
+            "href": "/diario/cuidado-facial/rutina-facial-de-dia/"
+          },
+          " y de la ",
+          {
+            "texto": "rutina de noche",
+            "href": "/diario/cuidado-facial/rutina-facial-de-noche/"
+          },
+          " permite adaptar esos momentos sin multiplicar pasos."
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo adaptar la rutina a cada tipo de piel",
+      "parrafos": [
+        [
+          "La rutina se adapta cambiando textura, cantidad y zonas de aplicación, no obligatoriamente añadiendo más productos. Observa la incomodidad que quieres resolver antes de elegir. La siguiente tabla orienta compras y no diagnostica una condición cutánea.",
+          {
+            "cita": "base"
+          }
+        ]
+      ],
+      "tabla": {
+        "titulo": "Cambios pequeños según tus señales",
+        "encabezados": [
+          "Piel",
+          "Limpiar",
+          "Hidratar y proteger"
+        ],
+        "filas": [
+          [
+            [
+              "Seca"
+            ],
+            [
+              "Suavidad y evitar tirantez."
+            ],
+            [
+              "Crema más consistente; revisar los ",
+              {
+                "texto": "cuidados de piel seca",
+                "href": "/diario/cuidado-facial/piel-seca/"
+              },
+              "."
+            ]
+          ],
+          [
+            [
+              "Grasa"
+            ],
+            [
+              "Retirar residuos sin desengrasar en exceso."
+            ],
+            [
+              "Textura ligera; adaptar el ",
+              {
+                "texto": "cuidado del brillo",
+                "href": "/diario/cuidado-facial/piel-grasa/"
+              },
+              "."
+            ]
+          ],
+          [
+            [
+              "Mixta"
+            ],
+            [
+              "Base común suave."
+            ],
+            [
+              "Más crema solo donde hay sequedad."
+            ]
+          ],
+          [
+            [
+              "Sensible"
+            ],
+            [
+              "Evitar fricción y estrenos simultáneos."
+            ],
+            [
+              "Pocos productos tolerados; seguir la ",
+              {
+                "texto": "prueba para piel sensible",
+                "href": "/diario/cuidado-facial/piel-sensible/"
+              },
+              "."
+            ]
+          ],
+          [
+            [
+              "Madura"
+            ],
+            [
+              "Según comodidad actual, sin edad fija."
+            ],
+            [
+              "Priorizar necesidades de la ",
+              {
+                "texto": "piel madura",
+                "href": "/diario/cuidado-facial/piel-madura/"
+              },
+              "."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Qué productos puedes omitir al empezar",
+      "parrafos": [
+        [
+          "Los tónicos, esencias, mascarillas y contornos específicos no son requisitos para cubrir la base. Tampoco necesitas varios sérums o una crema diferente para cada momento si la que tienes resulta adecuada. La AAD recomienda limitar productos porque puede reducir costes e irritación.",
+          {
+            "cita": "base"
+          }
+        ],
+        [
+          "No compres un exfoliante para tratar cualquier textura ni un retinoide por completar el estante. Primero define el objetivo y revisa si se trata de una enfermedad, una molestia de la rutina o una preferencia estética. Por ejemplo, los granos persistentes que dejan marcas pueden necesitar tratamiento profesional aunque la limpieza sea correcta."
+        ],
+        [
+          "Un producto con hidratación y filtro solar puede reducir pasos si aporta el amplio espectro y el uso necesarios. No extiendas una capa mínima de crema con SPF esperando que equivalga a una aplicación suficiente de fotoprotector. Revisa también caducidad y conservación: no dejes los envases al sol ni abiertos.",
+          {
+            "cita": "base"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cómo introducir un producto y registrar la tolerancia",
+      "parrafos": [
+        [
+          "Introducir un producto cada vez permite relacionar un cambio con las molestias sin confundirlo con varios estrenos simultáneos. La AAD aconseja probar primero en un área pequeña durante siete a diez días; esa observación puede anticipar reacciones, pero no equivale a una prueba médica de alergia. Si el producto provoca reacción, lávalo suavemente y suspéndelo.",
+          {
+            "cita": "prueba"
+          }
+        ],
+        [
+          "La hoja de seguimiento sirve para recordar hechos, no para asignar una puntuación clínica. Copia la tabla en una nota o en un documento que puedas imprimir y completa una fila cada vez que introduzcas algo o aparezca un síntoma. Si consultas, lleva también los envases para identificar las fórmulas."
+        ]
+      ],
+      "tabla": {
+        "titulo": "Hoja de seguimiento para copiar o imprimir",
+        "encabezados": [
+          "Fecha",
+          "Producto y uso",
+          "Señales",
+          "Decisión"
+        ],
+        "filas": [
+          [
+            [
+              "________"
+            ],
+            [
+              "Nombre, momento y otros productos: ________"
+            ],
+            [
+              "Comodidad, picor, ardor o brotes: ________"
+            ],
+            [
+              "Mantener, retirar o consultar: ________"
+            ]
+          ],
+          [
+            [
+              "________"
+            ],
+            [
+              "Cambio de frecuencia o cantidad: ________"
+            ],
+            [
+              "Cuándo empezó y dónde: ________"
+            ],
+            [
+              "Qué ocurrió al suspender: ________"
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Qué evidencia tiene una rutina mínima",
+      "parrafos": [
+        [
+          "La evidencia respalda medidas concretas, pero no demuestra que toda combinación de tres productos tenga el mismo resultado. Un ",
+          {
+            "texto": "ensayo de fotoprotección diaria",
+            "href": "/estudios/protector-solar-diario-envejecimiento/"
+          },
+          " comparó uso diario y discrecional durante 4,5 años en 903 adultos menores de 55 años. La progresión del fotoenvejecimiento de la mano fue menor con uso diario; no se evaluó una rutina completa de limpieza y crema.",
+          {
+            "cita": "ensayo-sol"
+          }
+        ],
+        [
+          "La limpieza y la hidratación se ajustan a necesidades y tolerancia mediante recomendaciones dermatológicas. No hay un número universal de semanas para juzgar cualquier cosmético ni obligación de añadir un activo al terminar un envase. Si la base funciona, conservarla es una decisión válida.",
+          {
+            "cita": "base"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuándo añadir un activo o consultar",
+      "parrafos": [
+        [
+          "Añadir un activo tiene sentido cuando hay un objetivo concreto y la base ya resulta cómoda. Revisa la evidencia y las precauciones del producto, no solo la promesa comercial. Si hay una pauta médica, respétala antes que una secuencia general de cosméticos."
+        ],
+        [
+          "Suspende el producto ante una reacción; consulta si es intensa, persiste o no identificas qué la provoca. Dolor, hinchazón o ampollas justifican atención sin esperar a terminar la prueba. Los brotes que dejan marcas, la sospecha de dermatitis y una lesión que cambia o sangra necesitan valoración, no más pasos de rutina.",
+          {
+            "cita": "prueba"
+          }
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/cuidado-facial/rutina-facial-de-dia/",
+    "/diario/cuidado-facial/rutina-facial-de-noche/",
+    "/diario/rutinas/rutina-skincare-y-yoga-facial/"
+  ],
+  "respuestaInicial": [
+    "Una rutina facial básica cubre limpieza, hidratación y protección solar durante el día. Revisa primero los productos que ya toleras y compra solo la función que falta. Elige fórmulas cómodas antes de añadir activos. Cambiar un producto cada vez y registrar molestias ayuda a decidir qué mantener, qué retirar y cuándo necesitas una valoración profesional."
+  ],
+  "actualizado": "2026-12-20",
+  "tituloSEO": "Rutina facial básica: pasos, compras y seguimiento",
+  "descripcionSEO": "Empieza con limpieza, hidratación y protección solar; ajusta la rutina a tu piel, evita compras innecesarias y registra la tolerancia de cada cambio.",
+  "fuentes": [
+    {
+      "id": "base",
+      "titulo": "Skin care on a budget",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "lavado",
+      "titulo": "Face washing 101",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "protector",
+      "titulo": "How to apply sunscreen",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "prueba",
+      "titulo": "How to test skin care products",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "anio": 2021,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "ensayo-sol",
+      "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
+      "autoria": "Hughes MC, Williams GM, Baker P, Green AC",
+      "publicacion": "Annals of internal medicine",
+      "anio": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+      "doi": "10.7326/0003-4819-158-11-201306040-00002",
+      "pmid": "23732711",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "3 funciones, sin exigir tres compras nuevas",
+      "texto": [
+        "La AAD propone limpiar, hidratar y proteger como enfoque sencillo y económico. Es orientación sanitaria; un producto de doble función puede encajar si cumple el uso necesario, pero una rutina mínima no trata por sí sola acné o dermatitis."
+      ],
+      "fuente": "base"
+    },
+    {
+      "valor": "SPF 30 o superior",
+      "texto": [
+        "La AAD recomienda protector de amplio espectro y resistente al agua sobre la piel expuesta. El número expresa un criterio de selección, no permiso para prolongar el tiempo al sol ni garantía de protección si aplicas poca cantidad."
+      ],
+      "fuente": "protector"
+    },
+    {
+      "valor": "Cada 2 horas al aire libre",
+      "texto": [
+        "La AAD aconseja reaplicar fotoprotector con esa frecuencia y de inmediato después de nadar o sudar. Es una recomendación de uso, no un resultado de ensayo de una rutina completa."
+      ],
+      "fuente": "protector"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "afirmacion": "La anatomía facial cambia en hueso, grasa y ligamentos, con variaciones individuales.",
+    "fuente": "pm41325035",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41325035/",
+    "fragmento": "Midface aging involves skeletal remodeling, fat compartment atrophy, and ligamentous laxity, which vary across ethnic and cultural groups.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "facial skin laxity treatment systematic review radiofrequency",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20skin%20laxity%20treatment%20systematic%20review%20radiofrequency",
+          "pmids": [
+            "42864543",
+            "40425878",
+            "36178511",
+            "35877937",
+            "34923652"
+          ]
+        },
+        {
+          "consulta": "facial thread lifting complications systematic review meta analysis",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20thread%20lifting%20complications%20systematic%20review%20meta%20analysis",
+          "pmids": [
+            "33821308"
+          ]
+        },
+        {
+          "consulta": "facial aging anatomy fat bone review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20aging%20anatomy%20fat%20bone%20review",
+          "pmids": [
+            "42530441",
+            "41491321",
+            "41325037",
+            "41078890",
+            "40972865"
+          ]
+        },
+        {
+          "consulta": "facial exercises rejuvenation systematic review adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20exercises%20rejuvenation%20systematic%20review%20adverse%20effects",
+          "pmids": []
+        },
+        {
+          "consulta": "facial aging anatomy bone fat compartments 2015 review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20aging%20anatomy%20bone%20fat%20compartments%202015%20review",
+          "pmids": []
+        },
+        {
+          "consulta": "facial exercise rejuvenation 2025 systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20exercise%20rejuvenation%202025%20systematic%20review",
+          "pmids": [
+            "41322034"
+          ]
+        },
+        {
+          "consulta": "aging face skeletal remodeling fat compartments review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=aging%20face%20skeletal%20remodeling%20fat%20compartments%20review",
+          "pmids": [
+            "42530441",
+            "42210888",
+            "41836568",
+            "41325035"
+          ]
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC12658320"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "La crema no levanta tejidos; hidratación da efecto temporal.",
+    "fuente": "aad-flacidez",
+    "url": "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin",
+    "fragmento": "A cream or lotion cannot penetrate the skin deeply enough to do this."
+  },
+  {
+    "afirmacion": "La cirugía proporciona cambios más marcados que otros tensores.",
+    "fuente": "aad-flacidez",
+    "url": "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin",
+    "fragmento": "A surgical lift, such as a facelift or eyelid surgery, will give you the most dramatic results"
+  },
+  {
+    "afirmacion": "Peso estable, no fumar y protección solar son medidas recomendadas.",
+    "fuente": "aad-flacidez",
+    "url": "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin",
+    "fragmento": "Are at a healthy weight and maintain your weight"
+  },
+  {
+    "afirmacion": "Embarazo e infección pueden contraindicar tensores.",
+    "fuente": "aad-flacidez",
+    "url": "https://www.aad.org/public/cosmetic/younger-looking/firm-sagging-skin",
+    "fragmento": "A skin-tightening procedure isn’t right for anyone who is pregnant, has a skin infection, or takes certain medications."
+  },
+  {
+    "afirmacion": "121 artículos de usos diversos; excluye aparatos domésticos, combinaciones y ablación.",
+    "fuente": "pm34923652",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34923652/",
+    "fragmento": "Ablative techniques, home-use devices, combined modalities, and studies unrelated to rejuvenation were excluded."
+  },
+  {
+    "afirmacion": "Revisión con mejoría de laxitud y elasticidad; expectativas modestas.",
+    "fuente": "pm34923652",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34923652/",
+    "fragmento": "Patient satisfaction was higher for those desiring modest rejuvenation."
+  },
+  {
+    "afirmacion": "26 estudios; hinchazón agrupada 35 % y hoyuelos 10 %.",
+    "fuente": "pm33821308",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33821308/",
+    "fragmento": "A total of 26 studies were included in this meta-analysis. Swelling was the most commonly reported complication with a pooled incidence of 35%, followed by skin dimpling (10%)"
+  },
+  {
+    "afirmacion": "Satisfacción inmediata 98 % y a seis meses 88 %.",
+    "fuente": "pm33821308",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33821308/",
+    "fragmento": "the pooled long-term satisfaction rate was significantly decreased compared to it immediately after FTL (88% vs. 98%)."
+  },
+  {
+    "afirmacion": "12 estudios con 321 mujeres de 30 a 70 años y evidencia insuficiente.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "Twelve studies comprising 321 women aged 30 to 70 met the inclusion criteria."
+  },
+  {
+    "afirmacion": "Cambios localizados no establecen eficacia general del ejercicio.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "Ciertos usos de RF con microagujas tienen notificaciones de daños graves.",
+    "fuente": "fda-rf",
+    "url": "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication",
+    "fragmento": "serious complications (adverse events) including burns, scarring, fat loss, disfigurement, and nerve damage"
+  },
+  {
+    "afirmacion": "No usar dispositivos RF con microagujas en casa.",
+    "fuente": "fda-rf",
+    "url": "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication",
+    "fragmento": "RF microneedling is a medical procedure, not a cosmetic treatment, and these devices should not be used at home."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "afirmacion": "Duchas tibias limitadas a 5–10 minutos.",
+    "fuente": "cuidados",
+    "fragmento": "Limit baths and showers to five to ten minutes, using warm water.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "RR 0,33 equivale a 67 % menos riesgo relativo de brote, en eccema.",
+    "fuente": "cochrane",
+    "fragmento": "fewer flares (six studies, 607 participants, RR 0.33, 95% CI 0.17 to 0.62; moderate-quality evidence)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28166390/"
+  },
+  {
+    "afirmacion": "Conjunto de 77 estudios, 6.603 participantes y duración media 6,7 semanas.",
+    "fuente": "cochrane",
+    "fragmento": "We included 77 studies (6603 participants, mean age: 18.6 years, mean duration: 6.7 weeks).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28166390/"
+  },
+  {
+    "afirmacion": "SPF mínimo 30 y protección física complementaria.",
+    "fuente": "cuidados",
+    "fragmento": "Apply a broad-spectrum, water-resistant sunscreen with an SPF of 30 or higher, along with seeking shade and wearing sun-protective clothing.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "La sequedad se debe a pérdida de agua; causas ambientales y tratamientos.",
+    "fuente": "alertas",
+    "fragmento": "Dry skin happens because of water loss from the outer layer of skin.",
+    "url": "https://www.mayoclinic.org/diseases-conditions/dry-skin/symptoms-causes/syc-20353885"
+  },
+  {
+    "afirmacion": "La fórmula debe combinar rehidratación y reposición lipídica.",
+    "fuente": "xerosis",
+    "fragmento": "They should therefore contain both rehydrating and lipid-replenishing components.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31738016/"
+  },
+  {
+    "afirmacion": "Crema sobre piel húmeda y reaplicación según sequedad.",
+    "fuente": "cuidados",
+    "fragmento": "Be sure to apply your moisturizer when your skin is still damp after taking a shower or bath",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "Cremas y pomadas pueden resultar más eficaces que lociones para piel seca.",
+    "fuente": "cuidados",
+    "fragmento": "Ointments and creams add more moisture to skin and are more effective than lotions.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "Glicerina y ácido hialurónico figuran entre ingredientes hidratantes.",
+    "fuente": "cuidados",
+    "fragmento": "Glycerin Hyaluronic acid",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "No hay superioridad fiable general entre hidratantes.",
+    "fuente": "cochrane",
+    "fragmento": "We did not find reliable evidence that one moisturiser is better than another.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28166390/"
+  },
+  {
+    "afirmacion": "Los hidratantes también pueden provocar escozor o picor.",
+    "fuente": "cochrane",
+    "fragmento": "Adverse events reporting was limited (smarting, stinging, pruritus, erythema, folliculitis).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28166390/"
+  },
+  {
+    "afirmacion": "Higiene del humidificador.",
+    "fuente": "cuidados",
+    "fragmento": "Clean your humidifier regularly to prevent mold.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin"
+  },
+  {
+    "afirmacion": "Dolor, heridas, picor que afecta al sueño y falta de mejoría requieren consulta.",
+    "fuente": "alertas",
+    "fragmento": "Dry skin lasts despite self-care steps.",
+    "url": "https://www.mayoclinic.org/diseases-conditions/dry-skin/symptoms-causes/syc-20353885"
+  },
+  {
+    "afirmacion": "Las grietas facilitan la entrada de bacterias.",
+    "fuente": "alertas",
+    "fragmento": "Dry skin may crack, allowing bacteria to enter the body and cause an infection.",
+    "url": "https://www.mayoclinic.org/diseases-conditions/dry-skin/symptoms-causes/syc-20353885"
+  }
+]

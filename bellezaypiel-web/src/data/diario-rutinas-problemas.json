@@ -527,68 +527,406 @@
         },
         {
           "slug": "arrugas",
-          "titulo": "Arrugas: causas reales y opciones con evidencia",
-          "excerpt": "Las arrugas son un proceso natural, pero hay medidas con respaldo sólido para prevenirlas y atenuarlas. Esto es lo que funciona y lo que no.",
+          "titulo": "Arrugas: causas, tipos y opciones con evidencia",
+          "excerpt": "Distingue las líneas al gesticular de las que permanecen en reposo y entiende qué pueden aportar la fotoprotección, los cosméticos y la valoración dermatológica.",
           "fecha": "agosto 2026",
           "secciones": [
             {
-              "titulo": "Por qué aparecen las arrugas",
+              "titulo": "Identifica qué cambia con el gesto y qué permanece",
               "parrafos": [
                 [
-                  "Hay dos grandes tipos: las dinámicas, que salen al gesticular por la contracción repetida de los músculos de la expresión, y las estáticas, que permanecen en reposo por la pérdida de ",
+                  "Observa la cara con una expresión cómoda y después al sonreír o elevar las cejas, sin exagerar. Llamamos dinámicas a las líneas que aparecen con el gesto y estáticas a las que también ves al descansar. Es una descripción útil para conversar sobre ellas, no un diagnóstico que debas hacerte frente al espejo."
+                ],
+                [
+                  "Los movimientos repetidos pueden dejar surcos que se hacen persistentes al perder flexibilidad la piel. Una misma zona puede tener ambos componentes, así que una sola etiqueta no explica toda su apariencia. Si tu duda se centra en el gesto, empieza por ",
                   {
-                    "texto": "colágeno",
-                    "href": "/ingredientes/colageno/"
+                    "texto": "las líneas de expresión y sus diferencias",
+                    "href": "/diario/problemas-faciales/lineas-de-expresion/"
                   },
-                  ", ",
+                  ".",
                   {
-                    "texto": "elastina",
-                    "href": "/ingredientes/elastina/"
+                    "cita": "mayo"
+                  }
+                ],
+                [
+                  "Tampoco toda sombra es una arruga: cambia el ángulo y comprueba si estás mirando un pliegue o el relieve de la cara. El contorno de ojos merece su propia lectura; la guía sobre ",
+                  {
+                    "texto": "patas de gallo y opciones de cuidado",
+                    "href": "/diario/problemas-faciales/patas-de-gallo/"
                   },
-                  " y volumen. El daño solar acumulado es el acelerante externo más importante, seguido del tabaco. La genética y la edad hacen el resto."
+                  " permite tratar esa zona sin trasladarle automáticamente una pauta para la frente."
+                ]
+              ],
+              "tabla": {
+                "titulo": "Qué observas y qué pregunta conviene plantear",
+                "encabezados": [
+                  "Observación",
+                  "Pregunta útil",
+                  "Expectativa"
+                ],
+                "filas": [
+                  [
+                    [
+                      "Línea solo al gesticular"
+                    ],
+                    [
+                      "¿Me preocupa el movimiento o la marca?"
+                    ],
+                    [
+                      "No hace falta dejar de expresarte."
+                    ]
+                  ],
+                  [
+                    [
+                      "Línea también en reposo"
+                    ],
+                    [
+                      "¿Busco un cuidado general o una intervención concreta?"
+                    ],
+                    [
+                      "Una crema no garantiza eliminar un pliegue."
+                    ]
+                  ],
+                  [
+                    [
+                      "Textura cambiante tras aplicar crema"
+                    ],
+                    [
+                      "¿Estoy comparando con la misma luz y gesto?"
+                    ],
+                    [
+                      "Un aspecto más hidratado no prueba una reparación profunda."
+                    ]
+                  ],
+                  [
+                    [
+                      "Marca nueva que cambia o sangra"
+                    ],
+                    [
+                      "¿Necesita valoración antes de llamarla arruga?"
+                    ],
+                    [
+                      "No tratarla en casa como un problema cosmético."
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "titulo": "Por qué aparecen: edad, sol y hábitos",
+              "parrafos": [
+                [
+                  "La edad modifica la elasticidad y la estructura de la piel; la herencia también influye en cómo envejece. La radiación ultravioleta deteriora colágeno y fibras elásticas, y fumar acelera el proceso. Ningún gesto aislado ni una sola compra explican todo lo que ves en la cara.",
+                  {
+                    "cita": "mayo"
+                  }
+                ],
+                [
+                  "Separar estos factores te evita buscar una solución para todo. El cuidado preventivo intenta limitar daño futuro; tratar una línea ya instalada persigue otro objetivo. No son resultados intercambiables: una medida puede ser útil aunque no cambie una fotografía de esta semana."
+                ],
+                [
+                  "No necesitas convertir cada expresión en un error. Vigilar continuamente si sonríes, frunces el ceño o levantas las cejas puede hacer que el cuidado ocupe más atención de la que quieres darle. Elige una preocupación concreta y deja espacio para que la cara se mueva con normalidad."
                 ]
               ]
             },
             {
-              "titulo": "Qué funciona según la evidencia",
+              "titulo": "Qué demuestra realmente la protección solar",
               "parrafos": [
                 [
-                  "El ",
+                  "El ensayo de Hughes y colaboradores comparó aplicación diaria con uso discrecional en población de Nambour, Australia. El desenlace fue el cambio de microtopografía cutánea evaluado a ciegas. Su diseño permite hablar de prevención del fotoenvejecimiento en ese contexto, no de una garantía individual para cada arruga de la cara.",
                   {
-                    "texto": "protector solar",
+                    "cita": "solar"
+                  }
+                ],
+                [
+                  "La estimación publicada fue 0,76 de odds relativas de progresión (IC del 95 %: 0,59–0,98) para el uso diario frente al discrecional; el estudio lo resume como un 24 % menos. Esa comparación se refiere al fotoenvejecimiento medido durante el ensayo, no a un 24 % menos de arrugas faciales ni a una reducción absoluta del riesgo.",
+                  {
+                    "cita": "solar"
+                  }
+                ],
+                [
+                  "La localización importa: el resultado se midió en el dorso de la mano, según la ficha del estudio disponible en el sitio. Por eso no traducimos la cifra a «tantas arrugas menos» ni a «tantos años más joven». Tampoco atribuimos ese resultado a una marca actual: el ensayo evalúa un hábito de protección."
+                ],
+                [
+                  "Mayo Clinic aconseja un protector de amplio espectro con FPS de al menos 30, junto con ropa, sombra y gafas; recuerda reaplicarlo cada dos horas en exposición y antes si nadas o sudas. Lee las instrucciones del envase y adapta la protección a tu actividad. La ficha de ",
+                  {
+                    "texto": "protector solar y evidencia disponible",
                     "href": "/ingredientes/protector-solar/"
                   },
-                  " diario es la medida preventiva mejor demostrada. Entre los activos tópicos, los retinoides son los que tienen evidencia más sólida de mejorar arrugas finas con meses de uso; la ",
+                  " explica qué significa esa categoría.",
                   {
-                    "texto": "vitamina C",
-                    "href": "/ingredientes/vitamina-c/"
-                  },
-                  " y algunos ácidos aportan beneficios adicionales. Para arrugas profundas, los procedimientos médicos son los que ofrecen resultados significativos y demostrados."
+                    "cita": "mayo"
+                  }
                 ]
               ]
             },
             {
-              "titulo": "Qué no funciona (o no tanto como prometen)",
+              "titulo": "Cosméticos: hidratación, retinoides y tolerancia",
               "parrafos": [
                 [
-                  "Las cremas caras no son necesariamente más eficaces: lo que importa es el activo y su concentración, no el precio. Los colágenos orales y tópicos tienen evidencia débil o discutida. Y el ",
+                  "La hidratación ayuda a retener agua en la piel y puede mejorar el aspecto de líneas finas. Ese efecto no equivale a rellenar un pliegue profundo. Una textura agradable y tolerable puede tener más valor práctico que sumar productos cuya función no sabes identificar.",
                   {
-                    "texto": "yoga facial",
-                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                    "cita": "mayo"
+                  }
+                ],
+                [
+                  "La revisión sobre tretinoína recoge mejorías clínicas de fotoenvejecimiento, incluidas arrugas, pero señala diferencias entre fórmulas y criterios de evaluación. Estudia un medicamento concreto: no puedes trasladar sus resultados sin más a todos los retinoides cosméticos. La indicación y el seguimiento de tratamientos con receta corresponden al profesional.",
+                  {
+                    "cita": "tretinoina"
+                  }
+                ],
+                [
+                  "Si quieres entender esa familia, revisa ",
+                  {
+                    "texto": "retinol y sus límites",
+                    "href": "/ingredientes/retinol/"
                   },
-                  " puede relajar la musculatura de la expresión, pero no hay evidencia de que borre arrugas establecidas. Desconfía de cualquier promesa de resultados en días."
+                  " antes de interpretar un reclamo comercial. Durante el embarazo no uses retinol ni retinoides; si estás planificándolo, consulta antes de iniciarlos. El objetivo cosmético nunca obliga a aceptar irritación persistente o a seguir una pauta que no toleras.",
+                  {
+                    "cita": "mayo"
+                  }
+                ],
+                [
+                  "Para ordenar el día a día, la ",
+                  {
+                    "texto": "rutina antiarrugas de mañana y noche",
+                    "href": "/diario/rutinas/rutina-antiarrugas/"
+                  },
+                  " tiene el papel de plan práctico. Aquí conviene decidir primero qué buscas: comodidad, protección o valorar una intervención. No añadas un activo solo porque ya ocupa un paso en una rutina ajena."
+                ]
+              ],
+              "lista": [
+                [
+                  "Anota qué usas y qué problema intentas resolver con cada producto; si no puedes explicarlo, revisa su necesidad."
+                ],
+                [
+                  "Compara la tolerancia antes que el número de activos y sigue las instrucciones del producto o de quien te lo haya indicado."
+                ],
+                [
+                  "Si aparece una reacción mantenida, suspende el producto sospechoso y solicita orientación; no aumentes la intensidad para perseguir resultados."
                 ]
               ]
             },
             {
-              "titulo": "Cuándo consultar",
-              "contenido": "Consulta con un dermatólogo si quieres una estrategia seria de prevención o tratamiento, si tu piel reacciona mal a los activos o si las arrugas te generan malestar importante. Un profesional puede pautar retinoides de forma segura y valorar procedimientos con expectativas realistas. La información personalizada siempre supera a los consejos genéricos."
+              "titulo": "Opciones profesionales: una conversación sobre objetivos",
+              "parrafos": [
+                [
+                  "La evaluación dermatológica puede distinguir qué opciones tienen sentido para tu piel. Entre las alternativas descritas por Mayo Clinic están medicamentos tópicos y procedimientos como toxina botulínica, rellenos o técnicas de renovación de la superficie. Actúan de formas diferentes y con riesgos diferentes; su existencia no constituye una recomendación para ti.",
+                  {
+                    "cita": "opciones"
+                  }
+                ],
+                [
+                  "Esta comparación es orientativa y no sustituye una revisión dermatológica. Antes de decidir, pide que te expliquen qué cambio esperan, qué molestias y recuperación implica, qué puede salir mal y qué ocurrirá si prefieres no intervenir. La respuesta debe referirse a tu objetivo y a tu piel, no a una fotografía promocional."
+                ]
+              ],
+              "tabla": {
+                "titulo": "Cómo ordenar opciones sin equipararlas",
+                "encabezados": [
+                  "Opción",
+                  "Papel",
+                  "Límite que debes conocer"
+                ],
+                "filas": [
+                  [
+                    [
+                      "Fotoprotección"
+                    ],
+                    [
+                      "Prevención de daño añadido"
+                    ],
+                    [
+                      "No elimina automáticamente las líneas existentes."
+                    ]
+                  ],
+                  [
+                    [
+                      "Hidratante"
+                    ],
+                    [
+                      "Confort y aspecto de la superficie"
+                    ],
+                    [
+                      "No equivale a corregir pérdida de volumen."
+                    ]
+                  ],
+                  [
+                    [
+                      "Tretinoína bajo valoración"
+                    ],
+                    [
+                      "Tratamiento tópico estudiado"
+                    ],
+                    [
+                      "Sus ensayos no validan cualquier cosmético."
+                    ]
+                  ],
+                  [
+                    [
+                      "Procedimiento profesional"
+                    ],
+                    [
+                      "Objetivo específico tras evaluación"
+                    ],
+                    [
+                      "Tiene riesgos y necesita información individual."
+                    ]
+                  ],
+                  [
+                    [
+                      "Ejercicio facial"
+                    ],
+                    [
+                      "Práctica opcional de movimiento"
+                    ],
+                    [
+                      "No hay base para prometer borrado de arrugas."
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "titulo": "Dónde encaja el yoga facial y cómo leer sus promesas",
+              "parrafos": [
+                [
+                  "La revisión sistemática de ejercicios faciales no permite concluir eficacia rejuvenecedora. Los estudios pequeños posteriores tampoco justifican anunciar una alternativa equivalente a un procedimiento. Nuestra lectura de ",
+                  {
+                    "texto": "los beneficios del yoga facial y sus estudios",
+                    "href": "/diario/yoga-facial/beneficios-yoga-facial/"
+                  },
+                  " separa medidas musculares, apariencia y limitaciones.",
+                  {
+                    "cita": "revision"
+                  }
+                ],
+                [
+                  "Si te interesa observar el gesto de las cejas, los ",
+                  {
+                    "texto": "ejercicios suaves de control de la frente",
+                    "href": "/diario/ejercicios-faciales/frente/"
+                  },
+                  " presentan una pauta orientativa. No son un tratamiento demostrado de las arrugas: poder ejecutar una técnica y demostrar su eficacia son preguntas distintas. El tutorial debe dejar claro cuándo detenerse y no pedirte que soportes dolor."
+                ],
+                [
+                  "Una promesa fiable debería precisar qué resultado se midió, en quiénes, durante cuánto tiempo y contra qué se comparó. Desconfía cuando solo se muestra una cara con otra luz o se mezclan resultados de ingredientes con los de un producto. Puedes disfrutar una práctica sin convertir esa experiencia en evidencia de rejuvenecimiento."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuándo consultar y cómo preparar la visita",
+              "parrafos": [
+                [
+                  "Si una marca cambia, sangra o no mejora, pide valoración dermatológica y no la atribuyas por tu cuenta a la edad. También merece una consulta la irritación persistente que te impide mantener cuidados básicos. No hace falta esperar a tener una arruga profunda para hablar de tolerancia, expectativas o malestar con tu aspecto."
+                ],
+                [
+                  "Lleva una lista de productos y las preguntas que de verdad condicionan tu decisión. Por ejemplo: «¿qué parte de este pliegue puede mejorar?», «¿qué riesgos tiene para mi piel?» o «¿qué opción puedo mantener sin irritación?». Pide una explicación de los límites antes de aceptar una previsión de resultados."
+                ],
+                [
+                  "El seguimiento útil compara condiciones parecidas y objetivos acordados, no persigue una cara inmóvil. Si una propuesta promete eliminar todas las señales de edad o exige seguir pese a una reacción importante, detente y solicita otra valoración. Puedes elegir cuidar la piel sin convertir las arrugas en algo que debas corregir."
+                ]
+              ]
             }
           ],
           "relacionados": [
             "/diario/guias/mejores-ingredientes-para-arrugas/",
             "/diario/rutinas/rutina-antiarrugas/",
             "/diario/ejercicios-faciales/labios/"
+          ],
+          "tituloSEO": "Arrugas: causas, tipos y opciones con evidencia",
+          "descripcionSEO": "Conoce los tipos de arrugas, qué respalda la evidencia sobre protección solar y retinoides, los límites del yoga facial y cuándo consultar.",
+          "respuestaInicial": [
+            "Las arrugas forman parte del envejecimiento y también reflejan exposición solar y gestos repetidos. Puedes cuidar la piel y reducir el daño añadido, pero ninguna rutina garantiza borrarlas. La fotoprotección tiene respaldo preventivo; los tratamientos dependen del tipo de línea, la tolerancia de tu piel y tus objetivos. Esta guía te ayuda a ordenar esas decisiones.",
+            {
+              "cita": "mayo"
+            }
+          ],
+          "datos": [
+            {
+              "valor": "903 adultos y 4,5 años",
+              "texto": [
+                "Un ensayo australiano comparó protector solar diario con uso a discreción. Encontró menor progresión del fotoenvejecimiento; la ficha de ",
+                {
+                  "texto": "este ensayo de fotoprotección",
+                  "href": "/estudios/protector-solar-diario-envejecimiento/"
+                },
+                " aclara que se midió la mano, no el borrado de arrugas faciales."
+              ],
+              "fuente": "solar"
+            },
+            {
+              "valor": "7 ensayos",
+              "texto": [
+                "Una revisión sistemática de tretinoína tópica incluyó ensayos con tratamientos de 3 a 24 meses y resultados favorables sobre fotoenvejecimiento. Los protocolos y medidas variaron; esto no valida cualquier crema con retinol."
+              ],
+              "fuente": "tretinoina"
+            },
+            {
+              "valor": "Sin eficacia cosmética establecida",
+              "texto": [
+                "La revisión de ejercicios faciales de 2014 encontró evidencia insuficiente para concluir que rejuvenecen. Es una revisión antigua: informa de sus límites y no sustituye la lectura de los estudios posteriores."
+              ],
+              "fuente": "revision"
+            }
+          ],
+          "actualizado": "2026-12-20",
+          "fuentes": [
+            {
+              "id": "mayo",
+              "titulo": "Wrinkles - Symptoms and causes",
+              "autoria": "Mayo Clinic",
+              "publicacion": "Mayo Clinic",
+              "anio": 2023,
+              "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+              "tipo": "Información sanitaria institucional",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "solar",
+              "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
+              "autoria": "Hughes MC; Williams GM; Baker P; Green AC",
+              "publicacion": "Annals of internal medicine",
+              "anio": 2013,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+              "doi": "10.7326/0003-4819-158-11-201306040-00002",
+              "pmid": "23732711",
+              "tipo": "Ensayo aleatorizado comunitario",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "tretinoina",
+              "titulo": "Topical tretinoin for treating photoaging: A systematic review of randomized controlled trials.",
+              "autoria": "Sitohang IBS; Makes WI; Sandora N; Suryanegara J",
+              "publicacion": "International journal of women's dermatology",
+              "anio": 2022,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+              "doi": "10.1097/JW9.0000000000000003",
+              "pmid": "35620028",
+              "tipo": "Revisión sistemática de ensayos aleatorizados",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "revision",
+              "titulo": "The effectiveness of facial exercises for facial rejuvenation: a systematic review.",
+              "autoria": "Van Borsel J; De Vos MC; Bastiaansen K; Welvaert J; Lambert J",
+              "publicacion": "Aesthetic surgery journal",
+              "anio": 2014,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
+              "doi": "10.1177/1090820X13514583",
+              "pmid": "24327764",
+              "tipo": "Revisión sistemática",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "opciones",
+              "titulo": "Wrinkles - Diagnosis and treatment",
+              "autoria": "Mayo Clinic",
+              "publicacion": "Mayo Clinic",
+              "anio": 2023,
+              "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
+              "tipo": "Información sanitaria institucional; descripción general de opciones",
+              "consultado": "2026-12-20"
+            }
           ]
         },
         {
@@ -1196,49 +1534,341 @@
         },
         {
           "slug": "tension-mandibular",
-          "titulo": "Tensión mandibular: la cara del estrés",
-          "excerpt": "Apretar la mandíbula marca el rostro, duele y sobrecarga. Aprender a soltarla cambia más tu expresión que muchos sérums.",
+          "titulo": "Tensión mandibular: causas, alivio y cuándo consultar",
+          "excerpt": "Apretar los dientes, tener bruxismo y sufrir un trastorno temporomandibular son situaciones distintas. Aprende a reconocer señales y a pedir la valoración adecuada.",
           "fecha": "agosto 2026",
           "secciones": [
             {
-              "titulo": "Qué es y de dónde viene",
+              "titulo": "Qué significa sentir la mandíbula cargada",
               "parrafos": [
                 [
-                  "La tensión mandibular es la contracción sostenida de los músculos de la masticación, casi siempre ligada a estrés, concentración o ",
+                  "A veces notas cansancio al terminar una tarea, rigidez al despertar o molestias al masticar. Son descripciones de lo que sientes, no pruebas de una causa concreta. La valoración distingue el músculo de la articulación y descarta otros orígenes del dolor antes de ponerle un nombre.",
                   {
-                    "texto": "bruxismo",
+                    "cita": "tmd"
+                  }
+                ],
+                [
+                  "El bruxismo consiste en apretar, rechinar o hacer movimientos similares con los dientes y puede ocurrir despierto o durante el sueño. Cuando es intenso puede acompañarse de daño dental, dolor o fatiga mandibular. Apretar una vez al concentrarte no basta para decir qué ocurre mientras duermes.",
+                  {
+                    "cita": "bruxismo"
+                  }
+                ],
+                [
+                  "La articulación está delante de cada oído y participa en abrir y cerrar la boca. No necesitas palparla con fuerza para comprobarla. Si al explorar aparece dolor, deja de insistir: provocar una molestia repetidamente no añade información útil para una autoevaluación."
+                ],
+                [
+                  "Esta página se ocupa de causas posibles, alivio prudente y decisión de consulta. Las técnicas están en otras guías; ninguna de ellas sustituye el diagnóstico ni permite atribuir todos los síntomas a la tensión. Tener el nombre de un músculo tampoco demuestra que ese músculo sea el origen de tu dolor."
+                ]
+              ]
+            },
+            {
+              "titulo": "Causas posibles: el estrés no lo explica todo",
+              "parrafos": [
+                [
+                  "El NIDCR describe una combinación de factores biológicos, experiencias de estrés y procesamiento del dolor en los trastornos temporomandibulares. En muchos casos no hay una causa exacta identificada. Decir que todo es estrés puede retrasar una evaluación y hacerte responsable de algo que no controlas por completo.",
+                  {
+                    "cita": "tmd"
+                  }
+                ],
+                [
+                  "En el bruxismo pueden influir factores psicosociales, herencia, tabaco, alcohol, cafeína y algunos medicamentos. Si el comienzo coincide con una medicación, coméntalo con quien la indicó: no la suspendas por tu cuenta. Estos factores son motivos para preguntar en consulta, no un sistema casero para confirmar el diagnóstico.",
+                  {
+                    "cita": "bruxismo"
+                  }
+                ],
+                [
+                  "Tampoco conviene dar por hecho que necesitas cambiar la mordida. El NIDCR no respalda una relación causal simple con una mala mordida y recomienda prudencia con los tratamientos que modifican dientes o articulaciones de forma permanente. Antes de aceptar una intervención irreversible, pide que te expliquen el diagnóstico y las alternativas.",
+                  {
+                    "cita": "tmd"
+                  }
+                ],
+                [
+                  "Anota si aparece al trabajar, al despertar o después de comer, y qué actividad se vuelve difícil. Un registro breve puede ser más útil para la cita que repetir pruebas frente al espejo. No hace falta vigilar tu mandíbula todo el día ni provocar el dolor para comprobar si sigue ahí."
+                ]
+              ]
+            },
+            {
+              "titulo": "Síntomas y profesional adecuado: decide el siguiente paso",
+              "parrafos": [
+                [
+                  "El dolor, la limitación de movimiento, los chasquidos dolorosos y el cambio en cómo encajan los dientes merecen evaluación. El NIDCR diferencia estas señales de los sonidos indoloros aislados. Si un ruido es nuevo y te preocupa o viene con otra molestia, descríbelo en consulta en vez de buscar que deje de sonar a la fuerza.",
+                  {
+                    "cita": "tmd"
+                  }
+                ]
+              ],
+              "tabla": {
+                "titulo": "Guía de decisión, sin autodiagnóstico",
+                "encabezados": [
+                  "Lo que notas",
+                  "Siguiente paso",
+                  "Qué evitar"
+                ],
+                "filas": [
+                  [
+                    [
+                      "Dientes gastados, rotos o sensibles"
+                    ],
+                    [
+                      "Dentista: explorar daño y posible bruxismo"
+                    ],
+                    [
+                      "Comprar una férula solo por su nombre comercial."
+                    ]
+                  ],
+                  [
+                    [
+                      "Dolor que persiste o vuelve"
+                    ],
+                    [
+                      "Dentista o médico; derivación si procede"
+                    ],
+                    [
+                      "Atribuirlo siempre al estrés."
+                    ]
+                  ],
+                  [
+                    [
+                      "Bloqueo o apertura limitada"
+                    ],
+                    [
+                      "Valoración pronta; urgente si no puedes comer o beber"
+                    ],
+                    [
+                      "Forzar la apertura con las manos."
+                    ]
+                  ],
+                  [
+                    [
+                      "Dolor fuerte de cabeza con cambios visuales"
+                    ],
+                    [
+                      "Atención médica urgente"
+                    ],
+                    [
+                      "Tratarlo como una simple contractura."
+                    ]
+                  ],
+                  [
+                    [
+                      "Chasquido sin dolor ni limitación"
+                    ],
+                    [
+                      "Observar y comentar si te preocupa"
+                    ],
+                    [
+                      "Manipular la articulación para silenciarlo."
+                    ]
+                  ]
+                ]
+              },
+              "lista": [
+                [
+                  "Describe cuándo empezó, dónde duele y si afecta a comer, hablar o descansar."
+                ],
+                [
+                  "Lleva información sobre medicación, tratamientos previos y lo que has probado, incluso dispositivos comprados sin valoración."
+                ],
+                [
+                  "Pide que te expliquen si la sospecha afecta al músculo, a la articulación, a los dientes o requiere descartar otra causa."
+                ]
+              ]
+            },
+            {
+              "titulo": "Qué puedes probar sin forzar la articulación",
+              "parrafos": [
+                [
+                  "El NHS y el NIDCR aconsejan empezar por medidas conservadoras: reducir hábitos de apretar, evitar chicle y adaptar temporalmente la comida si masticar molesta. El calor o frío deben ir envueltos para proteger la piel y retirarse si resultan desagradables. Estas medidas pueden formar parte del autocuidado; no son una prueba de que el problema sea muscular.",
+                  {
+                    "cita": "nhs"
+                  }
+                ],
+                [
+                  "Puedes usar un recordatorio para notar si mantienes los dientes apretados durante el día y dejarlos separados al descansar. El NIDCR incluye este cambio de hábito entre las medidas para el bruxismo despierto. No te obligues a mantener una postura rígida de lengua, labios o cuello.",
+                  {
+                    "cita": "bruxismo"
+                  }
+                ],
+                [
+                  "Prueba esta pausa solo si no hay dolor ni bloqueo. Es una sugerencia de observación, sin una dosis terapéutica validada; no es un ejercicio de apertura ni una forma de tratar el bruxismo nocturno. Si ya tienes una pauta profesional, consulta cómo encaja con ella."
+                ]
+              ],
+              "pasos": [
+                [
+                  "Siéntate con la espalda apoyada y los hombros cómodos. Mira al frente y apoya las manos en los muslos; no empujes el mentón ni presiones la articulación."
+                ],
+                [
+                  "Observa durante dos respiraciones tranquilas si estás apretando. Si lo estás, deja que los dientes se separen sin abrir la boca al máximo ni moverla contra resistencia. La cifra es orientativa, no procede de un ensayo."
+                ],
+                [
+                  "Termina y vuelve a tu actividad. El error frecuente es comprobar el resultado abriendo mucho o apretando otra vez; si aparece dolor, no repitas la pausa como si necesitaras entrenar más."
+                ]
+              ]
+            },
+            {
+              "titulo": "Masaje y ejercicios: alivio posible con límites",
+              "parrafos": [
+                [
+                  "El NHS contempla masaje de los músculos dolorosos y orientación fisioterapéutica, pero eso no valida cualquier técnica de redes. Evita convertir una maniobra dolorosa en una supuesta liberación necesaria. El objetivo de un plan profesional es recuperar función y manejar síntomas, no cambiar el contorno de la cara.",
+                  {
+                    "cita": "nhs"
+                  }
+                ],
+                [
+                  "La guía sobre ",
+                  {
+                    "texto": "masaje para bruxismo",
                     "href": "/diario/masajes-faciales/masaje-para-bruxismo/"
                   },
-                  " (apretar o rechinar los dientes, a menudo dormido). Con el tiempo puede dar dolor al despertar, dolores de cabeza tensionales, desgaste dental y una línea de mandíbula más ancha por hipertrofia del músculo masetero."
+                  " es una lectura complementaria, no una autorización para seguir una maniobra si duele. Con dolor activo, bloqueo o diagnóstico pendiente, pide primero una pauta individual. No uses nudillos fuertes ni intentes recolocar la mandíbula."
+                ],
+                [
+                  "Los ",
+                  {
+                    "texto": "ejercicios generales de mandíbula",
+                    "href": "/diario/ejercicios-faciales/mandibula/"
+                  },
+                  " y los ",
+                  {
+                    "texto": "movimientos de cuello y sus precauciones",
+                    "href": "/diario/ejercicios-faciales/cuello/"
+                  },
+                  " pertenecen al contenido de técnica. No los acumules buscando una cura más rápida. Si quieres practicar otra disciplina, revisa antes las ",
+                  {
+                    "texto": "contraindicaciones del yoga facial",
+                    "href": "/diario/yoga-facial/contraindicaciones-yoga-facial/"
+                  },
+                  "."
+                ],
+                [
+                  "La pauta debe permitirte reconocer qué hacer, qué sensación es aceptable y cuándo parar. Si alguien afirma que el dolor es imprescindible o que debes vencer un bloqueo, esa indicación necesita una valoración clínica. No compares tu apertura con la de otra persona ni midas el éxito por cuánto puedes estirar."
                 ]
               ]
             },
             {
-              "titulo": "Señales de que aprietas sin saberlo",
-              "contenido": "Despertar con la mandíbula cansada, dolor de cabeza en las sienes, dientes sensibles sin caries, chasquidos al abrir la boca y dificultad para mantener los labios juntos con los dientes separados son señales típicas. Un test rápido: a lo largo del día, comprueba cuántas veces tienes los dientes en contacto. Deberían tocarse solo al comer o hablar."
-            },
-            {
-              "titulo": "Qué puedes hacer en casa",
+              "titulo": "Qué respalda la evidencia y qué no demuestra una férula",
               "parrafos": [
                 [
-                  "El masaje del masetero con los nudillos, desde el pómulo hacia la mandíbula, dos minutos por lado, alivia la tensión acumulada. Los estiramientos suaves de apertura y la postura consciente 'labios juntos, dientes separados, lengua en el paladar' reeducan el hábito. El calor local antes de dormir ayuda a soltar. Y gestionar la causa —estrés, pantallas, ",
+                  "Para dolor crónico por trastornos temporomandibulares, la guía GRADE favorece intervenciones como ejercicio supervisado, movilización por terapeutas y terapia cognitivo-conductual. Se refiere a pacientes con ese diagnóstico y ese contexto de duración. No permite prometer que un automasaje o una rutina estética reproduzcan sus resultados.",
                   {
-                    "texto": "cafeína",
-                    "href": "/ingredientes/cafeina/"
-                  },
-                  " tardía— es lo que evita que vuelva."
+                    "cita": "guia"
+                  }
+                ],
+                [
+                  "Una férula puede proteger los dientes frente al daño del bruxismo, según el NIDCR. Esa finalidad no equivale a demostrar que cure todos los dolores temporomandibulares. Pregunta qué objetivo tiene el dispositivo propuesto, cómo se comprobará si ayuda y qué hacer si aparecen molestias.",
+                  {
+                    "cita": "bruxismo"
+                  }
+                ],
+                [
+                  "El NIDCR señala que la evidencia de las férulas para mejorar dolor por trastornos temporomandibulares es limitada y aconseja detener su uso y consultar si provocan dolor. La elección debe ser individual; una opción reversible tampoco está libre de problemas. Evita modificar el ajuste de un dispositivo por tu cuenta.",
+                  {
+                    "cita": "tmd"
+                  }
+                ],
+                [
+                  "No hay una única intervención que se desprenda de notar tensión. Distingue protección dental, recuperación de movimiento, manejo del dolor y apoyo para hábitos: son objetivos diferentes. Un plan claro identifica cuál se está tratando y cuándo se revisará, sin prometer eliminar el problema para siempre."
                 ]
               ]
             },
             {
-              "titulo": "Cuándo consultar",
-              "contenido": "Si hay dolor persistente, limitación para abrir la boca, chasquidos dolorosos o desgaste dental visible, la valoración corresponde al dentista o al especialista en articulación temporomandibular. Las férulas de descarga nocturnas y la fisioterapia tienen buena evidencia en bruxismo. El autocuidado alivia, pero el bruxismo establecido necesita manejo profesional."
+              "titulo": "Cuándo parar y buscar atención sin esperar",
+              "parrafos": [
+                [
+                  "Interrumpe masajes y ejercicios si aparece dolor creciente, bloqueo o dificultad para abrir. Busca atención urgente si no puedes comer o beber, o si se acompaña de dolor fuerte de cabeza y alteraciones visuales. Son situaciones que el NHS recoge como motivos de evaluación urgente, no señales para aumentar el trabajo muscular.",
+                  {
+                    "cita": "nhs"
+                  }
+                ],
+                [
+                  "Si las molestias persisten, se repiten o limitan tu actividad, organiza una consulta aunque un masaje te alivie un rato. La mejoría momentánea no identifica la causa. Lleva tu registro y explica también lo que empeora el síntoma: esa información ayuda a decidir el siguiente paso."
+                ],
+                [
+                  "Mientras esperas la valoración, no te exijas una rutina estética ni intentes cambiar la forma de tu mandíbula. Es razonable pausar ejercicios faciales y pedir una explicación que puedas seguir sin miedo. El cuidado de la cara incluye saber cuándo dejar de manipularla."
+                ]
+              ]
             }
           ],
           "relacionados": [
             "/diario/masajes-faciales/masaje-para-bruxismo/",
             "/diario/ejercicios-faciales/cuello/",
             "/diario/ejercicios-faciales/mandibula/"
+          ],
+          "tituloSEO": "Tensión mandibular: causas, alivio y cuándo consultar",
+          "descripcionSEO": "Distingue tensión mandibular, bruxismo y problemas de ATM. Conoce cuidados prudentes, límites del masaje y señales para consultar al dentista.",
+          "respuestaInicial": [
+            "La tensión mandibular puede acompañar al hábito de apretar los dientes, al bruxismo o a un trastorno temporomandibular, pero sentirla no confirma ninguno. Empieza por reducir la sobrecarga y observar cuándo aparece. Si hay dolor que persiste, bloqueo o dificultad para comer o abrir la boca, necesitas valoración; no intentes resolverlo aumentando la fuerza del masaje.",
+            {
+              "cita": "tmd"
+            }
+          ],
+          "datos": [
+            {
+              "valor": "ATM y trastorno no son sinónimos",
+              "texto": [
+                "La ATM es la articulación. Los trastornos temporomandibulares afectan articulaciones, músculos u otras estructuras relacionadas; no se diagnostican solo por notar tensión."
+              ],
+              "fuente": "tmd"
+            },
+            {
+              "valor": "Dolor de al menos 3 meses",
+              "texto": [
+                "La guía clínica de BMJ de 2023 se refiere a dolor crónico por trastornos temporomandibulares, comparando intervenciones con placebo o procedimientos simulados. Sus recomendaciones no deben trasladarse sin más al dolor agudo ni al bruxismo sin dolor."
+              ],
+              "fuente": "guia"
+            },
+            {
+              "valor": "Sonido sin dolor",
+              "texto": [
+                "El NIDCR considera frecuentes los chasquidos sin dolor y señala que por sí solos no requieren tratamiento. El bloqueo o la pérdida de movimiento cambian la decisión."
+              ],
+              "fuente": "tmd"
+            }
+          ],
+          "actualizado": "2026-12-20",
+          "fuentes": [
+            {
+              "id": "tmd",
+              "titulo": "TMD (Temporomandibular Disorders)",
+              "autoria": "National Institute of Dental and Craniofacial Research (NIDCR)",
+              "publicacion": "NIH / NIDCR",
+              "anio": 2026,
+              "url": "https://www.nidcr.nih.gov/health-info/tmd",
+              "tipo": "Información sanitaria institucional",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "bruxismo",
+              "titulo": "Bruxism",
+              "autoria": "National Institute of Dental and Craniofacial Research (NIDCR)",
+              "publicacion": "NIH / NIDCR",
+              "anio": 2025,
+              "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+              "tipo": "Información sanitaria institucional",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "guia",
+              "titulo": "Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline.",
+              "autoria": "Busse JW; Casassus R; Carrasco-Labra A; Durham J; Mock D; Zakrzewska JM; Palmer C; Samer CF; Coen M; Guevremont B; Hoppe T; Guyatt GH; Crandon HN; Yao L; Sadeghirad B; Vandvik PO; Siemieniuk RAC; Lytvyn L; Hunskaar BS; Agoritsas T",
+              "publicacion": "BMJ (Clinical research ed.)",
+              "anio": 2023,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+              "doi": "10.1136/bmj-2023-076227",
+              "pmid": "38101929",
+              "tipo": "Guía clínica GRADE para dolor crónico por trastornos temporomandibulares",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "nhs",
+              "titulo": "Temporomandibular disorder (TMD)",
+              "autoria": "National Health Service (NHS)",
+              "publicacion": "NHS",
+              "anio": 2023,
+              "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+              "tipo": "Información sanitaria institucional; señales de consulta urgente",
+              "consultado": "2026-12-20"
+            }
           ]
         }
       ]

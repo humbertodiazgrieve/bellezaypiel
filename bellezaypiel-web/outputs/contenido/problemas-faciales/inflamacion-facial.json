@@ -1,0 +1,323 @@
+{
+  "slug": "inflamacion-facial",
+  "titulo": "Inflamación facial: causas y señales de urgencia",
+  "excerpt": "La hinchazón súbita, dolorosa o acompañada de fiebre requiere un enfoque médico. Respiración y deglución determinan la urgencia.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Cuándo la hinchazón facial es una urgencia",
+      "parrafos": [
+        [
+          "La hinchazón de labios, lengua, boca o garganta de inicio brusco puede comprometer la vía aérea. La dificultad para respirar, tragar o hablar, la sensación de garganta cerrada, el mareo intenso o el desmayo justifican pedir asistencia inmediata. No conduzcas si estás empeorando y no esperes a que aparezca una erupción.",
+          {
+            "cita": "nhs-angio"
+          }
+        ],
+        [
+          "El angioedema puede tener mecanismos distintos, incluidos algunos que no producen urticaria. La ausencia de picor no descarta gravedad. Si ya tienes un plan de emergencia prescrito para episodios conocidos, síguelo mientras solicitas ayuda; una primera crisis no debe tratarse por ensayo y error en casa.",
+          {
+            "cita": "pm24730413"
+          }
+        ]
+      ],
+      "lista": [
+        [
+          "Solicita ayuda urgente ante síntomas de boca, garganta o respiración. Comunica cuándo empezó y si progresa."
+        ],
+        [
+          "Busca valoración rápida si hay fiebre, piel roja o caliente, dolor importante o hinchazón súbita e intensa.",
+          {
+            "cita": "med-edema"
+          }
+        ],
+        [
+          "Si además hay dolor dental, gran hinchazón dentro de la boca o dificultad para abrirla, necesita atención odontológica urgente; con afectación ocular o respiratoria, acude a urgencias.",
+          {
+            "cita": "nhs-dental"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Causas de inflamación facial",
+      "parrafos": [
+        [
+          "La inflamación facial tiene causas que requieren tratamientos diferentes. La localización y los síntomas orientan la evaluación, pero ninguna fila de una tabla confirma por sí sola el diagnóstico. MedlinePlus incluye alergias, reacciones a fármacos, infecciones, sinusitis, traumatismos y abscesos dentales.",
+          {
+            "cita": "med-edema"
+          }
+        ]
+      ],
+      "tabla": {
+        "encabezados": [
+          "Causa",
+          "Pistas",
+          "Qué hacer"
+        ],
+        "filas": [
+          [
+            [
+              "Alergia"
+            ],
+            [
+              "Hinchazón brusca, a veces ronchas."
+            ],
+            [
+              "Urgencias si afecta labios, lengua o garganta."
+            ]
+          ],
+          [
+            [
+              "Infección"
+            ],
+            [
+              "Calor, dolor, rojez o fiebre."
+            ],
+            [
+              "Valoración médica rápida."
+            ]
+          ],
+          [
+            [
+              "Dental"
+            ],
+            [
+              "Dolor de muela o encía, mal sabor."
+            ],
+            [
+              "Odontología urgente."
+            ]
+          ],
+          [
+            [
+              "Sinusitis"
+            ],
+            [
+              "Hinchazón con molestias nasales o faciales."
+            ],
+            [
+              "Consulta según intensidad y evolución."
+            ]
+          ],
+          [
+            [
+              "Golpe"
+            ],
+            [
+              "Relación con traumatismo o quemadura."
+            ],
+            [
+              "Valorar lesión; no presionar."
+            ]
+          ],
+          [
+            [
+              "Fármacos"
+            ],
+            [
+              "Inicio o recurrencia durante un tratamiento."
+            ],
+            [
+              "Revisar medicación con el equipo médico."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Cómo distinguir inflamación de hinchazón al despertar",
+      "parrafos": [
+        [
+          "La hinchazón facial al despertar y la inflamación dolorosa no se manejan igual. Un patrón leve que fluctúa puede permitir revisar hábitos, pero una evolución nueva, persistente o progresiva exige consulta. Para la cara hinchada sin señales de alarma, las pautas de ",
+          {
+            "texto": "hinchazón matinal",
+            "href": "/diario/problemas-faciales/rostro-hinchado/"
+          },
+          " tratan el autocuidado."
+        ],
+        [
+          "Las ",
+          {
+            "texto": "bolsas bajo los ojos",
+            "href": "/diario/problemas-faciales/bolsas-en-los-ojos/"
+          },
+          " pueden incluir líquido o cambios estructurales. Si un párpado se hincha bruscamente o aparece dolor, deja de considerarlo solo una bolsa estética. Importa informar de visión alterada, fiebre o extensión de la hinchazón, especialmente si existe una infección dental.",
+          {
+            "cita": "nhs-dental"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Por qué importan los medicamentos",
+      "parrafos": [
+        [
+          "Los medicamentos pueden causar hinchazón facial incluso mediante mecanismos no alérgicos. El consenso diferencia angioedema mediado por histamina y por bradicinina; algunos antihipertensivos, los inhibidores de la ECA, están relacionados con este último. Un antihistamínico no resuelve todos los mecanismos.",
+          {
+            "cita": "pm24730413"
+          }
+        ],
+        [
+          "Lleva la lista completa de fármacos, suplementos y tratamientos recientes, aunque un medicamento te acompañe desde hace tiempo. El consenso describe episodios asociados a inhibidores de la ECA después de más de un año de uso. Si se sospecha una reacción, el equipo médico decide la retirada y sustitución; no ajustes varias medicinas por tu cuenta.",
+          {
+            "cita": "pm24730413"
+          }
+        ],
+        [
+          "El estudio multicéntrico de urgencias observó ingreso en UCI en parte de los casos asociados a esos fármacos. Al tratarse de historias clínicas de pacientes que ya habían acudido a urgencias, sus cifras no describen a toda la población ni permiten predecir tu evolución.",
+          {
+            "cita": "pm18450117"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué puedes hacer mientras recibes valoración",
+      "parrafos": [
+        [
+          "El cuidado inicial de una hinchazón facial depende de la causa y no debe retrasar la consulta. Tras una lesión leve, MedlinePlus contempla compresas frescas y elevar la cabeza; esas medidas no tratan una infección ni protegen una vía aérea comprometida.",
+          {
+            "cita": "med-edema"
+          }
+        ],
+        [
+          "Si la irritación apareció tras un cosmético, deja de aplicarlo y conserva el envase o una foto de su composición para la consulta. Una ",
+          {
+            "texto": "rutina facial básica",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " ayuda a identificar lo imprescindible, pero no añadas nuevos activos sobre la zona hinchada. Anota qué cambió antes del episodio y si ocurrió otra vez."
+        ],
+        [
+          "No hagas presión intensa, raspado ni drenaje sobre una zona caliente o dolorosa. Revisa las ",
+          {
+            "texto": "contraindicaciones del yoga facial",
+            "href": "/diario/yoga-facial/contraindicaciones-yoga-facial/"
+          },
+          " antes de retomar una práctica; la inflamación sin diagnóstico merece pausa, no más fuerza."
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué llevar a la consulta y cómo seguir la evolución",
+      "parrafos": [
+        [
+          "La consulta por inflamación facial necesita una cronología y los síntomas que la acompañan. Indica cuándo empezó, qué lado afecta, si duele y qué la empeora; añade contactos con posibles alérgenos, procedimientos, lesiones y medicamentos. Es la información que MedlinePlus propone para orientar la evaluación.",
+          {
+            "cita": "med-edema"
+          }
+        ],
+        [
+          "Guarda fotografías comparables si no retrasan la atención. Señala si hubo episodios previos y qué tratamiento recibió cada uno, sin asumir que esta vez tiene la misma causa. Tras una valoración, pide instrucciones concretas sobre empeoramiento y seguimiento; vuelve a consultar si progresa o reaparece.",
+          {
+            "cita": "nhs-angio"
+          }
+        ],
+        [
+          "La ",
+          {
+            "texto": "barrera cutánea irritada",
+            "href": "/diario/cuidado-facial/barrera-cutanea/"
+          },
+          " puede explicar ardor o descamación por productos, pero no permite atribuir toda hinchazón a cosmética. Si persiste el problema, la prioridad es revisar el diagnóstico y no encadenar remedios domésticos."
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/problemas-faciales/rostro-hinchado/",
+    "/diario/masajes-faciales/masaje-facial-drenante/",
+    "/diario/problemas-faciales/bolsas-en-los-ojos/"
+  ],
+  "tituloSEO": "Inflamación facial: causas y señales de urgencia",
+  "descripcionSEO": "Conoce las causas de hinchazón facial, las alertas de alergia, infección o problema dental y qué información llevar a una consulta médica.",
+  "respuestaInicial": [
+    "La inflamación facial puede deberse a alergia, infección, problemas dentales, golpes o medicamentos. Si se hinchan de repente labios, lengua o garganta, cuesta respirar o tragar, busca atención de urgencia de inmediato. Una cara hinchada con fiebre, dolor o enrojecimiento también necesita valoración; el masaje y el frío no sustituyen identificar la causa.",
+    {
+      "cita": "nhs-angio"
+    },
+    {
+      "cita": "med-edema"
+    }
+  ],
+  "datos": [
+    {
+      "valor": "30 % de los angioedemas atendidos",
+      "texto": [
+        "Una revisión de historias clínicas en 5 servicios de urgencias identificó 220 casos asociados a inhibidores de la ECA: representaban el 30 % de sus angioedemas. No es la prevalencia entre quienes toman esos fármacos ni entre personas con cara hinchada."
+      ],
+      "fuente": "pm18450117"
+    },
+    {
+      "valor": "11 % ingresó en cuidados intensivos",
+      "texto": [
+        "En esos 220 casos de angioedema asociado a inhibidores de la ECA, el 11 % precisó UCI. Es una muestra de urgencias de 2008; ilustra gravedad posible, no permite estimar el riesgo de tu hinchazón."
+      ],
+      "fuente": "pm18450117"
+    },
+    {
+      "valor": "24–48 horas no son un plazo de espera",
+      "texto": [
+        "El consenso clínico describe esa duración típica del angioedema mediado por histamina; otras formas pueden durar más. Si hay señales respiratorias, el criterio es la urgencia inmediata, aunque el episodio acabe de empezar."
+      ],
+      "fuente": "pm24730413"
+    }
+  ],
+  "actualizado": "2026-12-20",
+  "fuentes": [
+    {
+      "id": "med-edema",
+      "titulo": "Facial swelling",
+      "url": "https://medlineplus.gov/ency/article/003105.htm",
+      "autoria": "MedlinePlus",
+      "publicacion": "MedlinePlus",
+      "anio": 2025,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "nhs-angio",
+      "titulo": "Angioedema",
+      "url": "https://www.nhs.uk/conditions/angioedema/",
+      "autoria": "NHS",
+      "publicacion": "NHS",
+      "anio": 2026,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "nhs-dental",
+      "titulo": "Dental abscess",
+      "url": "https://www.nhs.uk/conditions/dental-abscess/",
+      "autoria": "NHS",
+      "publicacion": "NHS",
+      "anio": 2026,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "pm24730413",
+      "titulo": "A consensus parameter for the evaluation and management of angioedema in the emergency department.",
+      "autoria": "Moellman JJ; Bernstein JA; Lindsell C; Banerji A; Busse PJ; Camargo CA; Collins SP; Craig TJ; Lumry WR; Nowak R; Pines JM; Raja AS; Riedl M; Ward MJ; Zuraw BL; Diercks D; Hiestand B; Campbell RL; Schneider S; Sinert R; ; ",
+      "publicacion": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "anio": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24730413/",
+      "pmid": "24730413",
+      "doi": "10.1111/acem.12341",
+      "tipo": "Guía clínica",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "pm18450117",
+      "titulo": "Multicenter study of patients with angiotensin-converting enzyme inhibitor-induced angioedema who present to the emergency department.",
+      "autoria": "Banerji A; Clark S; Blanda M; LoVecchio F; Snyder B; Camargo CA",
+      "publicacion": "Annals of allergy, asthma &amp; immunology : official publication of the American College of Allergy, Asthma, &amp; Immunology",
+      "anio": 2008,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18450117/",
+      "pmid": "18450117",
+      "doi": "10.1016/S1081-1206(10)60594-7",
+      "tipo": "Estudio observacional",
+      "consultado": "2026-12-20"
+    }
+  ]
+}

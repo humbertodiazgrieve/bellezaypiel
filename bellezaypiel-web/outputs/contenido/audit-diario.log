@@ -1,0 +1,200 @@
+
+> bellezaypiel-web@0.0.1 audit:diario
+> node scripts/auditar-contenido-diario.mjs
+
+{
+  "alcance": {
+    "estrictos": 4,
+    "legadoSinEditar": 66
+  },
+  "resumen": [
+    {
+      "articulo": "yoga-facial/beneficios-yoga-facial",
+      "palabras": 946,
+      "rango": [
+        800,
+        1200
+      ],
+      "fuentes": 3,
+      "enlaces": 6,
+      "destinos": 6,
+      "recibidos": 2,
+      "tituloSEO": 49,
+      "descripcionSEO": 143
+    },
+    {
+      "articulo": "ejercicios-faciales/frente",
+      "palabras": 1040,
+      "rango": [
+        800,
+        1200
+      ],
+      "fuentes": 4,
+      "enlaces": 7,
+      "destinos": 7,
+      "recibidos": 2,
+      "tituloSEO": 49,
+      "descripcionSEO": 138
+    },
+    {
+      "articulo": "problemas-faciales/arrugas",
+      "palabras": 1589,
+      "rango": [
+        1400,
+        1800
+      ],
+      "fuentes": 5,
+      "enlaces": 5,
+      "destinos": 5,
+      "recibidos": 2,
+      "tituloSEO": 47,
+      "descripcionSEO": 139
+    },
+    {
+      "articulo": "problemas-faciales/tension-mandibular",
+      "palabras": 1595,
+      "rango": [
+        1400,
+        1800
+      ],
+      "fuentes": 4,
+      "enlaces": 4,
+      "destinos": 4,
+      "recibidos": 4,
+      "tituloSEO": 53,
+      "descripcionSEO": 142
+    }
+  ],
+  "online": [
+    {
+      "id": "alam",
+      "pmid": "29299598",
+      "doi": "10.1001/jamadermatol.2017.5142",
+      "comprobacion": "Metadatos y señales de retractación comprobados en línea"
+    },
+    {
+      "id": "yoga2025",
+      "pmid": "40428798",
+      "doi": "10.3390/medicina61050840",
+      "comprobacion": "Metadatos y señales de retractación comprobados en línea"
+    },
+    {
+      "id": "revision",
+      "pmid": "24327764",
+      "doi": "10.1177/1090820X13514583",
+      "varianteTitulo": {
+        "pubmed": "The effectiveness of facial exercises for facial rejuvenation: a systematic review.",
+        "crossref": "The Effectiveness of Facial Exercises for Facial Rejuvenation",
+        "motivo": "Crossref omite «a systematic review»; título íntegro comprobado en PubMed"
+      },
+      "comprobacion": "Metadatos y señales de retractación comprobados en línea"
+    },
+    {
+      "id": "mayo",
+      "comprobacion": "Fuente institucional leída durante la redacción; sin PMID/DOI"
+    },
+    {
+      "id": "solar",
+      "pmid": "23732711",
+      "doi": "10.7326/0003-4819-158-11-201306040-00002",
+      "comprobacion": "Metadatos y señales de retractación comprobados en línea"
+    },
+    {
+      "id": "tretinoina",
+      "pmid": "35620028",
+      "doi": "10.1097/JW9.0000000000000003",
+      "comprobacion": "Metadatos y señales de retractación comprobados en línea"
+    },
+    {
+      "id": "opciones",
+      "comprobacion": "Fuente institucional leída durante la redacción; sin PMID/DOI"
+    },
+    {
+      "id": "tmd",
+      "comprobacion": "Fuente institucional leída durante la redacción; sin PMID/DOI"
+    },
+    {
+      "id": "bruxismo",
+      "comprobacion": "Fuente institucional leída durante la redacción; sin PMID/DOI"
+    },
+    {
+      "id": "guia",
+      "pmid": "38101929",
+      "doi": "10.1136/bmj-2023-076227",
+      "comprobacion": "Metadatos y señales de retractación comprobados en línea"
+    },
+    {
+      "id": "nhs",
+      "comprobacion": "Fuente institucional leída durante la redacción; sin PMID/DOI"
+    }
+  ],
+  "avisos": [
+    "yoga-facial/que-es-yoga-facial: legado pendiente (enviados 0, recibidos 17)",
+    "yoga-facial/yoga-facial-para-principiantes: legado pendiente (enviados 1, recibidos 0)",
+    "yoga-facial/yoga-facial-antes-y-despues: legado pendiente (enviados 1, recibidos 1)",
+    "yoga-facial/errores-comunes-yoga-facial: legado pendiente (enviados 1, recibidos 0)",
+    "yoga-facial/contraindicaciones-yoga-facial: legado pendiente (enviados 0, recibidos 3)",
+    "masajes-faciales/masaje-facial-drenante: legado pendiente (enviados 0, recibidos 0)",
+    "masajes-faciales/masaje-lifting-facial: legado pendiente (enviados 0, recibidos 0)",
+    "masajes-faciales/masaje-kobido: legado pendiente (enviados 0, recibidos 0)",
+    "masajes-faciales/masaje-para-bruxismo: legado pendiente (enviados 0, recibidos 2)",
+    "masajes-faciales/masaje-para-ojeras: legado pendiente (enviados 1, recibidos 0)",
+    "masajes-faciales/masaje-para-papada: legado pendiente (enviados 1, recibidos 1)",
+    "masajes-faciales/masaje-facial-con-aceite: legado pendiente (enviados 1, recibidos 0)",
+    "ejercicios-faciales/papada: legado pendiente (enviados 3, recibidos 0)",
+    "ejercicios-faciales/ojeras: legado pendiente (enviados 1, recibidos 0)",
+    "ejercicios-faciales/patas-de-gallo: legado pendiente (enviados 1, recibidos 0)",
+    "ejercicios-faciales/mejillas: legado pendiente (enviados 0, recibidos 0)",
+    "ejercicios-faciales/pomulos: legado pendiente (enviados 0, recibidos 0)",
+    "ejercicios-faciales/mandibula: legado pendiente (enviados 1, recibidos 1)",
+    "ejercicios-faciales/cuello: legado pendiente (enviados 0, recibidos 1)",
+    "ejercicios-faciales/labios: legado pendiente (enviados 0, recibidos 0)",
+    "cuidado-facial/tipos-de-piel: legado pendiente (enviados 2, recibidos 0)",
+    "cuidado-facial/piel-seca: legado pendiente (enviados 1, recibidos 5)",
+    "cuidado-facial/piel-grasa: legado pendiente (enviados 1, recibidos 3)",
+    "cuidado-facial/piel-mixta: legado pendiente (enviados 0, recibidos 0)",
+    "cuidado-facial/piel-sensible: legado pendiente (enviados 1, recibidos 0)",
+    "cuidado-facial/piel-madura: legado pendiente (enviados 0, recibidos 0)",
+    "cuidado-facial/barrera-cutanea: legado pendiente (enviados 0, recibidos 6)",
+    "cuidado-facial/rutina-facial-basica: legado pendiente (enviados 1, recibidos 2)",
+    "cuidado-facial/rutina-facial-de-dia: legado pendiente (enviados 0, recibidos 0)",
+    "cuidado-facial/rutina-facial-de-noche: legado pendiente (enviados 1, recibidos 2)",
+    "rutinas/rutina-yoga-facial-manana: legado pendiente (enviados 1, recibidos 0)",
+    "rutinas/rutina-yoga-facial-noche: legado pendiente (enviados 2, recibidos 0)",
+    "rutinas/rutina-yoga-facial-5-minutos: legado pendiente (enviados 1, recibidos 0)",
+    "rutinas/rutina-yoga-facial-10-minutos: legado pendiente (enviados 2, recibidos 0)",
+    "rutinas/rutina-para-principiantes: legado pendiente (enviados 1, recibidos 0)",
+    "rutinas/rutina-para-papada: legado pendiente (enviados 1, recibidos 1)",
+    "rutinas/rutina-antiarrugas: legado pendiente (enviados 1, recibidos 1)",
+    "rutinas/rutina-con-gua-sha: legado pendiente (enviados 0, recibidos 5)",
+    "rutinas/rutina-con-rodillo-facial: legado pendiente (enviados 0, recibidos 2)",
+    "rutinas/rutina-skincare-y-yoga-facial: legado pendiente (enviados 2, recibidos 0)",
+    "problemas-faciales/flacidez-facial: legado pendiente (enviados 1, recibidos 0)",
+    "problemas-faciales/lineas-de-expresion: legado pendiente (enviados 1, recibidos 2)",
+    "problemas-faciales/inflamacion-facial: legado pendiente (enviados 0, recibidos 0)",
+    "problemas-faciales/rostro-hinchado: legado pendiente (enviados 1, recibidos 0)",
+    "problemas-faciales/papada: legado pendiente (enviados 0, recibidos 4)",
+    "problemas-faciales/ojeras: legado pendiente (enviados 0, recibidos 2)",
+    "problemas-faciales/bolsas-en-los-ojos: legado pendiente (enviados 0, recibidos 0)",
+    "problemas-faciales/patas-de-gallo: legado pendiente (enviados 1, recibidos 3)",
+    "problemas-faciales/piel-opaca: legado pendiente (enviados 0, recibidos 0)",
+    "problemas-faciales/manchas-faciales: legado pendiente (enviados 1, recibidos 0)",
+    "problemas-faciales/poros-dilatados: legado pendiente (enviados 0, recibidos 0)",
+    "problemas-faciales/piel-deshidratada: legado pendiente (enviados 1, recibidos 0)",
+    "guias/yoga-facial-vs-gua-sha: legado pendiente (enviados 2, recibidos 0)",
+    "guias/gua-sha-vs-rodillo-facial: legado pendiente (enviados 2, recibidos 0)",
+    "guias/yoga-facial-vs-botox: legado pendiente (enviados 2, recibidos 1)",
+    "guias/retinol-vs-bakuchiol: legado pendiente (enviados 1, recibidos 0)",
+    "guias/vitamina-c-vs-niacinamida: legado pendiente (enviados 1, recibidos 0)",
+    "guias/acido-hialuronico-vs-colageno: legado pendiente (enviados 0, recibidos 0)",
+    "guias/serum-vs-crema: legado pendiente (enviados 2, recibidos 0)",
+    "guias/crema-hidratante-vs-crema-antiedad: legado pendiente (enviados 2, recibidos 0)",
+    "guias/lifting-facial-casero: legado pendiente (enviados 2, recibidos 0)",
+    "guias/como-rejuvenecer-el-rostro-naturalmente: legado pendiente (enviados 0, recibidos 0)",
+    "guias/mejores-productos-para-yoga-facial: legado pendiente (enviados 1, recibidos 0)",
+    "guias/mejores-ingredientes-para-flacidez-facial: legado pendiente (enviados 0, recibidos 0)",
+    "guias/mejores-ingredientes-para-arrugas: legado pendiente (enviados 0, recibidos 0)",
+    "guias/que-usar-antes-y-despues-del-yoga-facial: legado pendiente (enviados 2, recibidos 0)"
+  ],
+  "errores": []
+}

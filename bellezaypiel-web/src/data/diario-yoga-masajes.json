@@ -54,54 +54,258 @@
         },
         {
           "slug": "beneficios-yoga-facial",
-          "titulo": "Beneficios del yoga facial",
-          "excerpt": "Repasamos los beneficios que se atribuyen al yoga facial y los separamos en dos grupos: los que tienen algún respaldo y los que conviene tomar con cautela.",
+          "titulo": "Beneficios del yoga facial: qué dice la evidencia",
+          "excerpt": "Hay señales preliminares sobre apariencia y propiedades musculares, pero los estudios pequeños y sin control no demuestran un lifting ni el borrado de arrugas.",
           "fecha": "agosto 2026",
           "secciones": [
             {
-              "titulo": "Beneficios con algo de respaldo",
+              "titulo": "Primero define qué beneficio estás buscando",
               "parrafos": [
                 [
-                  "Entre los efectos más plausibles del ",
+                  "Bajo el nombre yoga facial se agrupan gestos, ejercicios y prácticas de relajación. Antes de valorar un resultado, revisa ",
                   {
-                    "texto": "yoga facial",
+                    "texto": "en qué consiste el yoga facial",
                     "href": "/diario/yoga-facial/que-es-yoga-facial/"
                   },
-                  " está la relajación de la musculatura facial. Muchas personas mantienen tensión crónica en la mandíbula, las sienes o el entrecejo, y aprender a soltar esas zonas puede aliviar molestias y suavizar la expresión de cansancio. También es razonable pensar que el masaje y el movimiento estimulan la circulación local, lo que puede traducirse en un aspecto más luminoso justo después de la práctica. Y hay un beneficio menos visible pero real: dedicar unos minutos al día a una rutina tranquila reduce el estrés, y el estrés crónico sí que se refleja en la piel."
+                  " y pregunta qué técnica concreta se está evaluando. Una intervención descrita en un estudio no valida todas las secuencias que usan la misma etiqueta."
+                ],
+                [
+                  "Separa apariencia, sensación y función. Un cambio en la puntuación de una fotografía no es una medida de colágeno, y una medición instrumental de músculo no es una respuesta sobre dolor o bienestar. Puedes disfrutar una pausa sin tener que justificarla como tratamiento antiedad."
                 ]
               ]
             },
             {
-              "titulo": "Lo que la evidencia aún no confirma",
+              "titulo": "El piloto de Northwestern: mejillas y límites del diseño",
               "parrafos": [
                 [
-                  "Las promesas de 'lifting natural', 'borrado de arrugas' o 'redefinición del óvalo facial' que circulan por redes sociales no cuentan con evidencia sólida. Los estudios disponibles son pocos, pequeños y a menudo promovidos por instructoras de la propia disciplina, lo que obliga a leerlos con escepticismo. Las arrugas profundas y la flacidez dependen sobre todo de la pérdida de ",
+                  "El trabajo de Alam y colaboradores usó fotografías valoradas por médicos cegados y describió un programa de ejercicios durante el seguimiento. Encontró cambios favorables en la plenitud de las mejillas, pero la muestra fue pequeña, solo de mujeres de mediana edad y con abandonos. La comparación fue con el punto de partida, no con personas que no practicaran.",
                   {
-                    "texto": "colágeno",
-                    "href": "/ingredientes/colageno/"
-                  },
-                  ", ",
-                  {
-                    "texto": "elastina",
-                    "href": "/ingredientes/elastina/"
-                  },
-                  " y grasa facial, procesos que ningún ejercicio muscular puede revertir. Si alguien te promete resultados comparables a un tratamiento médico-estético, desconfía."
+                    "cita": "alam"
+                  }
+                ],
+                [
+                  "Por eso una asociación observada no equivale a una prueba causal ni permite calcular qué te ocurrirá. Los abandonos también importan: el resultado de quienes terminan puede diferir del de quienes dejan el programa. No convertimos este piloto en una promesa de levantar todo el rostro."
                 ]
               ]
             },
             {
-              "titulo": "El beneficio subestimado: la conciencia facial",
-              "contenido": "Quizá el aporte más valioso del yoga facial sea aprender a notar tu propio rostro. Muchas líneas de expresión se acentúan por gestos repetidos que hacemos sin conciencia: arrugar la frente al leer, fruncir el ceño frente a la pantalla, apretar los labios. Practicar con regularidad te hace más consciente de esos patrones y te permite corregirlos en el día a día. Esa conciencia corporal no aparece en los estudios de eficacia, pero puede tener un efecto real y duradero sobre cómo se mueve tu cara."
+              "titulo": "El estudio de 2025 midió músculo, no un lifting",
+              "parrafos": [
+                [
+                  "Güzel y colaboradores aplicaron un programa presencial y domiciliario y midieron tono, rigidez y elasticidad muscular. Algunos músculos mostraron cambios en una dirección y otros en la contraria. El estudio no estableció que esos valores se traduzcan en una mejoría estética clínicamente relevante para quien practica.",
+                  {
+                    "cita": "yoga2025"
+                  }
+                ],
+                [
+                  "Sus autores reconocen la falta de control, la selección de una muestra pequeña de trabajadoras de una institución y la imposibilidad de evaluar efectos a largo plazo. Sin control, factores ajenos a la práctica pueden contribuir al cambio. Medir con un aparato aporta información, pero no elimina esos límites.",
+                  {
+                    "cita": "yoga2025"
+                  }
+                ]
+              ],
+              "tabla": {
+                "titulo": "Beneficio propuesto, evidencia y límite",
+                "encabezados": [
+                  "Beneficio",
+                  "Qué se estudió",
+                  "Qué falta demostrar"
+                ],
+                "filas": [
+                  [
+                    [
+                      "Más plenitud en mejillas"
+                    ],
+                    [
+                      "Fotografías del piloto de 2018.",
+                      {
+                        "cita": "alam"
+                      }
+                    ],
+                    [
+                      "Que el cambio se deba al programa y sea generalizable."
+                    ]
+                  ],
+                  [
+                    [
+                      "Cambios musculares"
+                    ],
+                    [
+                      "Medidas antes y después en 2025.",
+                      {
+                        "cita": "yoga2025"
+                      }
+                    ],
+                    [
+                      "Que equivalgan a una mejoría estética relevante y duradera."
+                    ]
+                  ],
+                  [
+                    [
+                      "Borrar arrugas o hacer un lifting"
+                    ],
+                    [
+                      "No queda establecido por estos trabajos"
+                    ],
+                    [
+                      "Ensayos controlados con desenlaces adecuados."
+                    ]
+                  ],
+                  [
+                    [
+                      "Bienestar durante una pausa"
+                    ],
+                    [
+                      "Una experiencia individual no prueba eficacia clínica"
+                    ],
+                    [
+                      "Estudios que midan ese objetivo de forma específica."
+                    ]
+                  ]
+                ]
+              }
             },
             {
-              "titulo": "Cómo valorar tus propios resultados",
-              "contenido": "Si decides probar el yoga facial, te recomendamos evaluar los cambios con honestidad: hazte fotos con la misma luz y expresión neutra cada cuatro semanas, y no antes. Los cambios, si llegan, son sutiles y lentos, y es fácil autoengañarse con la iluminación o el ángulo. Ten en cuenta que cualquier mejora visible probablemente se deba a una combinación de factores: mejor hidratación, menos tensión, mejor descanso. Celebra el bienestar que notes aunque el espejo no muestre transformaciones dramáticas."
+              "titulo": "Qué promesas siguen sin estar respaldadas",
+              "parrafos": [
+                [
+                  "La revisión sistemática encontró evidencia insuficiente para establecer rejuvenecimiento mediante ejercicio facial. Los pilotos posteriores aportan preguntas y resultados iniciales, pero no corrigen por sí solos la ausencia de comparaciones controladas. No hay base en estas fuentes para garantizar que se borren arrugas profundas.",
+                  {
+                    "cita": "revision"
+                  }
+                ],
+                [
+                  "Tampoco debe venderse como tratamiento del bruxismo o del dolor mandibular. Si ese es tu objetivo, la página de ",
+                  {
+                    "texto": "tensión mandibular y señales de consulta",
+                    "href": "/diario/problemas-faciales/tension-mandibular/"
+                  },
+                  " explica por qué hace falta distinguir causas. Para un objetivo cosmético, la central sobre ",
+                  {
+                    "texto": "arrugas y opciones con evidencia",
+                    "href": "/diario/problemas-faciales/arrugas/"
+                  },
+                  " sitúa la práctica en un marco más amplio."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cómo probar sin convertir la experiencia en un ensayo",
+              "parrafos": [
+                [
+                  "Elige un objetivo sencillo, como reconocer el gesto de la frente o reservar una pausa cómoda. La guía de ",
+                  {
+                    "texto": "control suave de la frente",
+                    "href": "/diario/ejercicios-faciales/frente/"
+                  },
+                  " ofrece técnica orientativa y explica cuándo detenerse. No necesitas copiar la intensidad de un estudio para decidir si disfrutas una actividad."
+                ]
+              ],
+              "pasos": [
+                [
+                  "Antes de empezar, anota qué esperas observar. Distingue comodidad, facilidad para seguir la práctica y apariencia: no son el mismo resultado."
+                ],
+                [
+                  "Si haces fotografías, conserva luz, distancia y expresión. La guía de ",
+                  {
+                    "texto": "fotos de antes y después del yoga facial",
+                    "href": "/diario/yoga-facial/yoga-facial-antes-y-despues/"
+                  },
+                  " ayuda a reconocer comparaciones engañosas."
+                ],
+                [
+                  "Registra también cambios de cosméticos y otras prácticas. Una foto mejor no identifica qué causó la diferencia ni permite atribuirla automáticamente al ejercicio."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuándo detenerte o pedir orientación",
+              "parrafos": [
+                [
+                  "Revisa las ",
+                  {
+                    "texto": "precauciones y contraindicaciones del yoga facial",
+                    "href": "/diario/yoga-facial/contraindicaciones-yoga-facial/"
+                  },
+                  " antes de practicar. Con dolor, bloqueo mandibular, heridas o un procedimiento reciente, no adaptes una rutina por ensayo y error: solicita orientación. La ausencia de grandes efectos adversos en un estudio pequeño no garantiza seguridad en todas las situaciones."
+                ],
+                [
+                  "Detén la sesión si aparece dolor o irritación y no uses fuerza para vencer resistencia o un bloqueo. Si el objetivo empieza a exigirte revisar constantemente tu imagen, puedes dejarlo. Los límites de la evidencia permiten una decisión tranquila: practicar es opcional y no hay obligación de perseguir una transformación."
+                ]
+              ]
             }
           ],
           "relacionados": [
             "/diario/yoga-facial/yoga-facial-antes-y-despues/",
             "/diario/yoga-facial/contraindicaciones-yoga-facial/",
             "/diario/yoga-facial/que-es-yoga-facial/"
+          ],
+          "tituloSEO": "Beneficios del yoga facial: qué dice la evidencia",
+          "descripcionSEO": "Lee qué midieron los estudios de yoga facial de 2018 y 2025, sus límites, los beneficios posibles y las promesas que todavía no están probadas.",
+          "respuestaInicial": [
+            "El yoga facial tiene resultados preliminares, pero no evidencia suficiente para prometer rejuvenecimiento. Un piloto observó cambios en las mejillas y otro midió propiedades de músculos faciales; ambos carecían de grupo de control. Puedes elegirlo como una práctica personal de movimiento, siempre que no confundas sentir bienestar con demostrar que reduce arrugas o sustituye un tratamiento."
+          ],
+          "datos": [
+            {
+              "valor": "16 de 27 participantes",
+              "texto": [
+                "El piloto de Northwestern publicado en 2018 analizó a quienes completaron 20 semanas; se compararon fotografías con el inicio, sin grupo de control. Encontró mejorías en plenitud de mejillas, con abandonos que limitan la interpretación."
+              ],
+              "fuente": "alam"
+            },
+            {
+              "valor": "12 mujeres durante 8 semanas",
+              "texto": [
+                "El estudio preexperimental de 2025 comparó medidas musculares antes y después mediante Myoton PRO. No incluyó grupo de control: los cambios de tono o rigidez no prueban que desaparezcan arrugas."
+              ],
+              "fuente": "yoga2025"
+            },
+            {
+              "valor": "9 informes en una revisión",
+              "texto": [
+                "La revisión sistemática de 2014 encontró estudios sin aleatorización ni control. Su conclusión fue evidencia insuficiente; por su fecha, debe leerse junto con los trabajos posteriores."
+              ],
+              "fuente": "revision"
+            }
+          ],
+          "actualizado": "2026-12-20",
+          "fuentes": [
+            {
+              "id": "alam",
+              "titulo": "Association of Facial Exercise With the Appearance of Aging.",
+              "autoria": "Alam M; Walter AJ; Geisler A; Roongpisuthipong W; Sikorski G; Tung R; Poon E",
+              "publicacion": "JAMA dermatology",
+              "anio": 2018,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+              "doi": "10.1001/jamadermatol.2017.5142",
+              "pmid": "29299598",
+              "tipo": "Piloto sin grupo de control",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "yoga2025",
+              "titulo": "Effect of Intensive Face Yoga on Facial Muscles Tonus, Stiffness, and Elasticity in Middle-Aged Women: A Pre-Experimental Clinical Trial.",
+              "autoria": "Güzel HÇ; Keçelioğlu Ş; Kurtoğlu A; Elkholi SM",
+              "publicacion": "Medicina (Kaunas, Lithuania)",
+              "anio": 2025,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/40428798/",
+              "doi": "10.3390/medicina61050840",
+              "pmid": "40428798",
+              "tipo": "Estudio preexperimental sin grupo de control",
+              "consultado": "2026-12-20"
+            },
+            {
+              "id": "revision",
+              "titulo": "The effectiveness of facial exercises for facial rejuvenation: a systematic review.",
+              "autoria": "Van Borsel J; De Vos MC; Bastiaansen K; Welvaert J; Lambert J",
+              "publicacion": "Aesthetic surgery journal",
+              "anio": 2014,
+              "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
+              "doi": "10.1177/1090820X13514583",
+              "pmid": "24327764",
+              "tipo": "Revisión sistemática",
+              "consultado": "2026-12-20"
+            }
           ]
         },
         {

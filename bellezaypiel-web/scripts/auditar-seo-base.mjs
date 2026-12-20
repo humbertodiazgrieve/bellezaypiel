@@ -127,8 +127,11 @@ for (const archivo of (await archivos(dist)).filter((f) => f.endsWith('.html')))
       const h1 = tags('h1')[0];
       const excerpt = elementos(hero, (n) => n.name === 'p')[0];
       // Los enlaces no añaden espacios a la puntuación ni cuentan sus href.
-      const textoInline = (n) => n.type === TEXT_NODE ? n.value : (n.children ?? []).map(textoInline).join('');
-      const bloques = elementos(body, (n) => ['h2', 'p', 'li', 'caption', 'th', 'td'].includes(n.name));
+      const textoInline = (n) => n.type === TEXT_NODE ? n.value : clase(n, 'article-citation') ? '' : (n.children ?? []).map(textoInline).join('');
+      const fuentesVisibles = all.find((n) => clase(n, 'article-sources'));
+      const nodosFuentes = new Set();
+      if (fuentesVisibles) walkSync(fuentesVisibles, (n) => nodosFuentes.add(n));
+      const bloques = elementos(body, (n) => !nodosFuentes.has(n) && ['h2', 'p', 'li', 'caption', 'th', 'td'].includes(n.name));
       const visibleText = [texto(h1), texto(excerpt), ...bloques.map(textoInline)].map(normalizar).join(' ');
       const tiempo = `${Math.max(1, Math.ceil(visibleText.split(/\s+/u).length / 200))} min`;
       comprobar(normalizar(texto(hero)).includes(`${tiempo} de lectura`), `Lectura no coincide con texto renderizado: ${url}`);
@@ -137,6 +140,15 @@ for (const archivo of (await archivos(dist)).filter((f) => f.endsWith('.html')))
       comprobar(article.image === meta('og:image') && article.image === new URL(tags('img')[0].attributes.src, site).href, `Article sin imagen real coincidente: ${url}`);
       for (const role of ['author', 'publisher']) comprobar(article[role]?.['@type'] === 'Organization' && article[role]?.name === 'Bellezaypiel', `Article ${role} incorrecto: ${url}`);
       comprobar(!('datePublished' in article) && !('reviewedBy' in article), `Article inventa fecha o revisión: ${url}`);
+      if (art.fuentes?.length) {
+        const urls = elementos(fuentesVisibles, (n) => n.name === 'a').map((n) => n.attributes.href);
+        comprobar(JSON.stringify(article.citation) === JSON.stringify(urls) && JSON.stringify(urls) === JSON.stringify(art.fuentes.map((f) => f.url)), `citation distinta de fuentes visibles: ${url}`);
+        for (const cita of all.filter((n) => clase(n, 'article-citation'))) {
+          const link = elementos(cita, (n) => n.name === 'a')[0];
+          const numero = normalizar(texto(link));
+          comprobar(link.attributes['aria-label'] === `Fuente ${numero}` && all.some((n) => `#${n.attributes.id}` === link.attributes.href), `Cita inaccesible o destino inexistente: ${url}`);
+        }
+      }
       comprobar(article.dateModified === art.actualizado && sitemap.get(url)?.lastmod === art.actualizado, `Fechas distintas: ${url}`);
       const actualizado = elementos(hero, (n) => n.name === 'time')[0];
       comprobar(Boolean(actualizado) === Boolean(art.actualizado) && (!actualizado || actualizado.attributes.datetime === art.actualizado), `Fecha visible distinta: ${url}`);

@@ -1,0 +1,38 @@
+[
+  {
+    "afirmacion": "Uso diario frente a discrecional, 903 adultos, 4,5 años; odds relativas 0,76, sin demostrar 24 % menos arrugas faciales.",
+    "fuente": "p23732711",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "relative odds, 0.76"
+  },
+  {
+    "afirmacion": "Crema con retinol estabilizado al 0,1 % durante ocho semanas; mejorías frente a vehículo con distribución de sujetos poco clara en el resumen.",
+    "fuente": "p19852122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19852122/",
+    "fragmento": "after eight weeks"
+  },
+  {
+    "afirmacion": "Ensayo de cincuenta mujeres, niacinamida 5 % y doce semanas frente a vehículo; cambios de líneas, tono y elasticidad.",
+    "fuente": "p16029679",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16029679/",
+    "fragmento": "twice daily for 12 weeks"
+  },
+  {
+    "afirmacion": "Nueve ensayos de retinoides cosméticos: resultados no significativos en cuatro y fallos metodológicos en cinco positivos.",
+    "fuente": "p34980969",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/",
+    "fragmento": "major methodological flaws"
+  },
+  {
+    "afirmacion": "La AAD distingue resultados modestos, precio y protección de amplio espectro SPF30 resistente al agua.",
+    "fuente": "aad-antiedad",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/selecting-anti-aging-products",
+    "fragmento": "SPF 30 (or higher)"
+  },
+  {
+    "afirmacion": "Precaución de retinoides tópicos medicinales en embarazo y planificación.",
+    "fuente": "ema-retinoides",
+    "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
+    "fragmento": "topical retinoids are contraindicated"
+  }
+]

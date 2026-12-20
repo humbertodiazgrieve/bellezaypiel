@@ -1,0 +1,23 @@
+{
+  "resumen": [
+    {
+      "articulo": "problemas-faciales/arrugas",
+      "entradas": 23
+    },
+    {
+      "articulo": "problemas-faciales/tension-mandibular",
+      "entradas": 32
+    },
+    {
+      "articulo": "yoga-facial/beneficios-yoga-facial",
+      "entradas": 14
+    },
+    {
+      "articulo": "ejercicios-faciales/frente",
+      "entradas": 12
+    }
+  ],
+  "afirmaciones": 81,
+  "metodo": "Contraste literal con espacios y entidades normalizados sobre fuentes descargadas y leídas durante esta tarea. Un fragmento sobre la localización en la mano procede del registro autorizado de estudios.json.",
+  "errores": []
+}

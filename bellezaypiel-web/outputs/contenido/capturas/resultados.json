@@ -1,0 +1,269 @@
+{
+  "resultados": [
+    {
+      "articulo": "problemas-faciales/arrugas",
+      "ancho": 360,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 5,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 318,
+          "contenido": 488,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        },
+        {
+          "ancho": 318,
+          "contenido": 488,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 5
+        }
+      ]
+    },
+    {
+      "articulo": "problemas-faciales/arrugas",
+      "ancho": 768,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 5,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 654,
+          "contenido": 654,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        },
+        {
+          "ancho": 654,
+          "contenido": 654,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 5
+        }
+      ]
+    },
+    {
+      "articulo": "problemas-faciales/arrugas",
+      "ancho": 1280,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 5,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 678,
+          "contenido": 678,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        },
+        {
+          "ancho": 678,
+          "contenido": 678,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 5
+        }
+      ]
+    },
+    {
+      "articulo": "problemas-faciales/tension-mandibular",
+      "ancho": 360,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 4,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 318,
+          "contenido": 488,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 5
+        }
+      ]
+    },
+    {
+      "articulo": "problemas-faciales/tension-mandibular",
+      "ancho": 768,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 4,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 654,
+          "contenido": 654,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 5
+        }
+      ]
+    },
+    {
+      "articulo": "problemas-faciales/tension-mandibular",
+      "ancho": 1280,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 4,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 678,
+          "contenido": 678,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 5
+        }
+      ]
+    },
+    {
+      "articulo": "yoga-facial/beneficios-yoga-facial",
+      "ancho": 360,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 3,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 318,
+          "contenido": 488,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        }
+      ]
+    },
+    {
+      "articulo": "yoga-facial/beneficios-yoga-facial",
+      "ancho": 768,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 3,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 654,
+          "contenido": 654,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        }
+      ]
+    },
+    {
+      "articulo": "yoga-facial/beneficios-yoga-facial",
+      "ancho": 1280,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 3,
+      "fuentes": 3,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 678,
+          "contenido": 678,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        }
+      ]
+    },
+    {
+      "articulo": "ejercicios-faciales/frente",
+      "ancho": 360,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 2,
+      "fuentes": 4,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 318,
+          "contenido": 488,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        }
+      ]
+    },
+    {
+      "articulo": "ejercicios-faciales/frente",
+      "ancho": 768,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 2,
+      "fuentes": 4,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 654,
+          "contenido": 654,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        }
+      ]
+    },
+    {
+      "articulo": "ejercicios-faciales/frente",
+      "ancho": 1280,
+      "estadoHTTP": 200,
+      "desbordamientoPagina": false,
+      "datos": 2,
+      "fuentes": 4,
+      "imagenCargada": true,
+      "citaNavegableConTeclado": true,
+      "tablas": [
+        {
+          "ancho": 678,
+          "contenido": 678,
+          "teclado": true,
+          "nombre": true,
+          "columnas": 3,
+          "filas": 4
+        }
+      ]
+    }
+  ],
+  "erroresJS": []
+}

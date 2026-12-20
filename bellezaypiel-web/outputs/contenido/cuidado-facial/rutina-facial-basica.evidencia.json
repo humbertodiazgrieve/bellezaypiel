@@ -1,0 +1,86 @@
+[
+  {
+    "afirmacion": "Tres funciones y posibilidad de limitar productos.",
+    "fuente": "base",
+    "fragmento": "Adopting a simple, three-step approach that includes cleansing, moisturizing, and protecting your skin",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  },
+  {
+    "afirmacion": "SPF 30, amplio espectro y resistencia al agua.",
+    "fuente": "protector",
+    "fragmento": "Choose a sunscreen that has an SPF of 30 or higher, is water resistant, and provides broad-spectrum (UVA and UVB rays) coverage.",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "Reaplicar cada dos horas en exterior y tras baño o sudor.",
+    "fuente": "protector",
+    "fragmento": "To remain protected when outdoors, reapply sunscreen every two hours, and immediately after swimming or sweating.",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "Orden hidratante, protector y maquillaje.",
+    "fuente": "protector",
+    "fragmento": "Medication first, moisturizer next, and then sunscreen. Apply makeup last.",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen"
+  },
+  {
+    "afirmacion": "Agua tibia y yemas, evitar utensilios y fricción.",
+    "fuente": "lavado",
+    "fragmento": "Wet your face with lukewarm water and use your fingertips to apply cleanser.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101"
+  },
+  {
+    "afirmacion": "Hidratación sobre piel húmeda.",
+    "fuente": "base",
+    "fragmento": "Get the most from your moisturizer by applying it to damp skin.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  },
+  {
+    "afirmacion": "Menos productos puede reducir irritación y coste.",
+    "fuente": "base",
+    "fragmento": "Limiting the number of products you use can also help",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  },
+  {
+    "afirmacion": "Caducidad y almacenamiento.",
+    "fuente": "base",
+    "fragmento": "Store your products in a clean, dry space at room temperature and away from direct sunlight.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-budget"
+  },
+  {
+    "afirmacion": "Prueba localizada siete a diez días.",
+    "fuente": "prueba",
+    "fragmento": "Apply the product to a test spot twice daily for seven to 10 days.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Retirar ante reacción y no volver a usarlo.",
+    "fuente": "prueba",
+    "fragmento": "gently wash the product off as soon as possible, and don’t use it again.",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "903 adultos menores de 55 y seguimiento 4,5 años con fotoprotección diaria o discrecional.",
+    "fuente": "ensayo-sol",
+    "fragmento": "903 adults younger than 55 years",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Duración.",
+    "fuente": "ensayo-sol",
+    "fragmento": "The daily sunscreen group showed no detectable increase in skin aging after 4.5 years.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Medición en mano según registro de estudios.json autorizado.",
+    "fuente": "ensayo-sol",
+    "fragmento": "La progresión del fotoenvejecimiento medido en el dorso de la mano fue menor con uso diario",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+  },
+  {
+    "afirmacion": "Consultar por reacción intensa o si no se identifica desencadenante.",
+    "fuente": "prueba",
+    "fragmento": "If it is difficult to pinpoint the exact ingredient causing your skin to react, talk to a board-certified dermatologist",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  }
+]

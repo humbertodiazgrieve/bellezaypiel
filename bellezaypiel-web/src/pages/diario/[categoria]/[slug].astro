@@ -26,7 +26,7 @@ const relacionados = getRelacionados(art);
 const title = `${art.tituloSEO ?? art.titulo} — Bellezaypiel`;
 ---
 
-<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Diario', url: '/diario/' }, { nombre: cat.nombre, url: `/diario/${cat.slug}/` }, { nombre: art.titulo }]} title={title} description={art.descripcionSEO ?? art.excerpt} image={articleImage.src} ogType="article" article={{ titulo: art.titulo, actualizado }}>
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Diario', url: '/diario/' }, { nombre: cat.nombre, url: `/diario/${cat.slug}/` }, { nombre: art.titulo }]} title={title} description={art.descripcionSEO ?? art.excerpt} image={articleImage.src} ogType="article" article={{ titulo: art.titulo, actualizado, citation: art.fuentes?.map((f) => f.url) }}>
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header active="diario" />
 
@@ -56,13 +56,27 @@ const title = `${art.tituloSEO ?? art.titulo} — Bellezaypiel`;
 
     <div class="article-layout" style="display:grid;grid-template-columns:1fr 340px;gap:56px;padding:52px 56px 0;max-width:1280px;margin:0 auto;">
       <article style="max-width:68ch;">
-        {art.respuestaInicial && <p class="article-answer"><TextoArticulo fragmentos={art.respuestaInicial} /></p>}
-        {art.secciones.map((sec, indice) => <SeccionArticulo seccion={sec} indice={indice} />)}
+        {art.respuestaInicial && <p class="article-answer"><TextoArticulo fragmentos={art.respuestaInicial} fuentes={art.fuentes} /></p>}
+        {art.datos?.length && <section class="article-key-data">
+          <h2>Datos clave</h2>
+          <ul>{art.datos.map((dato) => <li><strong>{dato.valor}.</strong> <TextoArticulo fragmentos={dato.texto} fuentes={art.fuentes} /><TextoArticulo fragmentos={[{ cita: dato.fuente }]} fuentes={art.fuentes} /></li>)}</ul>
+        </section>}
+        {art.secciones.map((sec, indice) => <SeccionArticulo seccion={sec} indice={indice} fuentes={art.fuentes} />)}
         <div style="background:var(--color-accent2-100);border-radius:24px;padding:26px 28px;margin-top:44px;">
           <p style="font-size:14.5px;line-height:1.7;color:var(--color-accent2-800);margin:0;">
             <strong>Recuerda:</strong> {avisoArticulo}
           </p>
         </div>
+        {art.fuentes?.length && <section class="article-sources">
+          <h2>Fuentes</h2>
+          <ol>{art.fuentes.map((fuente) => <li id={`fuente-${fuente.id}`} tabindex="-1">
+            <a href={fuente.url} rel="external">{fuente.titulo}</a>
+            <p>{fuente.autoria} · {fuente.publicacion} · {fuente.anio}.</p>
+            <p>{fuente.tipo} · Consultado el <time datetime={fuente.consultado}>{formatearFecha(fuente.consultado)}</time>.</p>
+            {fuente.doi && <p>DOI: {fuente.doi}</p>}
+            {fuente.pmid && <p>PMID: {fuente.pmid}</p>}
+          </li>)}</ol>
+        </section>}
       </article>
 
       <aside style="display:flex;flex-direction:column;gap:24px;">
@@ -108,6 +122,16 @@ const title = `${art.tituloSEO ?? art.titulo} — Bellezaypiel`;
   <style>
     .article-layout > article, .article-layout > aside { min-width:0; }
     .article-answer { font-size:17px;line-height:1.8;margin:0 0 36px;color:#3a3733; }
+    .article-key-data { background:var(--color-neutral-100);border-radius:24px;padding:24px;margin-bottom:36px; }
+    .article-key-data h2,.article-sources h2 { font-family:var(--font-heading);font-size:28px;line-height:1.2;margin:0 0 16px; }
+    .article-key-data ul { list-style:disc;padding-inline-start:20px;margin:0; }
+    .article-key-data li,.article-sources li { line-height:1.75;overflow-wrap:anywhere; }
+    .article-key-data li+li,.article-sources li+li { margin-top:18px; }
+    .article-sources { margin-top:40px; }
+    .article-sources ol { list-style:decimal;padding-inline-start:24px; }
+    .article-sources p { margin:4px 0 0;font-size:14px;color:var(--color-neutral-700); }
+    .article-sources li { scroll-margin-block:24px; }
+    .article-sources li:target,.article-sources li:focus-visible { outline:2px solid var(--color-accent2-600);outline-offset:5px; }
     @media (max-width: 960px) {
       .article-newsletter { grid-template-columns:1fr !important;gap:24px !important; }
       .article-newsletter-form { width:100% !important; }

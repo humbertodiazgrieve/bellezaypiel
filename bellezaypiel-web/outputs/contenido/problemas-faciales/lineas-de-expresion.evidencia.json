@@ -1,0 +1,129 @@
+[
+  {
+    "afirmacion": "Expresiones repetidas y pérdida de flexibilidad contribuyen a marcas persistentes.",
+    "fuente": "mayo-arrugas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "As skin ages, it loses its flexibility and can no longer spring back. These grooves then become features of the face.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "botulinum toxin facial wrinkles Cochrane systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=botulinum%20toxin%20facial%20wrinkles%20Cochrane%20systematic%20review",
+          "pmids": [
+            "43032589",
+            "42574235",
+            "41612547",
+            "41508559",
+            "41501424"
+          ]
+        },
+        {
+          "consulta": "expression lines dynamic static facial anatomy review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=expression%20lines%20dynamic%20static%20facial%20anatomy%20review",
+          "pmids": [
+            "37263225"
+          ]
+        },
+        {
+          "consulta": "topical tretinoin photoaging randomized systematic review duration adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=topical%20tretinoin%20photoaging%20randomized%20systematic%20review%20duration%20adverse%20effects",
+          "pmids": []
+        },
+        {
+          "consulta": "glabellar lines botulinum toxin randomized trial duration 4 months",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=glabellar%20lines%20botulinum%20toxin%20randomized%20trial%20duration%204%20months",
+          "pmids": [
+            "38506148",
+            "35704394",
+            "34357966",
+            "33165057",
+            "31550352"
+          ]
+        },
+        {
+          "consulta": "botulinum toxin type A facial wrinkles 2021[dp]",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=botulinum%20toxin%20type%20A%20facial%20wrinkles%202021%5Bdp%5D",
+          "pmids": [
+            "35990391",
+            "34897957",
+            "34861918",
+            "34822601",
+            "34787249"
+          ]
+        },
+        {
+          "consulta": "botulinum toxin wrinkles Cochrane 2021",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=botulinum%20toxin%20wrinkles%20Cochrane%202021",
+          "pmids": [
+            "34224576",
+            "34221231",
+            "33671800",
+            "33532814",
+            "33220046"
+          ]
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC9112391",
+        "PMC8407355",
+        "PMC12658320"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "Fotoprotección de amplio espectro FPS 30, reaplicación y medidas físicas.",
+    "fuente": "mayo-arrugas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Choose a broad-spectrum sunscreen with an SPF of at least 30, even on cloudy days."
+  },
+  {
+    "afirmacion": "903 menores de 55 años; 4,5 años, uso diario frente discrecional; 24 % menor progresión.",
+    "fuente": "pm23732711",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "Skin aging from baseline to the end of the trial was 24% less in the daily sunscreen group than in the discretionary sunscreen group"
+  },
+  {
+    "afirmacion": "Siete ensayos, tratamientos de 3 a 24 meses; resultados no uniformes.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "duration of treatment ranged from 3 months up to 24 months."
+  },
+  {
+    "afirmacion": "Retinoide puede producir eritema, descamación, picor, ardor y sequedad.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "The most commonly reported adverse events after tretinoin intervention were erythema, peeling, itching, burning/stinging, and dryness."
+  },
+  {
+    "afirmacion": "65 ensayos, 14.919 personas; efecto dentro de 4 semanas y riesgo de ptosis.",
+    "fuente": "pm34224576",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34224576/",
+    "fragmento": "We included 65 RCTs, involving 14,919 randomised participants."
+  },
+  {
+    "afirmacion": "Predominio de entrecejo y escasos ensayos aislados de frente.",
+    "fuente": "pm34224576",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34224576/",
+    "fragmento": "The treated regions were glabella (43 studies), crow’s feet (seven studies), forehead (two studies)"
+  },
+  {
+    "afirmacion": "Beneficio a cuatro semanas con limitaciones de ciclos y duración.",
+    "fuente": "pm34224576",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34224576/",
+    "fragmento": "BontA treatment reduces wrinkles within four weeks of treatment, but probably increases risk of ptosis."
+  },
+  {
+    "afirmacion": "Evitar retinoides tópicos medicinales en embarazo y planificación.",
+    "fuente": "ema-retinoides",
+    "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+    "fragmento": "Topical retinoids (those applied to the skin) must also not be used during pregnancy, and by women planning to have a baby."
+  },
+  {
+    "afirmacion": "Ejercicio y masaje no tienen eficacia rejuvenecedora establecida con confianza.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "afirmacion": "La revisión incluyó once ensayos, 1.603 sujetos y 1.203 tratados; mejoría sobre placebo y efecto máximo aproximado al mes.",
+    "fuente": "p19749689",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19749689/",
+    "fragmento": "eleven RCTs involving 1,603 subjects"
+  },
+  {
+    "afirmacion": "Los ensayos del entrecejo comunicaron ptosis del párpado entre 0 y 5,4 %; no es una tasa combinada.",
+    "fuente": "p19749689",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19749689/",
+    "fragmento": "between 0-5.4%"
+  },
+  {
+    "afirmacion": "Las técnicas mecánicas tienen evidencia insuficiente y heterogénea para afirmar rejuvenecimiento.",
+    "fuente": "p41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient"
+  },
+  {
+    "afirmacion": "La AAD describe duración aproximada de tres a cuatro meses y evitar masaje tras inyección.",
+    "fuente": "aad-toxina",
+    "url": "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs",
+    "fragmento": "about 3 to 4 months"
+  },
+  {
+    "afirmacion": "La AAD advierte sobre procedimientos fuera de entornos sanitarios y debilidad muscular vecina.",
+    "fuente": "aad-toxina",
+    "url": "https://www.aad.org/public/cosmetic/wrinkles/botulinum-toxin-faqs",
+    "fragmento": "Do not rub or massage"
+  },
+  {
+    "afirmacion": "La toxina bloquea señales nerviosas; su efecto completo puede tardar días o semanas y requiere profesional.",
+    "fuente": "medline-onabot",
+    "url": "https://medlineplus.gov/druginfo/meds/a608013.html",
+    "fragmento": "it blocks the nerve signals"
+  },
+  {
+    "afirmacion": "Hay que comunicar embarazo, lactancia y antecedentes; la dificultad respiratoria o de deglución necesita atención inmediata.",
+    "fuente": "medline-onabot",
+    "url": "https://medlineplus.gov/druginfo/meds/a608013.html",
+    "fragmento": "difficulty swallowing or breathing"
+  }
+]

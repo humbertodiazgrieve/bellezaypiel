@@ -1,0 +1,51 @@
+{
+  "articulosIntactos": 66,
+  "articulosModificados": [
+    {
+      "id": "yoga-facial/beneficios-yoga-facial",
+      "antes": 428,
+      "despues": 946
+    },
+    {
+      "id": "ejercicios-faciales/frente",
+      "antes": 325,
+      "despues": 1040
+    },
+    {
+      "id": "problemas-faciales/arrugas",
+      "antes": 297,
+      "despues": 1589
+    },
+    {
+      "id": "problemas-faciales/tension-mandibular",
+      "antes": 294,
+      "despues": 1595
+    }
+  ],
+  "pruebas": [
+    {
+      "prueba": "cita sin fuente",
+      "detectada": true
+    },
+    {
+      "prueba": "dato sin fuente",
+      "detectada": true
+    },
+    {
+      "prueba": "fuente sin usar",
+      "detectada": true
+    },
+    {
+      "prueba": "SEO largo",
+      "detectada": true
+    },
+    {
+      "prueba": "fragmento de más de 40 palabras",
+      "detectada": true
+    },
+    {
+      "prueba": "textoArticulo y textoSeccion ignoran citas; getTiempoLectura incluye datos",
+      "detectada": true
+    }
+  ]
+}

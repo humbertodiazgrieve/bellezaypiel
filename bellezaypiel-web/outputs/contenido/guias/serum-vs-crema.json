@@ -1,0 +1,258 @@
+{
+  "slug": "serum-vs-crema",
+  "titulo": "Sérum vs crema: diferencias, orden y cuál necesitas",
+  "excerpt": "Sérum, crema y gel describen formatos; los ingredientes y la comodidad de la piel ayudan a decidir qué necesitas.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Diferencias entre sérum, crema y gel",
+      "parrafos": [
+        [
+          "El sérum, la crema y el gel pueden compartir activos y cumplir funciones que se solapan. El nombre del formato no demuestra concentración superior ni penetración más profunda. Para decidir por tu piel, empieza por reconocer ",
+          {
+            "texto": "tu tipo de piel y sus necesidades actuales",
+            "href": "/diario/cuidado-facial/tipos-de-piel/"
+          },
+          "."
+        ]
+      ],
+      "tabla": {
+        "titulo": "Formatos y decisiones prácticas",
+        "encabezados": [
+          "Formato",
+          "Textura habitual",
+          "Uso práctico"
+        ],
+        "filas": [
+          [
+            [
+              "Sérum"
+            ],
+            [
+              "Ligera, acuosa u oleosa según fórmula."
+            ],
+            [
+              "Añadir una función concreta si no está cubierta."
+            ]
+          ],
+          [
+            [
+              "Crema"
+            ],
+            [
+              "Más densa; suele aportar más fase grasa que un gel."
+            ],
+            [
+              "Buscar comodidad cuando predominan sequedad y tirantez. ",
+              {
+                "cita": "aad-hidratante"
+              }
+            ]
+          ],
+          [
+            [
+              "Gel"
+            ],
+            [
+              "Suele ser más ligero y acuoso."
+            ],
+            [
+              "Valorar si rechazas texturas pesadas; revisa tolerancia. ",
+              {
+                "cita": "aad-hidratante"
+              }
+            ]
+          ],
+          [
+            [
+              "Combinación"
+            ],
+            [
+              "Dos productos que pueden duplicar ingredientes."
+            ],
+            [
+              "Usarla solo si notas una necesidad que uno no cubre."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Por qué hidratar no es solo aportar agua",
+      "parrafos": [
+        [
+          "La hidratación de una fórmula depende de cómo combina humectantes, emolientes y componentes que limitan pérdida de agua. El ensayo de glicerol y petrolato separó esas funciones y mostró que los componentes pueden complementarse dentro de una crema. Sus medidas fueron de antebrazo y de corta duración, sin evaluar beneficio terapéutico prolongado. ",
+          {
+            "cita": "p31532576"
+          }
+        ],
+        [
+          "La crema con glicerina al 20 % ilustra otro límite: aumentar el agua medida no aseguró mejorar todas las medidas de barrera. Revisa ",
+          {
+            "texto": "qué significa cuidar la barrera cutánea",
+            "href": "/diario/cuidado-facial/barrera-cutanea/"
+          },
+          " si confundes una textura acuosa con reparación o una crema espesa con obstrucción inevitable. ",
+          {
+            "cita": "p18498456"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Cuándo basta una crema y cuándo añadir un sérum",
+      "parrafos": [
+        [
+          "Una crema basta si deja la piel cómoda y ya cubre el ingrediente o la función que buscas. No necesitas un sérum previo para que una hidratante funcione; tampoco existe una edad a partir de la que sea obligatorio duplicar capas. Si hay sequedad persistente, revisa además limpieza, clima y frecuencia de lavado."
+        ],
+        [
+          "Sérum más crema puede tener sentido cuando quieres un activo concreto en una textura que toleras y necesitas hidratación adicional. Gel puede encajar si buscas ligereza y no queda tirantez después. La ",
+          {
+            "texto": "comparación entre hidratante y crema antiedad",
+            "href": "/diario/guias/crema-hidratante-vs-crema-antiedad/"
+          },
+          " ayuda a detectar si dos envases repiten la misma función."
+        ]
+      ]
+    },
+    {
+      "titulo": "Orden para aplicar sérum, crema y protector",
+      "parrafos": [
+        [
+          "El orden práctico empieza por limpieza, continúa con tratamiento y termina con hidratación y protección solar de día. La AAD sitúa los tratamientos después de limpiar; una pauta médica individual o la etiqueta pueden requerir ajustes. ",
+          {
+            "cita": "aad-orden"
+          }
+        ]
+      ],
+      "pasos": [
+        [
+          "Lava suavemente y seca a toques. No frotes para que el sérum supuestamente penetre más."
+        ],
+        [
+          "Aplica el tratamiento o sérum que corresponda según sus instrucciones. Si hay una prescripción, sigue el orden indicado por tu profesional."
+        ],
+        [
+          "Añade crema o gel si lo necesitas. No se ha establecido un minuto de espera obligatorio entre todas las fórmulas; deja que la capa se asiente si aparecen bolitas."
+        ],
+        [
+          "De día, coloca la protección solar antes del maquillaje. Organiza el conjunto con la ",
+          {
+            "texto": "rutina facial de día",
+            "href": "/diario/cuidado-facial/rutina-facial-de-dia/"
+          },
+          "; no mezcles el protector con el sérum en la mano."
+        ]
+      ]
+    },
+    {
+      "titulo": "Errores al combinar productos y cuándo parar",
+      "parrafos": [
+        [
+          "La acumulación de productos aumenta las oportunidades de irritación y dificulta identificar al responsable. Introduce una novedad y prueba su tolerancia localizada antes de sumar otra; una prueba doméstica no sustituye pruebas médicas de alergia. ",
+          {
+            "cita": "aad-prueba"
+          }
+        ],
+        [
+          "Si aparece escozor persistente, hinchazón o una erupción, retira el producto nuevo y consulta si no mejora. Para elegir entre dos humectantes, revisa ",
+          {
+            "texto": "hialurónico y colágeno por vía de uso",
+            "href": "/diario/guias/acido-hialuronico-vs-colageno/"
+          },
+          "; ni el precio del sérum ni el grosor de la crema justifican ignorar la reacción de tu piel."
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/guias/crema-hidratante-vs-crema-antiedad/",
+    "/diario/cuidado-facial/piel-madura/",
+    "/diario/cuidado-facial/piel-seca/"
+  ],
+  "tituloSEO": "Sérum vs crema: diferencias y orden de aplicación",
+  "descripcionSEO": "Cuándo basta una crema, cuándo añadir un sérum y cuándo elegir gel. Compara texturas, funciones y orden de uso sin asumir que más capas funcionan mejor.",
+  "respuestaInicial": [
+    "Un sérum no es necesariamente más potente que una crema, y una crema puede aportar tanto hidratación como activos. Elige por función, textura y tolerancia: solo crema si cubre tus necesidades, sérum más crema si añade un objetivo concreto, o gel si prefieres ligereza. Habitualmente el sérum precede a la crema; las instrucciones del producto tienen prioridad."
+  ],
+  "datos": [
+    {
+      "valor": "12 horas de medición",
+      "texto": [
+        "Un ensayo cruzado en 51 personas con piel seca comparó en antebrazos una crema completa, su vehículo y versiones con glicerol o petrolato. La combinación mejoró hidratación y pérdida de agua; no comparó sérum frente a crema facial."
+      ],
+      "fuente": "p31532576"
+    },
+    {
+      "valor": "20 % de glicerina, hidratación sin igual cambio de barrera",
+      "texto": [
+        "En 17 voluntarios sanos, una crema usada diez días aumentó la hidratación instrumental frente a su vehículo. No mejoró significativamente la pérdida de agua ni la respuesta al irritante estudiado: hidratar y reparar la barrera no son sinónimos."
+      ],
+      "fuente": "p18498456"
+    },
+    {
+      "valor": "7–10 días para una prueba localizada",
+      "texto": [
+        "La AAD propone aplicar el producto en un área pequeña dos veces al día antes de extender su uso. Es una orientación para observar reacciones, no una garantía de tolerancia ni una prueba de eficacia."
+      ],
+      "fuente": "aad-prueba"
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "p31532576",
+      "titulo": "Combined effects of glycerol and petrolatum in an emollient cream: A randomized, double-blind, crossover study in healthy volunteers with dry skin.",
+      "autoria": "Vaillant L, Georgescou G, Rivollier C, Delarue A",
+      "publicacion": "Journal of cosmetic dermatology",
+      "anio": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31532576/",
+      "doi": "10.1111/jocd.13163",
+      "pmid": "31532576",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "p18498456",
+      "titulo": "The influence of a cream containing 20% glycerin and its vehicle on skin barrier properties.",
+      "autoria": "Lod&#xe9;n M, Wessman W",
+      "publicacion": "International journal of cosmetic science",
+      "anio": 2001,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18498456/",
+      "doi": "10.1046/j.1467-2494.2001.00060.x",
+      "pmid": "18498456",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "aad-prueba",
+      "titulo": "How to test skin care products",
+      "autoria": "American Academy of Dermatology",
+      "publicacion": "American Academy of Dermatology",
+      "anio": 2021,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "aad-orden",
+      "titulo": "Should I apply my skin care products in a certain order?",
+      "autoria": "American Academy of Dermatology",
+      "publicacion": "American Academy of Dermatology",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/apply-skin-care-certain-order",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "aad-hidratante",
+      "titulo": "How to pick the right moisturizer for your skin",
+      "autoria": "American Academy of Dermatology",
+      "publicacion": "American Academy of Dermatology",
+      "anio": 2026,
+      "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    }
+  ],
+  "actualizado": "2026-12-20"
+}

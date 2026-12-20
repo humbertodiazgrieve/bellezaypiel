@@ -1,0 +1,133 @@
+[
+  {
+    "afirmacion": "Hinchazón brusca de boca, lengua o garganta y problemas respiratorios requieren urgencias.",
+    "fuente": "nhs-angio",
+    "url": "https://www.nhs.uk/conditions/angioedema/",
+    "fragmento": "your lips, mouth, throat or tongue suddenly become swollen",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "facial swelling differential diagnosis systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20swelling%20differential%20diagnosis%20systematic%20review",
+          "pmids": [
+            "43113797",
+            "42627278",
+            "42608195",
+            "42169394",
+            "41436107"
+          ]
+        },
+        {
+          "consulta": "angioedema emergency department airway intervention prevalence review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=angioedema%20emergency%20department%20airway%20intervention%20prevalence%20review",
+          "pmids": [
+            "43062442",
+            "42887704",
+            "42462217",
+            "19029862",
+            "18450117"
+          ]
+        },
+        {
+          "consulta": "odontogenic infection facial swelling red flags systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=odontogenic%20infection%20facial%20swelling%20red%20flags%20systematic%20review",
+          "pmids": []
+        },
+        {
+          "consulta": "angioedema duration 24 48 hours medication ACE inhibitors review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=angioedema%20duration%2024%2048%20hours%20medication%20ACE%20inhibitors%20review",
+          "pmids": []
+        },
+        {
+          "consulta": "Evaluation and Management of Angioedema in the Emergency Department",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=Evaluation%20and%20Management%20of%20Angioedema%20in%20the%20Emergency%20Department",
+          "pmids": []
+        },
+        {
+          "consulta": "angioedema emergency department consensus parameter 2014",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=angioedema%20emergency%20department%20consensus%20parameter%202014",
+          "pmids": [
+            "24730413"
+          ]
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC4100605"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "Dificultad para tragar, mareo o desmayo son signos de alarma.",
+    "fuente": "nhs-angio",
+    "url": "https://www.nhs.uk/conditions/angioedema/",
+    "fragmento": "your throat feels tight or you’re struggling to swallow"
+  },
+  {
+    "afirmacion": "Hinchazón facial puede tener causas alérgicas, infecciosas, dentales, farmacológicas y traumáticas.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Drug reactions, including those due to aspirin, penicillin, sulfa, glucocorticoids, and others"
+  },
+  {
+    "afirmacion": "Consultar ante hinchazón intensa súbita o persistente, fiebre, sensibilidad y enrojecimiento.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Fever, tenderness, or redness, which suggests infection"
+  },
+  {
+    "afirmacion": "Absceso dental necesita tratamiento urgente; ojo hinchado o problemas de visión y apertura de boca son alarmas.",
+    "fuente": "nhs-dental",
+    "url": "https://www.nhs.uk/conditions/dental-abscess/",
+    "fragmento": "have a swollen or painful eye, or suddenly start having problems with your eyesight"
+  },
+  {
+    "afirmacion": "No todos los angioedemas llevan urticaria ni responden a antihistamínicos.",
+    "fuente": "pm24730413",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24730413/",
+    "fragmento": "bradykinin-mediated angioedema is not associated with urticaria, does not respond to antihistamines or corticosteroids"
+  },
+  {
+    "afirmacion": "24–48 horas describe evolución habitual histaminérgica, no tiempo para esperar.",
+    "fuente": "pm24730413",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24730413/",
+    "fragmento": "Histamine-mediated angioedema is often associated with urticaria and with swelling episodes that typically resolve within 24 to 48 hours."
+  },
+  {
+    "afirmacion": "Puede aparecer angioedema por IECA después de más de un año.",
+    "fuente": "pm24730413",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24730413/",
+    "fragmento": "there is still an increased rate of ACE inhibitor angioedema even in patients taking ACE therapy for longer than one year"
+  },
+  {
+    "afirmacion": "220 pacientes en cinco urgencias; 30 % de angioedemas se relacionó con IECA.",
+    "fuente": "pm18450117",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18450117/",
+    "fragmento": "We identified a total of 220 patients with ACEI-induced angioedema. The frequency of ACEI-induced angioedema among all patients with angioedema who presented to the ED was 30%"
+  },
+  {
+    "afirmacion": "11 % de esos casos ingresó en UCI.",
+    "fuente": "pm18450117",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18450117/",
+    "fragmento": "11% were admitted to the intensive care unit"
+  },
+  {
+    "afirmacion": "Compresa fresca tras lesión y elevar cabeza como medidas limitadas.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Apply cool compresses to reduce swelling from an injury. Raise the head of the bed"
+  },
+  {
+    "afirmacion": "La evaluación pregunta evolución, desencadenantes, medicamentos, procedimientos y síntomas.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "What medicines are you taking? Did you recently injure your face?"
+  },
+  {
+    "afirmacion": "Si empeora o no mejora precisa reevaluación.",
+    "fuente": "nhs-angio",
+    "url": "https://www.nhs.uk/conditions/angioedema/",
+    "fragmento": "If your symptoms do not improve or get worse, you may need to go back to hospital for further tests and treatment."
+  }
+]
