@@ -1,0 +1,127 @@
+[
+  {
+    "afirmacion": "Prevalencia mundial citada por guía BMJ: 6–9 % en adultos.",
+    "fuente": "guia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "TMD are the second most common musculoskeletal chronic pain disorder after low back pain, affecting 6-9% of adults globally.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "jaw exercise temporomandibular systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=jaw%20exercise%20temporomandibular%20systematic%20review%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": [
+            "38101929",
+            "26294683",
+            "37373852",
+            "39282765",
+            "38101924"
+          ]
+        },
+        {
+          "consulta": "masticatory training jawline randomized trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=masticatory%20training%20jawline%20randomized%20trial%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        },
+        {
+          "consulta": "mewing jaw anatomy evidence",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=mewing%20jaw%20anatomy%20evidence%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        },
+        {
+          "consulta": "jaw exercise temporomandibular adverse effects prevalence",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=jaw%20exercise%20temporomandibular%20adverse%20effects%20prevalence%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": [
+            "36155108"
+          ]
+        }
+      ],
+      "textosCompletosLeidos": [],
+      "pautas": "Repeticiones y tiempos domésticos orientativos; no son dosis de eficacia demostrada."
+    }
+  },
+  {
+    "afirmacion": "Guía aplicable a dolor crónico de al menos 3 meses y favorable a ejercicio supervisado.",
+    "fuente": "guia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "For patients living with chronic pain (≥3 months) associated with TMD"
+  },
+  {
+    "afirmacion": "La guía favorece ejercicio y estiramientos supervisados y movilización asistida.",
+    "fuente": "guia",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "supervised jaw exercise and stretching with or without manual trigger point therapy"
+  },
+  {
+    "afirmacion": "La red reunió 153 ensayos y 8.713 participantes.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "153-enrolling 8713 participants and exploring 59 interventions or combinations of interventions-were included in network meta-analyses."
+  },
+  {
+    "afirmacion": "Los efectos se compararon con placebo o simulación.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "All subsequent effects refer to comparisons with placebo or sham procedures."
+  },
+  {
+    "afirmacion": "Movilización asistida: diferencia de 36 puntos porcentuales de alivio relevante.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "therapist-assisted jaw mobilisation (RD 36% (95% CI 31 to 40))"
+  },
+  {
+    "afirmacion": "El umbral de alivio relevante fue 1 cm en escala de dolor de 10 cm.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "minimally important difference (MID) in pain relief of 1 cm on a 10 cm visual analogue scale"
+  },
+  {
+    "afirmacion": "Ejercicio supervisado: diferencia de 43 puntos porcentuales de mejora funcional.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "supervised jaw exercise and stretching (RD for achieving the MID of 5 points on the short form-36 physical component summary score: 43% (95% CI 33 to 51))"
+  },
+  {
+    "afirmacion": "La certeza para efectos adversos fue baja o muy baja.",
+    "fuente": "redtmd",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "all evidence for adverse events, was low or very low certainty."
+  },
+  {
+    "afirmacion": "El mewing no tiene respaldo científico para los beneficios prometidos.",
+    "fuente": "mewing",
+    "url": "https://aaoinfo.org/whats-trending/is-mewing-bad-for-you/",
+    "fragmento": "no current research"
+  },
+  {
+    "afirmacion": "La presión lingual inadecuada puede alterar alineación o causar dolor y problemas de habla.",
+    "fuente": "mewing",
+    "url": "https://aaoinfo.org/whats-trending/is-mewing-bad-for-you/",
+    "fragmento": "Improper tongue pressure can alter how the teeth and jaw align"
+  },
+  {
+    "afirmacion": "La evidencia estética mecánica sigue siendo insuficiente.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "Reducir hábitos de carga mandibular es una medida conservadora.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "jaw clenching, gum chewing, or nail biting"
+  },
+  {
+    "afirmacion": "Dolor, rigidez y bloqueo son señales para evaluar.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "Limited movement or locking of the jaw"
+  },
+  {
+    "afirmacion": "Los chasquidos sin dolor son frecuentes y no necesitan tratamiento por sí solos.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "do not require treatment."
+  }
+]

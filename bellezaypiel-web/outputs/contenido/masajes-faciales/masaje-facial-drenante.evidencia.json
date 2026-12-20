@@ -1,0 +1,122 @@
+[
+  {
+    "afirmacion": "Tres sesiones de drenaje profesional de 40 minutos tras extracción, en 46 pacientes.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "each patient received 40 min of MLD therapy on the day of surgery, followed by two additional sessions over the next two days"
+  },
+  {
+    "afirmacion": "El ensayo comparó ambas extracciones en un diseño de boca dividida.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "The study was designed as a split-mouth, single-blinded, and controlled randomized clinical trial."
+  },
+  {
+    "afirmacion": "Edema medio del día 3: 16,92550 frente a 26,33267; reducción relativa calculada del 35,7 %.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "MLD. T0-T1\t16,92550\t46\t1,167812"
+  },
+  {
+    "afirmacion": "Media de edema del control en el día 3 usada en el cálculo relativo.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "C. T0-T1\t26,33267\t46\t1,565622"
+  },
+  {
+    "afirmacion": "Apertura del día 3: aproximadamente 31,7 frente a 22,3 mm.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "MLDT0-T1 MMO\t31,6957\t46\t9,57977"
+  },
+  {
+    "afirmacion": "Control de apertura del día 3: aproximadamente 22,3 mm.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "ControlT0-T1 MMO\t22,3478\t46\t6,95131"
+  },
+  {
+    "afirmacion": "Dolor medio día 2: 2 con drenaje frente a 5 en control; fila completa por días 1, 2, 3 y 7.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "Mean\t5\t2\t1\t0\t7\t5\t3\t0"
+  },
+  {
+    "afirmacion": "Limitación por placebo y percepción del paciente.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "we cannot overlook the potential effects of placebo and the role of patient perception."
+  },
+  {
+    "afirmacion": "El metaanálisis ortognático no encontró reducción de edema con drenaje.",
+    "fuente": "pm36307303",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36307303/",
+    "fragmento": "the MLD and laser results were rated as high certainty of evidence (no reduction of edema)."
+  },
+  {
+    "afirmacion": "Sin linfedema puede no haber resultados relevantes.",
+    "fuente": "cleveland-drenaje",
+    "url": "https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage",
+    "fragmento": "If you don’t have lymphedema, you may not see meaningful results."
+  },
+  {
+    "afirmacion": "La secuencia del NHS es enseñada por terapeuta, no un protocolo cosmético universal.",
+    "fuente": "nhs-drenaje",
+    "url": "https://www.royaldevon.nhs.uk/media/fwhpdcwz/head-and-neck-simple-lymphatic-drainage-sld.pdf",
+    "fragmento": "Your therapist will teach you how to do SLD"
+  },
+  {
+    "afirmacion": "No masajear zonas muy dolorosas; consultar bultos nuevos.",
+    "fuente": "nhs-drenaje",
+    "url": "https://www.royaldevon.nhs.uk/media/fwhpdcwz/head-and-neck-simple-lymphatic-drainage-sld.pdf",
+    "fragmento": "Do not massage over an area that is very painful"
+  },
+  {
+    "afirmacion": "Contraindicaciones incluyen trombos, infección, cardiopatía e insuficiencia renal.",
+    "fuente": "cleveland-drenaje",
+    "url": "https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage",
+    "fragmento": "Blood clots.\nCellulitis.\nDeep vein thrombosis.\nFever.\nHeart disease.\nInfection.\nKidney failure.\nStroke."
+  },
+  {
+    "afirmacion": "No aplicar directamente sobre tejido tumoral o dañado por radioterapia.",
+    "fuente": "cleveland-drenaje",
+    "url": "https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage",
+    "fragmento": "Healthcare providers won’t do lymph drainage massage directly over cancerous tissue or skin that’s damaged from radiation therapy."
+  },
+  {
+    "afirmacion": "El ensayo incluyó cuarenta y seis personas de dieciocho a veintiséis años.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "The present study was conducted on a total of 46 patients, aged between 18 and 26 years"
+  },
+  {
+    "afirmacion": "El ensayo fue registrado retrospectivamente.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "The trial was registered retrospectively on ClinicalTrials.gov"
+  },
+  {
+    "afirmacion": "Se empezó por región supraclavicular y el tratamiento lo hizo fisioterapia.",
+    "fuente": "pm40140780",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40140780/",
+    "fragmento": "MLD therapy was administered in the afternoon of the same day by a professional physiotherapist"
+  },
+  {
+    "afirmacion": "El folleto NHS usa contacto lento y suave, sin aceite obligatorio.",
+    "fuente": "nhs-drenaje",
+    "url": "https://www.royaldevon.nhs.uk/media/fwhpdcwz/head-and-neck-simple-lymphatic-drainage-sld.pdf",
+    "fragmento": "Creams and oils are not needed."
+  },
+  {
+    "afirmacion": "La secuencia del NHS desciende por lateral del cuello y no supone compresión profunda.",
+    "fuente": "nhs-drenaje",
+    "url": "https://www.royaldevon.nhs.uk/media/fwhpdcwz/head-and-neck-simple-lymphatic-drainage-sld.pdf",
+    "fragmento": "Gently stroke the skin down towards your collarbones and release"
+  },
+  {
+    "afirmacion": "Fiebre, cardiopatía, infección y trombosis son razones para evitar drenaje en la fuente clínica.",
+    "fuente": "cleveland-drenaje",
+    "url": "https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage",
+    "fragmento": "Blood clots.\nCellulitis.\nDeep vein thrombosis.\nFever.\nHeart disease.\nInfection.\nKidney failure.\nStroke."
+  }
+]

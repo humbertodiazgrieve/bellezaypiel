@@ -1,0 +1,120 @@
+[
+  {
+    "afirmacion": "El piloto analizó 16 de las 27 mujeres inscritas; no tuvo control.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Sixteen received the full 20-week intervention (11 dropped out)",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "facial rejuvenation exercise systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=facial%20rejuvenation%20exercise%20systematic%20review%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": [
+            "38921635",
+            "24327764",
+            "41322034"
+          ]
+        },
+        {
+          "consulta": "facial exercise cheek fullness trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=facial%20exercise%20cheek%20fullness%20trial%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        },
+        {
+          "consulta": "cheek aging anatomy muscle facial exercise",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=cheek%20aging%20anatomy%20muscle%20facial%20exercise%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        },
+        {
+          "consulta": "facial exercise cheek adverse effects duration",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=facial%20exercise%20cheek%20adverse%20effects%20duration%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC5885810",
+        "PMC12658320"
+      ],
+      "pautas": "Repeticiones y tiempos domésticos orientativos; no son dosis de eficacia demostrada."
+    }
+  },
+  {
+    "afirmacion": "El piloto utilizó 30 minutos diarios al principio y días alternos después, durante 20 semanas.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "daily 30-minute exercises for 8 weeks at home."
+  },
+  {
+    "afirmacion": "La escala fotográfica del piloto iba de 0 a 4; una puntuación menor era mejor.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "0 being the best outcome and 4 being the worst outcome."
+  },
+  {
+    "afirmacion": "La evidencia de técnicas mecánicas es heterogénea y no permite asegurar eficacia estética.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "Mejilla superior: media 1,8 a 1,1, cambio favorable de 0,7 puntos.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Upper cheek fullness 1.8 (0.7) 1.9 (0.9) 1.1 (0.6) .003"
+  },
+  {
+    "afirmacion": "Mejilla inferior: media 1,6 a 0,9, cambio favorable de 0,7 puntos.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Lower cheek fullness 1.6 (0.9) 1.3 (0.7) 0.9 (0.7) .003"
+  },
+  {
+    "afirmacion": "Edad percibida media: 50,8 a 48,1, diferencia aritmética de 2,7 años.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "50.8 [4.8] y vs 48.1 [5.5] y"
+  },
+  {
+    "afirmacion": "Se instruyó en 32 ejercicios y las fotografías se valoraron de forma cegada.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "rated by 2 blinded physicians"
+  },
+  {
+    "afirmacion": "Un autor fundó el método utilizado.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Mr Sikorski is the founder of Happy Face Yoga"
+  },
+  {
+    "afirmacion": "Dolor, rigidez y bloqueo mandibular requieren atención; los ruidos sin dolor son comunes.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "Limited movement or locking of the jaw"
+  },
+  {
+    "afirmacion": "Un chasquido aislado indoloro no exige tratamiento por sí mismo.",
+    "fuente": "tmd",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "do not require treatment."
+  },
+  {
+    "afirmacion": "El piloto no tuvo grupo de control.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "there was no control group in the study."
+  },
+  {
+    "afirmacion": "El piloto inscribió 27 participantes.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Twenty-seven participants were enrolled"
+  },
+  {
+    "afirmacion": "Tras las primeras 8 semanas, se practicó en días alternos hasta la semana 20.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "During weeks 9 to 20, participants continued practicing exercises every other day"
+  }
+]

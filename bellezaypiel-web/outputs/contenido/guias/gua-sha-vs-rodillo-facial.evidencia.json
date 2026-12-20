@@ -1,9 +1,11 @@
 [
   {
-    "afirmacion": "Ensayo de ocho semanas: 34 mujeres asignadas, 33 completaron; sin control sin masaje, sin diferencia de contorno entre herramientas.",
+    "afirmacion": "Asignación aleatoria de 34 mujeres de 20 a 50 años a rodillo o gua sha.",
     "fuente": "p40439289",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
-    "fragmento": "34 women aged 20–50"
+    "fragmento": "Thirty‐four women aged 20–50 years were randomly assigned to facial roller (n = 17) or gua sha (n = 17) groups.",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12121324/",
+    "localizacion": "Abstract, Methods"
   },
   {
     "afirmacion": "Rodillo: R2 +8,6 % y R7 +7,5 %; gua sha: frecuencia del masetero −2,02 Hz y rigidez −56,46 N/m.",
@@ -34,5 +36,13 @@
     "fuente": "cleveland-gua",
     "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
     "fragmento": "irritated or inflamed skin"
+  },
+  {
+    "afirmacion": "Una participante del grupo de rodillo abandonó; 33 completaron el ensayo.",
+    "fuente": "p40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "with one participant in the facial roller group dropping out due to lack of compliance for intervention sessions, resulting in 33 participants completing the study (gua sha group: n = 17; facial roller group: n = 16).",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12121324/",
+    "localizacion": "Results"
   }
 ]

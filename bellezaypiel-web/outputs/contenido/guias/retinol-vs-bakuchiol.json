@@ -231,9 +231,9 @@
   "descripcionSEO": "Diferencias entre retinol y bakuchiol, qué comparó el ensayo clínico y cómo elegir según tolerancia, con precauciones en embarazo y lactancia.",
   "datos": [
     {
-      "valor": "12 semanas de comparación directa",
+      "valor": "44 participantes, sin diferencia significativa",
       "texto": [
-        "En un ensayo aleatorizado de 44 personas, bakuchiol al 0,5 % dos veces al día y retinol al 0,5 % una vez al día redujeron arrugas e hiperpigmentación respecto al inicio. No se detectó diferencia estadística de eficacia y el retinol produjo más descamación y escozor."
+        "En un ensayo aleatorizado y doble ciego de 12 semanas, bakuchiol al 0,5 % dos veces al día y retinol al 0,5 % diario redujeron el área de arrugas y la hiperpigmentación, sin diferencia estadística entre ambos. Las frecuencias distintas impiden atribuir el resultado solo al ingrediente."
       ],
       "fuente": "p29947134"
     },
@@ -243,13 +243,6 @@
         "Una crema con retinol estabilizado mejoró signos de fotodaño frente a vehículo durante ocho semanas. El resumen informa 36 sujetos para el activo y 28 para vehículo dentro de un diseño de cara dividida; no aclara completamente esa distribución."
       ],
       "fuente": "p19852122"
-    },
-    {
-      "valor": "7 estudios clínicos en una revisión",
-      "texto": [
-        "La revisión de bakuchiol de 2022 distinguió siete estudios clínicos de dieciséis preclínicos y un informe de efectos adversos. La cantidad de publicaciones no equivale a siete confirmaciones independientes del producto que tienes."
-      ],
-      "fuente": "p36176207"
     }
   ],
   "fuentes": [

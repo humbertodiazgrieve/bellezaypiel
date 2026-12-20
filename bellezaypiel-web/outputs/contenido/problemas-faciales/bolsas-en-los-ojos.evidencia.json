@@ -41,13 +41,15 @@
     "afirmacion": "34 voluntarios, gel al 3 %, sin superioridad significativa frente a vehículo.",
     "fuente": "cafeina",
     "url": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
-    "fragmento": "El gel con cafeína no redujo las bolsas significativamente más que su base."
+    "fragmento": "However, the overall efficacy of the selected caffeine gel in reducing puffy eyes was not significantly different from that of its gel base.",
+    "localizacion": "p. 56, Abstract"
   },
   {
-    "afirmacion": "El modelo es hinchazón transitoria y no bolsas grasas; fuente: registro local estudios.json.",
+    "afirmacion": "El modelo seleccionó adultos jóvenes que desarrollaban hinchazón tras una noche sin dormir; no permite extrapolar a bolsas grasas permanentes.",
     "fuente": "cafeina",
     "url": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
-    "fragmento": "Modelo de hinchazón transitoria y muestra pequeña; no estudia bolsas grasas permanentes ni todas las causas de ojeras."
+    "fragmento": "The 34 Thai volunteers (18 women and 16 men) in the age of 19-24 years were interviewed to ensure that they had quick response to develop puffy eyes after one sleepless night.",
+    "localizacion": "p. 58, In vivo evaluation"
   },
   {
     "afirmacion": "36 estudios: 34 observacionales y 2 ensayos prospectivos; heterogeneidad impidió metaanálisis.",
@@ -62,10 +64,11 @@
     "fragmento": "comparing outcomes across methods is difficult due to variations in study designs and surgical approaches."
   },
   {
-    "afirmacion": "La cirugía aborda grasa y exceso de piel de acuerdo con anatomía.",
+    "afirmacion": "La blefaroplastia se adapta a la anatomía y necesidades individuales.",
     "fuente": "mayo-bolsas",
     "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
-    "fragmento": "Your surgeon will tailor your blepharoplasty to your unique anatomy and needs"
+    "fragmento": "Your surgeon will tailor your blepharoplasty (BLEF-uh-roe-plas-tee) to your unique anatomy and needs",
+    "localizacion": "Eyelid surgery"
   },
   {
     "afirmacion": "Párpado rojo caliente doloroso o cambios de visión exigen atención urgente.",
@@ -84,5 +87,27 @@
     "fuente": "mayo-bolsas-causas",
     "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/symptoms-causes/syc-20369927",
     "fragmento": "See your health care provider if the condition causes vision problems, irritation or headaches or is accompanied by skin rash."
+  },
+  {
+    "afirmacion": "Ocho de 34 voluntarios (23,5 %) respondieron mejor a cafeína, pese a la ausencia de diferencia global.",
+    "fuente": "cafeina",
+    "url": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
+    "fragmento": "However, it was observed that caffeine gel could significantly higher reduce eye puffiness of 8 from 34 volunteers (23.5%) than gel base (P<0.05).",
+    "localizacion": "p. 59, In vivo effects"
+  },
+  {
+    "afirmacion": "Las observaciones tras aplicar el gel llegaron a 180 minutos.",
+    "fuente": "cafeina",
+    "url": "https://japsonline.com/admin/php/uploads/20_pdf.pdf",
+    "fragmento": "The observations were taken at 10, 15, 30, 90, 150 and 180 min after applying the gel formulations.",
+    "localizacion": "p. 58, In vivo evaluation"
+  },
+  {
+    "afirmacion": "Las tasas descritas de malposición del párpado inferior oscilaron entre 0 % y 12 %.",
+    "fuente": "pm40995580",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40995580/",
+    "fragmento": "The overarching rate of lower eyelid malposition ranged from 0% to 12%.",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12456572/",
+    "localizacion": "Lower Eyelid Malposition"
   }
 ]

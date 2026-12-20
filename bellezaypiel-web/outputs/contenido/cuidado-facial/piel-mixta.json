@@ -128,7 +128,12 @@
       "titulo": "Qué hacer si la zona T brilla y las mejillas tiran",
       "parrafos": [
         [
-          "El brillo en la zona T y la tirantez en mejillas se tratan como necesidades distintas. Reduce la fricción y revisa el limpiador antes de añadir un exfoliante en toda la cara. Los cuidados de ",
+          "El brillo en la zona T y la tirantez en mejillas se tratan como necesidades distintas. Si lo que más te molesta son los ",
+          {
+            "texto": "poros visibles en nariz y frente",
+            "href": "/diario/problemas-faciales/poros-dilatados/"
+          },
+          ", revisa primero la limpieza y la fotoprotección. Reduce la fricción y revisa el limpiador antes de añadir un exfoliante en toda la cara. Los cuidados de ",
           {
             "texto": "piel con exceso de grasa",
             "href": "/diario/cuidado-facial/piel-grasa/"
@@ -232,7 +237,7 @@
       "titulo": "How to pick the right moisturizer for your skin",
       "autoria": "American Academy of Dermatology Association",
       "publicacion": "American Academy of Dermatology Association",
-      "anio": 2022,
+      "anio": 2026,
       "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer",
       "tipo": "Información sanitaria",
       "consultado": "2026-12-20"

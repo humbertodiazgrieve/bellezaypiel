@@ -1,0 +1,141 @@
+[
+  {
+    "afirmacion": "El piloto analizó 16 de las 27 mujeres inscritas; no tuvo control.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Sixteen received the full 20-week intervention (11 dropped out)",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "lip exercise rejuvenation systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=lip%20exercise%20rejuvenation%20systematic%20review%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": [
+            "38921635"
+          ]
+        },
+        {
+          "consulta": "perioral exercise lip volume trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=perioral%20exercise%20lip%20volume%20trial%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        },
+        {
+          "consulta": "lip aging anatomy orbicularis review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=lip%20aging%20anatomy%20orbicularis%20review%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": [
+            "40377719",
+            "23107845",
+            "29911505",
+            "40200858"
+          ]
+        },
+        {
+          "consulta": "lip exercise adverse effects wrinkles duration",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&sort=relevance&term=lip%20exercise%20adverse%20effects%20wrinkles%20duration%20AND%20(%221900%22%5Bdp%5D%20%3A%20%222026%2F12%2F20%22%5Bdp%5D)",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC5885810",
+        "PMC12658320"
+      ],
+      "pautas": "Repeticiones y tiempos domésticos orientativos; no son dosis de eficacia demostrada."
+    }
+  },
+  {
+    "afirmacion": "El piloto utilizó 30 minutos diarios al principio y días alternos después, durante 20 semanas.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "daily 30-minute exercises for 8 weeks at home."
+  },
+  {
+    "afirmacion": "La escala fotográfica del piloto iba de 0 a 4; una puntuación menor era mejor.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "0 being the best outcome and 4 being the worst outcome."
+  },
+  {
+    "afirmacion": "La evidencia de técnicas mecánicas es heterogénea y no permite asegurar eficacia estética.",
+    "fuente": "revision2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "La puntuación de plenitud superior pasó de 2,9 a 3,2 sin mejora significativa.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Upper lip fullness at rest 2.9 (1.0) 2.9 (0.9) 3.2 (0.8) .29"
+  },
+  {
+    "afirmacion": "La plenitud inferior tampoco mejoró significativamente.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Lower lip fullness at rest 1.8 (0.8) 2.3 (0.7) 2.3 (0.9) .11"
+  },
+  {
+    "afirmacion": "Las arrugas labiales en reposo cambiaron de 0,9 a 0,8 sin significación.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Lip wrinkles at rest 0.9 (0.8) 0.8 (0.8) 0.8 (0.5) .62"
+  },
+  {
+    "afirmacion": "Las arrugas labiales dinámicas no mejoraron significativamente.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Lip wrinkles dynamic 1.4 (1.0) 1.5 (1.2) 1.9 (1.0) .056"
+  },
+  {
+    "afirmacion": "El programa completo no aisló ejercicios labiales.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "32 facial exercises."
+  },
+  {
+    "afirmacion": "Las expresiones repetidas contribuyen a líneas faciales.",
+    "fuente": "mayo-arrugas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/symptoms-causes/syc-20354927",
+    "fragmento": "Facial movements and expressions lead to fine lines and wrinkles."
+  },
+  {
+    "afirmacion": "La AAD recomienda bálsamo con FPS 30 o más.",
+    "fuente": "lips",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
+    "fragmento": "SPF 30 or higher"
+  },
+  {
+    "afirmacion": "El escozor indica irritación y debe suspenderse el producto.",
+    "fuente": "lips",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
+    "fragmento": "you’re irritating your lips"
+  },
+  {
+    "afirmacion": "Evitar lamer, morder y arrancar piel protege los labios agrietados.",
+    "fuente": "lips",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
+    "fragmento": "Stop licking, biting, and picking"
+  },
+  {
+    "afirmacion": "Consultar si no mejora con cuidado en 2 a 3 semanas.",
+    "fuente": "lips",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips",
+    "fragmento": "heal dry, chapped lips in 2 to 3 weeks."
+  },
+  {
+    "afirmacion": "El piloto no tuvo grupo de control.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "there was no control group in the study."
+  },
+  {
+    "afirmacion": "El piloto inscribió 27 participantes.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Twenty-seven participants were enrolled"
+  },
+  {
+    "afirmacion": "Tras las primeras 8 semanas, se practicó en días alternos hasta la semana 20.",
+    "fuente": "alam",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "During weeks 9 to 20, participants continued practicing exercises every other day"
+  }
+]

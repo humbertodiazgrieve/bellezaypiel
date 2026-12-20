@@ -1,0 +1,122 @@
+[
+  {
+    "afirmacion": "El bruxismo puede ser despierto o dormido y causar daño dental y dolor.",
+    "fuente": "nidcr-bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "severe bruxism can lead to damaged teeth, jaw pain or tiredness, and headache."
+  },
+  {
+    "afirmacion": "La férula separa y protege dientes; los hábitos y recordatorios pueden ayudar.",
+    "fuente": "nidcr-bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "Use a mouth guard to separate the teeth; this prevents tooth damage"
+  },
+  {
+    "afirmacion": "Los chasquidos indoloros no suelen necesitar tratamiento.",
+    "fuente": "nidcr-atm",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "clicking or popping sounds in the TMJs, without pain, are common, are considered normal, and do not require treatment."
+  },
+  {
+    "afirmacion": "La guía recomienda terapia manual y movimiento supervisado para dolor crónico de tres o más meses.",
+    "fuente": "pm38101929",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "strong recommendations in favour of cognitive behavioural therapy (CBT) with or without biofeedback or relaxation therapy, therapist-assisted mobilisation, manual trigger point therapy"
+  },
+  {
+    "afirmacion": "Diferencia absoluta de alivio clínico para puntos gatillo: 32 puntos porcentuales frente a placebo o simulación.",
+    "fuente": "pm38101924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "manual trigger point therapy (RD 32% (29 to 34))"
+  },
+  {
+    "afirmacion": "Diferencia absoluta de alivio clínico para movilización asistida: 36 puntos porcentuales.",
+    "fuente": "pm38101924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "therapist-assisted jaw mobilisation (RD 36% (95% CI 31 to 40))"
+  },
+  {
+    "afirmacion": "La red reunió 153 ensayos y 8.713 participantes, sin que todos recibieran terapia manual.",
+    "fuente": "pm38101924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "153-enrolling 8713 participants and exploring 59 interventions or combinations of interventions-were included in network meta-analyses."
+  },
+  {
+    "afirmacion": "El índice PSQI pasó de 9,4 a 3,6 en masaje profundo; comparadores acabaron en 8,6 y 7,6.",
+    "fuente": "pm36570455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36570455/",
+    "fragmento": "PSQI\tPre\t9.7 ± 4.1\t9.40 ± 3\t8.27 ± 3\t0.999\t0.766\t0.999"
+  },
+  {
+    "afirmacion": "Valores finales del cuestionario de sueño por grupo.",
+    "fuente": "pm36570455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36570455/",
+    "fragmento": "Post\t8.6 ± 2.8\t3.6 ± 2.2\t7.6 ± 3.29"
+  },
+  {
+    "afirmacion": "Ensayo con 45 personas y evaluación al cabo de seis semanas.",
+    "fuente": "pm36570455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36570455/",
+    "fragmento": "A randomized controlled trial was conducted among 45 patients diagnosed with sleep bruxism."
+  },
+  {
+    "afirmacion": "No se estudió mantenimiento posterior.",
+    "fuente": "pm36570455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36570455/",
+    "fragmento": "clinical follow-up of patients after treatment was not performed"
+  },
+  {
+    "afirmacion": "El NHS aconseja evitar chicle y no apretar; urgencia ante incapacidad para comer.",
+    "fuente": "nhs-atm",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "fragmento": "you're unable to eat or drink"
+  },
+  {
+    "afirmacion": "Problemas de visión requieren atención urgente.",
+    "fuente": "nhs-atm",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "fragmento": "you have vision problems, such as double vision or loss of vision in one or both eyes"
+  },
+  {
+    "afirmacion": "El masetero se localiza bajo el pómulo entre boca y oreja y se masajea con mandíbula relajada.",
+    "fuente": "cleveland-atm",
+    "url": "https://health.clevelandclinic.org/tmj-massage",
+    "fragmento": "Locate your masseter muscle, which is below your cheekbone and about halfway between your mouth and ear."
+  },
+  {
+    "afirmacion": "Umbral de alivio clínico usado para calcular las diferencias de riesgo.",
+    "fuente": "pm38101924",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101924/",
+    "fragmento": "pain relief of 1 cm on a 10 cm visual analogue scale"
+  },
+  {
+    "afirmacion": "La guía se limita al dolor crónico de tres o más meses.",
+    "fuente": "pm38101929",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+    "fragmento": "These recommendations apply to patients living with chronic pain (≥3 months duration) associated with TMD"
+  },
+  {
+    "afirmacion": "Hubo quince personas por rama en el ensayo del sueño.",
+    "fuente": "pm36570455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36570455/",
+    "fragmento": "three groups equal in number (n = 15)."
+  },
+  {
+    "afirmacion": "Medición antes y después de seis semanas.",
+    "fuente": "pm36570455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36570455/",
+    "fragmento": "The measures below were collected by the same examiner before and after 6 weeks"
+  },
+  {
+    "afirmacion": "El NIDCR aconseja recordatorios para mantener dientes separados durante el día.",
+    "fuente": "nidcr-bruxismo",
+    "url": "https://www.nidcr.nih.gov/health-info/bruxism",
+    "fragmento": "Set reminders to yourself (such as written notes or a timer on your cell phone) to keep your teeth apart"
+  },
+  {
+    "afirmacion": "El NHS aconseja evitar chicle o bolígrafos.",
+    "fuente": "nhs-atm",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/",
+    "fragmento": "do not chew gum or pen tops"
+  }
+]

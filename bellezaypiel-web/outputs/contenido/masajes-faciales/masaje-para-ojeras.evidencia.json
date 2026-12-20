@@ -1,0 +1,104 @@
+[
+  {
+    "afirmacion": "Las ojeras tienen componentes de piel, volumen y anatomía, con tratamientos individualizados.",
+    "fuente": "pm27398005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27398005/",
+    "fragmento": "The treatment strategy depends on the aetiology, and treatment must be individualised."
+  },
+  {
+    "afirmacion": "El edema puede ser más marcado tras sal o por la mañana.",
+    "fuente": "pm27398005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27398005/",
+    "fragmento": "Eyelid oedema as a manifestation of fluid accumulation is often worse after a salty meal or in the morning."
+  },
+  {
+    "afirmacion": "El piloto de parches registró un cambio del 16 % respecto al inicio, no efecto de masaje.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "Reduction in dark circle around the eye (%) was significant, with a response rate of 16% (from the baseline)."
+  },
+  {
+    "afirmacion": "Se estudiaron once mujeres con producto bajo ojo derecho y placebo de agua bajo izquierdo.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "the sample pad was applied under the right eye and the placebo pad, consisting of water, was placed under the left eye simultaneously."
+  },
+  {
+    "afirmacion": "La formulación incluía cafeína y vitamina K en aceite de emú durante cuatro semanas.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "After four weeks, the skin around the right eye of all the subjects experienced a reduction in the depth of wrinkles and dark circles"
+  },
+  {
+    "afirmacion": "Frotarse los ojos puede contribuir a ojeras.",
+    "fuente": "mayo-ojeras",
+    "url": "https://www.mayoclinic.org/symptoms/dark-circles-under-eyes/basics/causes/sym-20050624",
+    "fragmento": "Rubbing or scratching your eyes."
+  },
+  {
+    "afirmacion": "Un cambio unilateral progresivo merece consulta.",
+    "fuente": "mayo-ojeras",
+    "url": "https://www.mayoclinic.org/symptoms/dark-circles-under-eyes/basics/causes/sym-20050624",
+    "fragmento": "If you notice changes under just one eye that get worse over time, talk to a healthcare professional."
+  },
+  {
+    "afirmacion": "Compresa fresca con paño limpio; cabeza elevada puede reducir acumulación de líquido.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "Wet a clean washcloth with cool water."
+  },
+  {
+    "afirmacion": "La cabeza ligeramente elevada ayuda a evitar acumulación de líquido.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "This helps prevent fluid from accumulating around your eyes as you sleep."
+  },
+  {
+    "afirmacion": "Párpado rojo caliente y doloroso requiere valoración urgente.",
+    "fuente": "nhs-parpados",
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "fragmento": "your swollen eyelid is red, hot, painful, tender or blistered"
+  },
+  {
+    "afirmacion": "El dolor dentro del ojo y cambios visuales son alertas, no indicaciones de masaje.",
+    "fuente": "nhs-parpados",
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "fragmento": "the pain is in your eye (not your eyelid)"
+  },
+  {
+    "afirmacion": "El piloto de cosmético analizó once mujeres.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "in vivo trial was carried out for investigation of its anti-wrinkling efficacy on 11 healthy women."
+  },
+  {
+    "afirmacion": "Los cosméticos de ese piloto combinan cafeína, vitamina K y base de aceite de emú.",
+    "fuente": "pm25625116",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25625116/",
+    "fragmento": "The caffeine pad containing vitamin K in an Emu oil base"
+  },
+  {
+    "afirmacion": "La secreción o descamación de párpados puede requerir identificar alergia, blefaritis o conjuntivitis.",
+    "fuente": "nhs-parpados",
+    "url": "https://www.nhs.uk/symptoms/eyelid-problems/",
+    "fragmento": "Itchy, flaky, sticky or swollen eyelid"
+  },
+  {
+    "afirmacion": "El descanso puede hacer menos visibles ojeras previas, sin explicar todas sus causas.",
+    "fuente": "mayo-ojeras",
+    "url": "https://www.mayoclinic.org/symptoms/dark-circles-under-eyes/basics/causes/sym-20050624",
+    "fragmento": "a lack of sleep may make shadows and circles you already have more obvious."
+  },
+  {
+    "afirmacion": "Mayo Clinic aconseja limitar sal para retención de líquido, no para aclarar toda ojera.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "Cut down on fluids before bedtime and limit salt in your diet."
+  },
+  {
+    "afirmacion": "La compresa se aplica sentado y con presión ligera durante unos minutos.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "While sitting up, apply the damp washcloth to the skin under and around your eyes for a few minutes using light pressure."
+  }
+]

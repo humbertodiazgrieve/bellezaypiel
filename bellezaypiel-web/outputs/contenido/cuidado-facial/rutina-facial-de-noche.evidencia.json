@@ -44,14 +44,18 @@
   {
     "afirmacion": "Limitaciones de evidencia cosmética de retinol facial.",
     "fuente": "revision",
-    "fragmento": "The remaining five trials provide weak evidence for retinol potentially having a mild ameliorating effect on fine facial skin wrinkle lines only.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/"
+    "fragmento": "The existing positive trials do provide weak evidence for retinol potentially having a mild ameliorating effect on fine facial skin wrinkle lines only.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675340/",
+    "localizacion": "Discussion and conclusion"
   },
   {
     "afirmacion": "No se traslada equivalencia con tretinoína.",
     "fuente": "revision",
-    "fragmento": "equivalence can only be established through active-control trials with a noninferiority design",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/"
+    "fragmento": "However, equivalence can only be established through active-control trials with a noninferiority design and, to date, no such trials for retinols have been performed.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34980969/",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8675340/",
+    "localizacion": "Discussion and conclusion"
   },
   {
     "afirmacion": "Evitar retinoides durante embarazo y planificación.",
@@ -76,5 +80,13 @@
     "fuente": "prueba",
     "fragmento": "You may need a medical test called patch testing to help find out what is causing your irritation.",
     "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products"
+  },
+  {
+    "afirmacion": "Ambos redujeron el área de arrugas y la hiperpigmentación sin diferencia estadística.",
+    "fuente": "comparacion",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29947134/",
+    "fragmento": "Bakuchiol and retinol both significantly decreased wrinkle surface area and hyperpigmentation, with no statistical difference between the compounds.",
+    "urlTextoOriginal": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.16918",
+    "localizacion": "Figure 3"
   }
 ]

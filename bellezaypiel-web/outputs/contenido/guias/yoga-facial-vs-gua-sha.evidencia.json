@@ -28,5 +28,13 @@
     "fuente": "cleveland-gua",
     "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
     "fragmento": "Use a gentle touch."
+  },
+  {
+    "afirmacion": "El grupo de gua sha redujo la frecuencia de oscilación muscular en 2,02 Hz.",
+    "fuente": "p40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "The gua sha group demonstrated significant reductions in muscle tone parameters (F: −2.02 Hz, p < 0.001; S: −56.46 N/m, p = 0.002)",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12121324/",
+    "localizacion": "Abstract, Results"
   }
 ]

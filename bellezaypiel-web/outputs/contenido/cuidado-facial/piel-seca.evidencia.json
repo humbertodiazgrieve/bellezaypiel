@@ -82,5 +82,11 @@
     "fuente": "alertas",
     "fragmento": "Dry skin may crack, allowing bacteria to enter the body and cause an infection.",
     "url": "https://www.mayoclinic.org/diseases-conditions/dry-skin/symptoms-causes/syc-20353885"
+  },
+  {
+    "afirmacion": "Dolor, calor e hinchazón pueden indicar celulitis; el enrojecimiento puede ser menos evidente en piel oscura.",
+    "fuente": "infeccion",
+    "fragmento": "Cellulitis makes your skin painful, hot and swollen. The area usually looks red, but this may be less obvious on brown or black skin.",
+    "url": "https://www.nhs.uk/conditions/cellulitis/"
   }
 ]

@@ -78,9 +78,9 @@
     "semantic_hash": "a68008b4efd37afa501dc010784e7f2f"
   },
   "bellezaypiel-web/package.json": {
-    "mtime": 1793775576.5823076,
-    "seen": 1797770230.0927734,
-    "ast_hash": "8d50e7c36b7b04b6f41b498db00026eb",
+    "mtime": 1797785393.8307753,
+    "seen": 1797809822.317632,
+    "ast_hash": "911f5b67b14e5e6bc425e39116273138",
     "semantic_hash": ""
   },
   "bellezaypiel-web/run-build.sh": {
@@ -270,33 +270,33 @@
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-ejercicios-cuidado.json": {
-    "mtime": 1797769850.4327214,
-    "seen": 1797770230.0928092,
-    "ast_hash": "0ac5540812642aaf5547187a06a1c688",
+    "mtime": 1797807190.8552227,
+    "seen": 1797809822.3176944,
+    "ast_hash": "b9fbbc02312e96853b4a9d03b8769228",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-guias.json": {
-    "mtime": 1797769850.433721,
-    "seen": 1797770230.0928102,
-    "ast_hash": "9b3b800e5bed4c8c3f9e9d0387777f70",
+    "mtime": 1797807190.8602228,
+    "seen": 1797809822.3176954,
+    "ast_hash": "8d28ed25c646a394977fef435b215ef6",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-rutinas-problemas.json": {
-    "mtime": 1797769850.4347212,
-    "seen": 1797770230.0928109,
-    "ast_hash": "6717169862aa4478d86da3756b211002",
+    "mtime": 1797807190.858233,
+    "seen": 1797809822.3176968,
+    "ast_hash": "ef1be1c8c1349253a2b951bcf9622508",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-yoga-masajes.json": {
-    "mtime": 1797769850.4347212,
-    "seen": 1797770230.0928118,
-    "ast_hash": "12c153ab106947c4d3446246ce4f537c",
+    "mtime": 1797807190.852222,
+    "seen": 1797809822.3176978,
+    "ast_hash": "f38b57bf1b75d54563d7385c67fefaaa",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario.ts": {
-    "mtime": 1797768804.352075,
-    "seen": 1797770230.0928123,
-    "ast_hash": "d9da6aa68e189699c3391b720942fc8c",
+    "mtime": 1797785893.385694,
+    "seen": 1797809822.3176987,
+    "ast_hash": "037035d968ff1be2be551c6076a38574",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/estudios.json": {
@@ -360,9 +360,9 @@
     "semantic_hash": "a34c63603f2fc704c29af63d4a960109"
   },
   "bellezaypiel-web/src/layouts/Layout.astro": {
-    "mtime": 1797767956.0769868,
-    "seen": 1797770230.0928233,
-    "ast_hash": "3b8ce49daec50cf338d3d5e9309aadfa",
+    "mtime": 1797785392.9746518,
+    "seen": 1797809822.3177156,
+    "ast_hash": "eeb52e015c0909019468a14a6741cc45",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/catalogo.astro": {
@@ -390,9 +390,9 @@
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/diario/[categoria]/[slug].astro": {
-    "mtime": 1797769301.2207556,
-    "seen": 1797770230.0928297,
-    "ast_hash": "e9c3bb8e6529f5d77c247fea18370006",
+    "mtime": 1797786228.0118737,
+    "seen": 1797809822.3177266,
+    "ast_hash": "950428d84266e95dfcec2ecebb893b1a",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/diario/[categoria]/index.astro": {
@@ -816,9 +816,9 @@
     "semantic_hash": ""
   },
   "bellezaypiel-web/scripts/auditar-seo-base.mjs": {
-    "mtime": 1797769303.0092194,
-    "seen": 1797770230.092779,
-    "ast_hash": "3aba7ea14a1c20ac7d6e2e5366d32771",
+    "mtime": 1797785894.2432132,
+    "seen": 1797809822.3176417,
+    "ast_hash": "d549283c240fddc779d22804c6b53d98",
     "semantic_hash": ""
   },
   "bellezaypiel-web/scripts/integrar-creadores.mjs": {
@@ -846,15 +846,15 @@
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/components/SeccionArticulo.astro": {
-    "mtime": 1797770292.8006604,
-    "seen": 1797770311.6274922,
-    "ast_hash": "a479e6cd2670b657aac999ed07db933b",
+    "mtime": 1797807249.7574308,
+    "seen": 1797809822.3176866,
+    "ast_hash": "21b2200c44b3c693053491d28aa83478",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/components/TextoArticulo.astro": {
-    "mtime": 1797768805.2486637,
-    "seen": 1797770230.092806,
-    "ast_hash": "9e225e96bd9f5c0ac6b8abcf876acb88",
+    "mtime": 1797785391.2744052,
+    "seen": 1797809822.3176877,
+    "ast_hash": "f0d874d0d512870bb46608c11df39047",
     "semantic_hash": ""
   },
   "bellezaypiel-web/src/components/creadores/Card.astro": {
@@ -2127,6 +2127,1110 @@
     "mtime": 1793775775.2616978,
     "seen": 1797770230.0929751,
     "ast_hash": "63f6ee6716ed5411d5f420bb33876938",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/fichas-contenido-diario.json": {
+    "mtime": 1797785109.054665,
+    "seen": 1797809822.3174272,
+    "ast_hash": "03c9e2e242c8978ffbe8dd06df901076",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/resultados.json": {
+    "mtime": 1797786756.814617,
+    "seen": 1797809822.317459,
+    "ast_hash": "1a7dee896eb6a9c5258a74ad43c246e2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/barrera-cutanea.evidencia.json": {
+    "mtime": 1797806343.322191,
+    "seen": 1797809822.3174608,
+    "ast_hash": "cd5df1e68049b4f58cab380ae7ebe280",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/barrera-cutanea.json": {
+    "mtime": 1797806343.322191,
+    "seen": 1797809822.317462,
+    "ast_hash": "480ec7ccb33f5cef486e66578bbfd3b7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-grasa.evidencia.json": {
+    "mtime": 1797788018.007328,
+    "seen": 1797809822.317463,
+    "ast_hash": "4e367f05cb69c12a976cac05440b47fd",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-grasa.json": {
+    "mtime": 1797788018.007328,
+    "seen": 1797809822.317464,
+    "ast_hash": "1eca5bc12e342c21b5d0056f73f0cf7a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-madura.evidencia.json": {
+    "mtime": 1797807011.7747085,
+    "seen": 1797809822.317465,
+    "ast_hash": "71c9335a1741859637ddd5335553eb9e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-madura.json": {
+    "mtime": 1797807158.7837017,
+    "seen": 1797809822.3174658,
+    "ast_hash": "ce0be77e4babab687dddf68bce3fa118",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-mixta.evidencia.json": {
+    "mtime": 1797788018.0083337,
+    "seen": 1797809822.317467,
+    "ast_hash": "5126a28aee3e2c1a3376abee8a5e1766",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-mixta.json": {
+    "mtime": 1797807158.7837017,
+    "seen": 1797809822.3174682,
+    "ast_hash": "ddfaa54536b174c2c1d5275e742695da",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-seca.evidencia.json": {
+    "mtime": 1797788119.9427197,
+    "seen": 1797809822.3174694,
+    "ast_hash": "79eb2242fd7661b68df1895ff7b3420b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-seca.json": {
+    "mtime": 1797788119.9427197,
+    "seen": 1797809822.3174708,
+    "ast_hash": "313888ab4320c1f998c09fd4576769ad",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-sensible.evidencia.json": {
+    "mtime": 1797788018.0094304,
+    "seen": 1797809822.3174717,
+    "ast_hash": "c1cf59f8078b0dbc2622da2927bca26f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/piel-sensible.json": {
+    "mtime": 1797788018.0094304,
+    "seen": 1797809822.3174727,
+    "ast_hash": "f87a5a81c0d5645ce0dae5267ed7882b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/rutina-facial-basica.evidencia.json": {
+    "mtime": 1797807011.7747085,
+    "seen": 1797809822.317474,
+    "ast_hash": "0e59c3012339d38383076b41be867565",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/rutina-facial-basica.json": {
+    "mtime": 1797807011.7737093,
+    "seen": 1797809822.3174748,
+    "ast_hash": "2c891794fcc0d5da6b513f3cd00617f1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/rutina-facial-de-dia.evidencia.json": {
+    "mtime": 1797807011.7757084,
+    "seen": 1797809822.317476,
+    "ast_hash": "1110ddd360b8525d12a6ed26c784630d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/rutina-facial-de-dia.json": {
+    "mtime": 1797807011.7737093,
+    "seen": 1797809822.3174772,
+    "ast_hash": "f0efb2b1660532db8133efcacc0d7db2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/rutina-facial-de-noche.evidencia.json": {
+    "mtime": 1797807011.7767084,
+    "seen": 1797809822.317478,
+    "ast_hash": "f2d2d1cee803a1e47201a116aabd9e33",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/rutina-facial-de-noche.json": {
+    "mtime": 1797807011.7767084,
+    "seen": 1797809822.317479,
+    "ast_hash": "32461ad5a3a2ea6e1cb7e47d654bbc72",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/tipos-de-piel.evidencia.json": {
+    "mtime": 1797788018.0006664,
+    "seen": 1797809822.3174796,
+    "ast_hash": "a543aaf0b3495bd3bdea5afa7a53f96a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/cuidado-facial/tipos-de-piel.json": {
+    "mtime": 1797788018.0006664,
+    "seen": 1797809822.3174808,
+    "ast_hash": "78534af294467f3126097d6722c056ee",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/cuello.evidencia.json": {
+    "mtime": 1797806065.0579379,
+    "seen": 1797809822.3174815,
+    "ast_hash": "123b43be5dc876627cef37fc663d093c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/cuello.json": {
+    "mtime": 1797805719.2009368,
+    "seen": 1797809822.3174827,
+    "ast_hash": "5ba4e133e2c6b8f4f58082e1ca4b6a5c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/frente.evidencia.json": {
+    "mtime": 1797787930.4262707,
+    "seen": 1797809822.3174837,
+    "ast_hash": "01f64d2e6f9c1cfbe83fa19d4e647faf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/frente.json": {
+    "mtime": 1797787810.6331048,
+    "seen": 1797809822.3174849,
+    "ast_hash": "df34afecfa890a460e228bbafb6f8b0a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/labios.evidencia.json": {
+    "mtime": 1797806065.0599556,
+    "seen": 1797809822.3174858,
+    "ast_hash": "105bfd6a7e4a9afb2756c8f36e912254",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/labios.json": {
+    "mtime": 1797805802.6346219,
+    "seen": 1797809822.3174868,
+    "ast_hash": "7cc8371b8fd61d122811d1769daca3b4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/mandibula.evidencia.json": {
+    "mtime": 1797806065.0569313,
+    "seen": 1797809822.317488,
+    "ast_hash": "f748365f51c61bbf17ab3ecc314ac98c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/mandibula.json": {
+    "mtime": 1797805748.561551,
+    "seen": 1797809822.317489,
+    "ast_hash": "e0ca46aa8e339d3b13d2211c25e8c751",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/mejillas.evidencia.json": {
+    "mtime": 1797806065.0536163,
+    "seen": 1797809822.3174899,
+    "ast_hash": "f0e0b7972619cf78027eb8f158571a8d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/mejillas.json": {
+    "mtime": 1797805748.557546,
+    "seen": 1797809822.3174906,
+    "ast_hash": "2c069a9b62003e62414be397e8e01e6b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/ojeras.evidencia.json": {
+    "mtime": 1797806065.0506203,
+    "seen": 1797809822.317492,
+    "ast_hash": "56b65627f275b8914eb72b9b140d66ca",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/ojeras.json": {
+    "mtime": 1797805748.5585492,
+    "seen": 1797809822.3174927,
+    "ast_hash": "31b5f3fc19ae7e672a66ff42c417d468",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/papada.evidencia.json": {
+    "mtime": 1797806065.0486207,
+    "seen": 1797809822.3174937,
+    "ast_hash": "510dad69d08fae0142e60742f9406cee",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/papada.json": {
+    "mtime": 1797805710.5220597,
+    "seen": 1797809822.3174946,
+    "ast_hash": "301ad62d6eb03dca198a32d0ca32271c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/patas-de-gallo.evidencia.json": {
+    "mtime": 1797806065.0516212,
+    "seen": 1797809822.3174958,
+    "ast_hash": "0606869d330d2f0a0484fe2e91d195ef",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/patas-de-gallo.json": {
+    "mtime": 1797805713.4637346,
+    "seen": 1797809822.3174965,
+    "ast_hash": "298404812b02391c5234cf04663f9611",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/pomulos.evidencia.json": {
+    "mtime": 1797806065.055622,
+    "seen": 1797809822.3174975,
+    "ast_hash": "c1c9f59c35cf9982ba52c987fa2c83ce",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/ejercicios-faciales/pomulos.json": {
+    "mtime": 1797805716.384527,
+    "seen": 1797809822.317499,
+    "ast_hash": "afa22094e6a77d647fffc0e66c8c6c84",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/acido-hialuronico-vs-colageno.evidencia.json": {
+    "mtime": 1797787496.1192005,
+    "seen": 1797809822.3174996,
+    "ast_hash": "e7f339438a66def9cd259e12218dd253",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/acido-hialuronico-vs-colageno.json": {
+    "mtime": 1797807158.7797017,
+    "seen": 1797809822.3175006,
+    "ast_hash": "1d6e7edd333361819e2cfa6f1bfd557a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/como-rejuvenecer-el-rostro-naturalmente.evidencia.json": {
+    "mtime": 1797787818.9638138,
+    "seen": 1797809822.3175018,
+    "ast_hash": "d9e96b2bd3d0bcf59775bb0736a9a2cd",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/como-rejuvenecer-el-rostro-naturalmente.json": {
+    "mtime": 1797807158.7797017,
+    "seen": 1797809822.3175027,
+    "ast_hash": "9656c85f2f757afb557c48dd03fbf3ef",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/crema-hidratante-vs-crema-antiedad.evidencia.json": {
+    "mtime": 1797787647.9873352,
+    "seen": 1797809822.3175035,
+    "ast_hash": "887c0171f3c9185fe1ff4989a4abe918",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/crema-hidratante-vs-crema-antiedad.json": {
+    "mtime": 1797787647.9863362,
+    "seen": 1797809822.3175044,
+    "ast_hash": "e9c704b6a7886420b1a79b7b9a3fbf42",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/gua-sha-vs-rodillo-facial.evidencia.json": {
+    "mtime": 1797806343.3281908,
+    "seen": 1797809822.3175054,
+    "ast_hash": "ecba74b9ad2c7d9b07e89209b6d4243f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/gua-sha-vs-rodillo-facial.json": {
+    "mtime": 1797807158.7807019,
+    "seen": 1797809822.3175063,
+    "ast_hash": "ba5b1503ba38eb3a0c8a247a61ca4c56",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/lifting-facial-casero.evidencia.json": {
+    "mtime": 1797787724.7125695,
+    "seen": 1797809822.3175073,
+    "ast_hash": "6dce8dacb8f450d61f4d067ec68a11e0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/lifting-facial-casero.json": {
+    "mtime": 1797807190.610224,
+    "seen": 1797809822.3175085,
+    "ast_hash": "20a98e75059313aed59d2e581e703a71",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/mejores-ingredientes-para-arrugas.evidencia.json": {
+    "mtime": 1797788034.9290712,
+    "seen": 1797809822.3175097,
+    "ast_hash": "df0cf4e2b338d02d8ba3618a9c2fc73d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/mejores-ingredientes-para-arrugas.json": {
+    "mtime": 1797788034.9290712,
+    "seen": 1797809822.3175106,
+    "ast_hash": "e1af56be219cbbc48ca0c1da3ec7cc81",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/mejores-ingredientes-para-flacidez-facial.evidencia.json": {
+    "mtime": 1797787953.98065,
+    "seen": 1797809822.3175118,
+    "ast_hash": "fec74bd2884881131c0112a962f0bed4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/mejores-ingredientes-para-flacidez-facial.json": {
+    "mtime": 1797787953.98065,
+    "seen": 1797809822.3175128,
+    "ast_hash": "24414369686daa3355f473ff6df04511",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/mejores-productos-para-yoga-facial.evidencia.json": {
+    "mtime": 1797787893.1062267,
+    "seen": 1797809822.3175137,
+    "ast_hash": "9d5b4c0e57c4eba83026623695e72b61",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/mejores-productos-para-yoga-facial.json": {
+    "mtime": 1797807158.7807019,
+    "seen": 1797809822.3175147,
+    "ast_hash": "931207797f8371886b5fba15d91ec66c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/que-usar-antes-y-despues-del-yoga-facial.evidencia.json": {
+    "mtime": 1797788104.4664123,
+    "seen": 1797809822.3175159,
+    "ast_hash": "c8c25f4349b81716286378d1e8f2ea42",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/que-usar-antes-y-despues-del-yoga-facial.json": {
+    "mtime": 1797807158.781701,
+    "seen": 1797809822.3175173,
+    "ast_hash": "51923468112bca2f5d5352e349d98317",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/retinol-vs-bakuchiol.evidencia.json": {
+    "mtime": 1797807011.7787094,
+    "seen": 1797809822.3175182,
+    "ast_hash": "507c38fbf2a5c2be363251dba185c17b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/retinol-vs-bakuchiol.json": {
+    "mtime": 1797807011.777709,
+    "seen": 1797809822.3175197,
+    "ast_hash": "00c307677b8de0dd51cedc620dba8bc7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/serum-vs-crema.evidencia.json": {
+    "mtime": 1797787565.9096122,
+    "seen": 1797809822.3175204,
+    "ast_hash": "bee559a2f7f6f249f7cb2fc5312dd134",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/serum-vs-crema.json": {
+    "mtime": 1797807158.781701,
+    "seen": 1797809822.3175213,
+    "ast_hash": "a4f447e1661c0df0abbc371d2b78451c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/vitamina-c-vs-niacinamida.evidencia.json": {
+    "mtime": 1797787400.4972768,
+    "seen": 1797809822.3175223,
+    "ast_hash": "9969aebe736d7c1bedb0169748327d7e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/vitamina-c-vs-niacinamida.json": {
+    "mtime": 1797807089.339185,
+    "seen": 1797809822.3175232,
+    "ast_hash": "bf0e583f967e59e39124144921a64355",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/yoga-facial-vs-botox.evidencia.json": {
+    "mtime": 1797806607.4067626,
+    "seen": 1797809822.3175242,
+    "ast_hash": "e1a7c15f9bb4d9c776c65ea209d482a1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/yoga-facial-vs-botox.json": {
+    "mtime": 1797807158.781701,
+    "seen": 1797809822.317525,
+    "ast_hash": "8b195ef26ebce351cf5a2c65d76db53d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/yoga-facial-vs-gua-sha.evidencia.json": {
+    "mtime": 1797806343.3321936,
+    "seen": 1797809822.317526,
+    "ast_hash": "cec3fa42667d7d93363d5003410f6f5d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/guias/yoga-facial-vs-gua-sha.json": {
+    "mtime": 1797807158.7827015,
+    "seen": 1797809822.3175268,
+    "ast_hash": "67414f425914364e1071082be06d98d1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/integridad.json": {
+    "mtime": 1797786418.7405052,
+    "seen": 1797809822.3175278,
+    "ast_hash": "0451ca1d451c4a631f4870afb5c4091c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-facial-con-aceite.evidencia.json": {
+    "mtime": 1797805826.7679648,
+    "seen": 1797809822.3175285,
+    "ast_hash": "f64d9f3bdec1c34df8c0c423da7cc5a0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-facial-con-aceite.json": {
+    "mtime": 1797805778.3358085,
+    "seen": 1797809822.3175297,
+    "ast_hash": "7b8f25fe1b83562b113be0f0c348f957",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-facial-drenante.evidencia.json": {
+    "mtime": 1797805865.010007,
+    "seen": 1797809822.3175304,
+    "ast_hash": "9c3428a00c2cfd6d84897b0d7f6ce646",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-facial-drenante.json": {
+    "mtime": 1797805778.327283,
+    "seen": 1797809822.3175313,
+    "ast_hash": "0b3187935c53725880d55e9846161bd8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-kobido.evidencia.json": {
+    "mtime": 1797805826.7719684,
+    "seen": 1797809822.317532,
+    "ast_hash": "8717f777d3458e059ed7c33b29a83840",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-kobido.json": {
+    "mtime": 1797805778.3378234,
+    "seen": 1797809822.317533,
+    "ast_hash": "f596e8e6dd4c24041054fc3658ddc2b9",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-lifting-facial.evidencia.json": {
+    "mtime": 1797805826.7739632,
+    "seen": 1797809822.317534,
+    "ast_hash": "dc4c9bdc5aabb4ea322019981ad2f80b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-lifting-facial.json": {
+    "mtime": 1797807158.7787018,
+    "seen": 1797809822.3175347,
+    "ast_hash": "1c946d333b7681c554c81f204fbbbea1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-para-bruxismo.evidencia.json": {
+    "mtime": 1797805826.776461,
+    "seen": 1797809822.3175354,
+    "ast_hash": "782b1337f1fa34335023f2ce9d6eb2c5",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-para-bruxismo.json": {
+    "mtime": 1797807158.7797017,
+    "seen": 1797809822.3175366,
+    "ast_hash": "95650e7ecd4a4f3bb884bad6ed3e01a6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-para-ojeras.evidencia.json": {
+    "mtime": 1797805865.0120175,
+    "seen": 1797809822.3175373,
+    "ast_hash": "6c2d29d1c80d04e11e2d8aaa8c399135",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-para-ojeras.json": {
+    "mtime": 1797805778.3332891,
+    "seen": 1797809822.317538,
+    "ast_hash": "f47b1850872410ff2d98a66ad9a50860",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-para-papada.evidencia.json": {
+    "mtime": 1797805865.011014,
+    "seen": 1797809822.317539,
+    "ast_hash": "239a00241e727aa1de068410d672c844",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/masajes-faciales/masaje-para-papada.json": {
+    "mtime": 1797805778.3342955,
+    "seen": 1797809822.31754,
+    "ast_hash": "e3f264fb186950f0084cedb04076b6f2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/arrugas.evidencia.json": {
+    "mtime": 1797806671.6284227,
+    "seen": 1797809822.317541,
+    "ast_hash": "0dfe8741a737aa631b9e4a05b702dbba",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/arrugas.json": {
+    "mtime": 1797807158.7767017,
+    "seen": 1797809822.3175416,
+    "ast_hash": "95cd0b0b5c32cbfeeedea9c16113a6f1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/bolsas-en-los-ojos.evidencia.json": {
+    "mtime": 1797806343.3351934,
+    "seen": 1797809822.3175426,
+    "ast_hash": "41e15f04c51ddf9e3ef3defa60bfe8fb",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/bolsas-en-los-ojos.json": {
+    "mtime": 1797806343.3341937,
+    "seen": 1797809822.3175437,
+    "ast_hash": "02f920e4e8fc4f1fd2f48910e7e0ea5f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/flacidez-facial.evidencia.json": {
+    "mtime": 1797787291.9924464,
+    "seen": 1797809822.3175445,
+    "ast_hash": "02564e58b4ca7938078cee1f3891fa7f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/flacidez-facial.json": {
+    "mtime": 1797787291.9924464,
+    "seen": 1797809822.3175454,
+    "ast_hash": "79fb6233f6ed354cf8d62ca8c353c337",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/inflamacion-facial.evidencia.json": {
+    "mtime": 1797787386.8351233,
+    "seen": 1797809822.3175468,
+    "ast_hash": "6f61c43bb40bb3e1ab0cf5200bf809b1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/inflamacion-facial.json": {
+    "mtime": 1797787386.8339953,
+    "seen": 1797809822.3175478,
+    "ast_hash": "772ec73e84fe2f2c5dcd45504c94d497",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/lineas-de-expresion.evidencia.json": {
+    "mtime": 1797806671.6284227,
+    "seen": 1797809822.3175485,
+    "ast_hash": "b6f608f9503750f736aab0175291dd52",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/lineas-de-expresion.json": {
+    "mtime": 1797807158.7767017,
+    "seen": 1797809822.3175495,
+    "ast_hash": "4803367c4de90e0e35b9406ed516fa6c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/manchas-faciales.evidencia.json": {
+    "mtime": 1797787602.6468706,
+    "seen": 1797809822.3175504,
+    "ast_hash": "fbe7295fb78d31256964f010cb90e954",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/manchas-faciales.json": {
+    "mtime": 1797787602.6468706,
+    "seen": 1797809822.3175511,
+    "ast_hash": "c363a66d1ed734511e100577a4e34467",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/ojeras.evidencia.json": {
+    "mtime": 1797787700.098328,
+    "seen": 1797809822.317552,
+    "ast_hash": "4bb333d4297b88c4ee16cfd8c121dd3d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/ojeras.json": {
+    "mtime": 1797787700.0973275,
+    "seen": 1797809822.317553,
+    "ast_hash": "88251c706d9318d3fd37345a3e1eb9c2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/papada.evidencia.json": {
+    "mtime": 1797806343.3381894,
+    "seen": 1797809822.317554,
+    "ast_hash": "88e6832cba32310e48b883761b76bc64",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/papada.json": {
+    "mtime": 1797787778.0187871,
+    "seen": 1797809822.3175547,
+    "ast_hash": "9b3a1b6c690f9e176371b06db3a2e2eb",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/patas-de-gallo.evidencia.json": {
+    "mtime": 1797806671.6294224,
+    "seen": 1797809822.3175557,
+    "ast_hash": "68743934ed94702983f9473790761710",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/patas-de-gallo.json": {
+    "mtime": 1797806634.8189325,
+    "seen": 1797809822.3175564,
+    "ast_hash": "2b6d7a3123bd7aa730e58cf410cd2c6b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/piel-deshidratada.evidencia.json": {
+    "mtime": 1797787956.0854142,
+    "seen": 1797809822.3175576,
+    "ast_hash": "149186c2cd0ceda5dd483da73d8dd565",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/piel-deshidratada.json": {
+    "mtime": 1797807158.7777016,
+    "seen": 1797809822.3175583,
+    "ast_hash": "2422d36187067749a9a09b06cbe7113e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/piel-opaca.evidencia.json": {
+    "mtime": 1797788039.2017963,
+    "seen": 1797809822.3175592,
+    "ast_hash": "6808bd62ad308e98e9de1e4e2f236de7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/piel-opaca.json": {
+    "mtime": 1797807158.7777016,
+    "seen": 1797809822.31756,
+    "ast_hash": "f9227c56dd49c7e42c752104f848dafa",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/poros-dilatados.evidencia.json": {
+    "mtime": 1797788105.8545413,
+    "seen": 1797809822.317561,
+    "ast_hash": "4a27e473a910b889d30e61078fa8c7d0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/poros-dilatados.json": {
+    "mtime": 1797807158.7777016,
+    "seen": 1797809822.3175619,
+    "ast_hash": "b0023195555725759a63aec6635e0c37",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/rostro-hinchado.evidencia.json": {
+    "mtime": 1797788176.5048099,
+    "seen": 1797809822.3175628,
+    "ast_hash": "ebfbfbd7930ab90e4a74ef04a236832b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/rostro-hinchado.json": {
+    "mtime": 1797788176.4960399,
+    "seen": 1797809822.3175635,
+    "ast_hash": "3f55fba699cb846cefc77dc36af21842",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/tension-mandibular.evidencia.json": {
+    "mtime": 1797787930.4262707,
+    "seen": 1797809822.3175647,
+    "ast_hash": "54803dca3ed17ec0603917ee485a966d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/problemas-faciales/tension-mandibular.json": {
+    "mtime": 1797787184.8911757,
+    "seen": 1797809822.3175654,
+    "ast_hash": "02372ee42b696aef53bf8df82a20101e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-antiarrugas.evidencia.json": {
+    "mtime": 1797805644.214506,
+    "seen": 1797809822.3175662,
+    "ast_hash": "57009e2fdf0aa23e063deb269e6fd46f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-antiarrugas.json": {
+    "mtime": 1797807158.7737021,
+    "seen": 1797809822.3175669,
+    "ast_hash": "fc9961f45cb71a0a282578f5a43d26b8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-con-gua-sha.evidencia.json": {
+    "mtime": 1797805770.464186,
+    "seen": 1797809822.317568,
+    "ast_hash": "89f8d79e6915f1684ee52ad58975d37d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-con-gua-sha.json": {
+    "mtime": 1797805429.9066067,
+    "seen": 1797809822.3175688,
+    "ast_hash": "1f1f997e4df68f46a33ed6df4b29e375",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-con-rodillo-facial.evidencia.json": {
+    "mtime": 1797805770.464186,
+    "seen": 1797809822.3175695,
+    "ast_hash": "abfe62b868106894e0cb050e219a11a5",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-con-rodillo-facial.json": {
+    "mtime": 1797807158.7747018,
+    "seen": 1797809822.3175704,
+    "ast_hash": "6c8814aba29ebb83cb51fe3316a28b87",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-para-papada.evidencia.json": {
+    "mtime": 1797805770.4631858,
+    "seen": 1797809822.3175714,
+    "ast_hash": "3c13fa56f3a7f17b99be2046e6e213c4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-para-papada.json": {
+    "mtime": 1797807158.7747018,
+    "seen": 1797809822.317572,
+    "ast_hash": "b2c0ef22fd78bf19534beee9ac4c8d0f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-para-principiantes.evidencia.json": {
+    "mtime": 1797805770.4656904,
+    "seen": 1797809822.317573,
+    "ast_hash": "f478c79935774339320fdca8475f1bf8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-para-principiantes.json": {
+    "mtime": 1797805531.4917092,
+    "seen": 1797809822.3175738,
+    "ast_hash": "e66cf6f924aae41bfb073870f4cf4915",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-skincare-y-yoga-facial.evidencia.json": {
+    "mtime": 1797805584.1676943,
+    "seen": 1797809822.317575,
+    "ast_hash": "5d7b3a7a43d87903724bff23520971c6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-skincare-y-yoga-facial.json": {
+    "mtime": 1797807158.7747018,
+    "seen": 1797809822.3175757,
+    "ast_hash": "037fda500a339b50b12a462b5c87908f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-10-minutos.evidencia.json": {
+    "mtime": 1797805770.4631858,
+    "seen": 1797809822.3175764,
+    "ast_hash": "76cfbea8e9ea14ba35f96879a2f27c12",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-10-minutos.json": {
+    "mtime": 1797807158.7757018,
+    "seen": 1797809822.3175774,
+    "ast_hash": "bf8c9ece6f9717c54fee07b8b46f7834",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-5-minutos.evidencia.json": {
+    "mtime": 1797805770.4621854,
+    "seen": 1797809822.3175786,
+    "ast_hash": "7e7d180f7049f4c5a55b90a02051f8b1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-5-minutos.json": {
+    "mtime": 1797805265.7074513,
+    "seen": 1797809822.3175793,
+    "ast_hash": "c8ca2cb61f75b83c90c599f9f9e1df12",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-manana.evidencia.json": {
+    "mtime": 1797805770.4611855,
+    "seen": 1797809822.31758,
+    "ast_hash": "454f535ccd8c1d85bcb6aee8e6549ca4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-manana.json": {
+    "mtime": 1797807158.7757018,
+    "seen": 1797809822.3175807,
+    "ast_hash": "6512c255b8823e78f64f6041cdbad39a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-noche.evidencia.json": {
+    "mtime": 1797805770.4611855,
+    "seen": 1797809822.317582,
+    "ast_hash": "f350d5780f92b8048d39adf1051dbfd0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/rutinas/rutina-yoga-facial-noche.json": {
+    "mtime": 1797807158.7757018,
+    "seen": 1797809822.3175826,
+    "ast_hash": "cd3b0a0ed201d747bcbd15615d0b8ea3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/verificacion-evidencia.json": {
+    "mtime": 1797786631.9648666,
+    "seen": 1797809822.3175836,
+    "ast_hash": "b65fc7bc75cc607074b012ac5581759a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/beneficios-yoga-facial.evidencia.json": {
+    "mtime": 1797806343.3421905,
+    "seen": 1797809822.3175843,
+    "ast_hash": "943f8f986344ea89181c1d6b5fc6e731",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/beneficios-yoga-facial.json": {
+    "mtime": 1797806343.341194,
+    "seen": 1797809822.3175852,
+    "ast_hash": "23798a28bfb75f82b6a05db66daa1e4f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/contraindicaciones-yoga-facial.evidencia.json": {
+    "mtime": 1797787930.4262707,
+    "seen": 1797809822.317586,
+    "ast_hash": "b8d4282689c789e6fb82e8af0b9f067f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/contraindicaciones-yoga-facial.json": {
+    "mtime": 1797807158.7737021,
+    "seen": 1797809822.317587,
+    "ast_hash": "0164baf21169dbcbab2f61f8c0031e25",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/errores-comunes-yoga-facial.evidencia.json": {
+    "mtime": 1797806343.3441925,
+    "seen": 1797809822.3175876,
+    "ast_hash": "e0e54b522155b2f0988e21344dd8722e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/errores-comunes-yoga-facial.json": {
+    "mtime": 1797806343.3431911,
+    "seen": 1797809822.3175888,
+    "ast_hash": "02dd0007d5a54ed6deb00a2f5c2c48b5",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/que-es-yoga-facial.evidencia.json": {
+    "mtime": 1797806343.345191,
+    "seen": 1797809822.3175895,
+    "ast_hash": "10a0c6562db4c0ab24fd7ff01d0e1fe6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/que-es-yoga-facial.json": {
+    "mtime": 1797806343.3441925,
+    "seen": 1797809822.3175905,
+    "ast_hash": "d49389b10c5a5439a33839b606150f83",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/yoga-facial-antes-y-despues.evidencia.json": {
+    "mtime": 1797806343.3471942,
+    "seen": 1797809822.3175912,
+    "ast_hash": "e5fe4345176b26a9640493e12cec1a02",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/yoga-facial-antes-y-despues.json": {
+    "mtime": 1797806343.3461955,
+    "seen": 1797809822.3175921,
+    "ast_hash": "61679de4611bc36c8a2ff687c4b5e31c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/yoga-facial-para-principiantes.evidencia.json": {
+    "mtime": 1797787930.4281964,
+    "seen": 1797809822.317593,
+    "ast_hash": "90fde1a7f0f840046a27e3ae06b527e4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/yoga-facial/yoga-facial-para-principiantes.json": {
+    "mtime": 1797787723.178234,
+    "seen": 1797809822.3175938,
+    "ast_hash": "3b37a7d6353b2e63703dcf0d4be33e8b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/auditar-contenido-diario.mjs": {
+    "mtime": 1797786185.7180917,
+    "seen": 1797809822.3176346,
+    "ast_hash": "61882c04ac09aaa2b6f76f5e04e3aee2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/comprobar-vista-contenido-diario.cjs": {
+    "mtime": 1797786742.9330416,
+    "seen": 1797809822.3176425,
+    "ast_hash": "d870d723bd43461859f774550db92cbf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/integrar-contenido-diario.mjs": {
+    "mtime": 1797785988.28434,
+    "seen": 1797809822.317662,
+    "ast_hash": "0dfc1005f2a4625fc74518a5a71a0cb2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/lib/contenido-diario.mjs": {
+    "mtime": 1797807182.5944247,
+    "seen": 1797809822.3176646,
+    "ast_hash": "eb327816c9e05ddc813bdbbd171ae0c9",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/informe-contenido-diario.md": {
+    "mtime": 1797786633.0680754,
+    "seen": 1797809822.3177896,
+    "ast_hash": "74d51887fa186295e490eff6926eef90",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/instrucciones-contenido-diario.md": {
+    "mtime": 1797786862.387422,
+    "seen": 1797809822.3177903,
+    "ast_hash": "cbac607d77b1d2195da5edb7cf6790d6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/informes/B1-yoga-y-pilotos.md": {
+    "mtime": 1797787984.139724,
+    "seen": 1797809822.3178089,
+    "ast_hash": "e5fe1cba0bdea3cfc543a1a31aad3e3f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/informes/B2-ejercicios.md": {
+    "mtime": 1797805993.7830856,
+    "seen": 1797809822.3178098,
+    "ast_hash": "ee0a29821cd72ab98d0ed59219efbbf2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/informes/B3-masajes.md": {
+    "mtime": 1797805937.0832927,
+    "seen": 1797809822.3178108,
+    "ast_hash": "4a0bce3cefff45a34cc246f4fdd835d3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/informes/B4-cuidado.md": {
+    "mtime": 1797788203.3007433,
+    "seen": 1797809822.317812,
+    "ast_hash": "edc2fc66434ed89ed55782b36dea5af6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/informes/B6-rutinas.md": {
+    "mtime": 1797805915.0860314,
+    "seen": 1797809822.317813,
+    "ast_hash": "b94b9a6ac38ba9ffdc66921a8ee2c5de",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/informes/B8-correcciones.md": {
+    "mtime": 1797806634.943424,
+    "seen": 1797809822.317814,
+    "ast_hash": "184122355a572cb253d84bd1ccc337f1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-1280-datos.png": {
+    "mtime": 1797786756.6691437,
+    "seen": 1797809822.3180313,
+    "ast_hash": "1c1ef029d5549236963a798f8e5d1d8e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-1280-fuentes.png": {
+    "mtime": 1797786756.7311437,
+    "seen": 1797809822.3180325,
+    "ast_hash": "b826de8509bee0f0bcd2da34a27dfaee",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-360-datos.png": {
+    "mtime": 1797786755.1708252,
+    "seen": 1797809822.3180335,
+    "ast_hash": "f8032f73e440b3e1dce2718cdb93ad1d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-360-fuentes.png": {
+    "mtime": 1797786755.2218258,
+    "seen": 1797809822.3180344,
+    "ast_hash": "9812d921fee7d9a768cc4496eb2ae0c2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-360-tabla.png": {
+    "mtime": 1797786755.3194573,
+    "seen": 1797809822.3180354,
+    "ast_hash": "a8d7bd6495c267bf71aebc31a8b41930",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-768-datos.png": {
+    "mtime": 1797786755.9188704,
+    "seen": 1797809822.3180363,
+    "ast_hash": "8f818103d6bffbbeda50156653531a46",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/ejercicios-faciales-frente-768-fuentes.png": {
+    "mtime": 1797786755.9760127,
+    "seen": 1797809822.318037,
+    "ast_hash": "37fec00c8cb4a38da26e15cece44eaf5",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-1280-datos.png": {
+    "mtime": 1797786749.804967,
+    "seen": 1797809822.318038,
+    "ast_hash": "911ccf2ee548bf586225e445897641fc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-1280-fuentes.png": {
+    "mtime": 1797786749.8799667,
+    "seen": 1797809822.318039,
+    "ast_hash": "7b7b1cbb717f27a7a8ce7b559b16221d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-360-datos.png": {
+    "mtime": 1797786748.237002,
+    "seen": 1797809822.3180401,
+    "ast_hash": "d875655dd4445bde6bac8980968fca42",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-360-fuentes.png": {
+    "mtime": 1797786748.2879791,
+    "seen": 1797809822.3180408,
+    "ast_hash": "a922b1269d50fce650a645f22e87d621",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-360-tabla.png": {
+    "mtime": 1797786748.419938,
+    "seen": 1797809822.3180416,
+    "ast_hash": "7d351e90af03f7a64cdc02955225f62d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-768-datos.png": {
+    "mtime": 1797786749.026564,
+    "seen": 1797809822.318043,
+    "ast_hash": "4b5ea652513cb92094b50f68536f3cc2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-arrugas-768-fuentes.png": {
+    "mtime": 1797786749.0945628,
+    "seen": 1797809822.318044,
+    "ast_hash": "20de3a0865a99208ed6c1275ffd10afe",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-1280-datos.png": {
+    "mtime": 1797786752.134221,
+    "seen": 1797809822.3180447,
+    "ast_hash": "1dd08ad3b4ee7478d93bc75c915fd48d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-1280-fuentes.png": {
+    "mtime": 1797786752.1974008,
+    "seen": 1797809822.3180456,
+    "ast_hash": "997b5f8705080c31fe94f550706284fa",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-360-datos.png": {
+    "mtime": 1797786750.552296,
+    "seen": 1797809822.3180468,
+    "ast_hash": "33e1da7ae1777c1e576f4c07e938802f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-360-fuentes.png": {
+    "mtime": 1797786750.6056159,
+    "seen": 1797809822.3180475,
+    "ast_hash": "1a8b06ad9ad4c68f6663166f161d117e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-360-tabla.png": {
+    "mtime": 1797786750.736055,
+    "seen": 1797809822.3180482,
+    "ast_hash": "d87cc47b4383e1b58ec5aa1831166371",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-768-datos.png": {
+    "mtime": 1797786751.3427992,
+    "seen": 1797809822.3180492,
+    "ast_hash": "4f378e92ef0571941c4c7a670917470a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/problemas-faciales-tension-mandibular-768-fuentes.png": {
+    "mtime": 1797786751.4097986,
+    "seen": 1797809822.3180501,
+    "ast_hash": "5274011471220c71371aaf9636bc9061",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-1280-datos.png": {
+    "mtime": 1797786754.4360785,
+    "seen": 1797809822.318051,
+    "ast_hash": "c975ff2b04429bdb73238a2ff5628f32",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-1280-fuentes.png": {
+    "mtime": 1797786754.499079,
+    "seen": 1797809822.318052,
+    "ast_hash": "ad8684e9efe5da19151124f523fb102b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-360-datos.png": {
+    "mtime": 1797786752.9540758,
+    "seen": 1797809822.3180528,
+    "ast_hash": "c65efddd772859ea1d05407da6846355",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-360-fuentes.png": {
+    "mtime": 1797786753.00452,
+    "seen": 1797809822.318054,
+    "ast_hash": "18c8f9b02c5f803619f36823ba68c609",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-360-tabla.png": {
+    "mtime": 1797786753.1025195,
+    "seen": 1797809822.3180547,
+    "ast_hash": "a182f6eca6e43138784bfe74b412189e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-768-datos.png": {
+    "mtime": 1797786753.6951616,
+    "seen": 1797809822.3180554,
+    "ast_hash": "d59f0993d5d02f40d2ddbe01518a96f6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/contenido/capturas/yoga-facial-beneficios-yoga-facial-768-fuentes.png": {
+    "mtime": 1797786753.7581618,
+    "seen": 1797809822.3180563,
+    "ast_hash": "09e3eab9f6ade355f3b36b33e2fc40e6",
     "semantic_hash": ""
   }
 }

@@ -197,9 +197,9 @@
   ],
   "datos": [
     {
-      "valor": "34 voluntarios: cafeína sin ventaja significativa",
+      "valor": "23,5 % respondió mejor a cafeína en un análisis individual",
       "texto": [
-        "Un ensayo aleatorizado y doble ciego comparó gel con cafeína al 3 % y su vehículo en hinchazón transitoria. Ambos mejoraron; el registro disponible no detalla una duración que permita prometer resultados sostenidos."
+        "En 34 adultos jóvenes con hinchazón tras una noche sin dormir, 8 respondieron mejor al gel con cafeína al 3 % que a su vehículo. El resultado global no mostró ventaja significativa. Las mediciones llegaron a 180 minutos; ese análisis individual no prueba eficacia sostenida ni frente a bolsas grasas."
       ],
       "fuente": "cafeina"
     },
@@ -211,9 +211,9 @@
       "fuente": "mayo-bolsas"
     },
     {
-      "valor": "36 estudios de seguridad quirúrgica",
+      "valor": "0–12 % de malposición del párpado inferior entre estudios",
       "texto": [
-        "La revisión de blefaroplastia reunió 34 estudios observacionales y 2 ensayos prospectivos. La diversidad de técnicas y seguimientos impidió un metaanálisis; no proporciona un riesgo único para todas las personas."
+        "La revisión de blefaroplastia reunió 36 estudios, principalmente observacionales, con técnicas y seguimientos distintos. Ese es el intervalo de tasas descrito para alteraciones de posición del párpado, no un riesgo agrupado ni individual; la heterogeneidad impidió un metaanálisis."
       ],
       "fuente": "pm40995580"
     }

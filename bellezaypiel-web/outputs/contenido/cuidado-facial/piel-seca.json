@@ -219,6 +219,12 @@
           }
         ],
         [
+          "Una zona dolorosa, caliente e hinchada puede ser señal de infección y requiere valoración, sobre todo si además te encuentras mal. El enrojecimiento puede resultar menos evidente en piel morena u oscura. No lo trates como una simple necesidad de exfoliar o añadir crema.",
+          {
+            "cita": "infeccion"
+          }
+        ],
+        [
           "Suspende el cosmético que provoque ardor repetido y lleva su envase a la consulta. Cuando la sequedad se acompaña de reactividad, los cuidados de ",
           {
             "texto": "piel sensible",
@@ -282,6 +288,16 @@
       "publicacion": "Mayo Clinic",
       "anio": 2026,
       "url": "https://www.mayoclinic.org/diseases-conditions/dry-skin/symptoms-causes/syc-20353885",
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "infeccion",
+      "titulo": "Cellulitis - NHS",
+      "autoria": "NHS",
+      "publicacion": "NHS",
+      "anio": 2024,
+      "url": "https://www.nhs.uk/conditions/cellulitis/",
       "tipo": "Información sanitaria",
       "consultado": "2026-12-20"
     }

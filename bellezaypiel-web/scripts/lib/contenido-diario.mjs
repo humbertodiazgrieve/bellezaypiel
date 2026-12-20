@@ -85,7 +85,7 @@ export function validarEvidencia(a, evidencia) {
   for (const f of a.fuentes) if (!evidencia.some((e) => e.fuente === f.id)) errores.push(`Fuente sin evidencia: ${f.id}`);
   return errores;
 }
-const normalizar = (s) => unescape(s.replace(/<[^>]*>/g, '').replace(/&#x([a-f0-9]+);/gi, (_, v) => String.fromCodePoint(parseInt(v, 16)))).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const normalizar = (s) => unescape(s.replace(/<sup>[^<]*<\/sup>/gi, '').replace(/<[^>]*>/g, '').replace(/&#x([a-f0-9]+);/gi, (_, v) => String.fromCodePoint(parseInt(v, 16)))).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const tag = (x, t) => x.match(new RegExp(`<${t}(?: [^>]*)?>([\\s\\S]*?)</${t}>`))?.[1] ?? '';
 export async function obtener(url) {
   let ultimo;

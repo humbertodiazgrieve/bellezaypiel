@@ -1,0 +1,80 @@
+[
+  {
+    "afirmacion": "Cambio medio de distancia superficial mandibular con gua sha de 2,23 mm.",
+    "fuente": "pm40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "JSD\tGua sha group\t125.32 ± 5.11\t123.09 ± 5.50\t2.23 (1.48 −2.99)"
+  },
+  {
+    "afirmacion": "Cambio medio mandibular con rodillo de 2,75 mm.",
+    "fuente": "pm40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "Facial roller group\t126.01 ± 5.57\t123.26 ± 5.99\t2.75 (2.07 −3.42)"
+  },
+  {
+    "afirmacion": "Protocolo de ocho semanas, diez minutos, cinco sesiones por semana; no evaluación de grasa.",
+    "fuente": "pm40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "Participants performed the designated massage technique for 10 min, five times per week for 8 weeks."
+  },
+  {
+    "afirmacion": "Treinta y cuatro asignadas, treinta y tres completaron.",
+    "fuente": "pm40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "resulting in 33 participants completing the study"
+  },
+  {
+    "afirmacion": "Falta evidencia robusta para afirmar rejuvenecimiento mecánico o reducción grasa específica.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "El drenaje puede no aportar cambios relevantes sin linfedema.",
+    "fuente": "cleveland-drenaje",
+    "url": "https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage",
+    "fragmento": "If you don’t have lymphedema, you may not see meaningful results."
+  },
+  {
+    "afirmacion": "El folleto enseña recorrido suave de mentón a orejas con terapeuta; aquí se adapta, no se reproduce tratamiento clínico.",
+    "fuente": "nhs-drenaje",
+    "url": "https://www.royaldevon.nhs.uk/media/fwhpdcwz/head-and-neck-simple-lymphatic-drainage-sld.pdf",
+    "fragmento": "Start at your chin and gently stroke your skin towards your ears"
+  },
+  {
+    "afirmacion": "Los ganglios pueden presentarse bajo el mentón; la dificultad respiratoria o al tragar requiere atención urgente.",
+    "fuente": "nhs-ganglios",
+    "url": "https://www.nhs.uk/symptoms/swollen-glands/",
+    "fragmento": "you have swollen glands and you're finding it very difficult to swallow or have difficulty breathing"
+  },
+  {
+    "afirmacion": "Ganglios duros o fijos merecen consulta.",
+    "fuente": "nhs-ganglios",
+    "url": "https://www.nhs.uk/symptoms/swollen-glands/",
+    "fragmento": "they feel hard or do not move when you press them"
+  },
+  {
+    "afirmacion": "Drenaje contraindicado con infección, trombos, cardiopatía o insuficiencia renal.",
+    "fuente": "cleveland-drenaje",
+    "url": "https://my.clevelandclinic.org/health/treatments/21768-lymphatic-drainage-massage",
+    "fragmento": "Blood clots.\nCellulitis.\nDeep vein thrombosis.\nFever.\nHeart disease.\nInfection.\nKidney failure.\nStroke."
+  },
+  {
+    "afirmacion": "La comparación de distancia mandibular no fue significativa entre grupos.",
+    "fuente": "pm40439289",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
+    "fragmento": "with no significant between‐group differences."
+  },
+  {
+    "afirmacion": "La técnica NHS es de presión suave y no necesita aceites.",
+    "fuente": "nhs-drenaje",
+    "url": "https://www.royaldevon.nhs.uk/media/fwhpdcwz/head-and-neck-simple-lymphatic-drainage-sld.pdf",
+    "fragmento": "Do not press too hard"
+  },
+  {
+    "afirmacion": "Los ganglios pueden notarse bajo el mentón.",
+    "fuente": "nhs-ganglios",
+    "url": "https://www.nhs.uk/symptoms/swollen-glands/",
+    "fragmento": "under the chin"
+  }
+]

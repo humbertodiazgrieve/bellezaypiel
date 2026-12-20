@@ -126,5 +126,37 @@
     "fuente": "pm41322034",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
     "fragmento": "current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "Un ensayo recogido en la revisión observó una reducción media del 20 % en la escala de fotoenvejecimiento, sin diferencia entre formulaciones.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "Another study comparing tretinoin 0.05% cream versus tretinoin 5% peel indicated that the mean photoaging score had reduced by 20%, showing no difference according to the Guimaraes scale.",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112391/",
+    "localizacion": "Results, Efficacy"
+  },
+  {
+    "afirmacion": "El ensayo de 24 personas y 24 semanas trató antebrazos.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "However, treatments were applied on the forearms, and the frequency of application was different for each treatment.",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112391/",
+    "localizacion": "Discussion"
+  },
+  {
+    "afirmacion": "El ensayo de Sumita de 2018 incluyó 24 personas y duró 24 semanas, según la tabla de estudios de la revisión.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "Sumita et al.\t2018\tSingle-center, evaluator-blind, RCT\t24\t1\t0.05% tretinoin cream 3 alternate nights a week for 24 wk",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112391/",
+    "localizacion": "Table 1; Patients = 24, Dropouts = 1, Duration of treatment = 24 wk"
+  },
+  {
+    "afirmacion": "El ensayo de Sumita de 2018 incluyó 24 personas y duró 24 semanas, según la tabla de estudios de la revisión.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "Sumita et al.\t2018\tSingle-center, evaluator-blind, RCT\t24\t1\t0.05% tretinoin cream 3 alternate nights a week for 24 wk",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112391/",
+    "localizacion": "Table 1; Patients = 24, Dropouts = 1, Duration of treatment = 24 wk"
   }
 ]

@@ -1,0 +1,346 @@
+{
+  "slug": "rutina-skincare-y-yoga-facial",
+  "titulo": "Skincare y yoga facial: orden de mañana y noche",
+  "excerpt": "Dónde colocar el yoga facial entre limpieza, hidratación y protector solar, y cómo separar el masaje de productos que irritan.",
+  "fecha": "agosto 2026",
+  "secciones": [
+    {
+      "titulo": "Orden de mañana: en qué paso va el yoga facial",
+      "parrafos": [
+        [
+          "El orden de mañana coloca el contacto facial antes del protector solar. La secuencia combina la recomendación de la AAD de aplicar hidratante antes del fotoprotector con una decisión práctica: terminar los movimientos antes de extender la capa final. No hay un ensayo que establezca un orden óptimo de masaje y cosméticos.",
+          {
+            "cita": "aad-solar"
+          }
+        ]
+      ],
+      "pasos": [
+        [
+          "1. Limpia con un método suave que tu piel tolere y lava las manos. No hagas exfoliación adicional para preparar el rostro para el yoga."
+        ],
+        [
+          "2. Practica movimientos pequeños sin contacto o aplica una hidratante conocida si vas a deslizar los dedos. Haz una sesión breve y orientativa; si el producto se absorbe y aparece arrastre, termina el masaje en lugar de frotar."
+        ],
+        [
+          "3. Usa el tratamiento cosmético habitual solo si corresponde a tu rutina y resulta compatible con lo aplicado. Si tienes medicación prescrita, conserva las instrucciones de tu profesional; no cambies su orden para encajar el masaje."
+        ],
+        [
+          "4. Aplica hidratante si hace falta y después protector solar sin mezclarlo con otras capas en la mano. Deja el maquillaje para el final. La AAD sitúa medicación, hidratante, protector y maquillaje en ese orden.",
+          {
+            "cita": "aad-solar"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Orden de noche: tratamiento o masaje según tolerancia",
+      "parrafos": [
+        [
+          "El orden nocturno debe permitir retirar productos y reconocer si un activo causa irritación. La doble limpieza no es obligatoria para todo el mundo; usa el método que retire maquillaje y residuos sin dejar escozor. El masaje no tiene que ser el último paso de una noche con tratamiento."
+        ]
+      ],
+      "pasos": [
+        [
+          "1. Retira maquillaje y suciedad con limpieza tolerada. Comprueba si la piel arde antes de añadir cualquier otro producto."
+        ],
+        [
+          "2. En una noche de masaje, usa una crema conocida y un contacto breve, sin presionar ojos ni brotes. Puedes completar con hidratación si la necesitas y terminar ahí."
+        ],
+        [
+          "3. En una noche con un activo que te sensibiliza, omite las pasadas y conserva las indicaciones del producto o del tratamiento. Esta separación es una opción prudente para reconocer tolerancia, no una incompatibilidad química universal."
+        ],
+        [
+          "4. Si llevas tiempo tolerando la combinación, mantén contacto mínimo y no uses el activo como lubricante. La AAD recomienda introducir retinoides con lentitud e hidratación para reducir irritación.",
+          {
+            "cita": "aad-retinoides"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué productos usar antes, durante y después",
+      "parrafos": [
+        [
+          "Los productos para combinar skincare y yoga facial deben elegirse por su función y tolerancia, no por conseguir una lista más larga. Antes del masaje interesa que la piel esté cómoda; durante las pasadas, que no haya arrastre; después, que el cuidado habitual conserve su orden."
+        ],
+        [
+          "La ",
+          {
+            "texto": "rutina facial básica",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " permite mantener pocas capas. La explicación de ",
+          {
+            "texto": "qué usar antes y después del yoga facial",
+            "href": "/diario/guias/que-usar-antes-y-despues-del-yoga-facial/"
+          },
+          " desarrolla la selección sin convertir un producto específico en requisito. Para la etiqueta diurna, revisa ",
+          {
+            "texto": "protector solar y su función",
+            "href": "/ingredientes/protector-solar/"
+          },
+          "."
+        ]
+      ],
+      "tabla": {
+        "titulo": "Organización orientativa de los productos",
+        "encabezados": [
+          "Producto",
+          "Momento",
+          "Criterio práctico"
+        ],
+        "filas": [
+          [
+            [
+              "Limpiador"
+            ],
+            [
+              "Antes de tocar la cara."
+            ],
+            [
+              "Retirar residuos sin dejar ardor."
+            ]
+          ],
+          [
+            [
+              "Hidratante"
+            ],
+            [
+              "Durante, si hay deslizamientos."
+            ],
+            [
+              "Fórmula conocida, sin necesidad de aceites."
+            ]
+          ],
+          [
+            [
+              "Sérum"
+            ],
+            [
+              "Según función e instrucciones."
+            ],
+            [
+              "No asumir que sirve para lubricar."
+            ]
+          ],
+          [
+            [
+              "Retinoide"
+            ],
+            [
+              "Noche, según tolerancia o indicación."
+            ],
+            [
+              "Separar del masaje si irrita."
+            ]
+          ],
+          [
+            [
+              "Exfoliante"
+            ],
+            [
+              "Ocasión distinta si sensibiliza."
+            ],
+            [
+              "No usar para aumentar fricción."
+            ]
+          ],
+          [
+            [
+              "Protector"
+            ],
+            [
+              "Después de todo contacto matutino."
+            ],
+            [
+              "No mezclar ni usar como aceite de masaje."
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "titulo": "Cómo elegir la práctica sin multiplicar las capas",
+      "parrafos": [
+        [
+          "La práctica combinada debe caber dentro del cuidado que ya toleras. Si prefieres gestos al empezar el día, usa la ",
+          {
+            "texto": "rutina de yoga facial de mañana",
+            "href": "/diario/rutinas/rutina-yoga-facial-manana/"
+          },
+          "; si eliges una pausa al acostarte, sigue la ",
+          {
+            "texto": "secuencia facial de noche",
+            "href": "/diario/rutinas/rutina-yoga-facial-noche/"
+          },
+          ". No necesitas realizar ambas para completar el skincare."
+        ],
+        [
+          "Una herramienta añade una forma de contacto, no una capa obligatoria de cosmética. La ",
+          {
+            "texto": "rutina con gua sha",
+            "href": "/diario/rutinas/rutina-con-gua-sha/"
+          },
+          " requiere controlar el deslizamiento; no estrenes a la vez una piedra, un aceite y un activo. Así podrás identificar qué produjo una molestia."
+        ],
+        [
+          "Para un objetivo específico de líneas y fotoenvejecimiento, la ",
+          {
+            "texto": "rutina antiarrugas de día y de noche",
+            "href": "/diario/rutinas/rutina-antiarrugas/"
+          },
+          " ordena prioridades. La evidencia de un ingrediente no demuestra que masajearlo mejore su absorción o sus resultados."
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué evidencia respalda la rutina combinada",
+      "parrafos": [
+        [
+          "La fotoprotección tiene un ensayo de prevención de envejecimiento cutáneo, mientras el orden exacto de skincare con yoga no tiene validación directa. El resultado del protector se refiere al uso sostenido frente al discrecional; no justifica hablar de rejuvenecimiento inmediato al terminar la sesión.",
+          {
+            "cita": "pm23732711"
+          },
+          " El análisis del ",
+          {
+            "texto": "ensayo de protector diario",
+            "href": "/estudios/protector-solar-diario-envejecimiento/"
+          },
+          " especifica que la medición fue en la mano."
+        ],
+        [
+          "La revisión de técnicas mecánicas encontró evidencia insuficiente para establecer eficacia estética con confianza. No demuestra que combinar productos y movimientos genere un efecto superior a cuidar la piel sin masaje.",
+          {
+            "cita": "pm41322034"
+          }
+        ],
+        [
+          "Los retinoides pueden irritar y no todas sus formas son equivalentes. La AAD distingue retinol cosmético de retinoides medicinales; la ficha de ",
+          {
+            "texto": "retinol",
+            "href": "/ingredientes/retinol/"
+          },
+          " ayuda a interpretar esa diferencia sin extrapolar automáticamente resultados de una fórmula a otra.",
+          {
+            "cita": "aad-retinoides"
+          }
+        ]
+      ]
+    },
+    {
+      "titulo": "Qué evitar si hay irritación o embarazo",
+      "parrafos": [
+        [
+          "La piel que arde, se descama o queda roja de forma persistente necesita una pausa de contacto y revisión de productos. No masajees sobre acné inflamado, rosácea en brote, heridas ni una zona recién tratada sin indicación. La ",
+          {
+            "texto": "barrera cutánea irritada",
+            "href": "/diario/cuidado-facial/barrera-cutanea/"
+          },
+          " puede requerir simplificar antes de añadir más capas."
+        ],
+        [
+          "Los retinoides no se usan durante el embarazo; la EMA indica además evitar los retinoides tópicos medicinales al planificarlo. La AAD también desaconseja retinoides en embarazo. Si usas retinol cosmético o un medicamento, revisa el producto con tu profesional y no lo sustituyas por otro activo de seguridad supuesta.",
+          {
+            "cita": "ema"
+          },
+          {
+            "cita": "aad-retinoides"
+          }
+        ],
+        [
+          "Si tienes una lesión que cambia, sangra o no mejora, consulta dermatología en vez de intentar pulirla con masaje o exfoliación. Con un tratamiento prescrito, no cambies su pauta para dejar espacio al yoga; adapta la parte opcional de la rutina."
+        ]
+      ]
+    }
+  ],
+  "relacionados": [
+    "/diario/cuidado-facial/rutina-facial-basica/",
+    "/diario/cuidado-facial/rutina-facial-de-dia/",
+    "/diario/cuidado-facial/rutina-facial-de-noche/"
+  ],
+  "tituloSEO": "Skincare y yoga facial: orden de día y de noche",
+  "descripcionSEO": "Ordena limpieza, masaje, activos, hidratante y protector solar por la mañana y la noche. Aprende qué separar si tu piel se irrita y cuándo parar.",
+  "respuestaInicial": [
+    "El skincare y el yoga facial se combinan haciendo primero la limpieza y el contacto suave sobre piel cómoda, antes del protector solar. Usa una hidratante conocida si necesitas deslizamiento y separa el masaje de los activos que te irritan. De noche no es obligatorio masajear después del tratamiento: puedes alternar las ocasiones para reconocer mejor la tolerancia."
+  ],
+  "datos": [
+    {
+      "valor": "24 % menos progresión del fotoenvejecimiento",
+      "texto": [
+        "El ensayo de 903 adultos menores de 55 años halló esa diferencia con protector diario frente a discrecional tras 4,5 años. Es evidencia de fotoprotección y microtopografía cutánea, no de que un masaje ayude a penetrar el producto. La diferencia se expresó en odds relativas de progresión, no en profundidad de arrugas."
+      ],
+      "fuente": "pm23732711"
+    },
+    {
+      "valor": "SPF mínimo de 30",
+      "texto": [
+        "La AAD recomienda ese umbral con amplio espectro y resistencia al agua. El producto mantiene su función como paso final de cuidado antes del maquillaje; no debe mezclarse con la crema de masaje para modificar su textura."
+      ],
+      "fuente": "aad-solar"
+    },
+    {
+      "valor": "Reaplicación cada 2 horas al exterior",
+      "texto": [
+        "La AAD recomienda ese intervalo al aire libre y reaplicar de inmediato tras nadar o sudar. La rutina de la mañana no cubre por sí sola todas las exposiciones del día."
+      ],
+      "fuente": "aad-solar"
+    }
+  ],
+  "actualizado": "2026-12-20",
+  "fuentes": [
+    {
+      "id": "pm23732711",
+      "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
+      "autoria": "Hughes MC, Williams GM, Baker P, Green AC",
+      "publicacion": "Annals of internal medicine",
+      "anio": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+      "pmid": "23732711",
+      "doi": "10.7326/0003-4819-158-11-201306040-00002",
+      "tipo": "Ensayo aleatorizado",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "aad-solar",
+      "titulo": "How to apply sunscreen",
+      "autoria": "American Academy of Dermatology Association",
+      "publicacion": "American Academy of Dermatology Association",
+      "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+      "anio": 2026,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "aad-retinoides",
+      "titulo": "Retinoid or retinol?",
+      "autoria": "American Academy of Dermatology",
+      "publicacion": "American Academy of Dermatology",
+      "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
+      "anio": 2021,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "ema",
+      "titulo": "Updated measures for pregnancy prevention during retinoid use",
+      "autoria": "European Medicines Agency",
+      "publicacion": "European Medicines Agency",
+      "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+      "anio": 2018,
+      "tipo": "Información sanitaria",
+      "consultado": "2026-12-20"
+    },
+    {
+      "id": "pm41322034",
+      "titulo": "Efficacy of Conservative Techniques for Mechanical Facial Rejuvenation: A Systematic Review.",
+      "autoria": "Seraj SS; Moses O; Kamel Y; Almishwat ASH; Maliyil JC; Dalmar M; Faderani R; Mosahebi A",
+      "publicacion": "Aesthetic surgery journal. Open forum",
+      "anio": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+      "pmid": "41322034",
+      "doi": "10.1093/asjof/ojaf144",
+      "tipo": "Revisión sistemática",
+      "consultado": "2026-12-20"
+    }
+  ]
+}

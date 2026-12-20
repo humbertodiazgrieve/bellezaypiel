@@ -40,5 +40,13 @@
     "fuente": "ema-retinoides",
     "url": "https://www.ema.europa.eu/en/medicines/human/referrals/retinoid-containing-medicinal-products",
     "fragmento": "women planning a pregnancy"
+  },
+  {
+    "afirmacion": "Ambos redujeron el área de arrugas y la hiperpigmentación sin diferencia estadística.",
+    "fuente": "p29947134",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29947134/",
+    "fragmento": "Bakuchiol and retinol both significantly decreased wrinkle surface area and hyperpigmentation, with no statistical difference between the compounds.",
+    "urlTextoOriginal": "https://onlinelibrary.wiley.com/doi/10.1111/bjd.16918",
+    "localizacion": "Figure 3"
   }
 ]

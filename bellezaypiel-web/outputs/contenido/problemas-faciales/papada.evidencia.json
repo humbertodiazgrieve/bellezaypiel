@@ -54,10 +54,12 @@
     "fragmento": "All studies reported having received company funding or sponsorship"
   },
   {
-    "afirmacion": "Hasta cuatro o seis sesiones según ensayo; no pauta recomendada.",
+    "afirmacion": "Dos ensayos incluyeron hasta cuatro sesiones de tratamiento y los otros tres hasta seis; descripción de protocolos, no pauta recomendada.",
     "fuente": "pm37806137",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37806137/",
-    "fragmento": "The other three studies had up to six treatment sessions"
+    "fragmento": "The other three studies had up to six treatment sessions (Supplementary Table 3).",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10570630/",
+    "localizacion": "Characteristics of the eligible studies"
   },
   {
     "afirmacion": "Cinco estudios, 1838 participantes; abandonos por efectos adversos 6,8–9,9 %.",
@@ -100,5 +102,13 @@
     "fuente": "mayo-opciones",
     "url": "https://www.mayoclinic.org/diseases-conditions/wrinkles/diagnosis-treatment/drc-20354931",
     "fragmento": "Risks include bleeding, infection and a collection of blood under the skin, which is called a hematoma."
+  },
+  {
+    "afirmacion": "Dos de los ensayos incluyeron hasta cuatro sesiones de tratamiento.",
+    "fuente": "pm37806137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37806137/",
+    "fragmento": "Two studies had a screening period that could include up to two visits, followed by up to four treatment sessions, and finally by two other follow-up sessions.",
+    "urlTextoOriginal": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10570630/",
+    "localizacion": "Characteristics of the eligible studies"
   }
 ]

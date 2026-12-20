@@ -1,0 +1,56 @@
+[
+  {
+    "afirmacion": "La edad estimada media pasó de 50,8 a 48,1 años: diferencia calculada de 2,7 años, sin grupo control.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Rater estimates of mean participant age showed a significant monotonic decrease from 50.8 years at baseline to 49.6 years at 8 weeks and 48.1 years at 20 weeks."
+  },
+  {
+    "afirmacion": "La puntuación media de plenitud de mejilla superior pasó de 1,8 a 1,1: diferencia de 0,7 puntos.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "facial exercise resulted in improved mean (SD) upper cheek fullness (1.1 [0.6] vs 1.8 [0.7]; P = .003)"
+  },
+  {
+    "afirmacion": "11 de 27 participantes abandonaron: 40,7 %, cálculo editorial. No se atribuye el abandono a efectos adversos.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Twenty-seven participants were enrolled (33 screened, 33 found to be eligible, 6 declined to enroll). Sixteen received the full 20-week intervention (11 dropped out) and all follow-up visits, and the data from these were analyzed."
+  },
+  {
+    "afirmacion": "El piloto utilizó 30 minutos diarios las primeras ocho semanas y luego días alternos hasta la semana 20.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "After the initial training sessions with the instructor, participants performed daily 30-minute exercises for 8 weeks at home. During weeks 9 to 20, participants continued practicing exercises every other day (3-4 times per week)."
+  },
+  {
+    "afirmacion": "Los nueve estudios de la revisión antigua carecían de control y aleatorización.",
+    "fuente": "pm24327764",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24327764/",
+    "fragmento": "Although positive outcomes were achieved in all 9 studies, none of the studies used a control group and randomization process."
+  },
+  {
+    "afirmacion": "Usar lubricación, toque suave, movimiento del centro hacia fuera y en un sentido.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "Apply lotion or a serum to your face, which helps your gua sha tool glide across your skin more easily."
+  },
+  {
+    "afirmacion": "Evitar piel irritada, inflamada, heridas y quemaduras; presión excesiva puede causar dolor o hematomas.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "If you or your practitioner scrapes your skin too aggressively, it can cause muscle soreness, bruising or skin discoloration."
+  },
+  {
+    "afirmacion": "La escala MCFAP va de 0 a 4; cero es el mejor resultado y cuatro el peor.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Five-point scale (0-4) with 0 being the best outcome and 4 being the worst outcome."
+  },
+  {
+    "afirmacion": "No masajear sobre piel irritada o inflamada, heridas ni quemaduras solares.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "And it should never be performed over irritated or inflamed skin, like rashes, wounds or sunburns."
+  }
+]

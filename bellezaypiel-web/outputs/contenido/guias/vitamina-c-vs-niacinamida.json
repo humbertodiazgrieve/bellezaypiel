@@ -202,7 +202,12 @@
       "titulo": "Cómo evaluar las manchas sin cambiar todo a la vez",
       "parrafos": [
         [
-          "La evaluación de vitamina C o niacinamida debe centrarse en la misma zona y unas condiciones comparables. Fotografía la piel sin filtros, con luz similar y expresión relajada; anota qué producto cambiaste y por qué. No confundas un acabado luminoso inmediato con menos pigmentación."
+          "La evaluación de vitamina C o niacinamida debe centrarse en la misma zona y unas condiciones comparables. Fotografía la piel sin filtros, con luz similar y expresión relajada; anota qué producto cambiaste y por qué. No confundas un acabado luminoso inmediato con menos pigmentación: las causas habituales de la ",
+          {
+            "texto": "piel apagada",
+            "href": "/diario/problemas-faciales/piel-opaca/"
+          },
+          " son distintas de las de una mancha."
         ],
         [
           "Las ",

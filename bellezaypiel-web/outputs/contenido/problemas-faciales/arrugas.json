@@ -360,9 +360,9 @@
       "fuente": "solar"
     },
     {
-      "valor": "7 ensayos de 3 a 24 meses",
+      "valor": "20 % menos puntuación de fotoenvejecimiento en antebrazos",
       "texto": [
-        "Una revisión de tretinoína tópica, con 739 participantes en total, encontró mejoría de signos de fotoenvejecimiento frente a vehículo u otros tratamientos. Las formulaciones y medidas variaron: no existe un porcentaje único de mejoría aplicable a cualquier retinol cosmético."
+        "Un ensayo de 24 personas recogido en una revisión comparó dos formulaciones de tretinoína durante 24 semanas y observó esa reducción media en una escala de fotoenvejecimiento. Se trataron antebrazos: no significa un 20 % menos de arrugas faciales. Es un medicamento que requiere valoración profesional."
       ],
       "fuente": "tretinoina"
     },
@@ -389,7 +389,7 @@
     {
       "id": "solar",
       "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
-      "autoria": "Hughes MC; Williams GM; Baker P; Green AC",
+      "autoria": "Hughes MC, Williams GM, Baker P, Green AC",
       "publicacion": "Annals of internal medicine",
       "anio": 2013,
       "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",

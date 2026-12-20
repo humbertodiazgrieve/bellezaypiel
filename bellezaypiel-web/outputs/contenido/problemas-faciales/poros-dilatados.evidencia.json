@@ -1,0 +1,89 @@
+[
+  {
+    "afirmacion": "Obstrucción,grasa,acné y menor firmeza aumentan visibilidad.",
+    "fuente": "aad-poros",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores",
+    "fragmento": "Clogged pores or an oily complexion can make pores look larger.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "facial enlarged pores treatment systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20enlarged%20pores%20treatment%20systematic%20review",
+          "pmids": [
+            "40116370"
+          ]
+        },
+        {
+          "consulta": "facial pores prevalence sebum skin elasticity study",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20pores%20prevalence%20sebum%20skin%20elasticity%20study",
+          "pmids": [
+            "28963735"
+          ]
+        },
+        {
+          "consulta": "topical niacinamide sebum randomized trial 2006",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=topical%20niacinamide%20sebum%20randomized%20trial%202006",
+          "pmids": [
+            "16766489"
+          ]
+        },
+        {
+          "consulta": "salicylic acid enlarged pores randomized adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=salicylic%20acid%20enlarged%20pores%20randomized%20adverse%20effects",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "Limpiar suavemente con agua tibia; fricción y extracción irritan.",
+    "fuente": "aad-poros",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores",
+    "fragmento": "Picking at, squeezing, or digging into your pores can also irritate your skin, making pores look more noticeable."
+  },
+  {
+    "afirmacion": "Salicílico desobstruye; alternar limpiador si reseca.",
+    "fuente": "aad-poros",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores",
+    "fragmento": "Studies show salicylic acid can unclog pores."
+  },
+  {
+    "afirmacion": "Retinol puede ayudar pero irrita; evitar embarazo y lactancia.",
+    "fuente": "aad-poros",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/face/treat-large-pores",
+    "fragmento": "If you’re pregnant or breastfeeding, you shouldn’t use a product containing retinol or retinyl palmitate."
+  },
+  {
+    "afirmacion": "100japoneses:2%niacinamida frentevehículo; mejora tasa2y4semanas.",
+    "fuente": "pm16766489",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+    "fragmento": "the 2% niacinamide treated group demonstrated significantly lowered SER after 2 and 4 weeks of application."
+  },
+  {
+    "afirmacion": "30caucásicos a6semanas:sebo casual baja, tasa no significativa.",
+    "fuente": "pm16766489",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16766489/",
+    "fragmento": "After 6 weeks of treatment, the CSL was significantly reduced, but the SER was not significantly reduced."
+  },
+  {
+    "afirmacion": "1204mujeres18–84años en4ciudadesIndia; observacional.",
+    "fuente": "pm28963735",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28963735/",
+    "fragmento": "A total of 1204 women, aged 18-84 years, of all socio-economic status, were recruited in four Indian cities"
+  },
+  {
+    "afirmacion": "Poros mayores y menor elasticidad con edad; sebo cae trasmenopausia.",
+    "fuente": "pm28963735",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28963735/",
+    "fragmento": "increased sizes of skin pores, a loss of skin elasticity and a drop in sebum production, post-menopause, are observed."
+  },
+  {
+    "afirmacion": "Retinoides tópicos medicinales contraindicados en embarazo y planificación.",
+    "fuente": "ema-retinoides",
+    "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+    "fragmento": "Topical retinoids (those applied to the skin) must also not be used during pregnancy, and by women planning to have a baby."
+  }
+]

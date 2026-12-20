@@ -76,5 +76,11 @@
     "fuente": "estructura",
     "fragmento": "It works to keep water in and to keep chemicals and infectious bacteria out",
     "url": "https://health.clevelandclinic.org/skin-barrier"
+  },
+  {
+    "afirmacion": "Las ceramidas NP(18) aumentaron un 24 % y las AP(18) un 19 % tras la emulsión con lípidos.",
+    "fuente": "lipidos",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40408261/",
+    "fragmento": "Ceramide species NP (non-hydroxy-phytosphingosine) and AP (α-hydroxy-phytosphingosine) with 18-carbon sphingoid bases, both ingredients of the MVE + GL, increased significantly by 24% and 19%, respectively, following MVE + GL treatment."
   }
 ]

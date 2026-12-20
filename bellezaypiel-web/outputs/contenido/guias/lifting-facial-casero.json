@@ -177,7 +177,12 @@
       "titulo": "Una rutina casera que puedas mantener",
       "parrafos": [
         [
-          "Una rutina casera útil empieza por limpieza tolerada, hidratación y protección solar, sin obligarte a sumar dispositivos. Para objetivos de textura o líneas, compara ",
+          "Una ",
+          {
+            "texto": "rutina facial básica",
+            "href": "/diario/cuidado-facial/rutina-facial-basica/"
+          },
+          " útil empieza por limpieza tolerada, hidratación y protección solar, sin obligarte a sumar dispositivos. Para objetivos de textura o líneas, compara ",
           {
             "texto": "ingredientes y límites de la cosmética reafirmante",
             "href": "/diario/guias/mejores-ingredientes-para-flacidez-facial/"
@@ -257,7 +262,7 @@
     {
       "id": "p41322034",
       "titulo": "Efficacy of Conservative Techniques for Mechanical Facial Rejuvenation: A Systematic Review.",
-      "autoria": "Seraj SS, Moses O, Kamel Y, Almishwat ASH, Maliyil JC, Dalmar M, Faderani R, Mosahebi A",
+      "autoria": "Seraj SS; Moses O; Kamel Y; Almishwat ASH; Maliyil JC; Dalmar M; Faderani R; Mosahebi A",
       "publicacion": "Aesthetic surgery journal. Open forum",
       "anio": 2025,
       "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
@@ -269,7 +274,7 @@
     {
       "id": "p40439289",
       "titulo": "Comparative Effects of Facial Roller and Gua Sha Massage on Facial Contour, Muscle Tone, and Skin Elasticity: Randomized Controlled Trial.",
-      "autoria": "Ahn SH, Hwang UJ, Han HS, Kim JH, Lee HJ, Jeon YR, Lee HH, Hwang AH",
+      "autoria": "Ahn SH; Hwang UJ; Han HS; Kim JH; Lee HJ; Jeon YR; Lee HH; Hwang AH",
       "publicacion": "Journal of cosmetic dermatology",
       "anio": 2025,
       "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",

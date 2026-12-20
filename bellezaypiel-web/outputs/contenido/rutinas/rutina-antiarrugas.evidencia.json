@@ -1,0 +1,56 @@
+[
+  {
+    "afirmacion": "El ensayo de 903 adultos menores de 55 años observó 24 % menos envejecimiento cutáneo con uso diario frente a discrecional tras 4,5 años; no mide reducción de arrugas faciales.",
+    "fuente": "pm23732711",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "Skin aging from baseline to the end of the trial was 24% less in the daily sunscreen group than in the discretionary sunscreen group"
+  },
+  {
+    "afirmacion": "La AAD recomienda protector de amplio espectro, resistente al agua y SPF de al menos 30.",
+    "fuente": "aad-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "Choose a sunscreen that has an SPF of 30 or higher, is water resistant, and provides broad-spectrum (UVA and UVB rays) coverage."
+  },
+  {
+    "afirmacion": "Al aire libre, reaplicar cada dos horas y de inmediato tras nadar o sudar.",
+    "fuente": "aad-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "To remain protected when outdoors, reapply sunscreen every two hours, and immediately after swimming or sweating."
+  },
+  {
+    "afirmacion": "El protector se coloca después de la hidratante y antes del maquillaje.",
+    "fuente": "aad-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "If you use other products, apply the products in this order: Medication first, moisturizer next, and then sunscreen. Apply makeup last."
+  },
+  {
+    "afirmacion": "Los retinoides pueden irritar; la AAD recomienda introducirlos lentamente y usar hidratante.",
+    "fuente": "aad-retinoides",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
+    "fragmento": "However, starting slowly and using moisturizer will help mitigate this possibility."
+  },
+  {
+    "afirmacion": "La revisión de siete ensayos encuentra mejoría de arrugas y pigmentación con tretinoína, sin equivalencia automática con retinol cosmético.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "All included studies showed positive effects of tretinoin in improving the clinical appearance of photoaging."
+  },
+  {
+    "afirmacion": "Los efectos adversos descritos incluyen enrojecimiento, descamación, picor, ardor y sequedad.",
+    "fuente": "pm35620028",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35620028/",
+    "fragmento": "The most commonly reported adverse events after tretinoin intervention were erythema, peeling, itching, burning/stinging, and dryness."
+  },
+  {
+    "afirmacion": "No usar retinoides tópicos medicinales durante embarazo ni al planificarlo.",
+    "fuente": "ema",
+    "url": "https://www.ema.europa.eu/en/news/updated-measures-pregnancy-prevention-during-retinoid-use",
+    "fragmento": "Topical retinoids (those applied to the skin) must also not be used during pregnancy, and by women planning to have a baby."
+  },
+  {
+    "afirmacion": "La revisión encuentra evidencia insuficiente y resultados regionales; no prueba estas secuencias caseras.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "Although some region-specific aesthetic improvements have been observed, current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  }
+]

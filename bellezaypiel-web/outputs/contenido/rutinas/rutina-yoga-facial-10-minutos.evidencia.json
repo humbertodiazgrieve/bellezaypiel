@@ -1,0 +1,74 @@
+[
+  {
+    "afirmacion": "La edad estimada media pasó de 50,8 a 48,1 años: diferencia calculada de 2,7 años, sin grupo control.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Rater estimates of mean participant age showed a significant monotonic decrease from 50.8 years at baseline to 49.6 years at 8 weeks and 48.1 years at 20 weeks."
+  },
+  {
+    "afirmacion": "11 de 27 participantes abandonaron: 40,7 %, cálculo editorial. No se atribuye el abandono a efectos adversos.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "Twenty-seven participants were enrolled (33 screened, 33 found to be eligible, 6 declined to enroll). Sixteen received the full 20-week intervention (11 dropped out) and all follow-up visits, and the data from these were analyzed."
+  },
+  {
+    "afirmacion": "El piloto utilizó 30 minutos diarios las primeras ocho semanas y luego días alternos hasta la semana 20.",
+    "fuente": "pm29299598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29299598/",
+    "fragmento": "After the initial training sessions with the instructor, participants performed daily 30-minute exercises for 8 weeks at home. During weeks 9 to 20, participants continued practicing exercises every other day (3-4 times per week)."
+  },
+  {
+    "afirmacion": "La revisión encuentra evidencia insuficiente y resultados regionales; no prueba estas secuencias caseras.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "Although some region-specific aesthetic improvements have been observed, current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "No se notificaron eventos adversos en los estudios revisados; no equivale a riesgo nulo.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "No adverse events were reported; however, methodological heterogeneity, small sample sizes, and a lack of male participants limited generalizability."
+  },
+  {
+    "afirmacion": "Usar lubricación, toque suave, movimiento del centro hacia fuera y en un sentido.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "Apply lotion or a serum to your face, which helps your gua sha tool glide across your skin more easily."
+  },
+  {
+    "afirmacion": "Evitar piel irritada, inflamada, heridas y quemaduras; presión excesiva puede causar dolor o hematomas.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "If you or your practitioner scrapes your skin too aggressively, it can cause muscle soreness, bruising or skin discoloration."
+  },
+  {
+    "afirmacion": "Reducir apretamiento y practicar relajación forman parte del autocuidado; no convierte el masaje cosmético en tratamiento.",
+    "fuente": "nidcr",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "Become aware of and reduce habits such as jaw clenching, gum chewing, or nail biting."
+  },
+  {
+    "afirmacion": "Dolor, rigidez, bloqueo y chasquidos dolorosos son motivos de valoración; los sonidos aislados sin dolor pueden ser normales.",
+    "fuente": "nidcr",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "It is important to know that clicking or popping sounds in the TMJs, without pain, are common, are considered normal, and do not require treatment."
+  },
+  {
+    "afirmacion": "La limitación de movimiento y el bloqueo mandibular son señales para valoración.",
+    "fuente": "nidcr",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "Limited movement or locking of the jaw"
+  },
+  {
+    "afirmacion": "El dolor en músculos masticatorios o articulación y los chasquidos dolorosos son síntomas compatibles con TMD.",
+    "fuente": "nidcr",
+    "url": "https://www.nidcr.nih.gov/health-info/tmd",
+    "fragmento": "Painful clicking, popping, or grating in the jaw joint when opening or closing the mouth"
+  },
+  {
+    "afirmacion": "No masajear sobre piel irritada o inflamada, heridas ni quemaduras solares.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "And it should never be performed over irritated or inflamed skin, like rashes, wounds or sunburns."
+  }
+]

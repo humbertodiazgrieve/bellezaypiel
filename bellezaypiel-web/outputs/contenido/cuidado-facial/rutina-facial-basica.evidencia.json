@@ -72,10 +72,12 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
   },
   {
-    "afirmacion": "Medición en mano según registro de estudios.json autorizado.",
+    "afirmacion": "El fotoenvejecimiento se evaluó por cambios en la microtopografía de la piel.",
     "fuente": "ensayo-sol",
-    "fragmento": "La progresión del fotoenvejecimiento medido en el dorso de la mano fue menor con uso diario",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/"
+    "fragmento": "Change in microtopography between 1992 and 1996 in the sunscreen and β-carotene groups compared with controls",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "urlTextoOriginal": "https://d1xe7tfg0uwul9.cloudfront.net/cbc-portal/wp-content/uploads/2013/08/01062013-AIM.pdf",
+    "localizacion": "p. 782, Outcomes and Follow-up"
   },
   {
     "afirmacion": "Consultar por reacción intensa o si no se identifica desencadenante.",

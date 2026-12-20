@@ -248,9 +248,9 @@
       "fuente": "p40439289"
     },
     {
-      "valor": "10 minutos por sesión estudiada",
+      "valor": "2,02 Hz menos de tono del masetero",
       "texto": [
-        "El ensayo comparativo empleó masaje cinco veces por semana durante ocho semanas; completaron el estudio 33 mujeres. Esa carga de práctica sirve para entender el resultado, no como frecuencia mínima necesaria para ti."
+        "El grupo de gua sha mostró esa reducción instrumental frente al inicio tras ocho semanas de diez minutos por sesión, cinco días por semana. El ensayo asignó 34 mujeres a gua sha o rodillo, sin grupo sin masaje; no midió alivio del dolor ni eficacia frente al yoga facial."
       ],
       "fuente": "p40439289"
     }
@@ -259,7 +259,7 @@
     {
       "id": "p41322034",
       "titulo": "Efficacy of Conservative Techniques for Mechanical Facial Rejuvenation: A Systematic Review.",
-      "autoria": "Seraj SS, Moses O, Kamel Y, Almishwat ASH, Maliyil JC, Dalmar M, Faderani R, Mosahebi A",
+      "autoria": "Seraj SS; Moses O; Kamel Y; Almishwat ASH; Maliyil JC; Dalmar M; Faderani R; Mosahebi A",
       "publicacion": "Aesthetic surgery journal. Open forum",
       "anio": 2025,
       "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
@@ -271,7 +271,7 @@
     {
       "id": "p40439289",
       "titulo": "Comparative Effects of Facial Roller and Gua Sha Massage on Facial Contour, Muscle Tone, and Skin Elasticity: Randomized Controlled Trial.",
-      "autoria": "Ahn SH, Hwang UJ, Han HS, Kim JH, Lee HJ, Jeon YR, Lee HH, Hwang AH",
+      "autoria": "Ahn SH; Hwang UJ; Han HS; Kim JH; Lee HJ; Jeon YR; Lee HH; Hwang AH",
       "publicacion": "Journal of cosmetic dermatology",
       "anio": 2025,
       "url": "https://pubmed.ncbi.nlm.nih.gov/40439289/",
@@ -284,7 +284,7 @@
       "id": "cleveland-gua",
       "titulo": "Gua Sha: What It Is and How To Do It",
       "autoria": "Cleveland Clinic",
-      "publicacion": "Cleveland Clinic — Health Essentials",
+      "publicacion": "Cleveland Clinic",
       "anio": 2025,
       "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
       "tipo": "Información sanitaria",

@@ -209,16 +209,16 @@
       "fuente": "pm23732711"
     },
     {
-      "valor": "3–24 meses en ensayos de tretinoína",
+      "valor": "20 % menos puntuación de fotoenvejecimiento en antebrazos",
       "texto": [
-        "Una revisión de 7 ensayos aleatorizados encontró mejoría del fotoenvejecimiento con protocolos distintos. Estudia un medicamento específico; ese intervalo no es una pauta de uso ni valida cualquier crema con retinol."
+        "La revisión recoge un ensayo de 24 personas que comparó dos formulaciones de tretinoína durante 24 semanas, sin diferencia entre ellas en la reducción media del 20 % de una escala de fotoenvejecimiento. El resultado corresponde a antebrazos, no a eliminación de líneas de expresión de la cara; su uso lo valora un profesional."
       ],
       "fuente": "pm35620028"
     },
     {
-      "valor": "4 semanas: mejoría con tratamiento médico",
+      "valor": "19,45 veces la probabilidad de éxito percibido a las 4 semanas",
       "texto": [
-        "La revisión Cochrane de 65 ensayos y 14.919 participantes encontró reducción de arrugas con toxina botulínica tipo A dentro de ese plazo, con riesgo de caída del párpado. Predominaron estudios del entrecejo; la duración del efecto estaba peor establecida."
+        "En cuatro ensayos de una formulación de toxina botulínica tipo A frente a placebo, con 575 participantes, Cochrane estimó esa razón de riesgos para la valoración de éxito de los participantes (IC95%: 8,60–43,99; certeza moderada). Se trató el entrecejo: no significa un 1.845 % menos de arrugas ni demuestra igual resultado en otras zonas."
       ],
       "fuente": "pm34224576"
     }
@@ -238,7 +238,7 @@
     {
       "id": "pm23732711",
       "titulo": "Sunscreen and prevention of skin aging: a randomized trial.",
-      "autoria": "Hughes MC; Williams GM; Baker P; Green AC",
+      "autoria": "Hughes MC, Williams GM, Baker P, Green AC",
       "publicacion": "Annals of internal medicine",
       "anio": 2013,
       "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",

@@ -1,0 +1,101 @@
+[
+  {
+    "afirmacion": "Líquido periocular al despertar; elevar cabeza, limitar sal y compresa fresca.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "This helps prevent fluid from accumulating around your eyes as you sleep.",
+    "investigacion": {
+      "consultado": "2026-12-20",
+      "busquedasPubMed": [
+        {
+          "consulta": "morning facial edema treatment systematic review",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=morning%20facial%20edema%20treatment%20systematic%20review",
+          "pmids": [
+            "41376211"
+          ]
+        },
+        {
+          "consulta": "periorbital morning swelling sleep posture randomized trial",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=periorbital%20morning%20swelling%20sleep%20posture%20randomized%20trial",
+          "pmids": []
+        },
+        {
+          "consulta": "Cushing syndrome prevalence diagnosis guideline facial rounding",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=Cushing%20syndrome%20prevalence%20diagnosis%20guideline%20facial%20rounding",
+          "pmids": [
+            "42533758"
+          ]
+        },
+        {
+          "consulta": "facial massage edema healthy adults randomized trial adverse effects",
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=5&term=facial%20massage%20edema%20healthy%20adults%20randomized%20trial%20adverse%20effects",
+          "pmids": []
+        }
+      ],
+      "textosCompletosLeidos": [
+        "PMC12658320"
+      ],
+      "nota": "Metadatos importados del registro PubMed; comprobación final con verificarFuentes. Las pautas domésticas identificadas como orientativas no son protocolos de ensayo."
+    }
+  },
+  {
+    "afirmacion": "7–9horas de sueño mayoría de adultos; contexto de bolsas.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "For most adults, 7 to 9 hours is a good amount of sleep."
+  },
+  {
+    "afirmacion": "Compresa unos minutos sentado y presión ligera; tiempos del plan propios orientativos.",
+    "fuente": "mayo-bolsas",
+    "url": "https://www.mayoclinic.org/diseases-conditions/bags-under-eyes/diagnosis-treatment/drc-20369931",
+    "fragmento": "While sitting up, apply the damp washcloth to the skin under and around your eyes for a few minutes using light pressure."
+  },
+  {
+    "afirmacion": "Adultos menos2000mgsodio equivalen menos5gsal total/día; no eficacia estética.",
+    "fuente": "oms-sodio",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction",
+    "fragmento": "less than 2000 mg/day sodium (equivalent to < 5 g/day salt, or approximately one teaspoon)"
+  },
+  {
+    "afirmacion": "Cushing endógeno raro:40–70personaspor millón,estimaciones variables.",
+    "fuente": "niddk-cushing",
+    "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome",
+    "fragmento": "Estimates vary, ranging from about 40 to 70 people out of every million."
+  },
+  {
+    "afirmacion": "Cushing requiere exceso prolongado y tiene conjunto de signos, no cara matinal aislada.",
+    "fuente": "niddk-cushing",
+    "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome",
+    "fragmento": "Cushing’s syndrome is a disorder that occurs when your body makes too much of the hormone cortisol over a long period of time."
+  },
+  {
+    "afirmacion": "Cara redondeada, aumento peso, moretones, estrías anchas y debilidad muscular.",
+    "fuente": "niddk-cushing",
+    "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome",
+    "fragmento": "a round face increased fat around the base of the neck a fatty hump between the shoulders easy bruising"
+  },
+  {
+    "afirmacion": "Diagnóstico clínico y pruebas; comunicar exposición a glucocorticoides.",
+    "fuente": "niddk-cushing",
+    "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome",
+    "fragmento": "Diagnosis is based on your medical history, a physical exam, and lab tests."
+  },
+  {
+    "afirmacion": "Técnicas mecánicas sin eficacia general establecida; no ensayo específico edema matinal.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "methodological heterogeneity, small sample sizes, and a lack of male participants limited generalizability."
+  },
+  {
+    "afirmacion": "Hinchazón súbita,dolorosa,severa o persistente con fiebre/rojez requiere consulta.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Sudden, painful, or severe facial swelling"
+  },
+  {
+    "afirmacion": "Boca,labios,lengua o garganta bruscamente hinchados requieren urgencias.",
+    "fuente": "nhs-angio",
+    "url": "https://www.nhs.uk/conditions/angioedema/",
+    "fragmento": "your lips, mouth, throat or tongue suddenly become swollen"
+  }
+]

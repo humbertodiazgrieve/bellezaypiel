@@ -1,0 +1,38 @@
+[
+  {
+    "afirmacion": "Orientación de prueba localizada: dos veces al día durante siete a diez días; suspender ante reacción.",
+    "fuente": "aad-prueba",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products",
+    "fragmento": "seven to 10 days"
+  },
+  {
+    "afirmacion": "La AAD recomienda SPF30 o mayor, amplio espectro y resistencia al agua; orden de hidratante, solar y maquillaje.",
+    "fuente": "aad-aplicar-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "SPF of 30 or higher"
+  },
+  {
+    "afirmacion": "Doce personas, cinco minutos de rodillo y al menos diez de aumento local del flujo; no mide absorción de cosméticos.",
+    "fuente": "p30477852",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30477852/",
+    "fragmento": "for at least 10 min after the massage"
+  },
+  {
+    "afirmacion": "El orden orientativo de cuidado coloca tratamiento tras limpieza y luego hidratación/protección.",
+    "fuente": "aad-orden",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-basics/care/apply-skin-care-certain-order",
+    "fragmento": "Apply moisturizer and/or sunscreen."
+  },
+  {
+    "afirmacion": "Retinoides gradualmente; evitar embarazo y consultar cuando hay inflamación importante.",
+    "fuente": "aad-retinoides",
+    "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/retinoid-retinol",
+    "fragmento": "starting slowly"
+  },
+  {
+    "afirmacion": "La guía recomienda presión ligera y evitar manipular piel lesionada o inflamada; precaución en condiciones y medicación.",
+    "fuente": "cleveland-gua",
+    "url": "https://health.clevelandclinic.org/why-gua-sha-might-be-good-for-you",
+    "fragmento": "very light pressure"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "afirmacion": "El ensayo de 903 adultos menores de 55 años observó 24 % menos envejecimiento cutáneo con uso diario frente a discrecional tras 4,5 años; no mide reducción de arrugas faciales.",
+    "fuente": "pm23732711",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23732711/",
+    "fragmento": "Skin aging from baseline to the end of the trial was 24% less in the daily sunscreen group than in the discretionary sunscreen group"
+  },
+  {
+    "afirmacion": "La AAD recomienda protector de amplio espectro, resistente al agua y SPF de al menos 30.",
+    "fuente": "aad-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "Choose a sunscreen that has an SPF of 30 or higher, is water resistant, and provides broad-spectrum (UVA and UVB rays) coverage."
+  },
+  {
+    "afirmacion": "Al aire libre, reaplicar cada dos horas y de inmediato tras nadar o sudar.",
+    "fuente": "aad-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "To remain protected when outdoors, reapply sunscreen every two hours, and immediately after swimming or sweating."
+  },
+  {
+    "afirmacion": "El protector se coloca después de la hidratante y antes del maquillaje.",
+    "fuente": "aad-solar",
+    "url": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen",
+    "fragmento": "If you use other products, apply the products in this order: Medication first, moisturizer next, and then sunscreen. Apply makeup last."
+  },
+  {
+    "afirmacion": "La revisión encuentra evidencia insuficiente y resultados regionales; no prueba estas secuencias caseras.",
+    "fuente": "pm41322034",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41322034/",
+    "fragmento": "Although some region-specific aesthetic improvements have been observed, current evidence remains insufficient to establish the efficacy of these mechanical facial rejuvenation techniques with confidence."
+  },
+  {
+    "afirmacion": "En 12 personas, cinco minutos de rodillo aumentaron el flujo local al menos diez minutos; no se cuantifica magnitud ni se midió deshinchazón.",
+    "fuente": "pm30477852",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30477852/",
+    "fragmento": "The short-term massage significantly increased facial SkBF solely in the right cheek for at least 10 min after the massage."
+  },
+  {
+    "afirmacion": "La hinchazón repentina, intensa o dolorosa y la asociada a fiebre requieren valoración.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Sudden, painful, or severe facial swelling"
+  },
+  {
+    "afirmacion": "La hinchazón facial con dificultad respiratoria requiere atención urgente.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Emergency treatment is needed if facial swelling is caused by burns or if you have breathing problems."
+  },
+  {
+    "afirmacion": "Fiebre, sensibilidad y rojez con hinchazón pueden sugerir infección y requieren consulta.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Fever, tenderness, or redness, which suggests infection"
+  },
+  {
+    "afirmacion": "La hinchazón persistente o que empeora requiere consulta.",
+    "fuente": "med-edema",
+    "url": "https://medlineplus.gov/ency/article/003105.htm",
+    "fragmento": "Facial swelling that lasts a while, particularly if it is getting worse over time"
+  }
+]

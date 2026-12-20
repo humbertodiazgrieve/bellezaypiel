@@ -40,5 +40,11 @@
     "fuente": "medline-onabot",
     "url": "https://medlineplus.gov/druginfo/meds/a608013.html",
     "fragmento": "difficulty swallowing or breathing"
+  },
+  {
+    "afirmacion": "La revisión describe un máximo de efecto hacia el mes y una duración de 4–6 meses.",
+    "fuente": "p19749689",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19749689/",
+    "fragmento": "The use of BTA showed improvements in facial wrinkles over placebo, with a peak effect reported at around one month and the effects lasting between 4-6 months."
   }
 ]
