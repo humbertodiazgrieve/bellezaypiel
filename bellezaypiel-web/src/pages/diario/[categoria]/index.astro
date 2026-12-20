@@ -2,7 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
-import { categoriasDiario, getCategoria } from '../../../data/diario';
+import { categoriasDiario, getCategoria, getTiempoLectura } from '../../../data/diario';
 import { getArticleImage } from '../../../data/imagenes';
 
 export function getStaticPaths() {
@@ -15,7 +15,7 @@ const cat = getCategoria(categoria)!;
 const title = `${cat.nombre} — Diario — Bellezaypiel`;
 ---
 
-<Layout title={title} description={cat.descripcion}>
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Diario', url: '/diario/' }, { nombre: cat.nombre }]} title={title} description={cat.descripcion}>
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header active="diario" />
 
@@ -40,7 +40,7 @@ const title = `${cat.nombre} — Diario — Bellezaypiel`;
           </figure>
           <h3 style="font-family:var(--font-heading);font-weight:400;font-size:21px;line-height:1.25;margin:0;">{art.titulo}</h3>
           <p style="font-size:14.5px;line-height:1.6;color:#4a463f;margin:0;">{art.excerpt}</p>
-          <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-neutral-600);margin-top:auto;">{art.fecha} · {art.lectura}</span>
+          <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-neutral-600);margin-top:auto;">{art.fecha} · {getTiempoLectura(art)}</span>
         </a>
       ))}
     </div>

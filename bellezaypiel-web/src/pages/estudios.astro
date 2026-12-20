@@ -5,7 +5,7 @@ import Footer from '../components/Footer.astro';
 import { studies, ingredients, studyCategories, getStudyIngredients, getStudyCategories } from '../data/estudios';
 const rows = studies.map((study) => ({ study, ingredients: getStudyIngredients(study), categories: getStudyCategories(study) }));
 ---
-<Layout title="Estudios dermocosméticos — Bellezaypiel" description="Estudios de cuidado de la piel por ingrediente y tema. Métodos, hallazgos y límites explicados con claridad.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Estudios' }]} title="Estudios dermocosméticos — Bellezaypiel" description="Estudios de cuidado de la piel por ingrediente y tema. Métodos, hallazgos y límites explicados con claridad.">
   <Header active="estudios" />
   <main class="studies-page">
     <header class="intro">

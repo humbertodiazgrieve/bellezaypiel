@@ -1,0 +1,97 @@
+{
+  "articulos": [
+    {
+      "ruta": "ejercicios-faciales/papada",
+      "campos": [
+        "secciones",
+        "respuestaInicial",
+        "actualizado"
+      ],
+      "palabrasRespuesta": 52,
+      "citas": []
+    },
+    {
+      "ruta": "cuidado-facial/rutina-facial-basica",
+      "campos": [
+        "excerpt",
+        "secciones",
+        "respuestaInicial",
+        "actualizado",
+        "tituloSEO",
+        "descripcionSEO"
+      ],
+      "palabrasRespuesta": 52,
+      "citas": []
+    },
+    {
+      "ruta": "cuidado-facial/rutina-facial-de-noche",
+      "campos": [
+        "excerpt",
+        "secciones",
+        "respuestaInicial",
+        "actualizado",
+        "tituloSEO",
+        "descripcionSEO"
+      ],
+      "palabrasRespuesta": 50,
+      "citas": []
+    },
+    {
+      "ruta": "guias/retinol-vs-bakuchiol",
+      "campos": [
+        "secciones",
+        "respuestaInicial",
+        "tituloSEO",
+        "descripcionSEO"
+      ],
+      "palabrasRespuesta": 54,
+      "citas": [
+        "/estudios/bakuchiol-retinol-comparacion-clinica-fotoenvejecimiento/",
+        "/estudios/retinol-estabilizado-01-fotodano/"
+      ]
+    },
+    {
+      "ruta": "guias/vitamina-c-vs-niacinamida",
+      "campos": [
+        "secciones",
+        "respuestaInicial",
+        "tituloSEO",
+        "descripcionSEO"
+      ],
+      "palabrasRespuesta": 50,
+      "citas": [
+        "/estudios/vitamina-c-cinco/",
+        "/estudios/niacinamida-piel-fotoenvejecida/",
+        "/estudios/niacinamida-sebo/"
+      ]
+    },
+    {
+      "ruta": "rutinas/rutina-para-principiantes",
+      "campos": [
+        "descripcionSEO",
+        "tituloSEO"
+      ],
+      "descripcionSEO": "Primeros movimientos de yoga facial, presión suave, expectativas realistas y molestias que conviene vigilar al empezar."
+    },
+    {
+      "ruta": "problemas-faciales/manchas-faciales",
+      "campos": [
+        "excerpt",
+        "secciones",
+        "respuestaInicial",
+        "tituloSEO",
+        "descripcionSEO"
+      ],
+      "palabrasRespuesta": 49,
+      "citas": [
+        "/estudios/niacinamida-pigmentacion/"
+      ]
+    }
+  ],
+  "srcModificados": [
+    "src/data/diario-ejercicios-cuidado.json",
+    "src/data/diario-guias.json",
+    "src/data/diario-rutinas-problemas.json"
+  ],
+  "errores": []
+}

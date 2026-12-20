@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import data from '../../data/ingredientes.json';
 import { getIngredientStudies } from '../../data/estudios';
+import { getArticulosPorIngrediente } from '../../data/diario';
 
 export function getStaticPaths() {
   return data.ingredientes.map((i) => ({ params: { slug: i.slug } }));
@@ -22,9 +23,10 @@ const tagStyle =
 const title = `${ingrediente.nombre} — Ingrediente — Bellezaypiel`;
 const description = ingrediente.descripcionCorta;
 const relatedStudies = getIngredientStudies(ingrediente.slug);
+const relatedArticles = getArticulosPorIngrediente(ingrediente.slug);
 ---
 
-<Layout title={title} description={description}>
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Ingredientes', url: '/ingredientes/' }, { nombre: ingrediente.nombre }]} title={title} description={description}>
   <div class="ingredient-page" style="background:var(--color-bg);min-height:100vh;">
     <Header active="ingredientes" />
 
@@ -136,6 +138,13 @@ const relatedStudies = getIngredientStudies(ingrediente.slug);
       {!relatedStudies.length && <p>Estamos revisando las fuentes específicas de este ingrediente.</p>}
     </section>
 
+    <section class="ingredient-studies" aria-labelledby="ingredient-articles-title">
+      <div class="studies-heading"><h2 id="ingredient-articles-title">En el Diario</h2></div>
+      {relatedArticles.length ? <ul class="ingredient-article-list">{relatedArticles.map(({ categoria, articulo }) =>
+        <li><a href={`/diario/${categoria.slug}/${articulo.slug}/`}>{articulo.titulo}</a></li>
+      )}</ul> : <p class="studies-context">Todavía no hay artículos del Diario que enlacen esta ficha.</p>}
+    </section>
+
     <div class="ingredient-cta" style="padding:50px 56px 64px;max-width:1280px;margin:0 auto;">
       <div class="ingredient-cta-inner" style="background:var(--color-accent-100);border-radius:40px;padding:44px 48px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;">
         <div>
@@ -151,5 +160,6 @@ const relatedStudies = getIngredientStudies(ingrediente.slug);
 </Layout>
 
 <style>
+  .ingredient-article-list { padding-inline-start:20px;display:grid;gap:12px;font-size:16px;line-height:1.6; }
   .ingredient-layout>div,.ingredient-layout>aside{min-width:0}.ingredient-studies{max-width:1280px;margin:0 auto;padding:64px 56px 0}.studies-heading{display:flex;justify-content:space-between;align-items:end;gap:24px}.studies-eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--color-accent-700)}.studies-heading h2{font-size:34px;margin:12px 0 0}.studies-heading>a{font-size:13px;font-weight:700;flex:none}.studies-context{max-width:78ch;color:var(--color-neutral-700);font-size:15px;line-height:1.7;margin:20px 0 26px}.ingredient-study-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.ingredient-study-card{background:var(--color-neutral-100);border:1px solid var(--color-divider);border-radius:24px;padding:26px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}.study-type{font-size:10px;line-height:1.5;letter-spacing:.06em;text-transform:uppercase;color:var(--color-accent2-800)}.ingredient-study-card h3{font-size:22px;line-height:1.25;margin:16px 0}.ingredient-study-card h3 a{color:var(--color-text)}.ingredient-study-card p{font-size:14px;line-height:1.7;margin:0 0 24px;color:var(--color-neutral-700)}.study-cta{display:flex;justify-content:space-between;width:100%;font-weight:700;font-size:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--color-divider)}a:focus-visible{outline:3px solid var(--color-accent2-600);outline-offset:4px}@media(max-width:1000px){.ingredient-layout{grid-template-columns:minmax(0,1fr)!important}.ingredient-study-grid{grid-template-columns:1fr}.ingredient-study-card{padding:24px}.studies-heading{align-items:flex-start;flex-direction:column}.ingredient-cta-inner{grid-template-columns:1fr!important}}@media(max-width:600px){.ingredient-hero{padding:32px 20px 0!important}.ingredient-hero h1{font-size:40px!important;overflow-wrap:anywhere}.ingredient-layout{padding:32px 20px 0!important;gap:24px!important}.ingredient-layout section{padding:24px!important}.ingredient-two-col{grid-template-columns:1fr!important}.ingredient-studies{padding:44px 20px 0}.studies-heading h2{font-size:29px}.ingredient-cta{padding:36px 20px 44px!important}.ingredient-cta-inner{padding:28px!important;border-radius:28px!important}}
 </style>

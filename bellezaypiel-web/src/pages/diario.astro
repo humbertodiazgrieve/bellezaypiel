@@ -2,13 +2,13 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { categoriasDiario } from '../data/diario';
+import { categoriasDiario, getTiempoLectura } from '../data/diario';
 import { getArticleImage } from '../data/imagenes';
 
 const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
 ---
 
-<Layout title="Diario — Bellezaypiel" description="Artículos largos sobre yoga facial, ejercicios, rutinas, masajes, cuidado facial y guías comparativas. Publicamos sin calendario forzado.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Diario' }]} title="Diario — Bellezaypiel" description="Artículos largos sobre yoga facial, ejercicios, rutinas, masajes, cuidado facial y guías comparativas. Publicamos sin calendario forzado.">
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header active="diario" />
 
@@ -36,7 +36,7 @@ const total = categoriasDiario.reduce((acc, c) => acc + c.articulos.length, 0);
               <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-accent-700);">{cat.nombre}</span>
               <h3 style="font-family:var(--font-heading);font-weight:400;font-size:21px;line-height:1.25;margin:0;">{art.titulo}</h3>
               <p style="font-size:14.5px;line-height:1.6;color:#4a463f;margin:0;">{art.excerpt}</p>
-              <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-neutral-600);margin-top:auto;">{art.fecha} · {art.lectura}</span>
+              <span style="font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--color-neutral-600);margin-top:auto;">{art.fecha} · {getTiempoLectura(art)}</span>
             </a>
           ))}
         </div>

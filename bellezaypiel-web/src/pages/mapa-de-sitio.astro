@@ -5,7 +5,8 @@ import Footer from '../components/Footer.astro';
 import ingredientes from '../data/ingredientes.json';
 import { categoriasDiario } from '../data/diario';
 import { coleccionesPilares } from '../data/pilares';
-import productos from '../data/productos-categorias.json';
+import { getCategoriasConProductos } from '../data/productos-categorias';
+const categoriasProductos = getCategoriasConProductos();
 
 const principales = [
   { nombre: 'Inicio', url: '/' },
@@ -28,7 +29,7 @@ const list = 'margin:0;padding:0;list-style:none;display:grid;grid-template-colu
 const item = 'font-size:14.5px;line-height:1.5;';
 ---
 
-<Layout title="Mapa del sitio — Bellezaypiel" description="Todos los contenidos de Bellezaypiel en una sola página.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Mapa del sitio' }]} title="Mapa del sitio — Bellezaypiel" description="Todos los contenidos de Bellezaypiel en una sola página.">
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header />
 
@@ -82,9 +83,9 @@ const item = 'font-size:14.5px;line-height:1.5;';
       ))}
 
       <section>
-        <h2 style={h2}><a href="/productos/" style="color:var(--color-text);">Categorías de productos</a> ({productos.categorias.length})</h2>
+        <h2 style={h2}><a href="/productos/" style="color:var(--color-text);">Categorías de productos</a> ({categoriasProductos.length})</h2>
         <ul style={list}>
-          {productos.categorias.map((p) => (
+          {categoriasProductos.map((p) => (
             <li style={item}><a href={`/productos/${p.slug}/`} style="color:var(--color-text);">{p.nombre}</a></li>
           ))}
         </ul>

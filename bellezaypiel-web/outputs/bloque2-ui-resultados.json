@@ -1,0 +1,218 @@
+{
+  "resultados": [
+    {
+      "ruta": "/verificacion-bloque2/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 360,
+      "contenido": 360,
+      "imagenesRotas": 0,
+      "tabla": {
+        "ancho": 318,
+        "contenido": 576,
+        "tabindex": 0,
+        "role": "region",
+        "caption": "Comparación de formatos",
+        "columnas": 3,
+        "filas": 2
+      }
+    },
+    {
+      "ruta": "/verificacion-bloque2/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 768,
+      "contenido": 768,
+      "imagenesRotas": 0,
+      "tabla": {
+        "ancho": 638,
+        "contenido": 638,
+        "tabindex": 0,
+        "role": "region",
+        "caption": "Comparación de formatos",
+        "columnas": 3,
+        "filas": 2
+      }
+    },
+    {
+      "ruta": "/verificacion-bloque2/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1280,
+      "contenido": 1280,
+      "imagenesRotas": 0,
+      "tabla": {
+        "ancho": 638,
+        "contenido": 638,
+        "tabindex": 0,
+        "role": "region",
+        "caption": "Comparación de formatos",
+        "columnas": 3,
+        "filas": 2
+      }
+    },
+    {
+      "ruta": "/diario/guias/retinol-vs-bakuchiol/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 345,
+      "contenido": 345,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/guias/retinol-vs-bakuchiol/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 753,
+      "contenido": 753,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/guias/retinol-vs-bakuchiol/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1265,
+      "contenido": 1265,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/rutinas/rutina-para-principiantes/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 345,
+      "contenido": 345,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/rutinas/rutina-para-principiantes/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 753,
+      "contenido": 753,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/rutinas/rutina-para-principiantes/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1265,
+      "contenido": 1265,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/ingredientes/niacinamida/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 345,
+      "contenido": 345,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/ingredientes/niacinamida/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 753,
+      "contenido": 753,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/ingredientes/niacinamida/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1265,
+      "contenido": 1265,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/ingredientes/escualano/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 345,
+      "contenido": 345,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/ingredientes/escualano/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 753,
+      "contenido": 753,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/ingredientes/escualano/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1265,
+      "contenido": 1265,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 345,
+      "contenido": 345,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 753,
+      "contenido": 753,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1265,
+      "contenido": 1265,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/guias/",
+      "width": 360,
+      "fuentes": "loaded",
+      "ancho": 345,
+      "contenido": 345,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/guias/",
+      "width": 768,
+      "fuentes": "loaded",
+      "ancho": 753,
+      "contenido": 753,
+      "imagenesRotas": 0,
+      "tabla": null
+    },
+    {
+      "ruta": "/diario/guias/",
+      "width": 1280,
+      "fuentes": "loaded",
+      "ancho": 1265,
+      "contenido": 1265,
+      "imagenesRotas": 0,
+      "tabla": null
+    }
+  ],
+  "exceptions": []
+}

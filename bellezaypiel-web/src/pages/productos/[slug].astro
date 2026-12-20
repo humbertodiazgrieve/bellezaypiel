@@ -1,170 +1,22 @@
 ---
-import Layout from '../../layouts/Layout.astro';
-import Header from '../../components/Header.astro';
-import Footer from '../../components/Footer.astro';
+import FichaProducto from '../../components/FichaProducto.astro';
+import CategoriaProducto from '../../components/CategoriaProducto.astro';
 import productsData from '../../data/productos.json';
-import studiesData from '../../data/estudios.json';
-import investigatedData from '../../../docs/datos-productos-investigados.json';
-import relationsData from '../../../docs/relaciones-producto-estudio.json';
-import { getAllArticulos } from '../../data/diario';
-import { getProductImage } from '../../data/imagenes';
-
-const products = productsData.productos;
-const studies = studiesData.estudios;
-const studiesBySlug = new Map(studies.map((study) => [study.slug, study]));
-const investigatedBySlug = new Map(investigatedData.productos.map((item) => [item.slug, item]));
-const relationsBySlug = new Map(relationsData.productos.map((item) => [item.slug, item]));
-const articles = getAllArticulos();
+import { getCategoriasConProductos } from '../../data/productos-categorias';
 
 export function getStaticPaths() {
-  return productsData.productos.map((producto) => ({ params: { slug: producto.slug }, props: { producto } }));
+  const categorias = getCategoriasConProductos();
+  const slugs = new Set(productsData.productos.map((producto) => producto.slug));
+  if (categorias.some((categoria) => slugs.has(categoria.slug))) {
+    throw new Error('Una categoría y un producto comparten URL');
+  }
+  return [
+    ...productsData.productos.map((producto) => ({ params: { slug: producto.slug }, props: { producto, categoria: undefined } })),
+    ...categorias.map((categoria) => ({ params: { slug: categoria.slug }, props: { categoria, producto: undefined } })),
+  ];
 }
 
-const { producto } = Astro.props;
-const productImage = getProductImage(producto.slug);
-const investigated = investigatedBySlug.get(producto.slug);
-const relation = relationsBySlug.get(producto.slug);
-const relationLinks = relationsData.vinculos ?? [];
-const linkedStudySlugs = [...(relation?.directos ?? []), ...(relation?.indirectos ?? []), ...(relation?.contextuales ?? [])];
-const linkedStudies = linkedStudySlugs.map((slug) => studiesBySlug.get(slug)).filter(Boolean).slice(0, 4);
-
-const activeLabels = {
-  'vitamina-c': { label: 'Vitamina C', text: 'Antioxidante declarado por la marca. El resultado clínico depende de la fórmula, estabilidad y pauta.' },
-  retinol: { label: 'Retinol', text: 'Retinoide cosmético declarado. La tolerancia y el resultado dependen de concentración, vehículo y frecuencia.' },
-  retinal: { label: 'Retinaldehído', text: 'Retinoide declarado. La evidencia disponible se debe leer junto con la concentración y la fórmula estudiadas.' },
-  retinoide: { label: 'Retinoide', text: 'Activo retinoide declarado. La ficha no infiere una potencia clínica sin concentración y fórmula verificadas.' },
-  peptidos: { label: 'Péptidos', text: 'Péptidos declarados por la marca. El nombre del activo no permite estimar su concentración ni su efecto clínico.' },
-  aha: { label: 'AHA', text: 'Ácido hidroxilado declarado. Para interpretar su actividad hacen falta concentración, pH y vehículo.' },
-  ceramidas: { label: 'Ceramidas', text: 'Lípidos de barrera declarados. Su función depende de la mezcla, relación y vehículo de la fórmula.' },
-  'filtros-uv': { label: 'Filtros UV', text: 'Sistema de filtros y SPF declarados. Los filtros y la regulación pueden variar por mercado.' },
-  'filtros-uv-minerales': { label: 'Filtros UV minerales', text: 'Óxidos minerales y SPF declarados. La ficha no sustituye la comprobación del etiquetado local.' },
-  antioxidantes: { label: 'Antioxidantes', text: 'Activos antioxidantes declarados. El INCI y el estudio específico determinan qué puede afirmarse.' },
-  humectantes: { label: 'Humectantes', text: 'Activos humectantes declarados. La sensación y la hidratación dependen de la fórmula completa.' },
-  'acido-hialuronico': { label: 'Ácido hialurónico', text: 'Humectante declarado. El peso molecular y el vehículo son relevantes para interpretar la evidencia.' },
-  'acido-azelaico': { label: 'Ácido azelaico', text: 'Activo declarado al porcentaje indicado por la marca. La fórmula completa define su tolerancia.' },
-  centella: { label: 'Centella', text: 'Extracto botánico declarado. La evidencia de otra fórmula no se transfiere automáticamente a este producto.' },
-  proximos: { label: 'Proxylane', text: 'Activo declarado por la marca. Su concentración y el alcance de las afirmaciones requieren documentación específica.' },
-  dispositivo: { label: 'Dispositivo', text: 'Producto no cosmético. No tiene INCI; deben consultarse sus especificaciones y manual.' },
-};
-const labelForActive = (active) => activeLabels[active]?.label ?? active;
-const explanationForActive = (active) => activeLabels[active]?.text ?? 'Componente declarado o asociado a esta ficha. Su función y concentración requieren verificación documental.';
-const isDevice = investigated?.inciEstado === 'no_aplica' || producto.activos.includes('dispositivo');
-const inciMissing = !isDevice && (!investigated || investigated.inciEstado === 'sin_inci');
-const inciText = isDevice
-  ? 'No aplica (dispositivo)'
-  : investigated?.inciEstado === 'completo'
-  ? investigated.inciTexto
-  : investigated?.inciEstado === 'pendiente'
-    ? 'INCI pendiente de verificar'
-    : 'Sin INCI';
-const inciStateLabel = isDevice ? 'No aplica (dispositivo)' : inciMissing ? 'Sin INCI' : investigated?.inciEstado === 'pendiente' ? 'INCI pendiente de verificar' : 'INCI localizado';
-const sourceUrl = investigated?.urlOficial || producto.fuente;
-const sourceLabel = investigated?.urlOficial ? 'Página oficial consultada' : 'Fuente comercial registrada';
-const productStatus = investigated?.peruConfirmado ? 'Versión peruana localizada' : 'Versión peruana pendiente de confirmar';
-
-const relevantArticles = articles.filter(({ articulo }) => {
-  const haystack = `${articulo.titulo} ${articulo.excerpt}`.toLowerCase();
-  return producto.activos.some((active) => {
-    const terms = { retinol: ['retinol', 'retinoide'], retinal: ['retinal'], retinoide: ['retinol', 'retinoide'], 'vitamina-c': ['vitamina c'], peptidos: ['péptido', 'peptido'], ceramidas: ['ceramida'], 'acido-hialuronico': ['hialurónico', 'hialuronico'], 'acido-azelaico': ['azelaico'], antioxidantes: ['antioxidante'], 'filtros-uv': ['protector solar', 'fotoprotección'] }[active] ?? [active.replaceAll('-', ' ')];
-    return terms.some((term) => haystack.includes(term));
-  });
-}).slice(0, 4);
-
-const alternatives = products.filter((item) => item.slug !== producto.slug && item.categoria === producto.categoria).slice(0, 3);
-const audience = {
-  'protectores-solares-faciales': { yes: 'Personas que buscan un fotoprotector facial y quieren comprobar la versión y el etiquetado de su mercado.', no: 'Quien necesite tratar una enfermedad de la piel o sustituir la fotoprotección indicada por un profesional.' },
-  instrumentos: { yes: 'Personas que puedan seguir el manual del dispositivo y quieran evaluar sus especificaciones antes de comprar.', no: 'Quien tenga una condición cutánea activa o espere resultados terapéuticos sin valoración profesional.' },
-};
-const audienceCopy = audience[producto.categoria] ?? { yes: 'Personas cuyo objetivo coincide con los activos declarados y que pueden introducir la fórmula de forma gradual.', no: 'Quien necesite tratar una enfermedad de la piel o espere una promesa clínica que esta ficha no demuestra.' };
-const mixingAdvice = producto.activos.some((active) => ['retinol', 'retinal', 'retinoide', 'aha'].includes(active)) ? 'No hay una incompatibilidad universal validada para esta presentación. Introduce un activo nuevo cada vez y evita acumular irritantes si tu piel reacciona.' : 'No hay una incompatibilidad específica validada para esta presentación. Revisa la etiqueta, introduce un activo nuevo cada vez y observa la tolerancia.';
+const { producto, categoria } = Astro.props;
 ---
 
-<Layout title={`${producto.marca} ${producto.nombre} — Bellezaypiel`} description={`${producto.marca} ${producto.nombre}: fórmula, evidencia, mercado y fuentes documentales.`}>
-  <div class="product-page">
-    <Header active="productos" />
-    <main class="product-wrap">
-      <nav class="crumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><a href="/catalogo/">Productos</a><span>/</span><span aria-current="page">{producto.marca}</span></nav>
-      <section class="product-hero" aria-labelledby="product-title">
-        <div class="visual" aria-label={productImage.src ? productImage.alt : 'Fotografía del producto pendiente'}>{productImage.src ? <img src={productImage.src} alt={productImage.alt} loading="eager" decoding="async" style="width:100%;height:100%;object-fit:contain;" /> : <div class="photo-pending"><span aria-hidden="true">◌</span><strong>Foto pendiente</strong><small>Falta una imagen propia o con licencia documentada.</small></div>}</div>
-        <div class="hero-copy"><span class="eyebrow">{producto.coleccion === 'coreanos' ? 'Producto coreano' : 'Selección internacional'} · {producto.mercado}</span><h1 id="product-title">{producto.marca} <em>{producto.nombre}</em></h1><p class="lead">Ficha comercial con datos separados por alcance: lo declarado por la marca, lo medido en estudios y lo que todavía requiere verificación.</p><div class="facts" aria-label="Datos rápidos del producto"><div><small>Concentración</small><strong>{producto.concentracion}</strong></div><div><small>Evidencia</small><strong>{producto.evidencia}</strong></div><div><small>Tolerancia</small><strong>{producto.tolerancia}</strong></div></div><p class="notice"><strong>{productStatus}.</strong> La ficha no convierte evidencia del ingrediente en evidencia del producto completo.</p></div>
-      </section>
-
-<section class="evidence-grid section-space" aria-labelledby="measured-title">
-        <div class="formula-column"><h2 id="formula-title">Qué lleva y por qué</h2><div class="formula-list">{producto.activos.map((active) => <div class="formula-row"><strong>{labelForActive(active)}</strong><p>{explanationForActive(active)}</p><span class="tag">Declarado</span></div>)}<div class="formula-row base-row"><strong>Base de fórmula</strong><p>Humectantes, emolientes, conservantes y vehículo: se interpretan a partir del INCI de la presentación consultada.</p><span class="tag muted-tag">{isDevice ? 'No aplica' : inciMissing ? 'Pendiente' : 'INCI localizado'}</span></div></div><h3>Con qué no lo mezcles</h3><p class="body-copy">{mixingAdvice}</p></div>
-        <div class="evidence-column"><div class="measured-card"><span class="eyebrow">La evidencia detrás</span><h2 id="measured-title">Lo que sí está medido</h2><div class="evidence-list">{linkedStudies.length ? linkedStudies.map((study) => { const linkType = relationLinks.find((item) => item.producto === producto.slug && item.estudio === study.slug)?.tipo; return <div class="evidence-item"><span class={`bullet ${linkType === 'directo' ? 'bullet-direct' : ''}`} aria-hidden="true"></span><div><p>{linkType === 'directo' ? `El estudio disponible evalúa ${producto.marca} ${producto.nombre} en un protocolo concreto.` : `El estudio aporta contexto para ${producto.activos.map(labelForActive).join(', ')}; no demuestra por sí solo este producto.`} {study.insight}</p><a class="source-link" href={`/estudios/${study.slug}/`}>Ver fuente <span aria-hidden="true">↗</span></a></div></div>}) : <div class="evidence-item"><span class="bullet" aria-hidden="true"></span><div><p>No se ha identificado todavía un estudio aplicable a la fórmula comercial exacta. La evidencia del ingrediente no se presenta como evidencia del producto.</p><small class="pending-note">Pendiente de investigación científica</small><a class="source-link" href="/estudios/">Explorar estudios <span aria-hidden="true">↗</span></a></div></div>}</div></div><div class="audience-card"><span class="eyebrow">Orientación de uso</span><h3>Para quién sí, para quién no</h3><p><strong>Sí:</strong> {audienceCopy.yes}</p><p><strong>No:</strong> {audienceCopy.no}</p></div></div>
-      </section>
-
-      <section class="lower-grid section-space" aria-label="Ingredientes y artículos relacionados"><div class="ingredients-column"><span class="section-kicker">Composición declarada</span><h2>Ingredientes</h2><p class="muted">Lista INCI completa, en el orden del envase. Separamos lo que hace trabajo en la fórmula de lo que sostiene textura y conservación.</p><div class="inci-card"><p class={`inci-text ${inciMissing ? 'inci-missing' : inciText.startsWith('INCI pendiente') ? 'inci-pending' : ''}`}>{inciText}</p><div class="inci-legend"><span><i class="dot dot-active"></i> Activos o componentes destacados</span><span><i class="dot dot-base"></i> Base, textura y conservación</span></div></div><div class="ingredient-cards"><div><span>{inciStateLabel}</span><p>{investigated?.inciEstado === 'completo' ? 'Transcripción pública encontrada; confirmar que corresponde al lote peruano.' : investigated?.inciEstado === 'pendiente' ? 'La fuente identifica el producto, pero falta verificar la lista del envase consultado.' : isDevice ? 'Este producto es un dispositivo y no utiliza INCI.' : 'No se localizó una lista fiable en las fuentes revisadas.'}</p></div><div><span>{investigated?.mercadoVersion ?? producto.mercado}</span><p>Las fórmulas pueden cambiar por mercado y fecha.</p></div><div><span>{producto.activos.length} activos declarados</span><p>La concentración de cada activo se muestra solo cuando está documentada.</p></div></div></div><div class="articles-column"><span class="section-kicker">Diario Bellezaypiel</span><h2>Lo que hemos escrito sobre esto</h2><p class="muted">Artículos relacionados con este producto o sus activos, cuando están disponibles.</p><div class="article-list">{relevantArticles.length ? relevantArticles.map(({ categoria, articulo }) => <a class="article-row" href={`/diario/${categoria.slug}/${articulo.slug}/`}><div class="article-thumb"><span aria-hidden="true">✦</span></div><div><span class="article-category">{categoria.nombre}</span><h3>{articulo.titulo}</h3><small>{articulo.fecha} · {articulo.lectura}</small></div></a>) : <div class="empty-related">Todavía no hay un artículo del diario vinculado a esta ficha.</div>}</div></div></section>
-
-      <section class="audience-note section-space"><span class="eyebrow">Comparación editorial</span><h2>Alternativas que también pasan el corte</h2><p class="muted">Se muestran opciones de la misma categoría para facilitar la comparación. La equivalencia clínica y la disponibilidad en Perú deben revisarse en cada ficha.</p><div class="alternative-grid">{alternatives.map((item) => <a class="alternative-card" href={`/productos/${item.slug}/`}><span>{item.marca}</span><h3>{item.nombre}</h3><p>{item.concentracion}</p><small>Ver ficha ↗</small></a>)}{!alternatives.length && <div class="empty-related">No hay una alternativa de la misma categoría documentada todavía.</div>}</div></section>
-      <section class="sources section-space" id="fuentes" aria-labelledby="sources-title"><span class="eyebrow">Trazabilidad</span><h2 id="sources-title">Fuentes de esta ficha</h2><p>La fuente comercial identifica producto, mercado y presentación. Las landings científicas explican qué se midió y cuáles son sus límites.</p><div class="source-actions"><a href={sourceUrl} target="_blank" rel="noopener noreferrer">{sourceLabel} ↗</a><a href="/estudios/">Explorar estudios ↗</a></div>{investigated?.observaciones && <p class="source-note"><strong>Nota de verificación:</strong> {investigated.observaciones}</p>}</section>
-    </main><Footer />
-  </div>
-</Layout>
-
-<style>
-  .product-page{min-height:100vh;background:var(--color-bg)}
-  .product-wrap{max-width:1280px;margin:auto;padding:42px 60px 90px}
-  .crumb{display:flex;gap:10px;align-items:center;margin-bottom:38px;color:var(--color-neutral-700);font-size:13px}
-  .crumb a{color:inherit}.crumb a:hover{color:var(--color-accent-700)}
-  .eyebrow,.section-kicker{display:block;color:var(--color-accent-800);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-  .section-kicker{margin-bottom:9px}
-  h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--font-heading);font-weight:400;color:var(--color-text)}
-  h1{font-size:clamp(40px,5.3vw,68px);line-height:1.01;max-width:12ch;margin:14px 0 22px;overflow-wrap:anywhere}
-  h1 em{font-style:normal;color:var(--color-accent-700)}
-  h2{font-size:32px;line-height:1.12;margin-bottom:20px}h3{font-size:24px;line-height:1.2}
-  .product-hero{display:grid;grid-template-columns:minmax(300px,.92fr) minmax(0,1.08fr);gap:64px;align-items:center}
-  .visual{min-height:440px;background:var(--color-neutral-200);border-radius:36px;display:grid;place-items:center;overflow:hidden}
-  .photo-pending{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;color:var(--color-neutral-700);padding:32px}
-  .photo-pending span{display:grid;place-items:center;width:82px;height:82px;border:1px solid var(--color-neutral-400);border-radius:50%;font-size:44px;font-weight:300}
-  .photo-pending strong{font-size:15px}.photo-pending small{max-width:180px;line-height:1.5}
-  .lead{max-width:56ch;color:#3a3733;font-size:17px;line-height:1.7}
-  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
-  .facts>div{min-height:88px;padding:15px;border-radius:17px;background:var(--color-neutral-100)}
-  .facts small{display:block;color:var(--color-neutral-700);font-size:10px;letter-spacing:.07em;text-transform:uppercase}
-  .facts strong{display:block;margin-top:7px;font-size:14px;line-height:1.35}
-  .notice{margin:22px 0 0;padding:15px 17px;border-left:3px solid var(--color-accent);background:var(--color-accent-100);color:#4a463f;line-height:1.55;font-size:14px}
-  .section-space{margin-top:88px}
-  .evidence-grid,.lower-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(310px,.92fr);gap:58px}
-  .formula-list{display:flex;flex-direction:column}
-  .formula-row{display:grid;grid-template-columns:145px minmax(0,1fr) auto;gap:16px;padding:19px 0;border-bottom:1px solid var(--color-divider);align-items:start}
-  .formula-row strong{color:var(--color-accent-700);font-size:15px}.formula-row p{margin:0;color:#454139;font-size:14px;line-height:1.55}
-  .tag{padding:4px 9px;border-radius:99px;background:var(--color-accent2-100);color:var(--color-accent2-800);font-size:10px;white-space:nowrap}
-  .muted-tag{background:var(--color-neutral-200);color:var(--color-neutral-700)}
-  .formula-column h3{margin:40px 0 12px}.body-copy,.muted{color:var(--color-neutral-700);line-height:1.7}.body-copy{max-width:62ch}
-  .evidence-column{display:flex;flex-direction:column;gap:20px}
-  .measured-card{padding:32px 32px 28px;border-radius:30px;background:var(--color-accent2-100)}
-  .measured-card h2{margin-top:13px}.evidence-list{display:flex;flex-direction:column}
-  .evidence-item{display:grid;grid-template-columns:14px 1fr;gap:13px;padding:17px 0;border-bottom:1px solid color-mix(in srgb,var(--color-accent2-800) 18%,transparent)}
-  .evidence-item:last-child{border-bottom:0;padding-bottom:0}.bullet{width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--color-neutral-400)}
-  .bullet-direct{background:var(--color-accent-700)}.evidence-item p{margin:0;color:#3f4933;font-size:14px;line-height:1.65}
-  .source-link{display:inline-block;margin-top:8px;color:var(--color-accent2-800);font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-  .pending-note{display:block;margin-top:8px;color:var(--color-neutral-700);font-size:11px}
-  .audience-card{padding:29px 32px;border-radius:30px;background:var(--color-neutral-100)}
-  .audience-card h3{margin:13px 0 16px}.audience-card p{color:#454139;font-size:14px;line-height:1.65}.audience-card p:last-child{margin-bottom:0}
-  .lower-grid{align-items:start}.inci-card{padding:28px 30px;border-radius:28px;background:var(--color-neutral-100)}
-  .inci-text{margin:0;color:#454139;font-size:15px;line-height:1.95;word-break:normal}.inci-missing,.inci-pending{color:var(--color-neutral-700);font-style:italic}
-  .inci-legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:22px;padding-top:17px;border-top:1px solid var(--color-divider);color:var(--color-neutral-700);font-size:12px}
-  .inci-legend span{display:inline-flex;gap:8px;align-items:center}.dot{width:10px;height:10px;border-radius:50%;display:inline-block}.dot-active{background:var(--color-accent)}.dot-base{background:var(--color-neutral-400)}
-  .ingredient-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-top:16px}
-  .ingredient-cards>div{min-height:115px;padding:17px;border-radius:20px;background:var(--color-accent2-100)}
-  .ingredient-cards>div:nth-child(3){background:var(--color-neutral-200)}.ingredient-cards span{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--color-accent2-800)}
-  .ingredient-cards p{margin:9px 0 0;color:#454139;font-size:13px;line-height:1.45}
-  .article-list{display:flex;flex-direction:column}.article-row{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--color-divider);color:inherit;text-decoration:none}
-  .article-thumb{display:grid;place-items:center;width:80px;height:80px;border-radius:17px;background:var(--color-neutral-200);color:var(--color-accent);font-size:24px}
-  .article-category{display:block;color:var(--color-accent-700);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-  .article-row h3{margin:7px 0;font-size:19px}.article-row small{color:var(--color-neutral-700);font-size:11px}.article-row:hover h3{color:var(--color-accent-700)}
-  .empty-related{padding:24px;border-radius:20px;background:var(--color-neutral-100);color:var(--color-neutral-700);line-height:1.6}
-  .audience-note{padding:32px;border-radius:30px;background:var(--color-accent-100)}.audience-note h2{margin-top:13px}.audience-note>p{max-width:65ch}
-  .alternative-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:25px}
-  .alternative-card{display:block;padding:20px;border-radius:21px;background:rgba(255,255,255,.43);color:inherit;text-decoration:none}
-  .alternative-card>span{color:var(--color-accent-700);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
-  .alternative-card h3{margin:10px 0 8px;font-size:20px}.alternative-card p{margin-bottom:18px;color:var(--color-neutral-700);font-size:13px;line-height:1.4}
-  .alternative-card small{font-weight:700;color:var(--color-accent-800)}.alternative-card:hover{background:var(--color-neutral-100)}
-  .sources{padding:31px;border-radius:29px;background:var(--color-neutral-100)}.sources h2{margin-top:13px}.sources>p{max-width:72ch;color:#454139;line-height:1.7}
-  .source-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:20px}.source-actions a{color:var(--color-accent-800);font-size:13px;font-weight:700}
-  .source-note{margin:23px 0 0;padding-top:18px;border-top:1px solid var(--color-divider);font-size:13px!important}
-  .hero-copy,.formula-column,.evidence-column,.ingredients-column,.articles-column{min-width:0}
-  @media(max-width:900px){.product-wrap{padding:34px 34px 70px}.product-hero{grid-template-columns:1fr 1fr;gap:34px}.visual{min-height:360px}.evidence-grid,.lower-grid{grid-template-columns:1fr;gap:40px}.section-space{margin-top:65px}}
-  @media(max-width:640px){.product-wrap{padding:27px 20px 52px}.crumb{margin-bottom:28px}.product-hero{grid-template-columns:1fr;gap:27px}.visual{min-height:270px;border-radius:27px}.hero-copy h1{font-size:43px}.facts{grid-template-columns:1fr}.section-space{margin-top:54px}h2{font-size:29px}.measured-card,.audience-card,.audience-note,.sources{padding:24px}.formula-row{grid-template-columns:1fr;gap:8px}.formula-row .tag{width:max-content}.ingredient-cards,.alternative-grid{grid-template-columns:1fr}.article-row{grid-template-columns:68px 1fr}.article-thumb{width:68px;height:68px}.article-row h3{font-size:17px}.inci-card{padding:22px}.inci-text{font-size:14px;line-height:1.75}.inci-legend{display:grid;gap:9px}}
-</style>
+{categoria ? <CategoriaProducto categoria={categoria} /> : <FichaProducto producto={producto!} />}

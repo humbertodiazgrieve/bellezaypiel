@@ -1,6 +1,6 @@
 # Auditoría de fichas y estudios
 
-Generada: 2026-10-24. Catálogo: 30 productos. Estudios: 64.
+Generada: 2026-12-20. Catálogo: 30 productos. Estudios: 64.
 
 Este informe evalúa **datos integrados en el catálogo**. La investigación pendiente de integración está en `investigacion-productos.md`. Un estudio directo identificado no valida automáticamente la versión vendida en Perú ni cualquier resultado comercial.
 

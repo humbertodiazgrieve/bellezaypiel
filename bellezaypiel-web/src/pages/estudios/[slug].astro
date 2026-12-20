@@ -16,7 +16,7 @@ const next = data.estudios[currentIndex + 1];
 const linkedIngredients = getStudyIngredients(study);
 ---
 
-<Layout title={`${study.title} — Estudios | Bellezaypiel`} description={study.description}>
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Estudios', url: '/estudios/' }, { nombre: 'Resumen del estudio' }]} title={`${study.title} — Estudios | Bellezaypiel`} description={study.description}>
   <div class="study-page">
     <Header active="estudios" />
 

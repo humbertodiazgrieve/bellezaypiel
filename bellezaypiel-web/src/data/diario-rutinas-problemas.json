@@ -10,7 +10,6 @@
           "titulo": "Rutina de yoga facial para la mañana",
           "excerpt": "Una secuencia breve para despertar el rostro, reducir la sensación de hinchazón matutina y empezar el día con la piel más fresca.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Por qué hacer yoga facial por la mañana",
@@ -22,12 +21,26 @@
             },
             {
               "titulo": "Qué resultados esperar (y cuáles no)",
-              "contenido": "El efecto más inmediato y mejor documentado es la reducción temporal de la hinchazón y una sensación de relax y bienestar. La evidencia científica sobre cambios estructurales, como levantar mejillas o borrar arrugas, es limitada y los estudios disponibles son pequeños, así que conviene ser prudente con las promesas. Piensa en el yoga facial como un complemento agradable de tu cuidado, no como un sustituto de tratamientos dermatológicos."
+              "parrafos": [
+                [
+                  "El efecto más inmediato y mejor documentado es la reducción temporal de la hinchazón y una sensación de relax y bienestar. La evidencia científica sobre cambios estructurales, como levantar mejillas o borrar arrugas, es limitada y los estudios disponibles son pequeños, así que conviene ser prudente con las promesas. Piensa en el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " como un complemento agradable de tu cuidado, no como un sustituto de tratamientos dermatológicos."
+                ]
+              ]
             },
             {
               "titulo": "Precauciones y cuándo consultar",
               "contenido": "Evita hacer presión fuerte o estirar la piel con brusquedad, porque la fricción repetida puede irritar o incluso favorecer líneas finas en pieles sensibles. Si tienes rosácea, acné activo, heridas o alguna condición dermatológica, consulta antes con un profesional. Y si la hinchazón matutina es muy marcada, aparece de forma repentina o se acompaña de otros síntomas, es conveniente acudir al médico para descartar causas que no son cosméticas."
             }
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-yoga-facial-noche/",
+            "/diario/guias/que-usar-antes-y-despues-del-yoga-facial/",
+            "/diario/guias/mejores-productos-para-yoga-facial/"
           ]
         },
         {
@@ -35,11 +48,19 @@
           "titulo": "Rutina de yoga facial para la noche",
           "excerpt": "Movimientos lentos y relajantes para soltar la tensión acumulada en mandíbula, frente y ojos antes de dormir.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "El objetivo nocturno: relajar, no activar",
-              "contenido": "A lo largo del día fruncimos el ceño, apretamos la mandíbula y mantenemos expresiones sostenidas frente a pantallas. La rutina de noche busca liberar esa tensión muscular, no tonificar. Hacerlo antes de dormir puede contribuir a una sensación de descanso y, en personas con tensión mandibular, a acostarse con la cara más relajada."
+              "parrafos": [
+                [
+                  "A lo largo del día fruncimos el ceño, apretamos la mandíbula y mantenemos expresiones sostenidas frente a pantallas. La rutina de noche busca liberar esa tensión muscular, no tonificar. Hacerlo antes de dormir puede contribuir a una sensación de descanso y, en personas con ",
+                  {
+                    "texto": "tensión mandibular",
+                    "href": "/diario/problemas-faciales/tension-mandibular/"
+                  },
+                  ", a acostarse con la cara más relajada."
+                ]
+              ]
             },
             {
               "titulo": "Secuencia sugerida paso a paso",
@@ -47,12 +68,26 @@
             },
             {
               "titulo": "Qué dice la evidencia",
-              "contenido": "El masaje facial suave tiene evidencia razonable para la relajación muscular y la percepción de bienestar, y algunos estudios pequeños sugieren mejoras temporales en el aspecto de la piel por el aumento del flujo sanguíneo. Lo que no está demostrado es que el yoga facial nocturno prevenga o elimine arrugas de forma duradera. Su mayor valor está en el hábito de autocuidado y en la liberación de tensión."
+              "parrafos": [
+                [
+                  "El masaje facial suave tiene evidencia razonable para la relajación muscular y la percepción de bienestar, y algunos estudios pequeños sugieren mejoras temporales en el aspecto de la piel por el aumento del flujo sanguíneo. Lo que no está demostrado es que el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " nocturno prevenga o elimine arrugas de forma duradera. Su mayor valor está en el hábito de autocuidado y en la liberación de tensión."
+                ]
+              ]
             },
             {
               "titulo": "Señales para consultar a un profesional",
               "contenido": "Si al despertar notas dolor de mandíbula, dolor de cabeza frecuente o desgaste dental, podrías tener bruxismo, y un masaje no es suficiente: consulta con tu dentista o médico. Del mismo modo, si el masaje te produce dolor en la articulación temporomandibular o chasquidos, suspende la práctica y busca valoración profesional."
             }
+          ],
+          "relacionados": [
+            "/diario/guias/que-usar-antes-y-despues-del-yoga-facial/",
+            "/diario/guias/mejores-productos-para-yoga-facial/",
+            "/diario/yoga-facial/errores-comunes-yoga-facial/"
           ]
         },
         {
@@ -60,7 +95,6 @@
           "titulo": "Rutina de yoga facial de 5 minutos",
           "excerpt": "La versión exprés para días con poco tiempo: cinco movimientos sencillos que puedes hacer incluso en la oficina.",
           "fecha": "agosto 2026",
-          "lectura": "6 min",
           "secciones": [
             {
               "titulo": "Cinco minutos bien usados",
@@ -76,8 +110,22 @@
             },
             {
               "titulo": "Errores comunes a evitar",
-              "contenido": "El error más frecuente es hacer los movimientos con prisa y demasiada presión, tirando de la piel en lugar de deslizarse sobre ella. Otro error es practicar sobre piel seca, lo que aumenta la fricción; si no tienes producto a mano, al menos hazlo con las manos ligeramente húmedas. Si notas irritación o enrojecimiento persistente después de la rutina, reduce la presión o consulta con un dermatólogo."
+              "parrafos": [
+                [
+                  "El error más frecuente es hacer los movimientos con prisa y demasiada presión, tirando de la piel en lugar de deslizarse sobre ella. Otro error es practicar sobre ",
+                  {
+                    "texto": "piel seca",
+                    "href": "/diario/cuidado-facial/piel-seca/"
+                  },
+                  ", lo que aumenta la fricción; si no tienes producto a mano, al menos hazlo con las manos ligeramente húmedas. Si notas irritación o enrojecimiento persistente después de la rutina, reduce la presión o consulta con un dermatólogo."
+                ]
+              ]
             }
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-yoga-facial-10-minutos/",
+            "/diario/yoga-facial/yoga-facial-para-principiantes/",
+            "/diario/rutinas/rutina-para-principiantes/"
           ]
         },
         {
@@ -85,7 +133,6 @@
           "titulo": "Rutina de yoga facial de 10 minutos",
           "excerpt": "Una sesión completa pero manejable que cubre frente, ojos, mejillas, mandíbula y cuello, con instrucciones realistas.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Por qué 10 minutos es un buen punto de equilibrio",
@@ -97,24 +144,60 @@
             },
             {
               "titulo": "Qué puedes esperar con el tiempo",
-              "contenido": "Los efectos más probables son una mejor sensación de relax facial, menos tensión mandibular y un aspecto temporalmente más descansado. Algunos estudios pequeños han sugerido mejoras modestas en la apariencia de las mejillas tras meses de práctica diaria, pero la evidencia es preliminar y no concluyente. Mantén expectativas moderadas y valora sobre todo cómo te sientes."
+              "parrafos": [
+                [
+                  "Los efectos más probables son una mejor sensación de relax facial, menos ",
+                  {
+                    "texto": "tensión mandibular",
+                    "href": "/diario/problemas-faciales/tension-mandibular/"
+                  },
+                  " y un aspecto temporalmente más descansado. Algunos estudios pequeños han sugerido mejoras modestas en la apariencia de las mejillas tras meses de práctica diaria, pero la evidencia es preliminar y no concluyente. Mantén expectativas moderadas y valora sobre todo cómo te sientes."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo esta rutina no es suficiente",
-              "contenido": "Si tu preocupación principal es flacidez marcada, arrugas profundas o cambios importantes en la piel, el yoga facial por sí solo no dará resultados significativos. En esos casos lo adecuado es consultar con un dermatólogo, que puede valorar opciones con evidencia más sólida, desde activos tópicos como retinoides hasta procedimientos médicos. La rutina puede convivir con esos tratamientos, pero no reemplazarlos."
+              "parrafos": [
+                [
+                  "Si tu preocupación principal es flacidez marcada, arrugas profundas o cambios importantes en la piel, el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " por sí solo no dará resultados significativos. En esos casos lo adecuado es consultar con un dermatólogo, que puede valorar opciones con evidencia más sólida, desde activos tópicos como retinoides hasta procedimientos médicos. La rutina puede convivir con esos tratamientos, pero no reemplazarlos."
+                ]
+              ]
             }
+          ],
+          "relacionados": [
+            "/diario/yoga-facial/yoga-facial-para-principiantes/",
+            "/diario/rutinas/rutina-para-principiantes/",
+            "/diario/rutinas/rutina-yoga-facial-5-minutos/"
           ]
         },
         {
           "slug": "rutina-para-principiantes",
-          "titulo": "Rutina para principiantes",
+          "titulo": "Rutina de yoga facial para principiantes",
           "excerpt": "Si nunca has hecho yoga facial ni seguido una rutina de skincare, empieza aquí: lo básico, sin tecnicismos y sin presiones.",
           "fecha": "agosto 2026",
-          "lectura": "10 min",
           "secciones": [
             {
               "titulo": "Empieza por lo esencial",
-              "contenido": "Antes de cualquier ejercicio facial, lo que más evidencia tiene para la salud de la piel es una base de cuidado simple: limpieza suave, hidratación y protección solar diaria. Si no tienes esa base, ningún masaje compensará su ausencia. Una vez cubierta, el yoga facial se suma como un extra de bienestar."
+              "parrafos": [
+                [
+                  "Antes de cualquier ejercicio facial, lo que más evidencia tiene para la salud de la piel es una base de cuidado simple: limpieza suave, hidratación y ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diaria. Si no tienes esa base, ningún masaje compensará su ausencia. Una vez cubierta, el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " se suma como un extra de bienestar."
+                ]
+              ]
             },
             {
               "titulo": "Tu primera rutina de yoga facial",
@@ -122,24 +205,48 @@
             },
             {
               "titulo": "Mitos que conviene dejar atrás desde el principio",
-              "contenido": "No es cierto que el yoga facial borre arrugas en semanas ni que sustituya al protector solar, al retinol o a la consulta dermatológica. Tampoco es cierto que más presión o más tiempo signifiquen mejores resultados; de hecho, la fricción excesiva puede irritar. Lo realista es esperar relajación, menos hinchazón momentánea y un ritual agradable."
+              "parrafos": [
+                [
+                  "No es cierto que el yoga facial borre arrugas en semanas ni que sustituya al protector solar, al ",
+                  {
+                    "texto": "retinol",
+                    "href": "/ingredientes/retinol/"
+                  },
+                  " o a la consulta dermatológica. Tampoco es cierto que más presión o más tiempo signifiquen mejores resultados; de hecho, la fricción excesiva puede irritar. Lo realista es esperar relajación, menos hinchazón momentánea y un ritual agradable."
+                ]
+              ]
             },
             {
               "titulo": "Cómo saber si vas bien",
               "contenido": "Las señales de que lo haces correctamente son sencillas: la piel no queda roja ni irritada, sientes los músculos más relajados y disfrutas del momento. Si aparece dolor, enrojecimiento persistente o granitos nuevos, algo falla: revisa la presión, la higiene de tus manos y los productos que usas. Ante cualquier duda sobre tu piel, un dermatólogo es siempre la mejor fuente."
             }
-          ]
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-yoga-facial-5-minutos/",
+            "/diario/rutinas/rutina-yoga-facial-10-minutos/",
+            "/diario/yoga-facial/yoga-facial-para-principiantes/"
+          ],
+          "tituloSEO": "Rutina de yoga facial para principiantes",
+          "descripcionSEO": "Primeros movimientos de yoga facial, presión suave, expectativas realistas y molestias que conviene vigilar al empezar."
         },
         {
           "slug": "rutina-para-papada",
           "titulo": "Rutina para la papada",
           "excerpt": "Qué puede y qué no puede hacer el ejercicio facial por la zona del mentón y el cuello, explicado sin promesas milagrosas.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Por qué aparece la papada",
-              "contenido": "La papada puede deberse a varios factores: acumulación de grasa bajo el mentón, laxitud de la piel por edad o pérdida de peso, genética y postura (pasar horas con la cabeza inclinada hacia el móvil no ayuda). Entender la causa importa, porque el ejercicio facial no actúa igual sobre la grasa que sobre la tensión muscular o la piel."
+              "parrafos": [
+                [
+                  "La ",
+                  {
+                    "texto": "papada",
+                    "href": "/diario/problemas-faciales/papada/"
+                  },
+                  " puede deberse a varios factores: acumulación de grasa bajo el mentón, laxitud de la piel por edad o pérdida de peso, genética y postura (pasar horas con la cabeza inclinada hacia el móvil no ayuda). Entender la causa importa, porque el ejercicio facial no actúa igual sobre la grasa que sobre la tensión muscular o la piel."
+                ]
+              ]
             },
             {
               "titulo": "Ejercicios y masaje para la zona",
@@ -153,6 +260,11 @@
               "titulo": "Cuándo buscar valoración profesional",
               "contenido": "Si la papada te preocupa de forma importante, un dermatólogo o médico estético puede explicarte opciones reales según tu caso, desde tratamientos de reducción de grasa hasta procedimientos de tensado. También conviene consultar si notas un bulto, crecimiento reciente o asimetría en la zona, para descartar causas que no son estéticas."
             }
+          ],
+          "relacionados": [
+            "/diario/masajes-faciales/masaje-para-papada/",
+            "/diario/ejercicios-faciales/papada/",
+            "/diario/problemas-faciales/papada/"
           ]
         },
         {
@@ -160,24 +272,65 @@
           "titulo": "Rutina antiarrugas",
           "excerpt": "Una visión honesta de lo que de verdad influye en las arrugas y cómo encaja el yoga facial dentro de una estrategia con evidencia.",
           "fecha": "agosto 2026",
-          "lectura": "10 min",
           "secciones": [
             {
               "titulo": "Lo primero: qué causa las arrugas",
-              "contenido": "Las arrugas vienen de la combinación de movimientos repetidos de la expresión, pérdida de colágeno y elastina con la edad, y daño acumulado, sobre todo por el sol. El factor externo más importante y demostrado es la radiación ultravioleta, por eso la protección solar diaria es la medida antiarrugas con más evidencia que existe. Ninguna rutina de ejercicio facial puede competir con eso."
+              "parrafos": [
+                [
+                  "Las arrugas vienen de la combinación de movimientos repetidos de la expresión, pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  " y ",
+                  {
+                    "texto": "elastina",
+                    "href": "/ingredientes/elastina/"
+                  },
+                  " con la edad, y daño acumulado, sobre todo por el sol. El factor externo más importante y demostrado es la radiación ultravioleta, por eso la ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diaria es la medida antiarrugas con más evidencia que existe. Ninguna rutina de ejercicio facial puede competir con eso."
+                ]
+              ]
             },
             {
               "titulo": "Qué sí tiene respaldo",
-              "contenido": "Además del protector solar, los activos tópicos con mejor evidencia son los retinoides, la vitamina C y los ácidos exfoliantes usados correctamente, siempre según tolerancia de cada piel. Mantener la piel hidratada mejora también el aspecto de las líneas finas. Estas medidas actúan sobre la piel; el ejercicio facial actúa, como mucho, sobre la musculatura y la sensación de firmeza."
+              "parrafos": [
+                [
+                  "Además del protector solar, los activos tópicos con mejor evidencia son los retinoides, la ",
+                  {
+                    "texto": "vitamina C",
+                    "href": "/ingredientes/vitamina-c/"
+                  },
+                  " y los ácidos exfoliantes usados correctamente, siempre según tolerancia de cada piel. Mantener la piel hidratada mejora también el aspecto de las líneas finas. Estas medidas actúan sobre la piel; el ejercicio facial actúa, como mucho, sobre la musculatura y la sensación de firmeza."
+                ]
+              ]
             },
             {
               "titulo": "Dónde encaja el yoga facial",
-              "contenido": "El yoga facial puede aportar relajación de los músculos que mantenemos tensos (frente, entrecejo, mandíbula) y eso puede suavizar temporalmente la expresión de ciertas líneas. La evidencia sobre mejoras duraderas es escasa y de estudios pequeños, así que conviene verlo como complemento. Una rutina razonable: 8-10 minutos de masaje suave y estiramientos faciales por la noche, tras tu limpieza e hidratación."
+              "parrafos": [
+                [
+                  "El ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " puede aportar relajación de los músculos que mantenemos tensos (frente, entrecejo, mandíbula) y eso puede suavizar temporalmente la expresión de ciertas líneas. La evidencia sobre mejoras duraderas es escasa y de estudios pequeños, así que conviene verlo como complemento. Una rutina razonable: 8-10 minutos de masaje suave y estiramientos faciales por la noche, tras tu limpieza e hidratación."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo considerar opciones profesionales",
               "contenido": "Para arrugas ya establecidas y profundas, las opciones con resultados demostrados son médicas: procedimientos que valora un dermatólogo según tu tipo de piel y expectativas. Consultar no te compromete a nada, pero te da información real en lugar de promesas de productos milagrosos. Desconfía de cualquier rutina, crema o aparato que prometa borrar arrugas por completo."
             }
+          ],
+          "relacionados": [
+            "/diario/ejercicios-faciales/labios/",
+            "/diario/guias/yoga-facial-vs-botox/",
+            "/diario/ejercicios-faciales/frente/"
           ]
         },
         {
@@ -185,7 +338,6 @@
           "titulo": "Rutina con gua sha",
           "excerpt": "Cómo usar la piedra de gua sha de forma segura, qué beneficios reales tiene y qué esperar de esta herramienta tradicional.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Qué es el gua sha y de dónde viene",
@@ -203,6 +355,11 @@
               "titulo": "Seguridad e higiene",
               "contenido": "Nunca uses la piedra sobre piel irritada, acné inflamado, heridas o después de procedimientos dermatológicos sin autorización de tu profesional. Limpia la piedra con agua y jabón después de cada uso, porque acumula restos de producto y bacterias. Si notas moratones o dolor, estás usando demasiada presión; el gua sha facial nunca debería dejar marcas."
             }
+          ],
+          "relacionados": [
+            "/diario/masajes-faciales/masaje-facial-con-aceite/",
+            "/diario/guias/yoga-facial-vs-gua-sha/",
+            "/diario/guias/gua-sha-vs-rodillo-facial/"
           ]
         },
         {
@@ -210,7 +367,6 @@
           "titulo": "Rutina con rodillo facial",
           "excerpt": "El rodillo de jade o cuarzo es la herramienta facial más sencilla de usar: aquí tienes cómo sacarle partido sin caer en exageraciones.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
             {
               "titulo": "Qué hace (y qué no hace) un rodillo facial",
@@ -228,6 +384,11 @@
               "titulo": "Higiene y materiales",
               "contenido": "Lávalo con agua tibia y jabón suave después de cada uso y déjalo secar bien. En cuanto a materiales, jade, cuarzo o metal funcionan de forma muy parecida; la diferencia de resultados entre piedras es más de marketing que de evidencia. Evita usarlo sobre acné activo, rosácea en brote o piel irritada."
             }
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-con-gua-sha/",
+            "/diario/masajes-faciales/masaje-facial-con-aceite/",
+            "/diario/guias/yoga-facial-vs-gua-sha/"
           ]
         },
         {
@@ -235,15 +396,42 @@
           "titulo": "Rutina de skincare y yoga facial combinados",
           "excerpt": "Cómo ordenar limpieza, activos, hidratación y masaje facial en una sola rutina coherente, por la mañana y por la noche.",
           "fecha": "agosto 2026",
-          "lectura": "11 min",
           "secciones": [
             {
               "titulo": "El orden importa",
-              "contenido": "Una rutina combinada funciona mejor si sigue una lógica: primero limpiar, después tratar (sérums o activos), luego hidratar y, al final, el masaje o yoga facial con el producto hidratante como medio de deslizamiento. Por la mañana, el cierre siempre debe ser el protector solar. El masaje se hace sobre la piel con producto, nunca en seco."
+              "parrafos": [
+                [
+                  "Una rutina combinada funciona mejor si sigue una lógica: primero limpiar, después tratar (sérums o activos), luego hidratar y, al final, el masaje o ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " con el producto hidratante como medio de deslizamiento. Por la mañana, el cierre siempre debe ser el ",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  ". El masaje se hace sobre la piel con producto, nunca en seco."
+                ]
+              ]
             },
             {
               "titulo": "Ejemplo de rutina de mañana",
-              "contenido": "Limpieza suave o solo agua según tu tipo de piel, un sérum ligero si lo usas (por ejemplo con vitamina C o ácido hialurónico), crema hidratante y protector solar. El masaje matutino, de 3-5 minutos, se centra en drenaje: movimientos del centro del rostro hacia afuera y hacia el cuello, ideales para la hinchazón al despertar. Si usas rodillo frío, este es su mejor momento."
+              "parrafos": [
+                [
+                  "Limpieza suave o solo agua según tu tipo de piel, un sérum ligero si lo usas (por ejemplo con ",
+                  {
+                    "texto": "vitamina C",
+                    "href": "/ingredientes/vitamina-c/"
+                  },
+                  " o ",
+                  {
+                    "texto": "ácido hialurónico",
+                    "href": "/ingredientes/acido-hialuronico/"
+                  },
+                  "), crema hidratante y protector solar. El masaje matutino, de 3-5 minutos, se centra en drenaje: movimientos del centro del rostro hacia afuera y hacia el cuello, ideales para la hinchazón al despertar. Si usas rodillo frío, este es su mejor momento."
+                ]
+              ]
             },
             {
               "titulo": "Ejemplo de rutina de noche",
@@ -251,8 +439,22 @@
             },
             {
               "titulo": "Combinaciones que debes evitar",
-              "contenido": "No hagas masaje con gua sha o rodillo sobre piel recién exfoliada con ácidos potentes, con un brote activo de acné o irritada, porque puedes empeorar la inflamación. Si acabas de empezar con retinoides y tu piel está sensibilizada, reduce el masaje a movimientos muy suaves o pausarlo unos días. Y ante cualquier reacción persistente, la consulta con un dermatólogo es la decisión correcta."
+              "parrafos": [
+                [
+                  "No hagas masaje con ",
+                  {
+                    "texto": "gua sha",
+                    "href": "/diario/rutinas/rutina-con-gua-sha/"
+                  },
+                  " o rodillo sobre piel recién exfoliada con ácidos potentes, con un brote activo de acné o irritada, porque puedes empeorar la inflamación. Si acabas de empezar con retinoides y tu piel está sensibilizada, reduce el masaje a movimientos muy suaves o pausarlo unos días. Y ante cualquier reacción persistente, la consulta con un dermatólogo es la decisión correcta."
+                ]
+              ]
             }
+          ],
+          "relacionados": [
+            "/diario/cuidado-facial/rutina-facial-basica/",
+            "/diario/cuidado-facial/rutina-facial-de-dia/",
+            "/diario/cuidado-facial/rutina-facial-de-noche/"
           ]
         }
       ]
@@ -267,24 +469,60 @@
           "titulo": "Flacidez facial: qué se puede esperar",
           "excerpt": "La flacidez tiene causas concretas y grados distintos. Te explicamos qué opciones reales existen según la evidencia y qué promesas conviene tomar con cautela.",
           "fecha": "agosto 2026",
-          "lectura": "10 min",
           "secciones": [
             {
               "titulo": "Por qué la piel pierde firmeza",
-              "contenido": "La flacidez facial se debe sobre todo a la pérdida de colágeno y elastina con la edad, al daño solar acumulado y a cambios en la grasa y los huesos del rostro. Factores como fumar, las variaciones importantes de peso y la genética también influyen. Es un proceso natural que no se puede detener por completo, aunque sí se puede influir en su ritmo."
+              "parrafos": [
+                [
+                  "La flacidez facial se debe sobre todo a la pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  " y ",
+                  {
+                    "texto": "elastina",
+                    "href": "/ingredientes/elastina/"
+                  },
+                  " con la edad, al daño solar acumulado y a cambios en la grasa y los huesos del rostro. Factores como fumar, las variaciones importantes de peso y la genética también influyen. Es un proceso natural que no se puede detener por completo, aunque sí se puede influir en su ritmo."
+                ]
+              ]
             },
             {
               "titulo": "Qué sí ayuda según la evidencia",
-              "contenido": "La medida preventiva con más respaldo es la protección solar diaria, porque el sol acelera la degradación del colágeno. En tópicos, los retinoides tienen evidencia de mejorar la calidad de la piel con uso sostenido. Para flacidez ya establecida, las opciones con resultados demostrados son procedimientos médicos, que un dermatólogo valora según el grado de laxitud de cada persona."
+              "parrafos": [
+                [
+                  "La medida preventiva con más respaldo es la ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diaria, porque el sol acelera la degradación del colágeno. En tópicos, los retinoides tienen evidencia de mejorar la calidad de la piel con uso sostenido. Para flacidez ya establecida, las opciones con resultados demostrados son procedimientos médicos, que un dermatólogo valora según el grado de laxitud de cada persona."
+                ]
+              ]
             },
             {
               "titulo": "Qué esperar del ejercicio y el masaje facial",
-              "contenido": "El yoga facial y el masaje pueden mejorar la sensación de tono y el bienestar, y algún estudio pequeño sugiere cambios modestos con meses de práctica diaria. Pero la evidencia es limitada y no hay demostración de que reviertan una flacidez marcada. Son complementos agradables, no soluciones estructurales."
+              "parrafos": [
+                [
+                  "El ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " y el masaje pueden mejorar la sensación de tono y el bienestar, y algún estudio pequeño sugiere cambios modestos con meses de práctica diaria. Pero la evidencia es limitada y no hay demostración de que reviertan una flacidez marcada. Son complementos agradables, no soluciones estructurales."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo consultar a un profesional",
               "contenido": "Si la flacidez te preocupa, la consulta con un dermatólogo es el paso más útil: puede evaluar tu piel y explicarte opciones reales, desde tratamientos tópicos hasta procedimientos con evidencia, con expectativas honestas. Desconfía de cremas o aparatos que prometan 'efecto lifting' sin cirugía; esa afirmación no tiene respaldo."
             }
+          ],
+          "relacionados": [
+            "/diario/guias/mejores-ingredientes-para-flacidez-facial/",
+            "/diario/guias/lifting-facial-casero/",
+            "/diario/masajes-faciales/masaje-lifting-facial/"
           ]
         },
         {
@@ -292,24 +530,65 @@
           "titulo": "Arrugas: causas reales y opciones con evidencia",
           "excerpt": "Las arrugas son un proceso natural, pero hay medidas con respaldo sólido para prevenirlas y atenuarlas. Esto es lo que funciona y lo que no.",
           "fecha": "agosto 2026",
-          "lectura": "10 min",
           "secciones": [
             {
               "titulo": "Por qué aparecen las arrugas",
-              "contenido": "Hay dos grandes tipos: las dinámicas, que salen al gesticular por la contracción repetida de los músculos de la expresión, y las estáticas, que permanecen en reposo por la pérdida de colágeno, elastina y volumen. El daño solar acumulado es el acelerante externo más importante, seguido del tabaco. La genética y la edad hacen el resto."
+              "parrafos": [
+                [
+                  "Hay dos grandes tipos: las dinámicas, que salen al gesticular por la contracción repetida de los músculos de la expresión, y las estáticas, que permanecen en reposo por la pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  ", ",
+                  {
+                    "texto": "elastina",
+                    "href": "/ingredientes/elastina/"
+                  },
+                  " y volumen. El daño solar acumulado es el acelerante externo más importante, seguido del tabaco. La genética y la edad hacen el resto."
+                ]
+              ]
             },
             {
               "titulo": "Qué funciona según la evidencia",
-              "contenido": "El protector solar diario es la medida preventiva mejor demostrada. Entre los activos tópicos, los retinoides son los que tienen evidencia más sólida de mejorar arrugas finas con meses de uso; la vitamina C y algunos ácidos aportan beneficios adicionales. Para arrugas profundas, los procedimientos médicos son los que ofrecen resultados significativos y demostrados."
+              "parrafos": [
+                [
+                  "El ",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diario es la medida preventiva mejor demostrada. Entre los activos tópicos, los retinoides son los que tienen evidencia más sólida de mejorar arrugas finas con meses de uso; la ",
+                  {
+                    "texto": "vitamina C",
+                    "href": "/ingredientes/vitamina-c/"
+                  },
+                  " y algunos ácidos aportan beneficios adicionales. Para arrugas profundas, los procedimientos médicos son los que ofrecen resultados significativos y demostrados."
+                ]
+              ]
             },
             {
               "titulo": "Qué no funciona (o no tanto como prometen)",
-              "contenido": "Las cremas caras no son necesariamente más eficaces: lo que importa es el activo y su concentración, no el precio. Los colágenos orales y tópicos tienen evidencia débil o discutida. Y el yoga facial puede relajar la musculatura de la expresión, pero no hay evidencia de que borre arrugas establecidas. Desconfía de cualquier promesa de resultados en días."
+              "parrafos": [
+                [
+                  "Las cremas caras no son necesariamente más eficaces: lo que importa es el activo y su concentración, no el precio. Los colágenos orales y tópicos tienen evidencia débil o discutida. Y el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " puede relajar la musculatura de la expresión, pero no hay evidencia de que borre arrugas establecidas. Desconfía de cualquier promesa de resultados en días."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo consultar",
               "contenido": "Consulta con un dermatólogo si quieres una estrategia seria de prevención o tratamiento, si tu piel reacciona mal a los activos o si las arrugas te generan malestar importante. Un profesional puede pautar retinoides de forma segura y valorar procedimientos con expectativas realistas. La información personalizada siempre supera a los consejos genéricos."
             }
+          ],
+          "relacionados": [
+            "/diario/guias/mejores-ingredientes-para-arrugas/",
+            "/diario/rutinas/rutina-antiarrugas/",
+            "/diario/ejercicios-faciales/labios/"
           ]
         },
         {
@@ -317,24 +596,55 @@
           "titulo": "Líneas de expresión: cuándo son normales y qué hacer",
           "excerpt": "Reír y gesticular deja huella con el tiempo, y eso es normal. Te contamos qué diferencia a una línea de expresión de una arruga y qué opciones existen.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Qué son exactamente",
-              "contenido": "Las líneas de expresión son pliegues que aparecen al gesticular: al sonreír, fruncir el ceño o entrecerrar los ojos. En pieles jóvenes desaparecen al relajar el rostro; con los años, por la pérdida de colágeno y la repetición del gesto, pueden volverse visibles en reposo. Son una parte normal de expresarse y no un defecto a corregir."
+              "parrafos": [
+                [
+                  "Las líneas de expresión son pliegues que aparecen al gesticular: al sonreír, fruncir el ceño o entrecerrar los ojos. En pieles jóvenes desaparecen al relajar el rostro; con los años, por la pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  " y la repetición del gesto, pueden volverse visibles en reposo. Son una parte normal de expresarse y no un defecto a corregir."
+                ]
+              ]
             },
             {
               "titulo": "Cómo frenar que se fijen",
-              "contenido": "La prevención con más evidencia es el protector solar diario, porque el daño solar hace que la piel se recupere peor de cada pliegue. Mantener la piel bien hidratada mejora el aspecto de las líneas finas, y los retinoides tienen evidencia de mejorar la calidad de la piel a largo plazo. Relajar la tensión muscular consciente del entrecejo, por ejemplo con masaje suave, también puede ayudar a no sostener gestos."
+              "parrafos": [
+                [
+                  "La prevención con más evidencia es el ",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diario, porque el daño solar hace que la piel se recupere peor de cada pliegue. Mantener la piel bien hidratada mejora el aspecto de las líneas finas, y los retinoides tienen evidencia de mejorar la calidad de la piel a largo plazo. Relajar la tensión muscular consciente del entrecejo, por ejemplo con masaje suave, también puede ayudar a no sostener gestos."
+                ]
+              ]
             },
             {
               "titulo": "Lo que no está demostrado",
-              "contenido": "No hay evidencia de que las cremas 'efecto botox' produzcan resultados comparables al procedimiento real. Los parches faciales pueden suavizar una línea por unas horas al hidratar, pero no cambian nada a largo plazo. Y aunque el yoga facial es agradable, no hay demostración de que prevenga la fijación de líneas de expresión."
+              "parrafos": [
+                [
+                  "No hay evidencia de que las cremas 'efecto botox' produzcan resultados comparables al procedimiento real. Los parches faciales pueden suavizar una línea por unas horas al hidratar, pero no cambian nada a largo plazo. Y aunque el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " es agradable, no hay demostración de que prevenga la fijación de líneas de expresión."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo valorar opciones profesionales",
               "contenido": "Si las líneas en reposo te molestan, un dermatólogo puede explicarte las opciones médicas disponibles, que son las que tienen resultados demostrados sobre las líneas dinámicas. Consultar es informativo y no te obliga a nada. Recuerda que suavizar no es lo mismo que borrar, y que un rostro con expresión es un rostro sano."
             }
+          ],
+          "relacionados": [
+            "/diario/ejercicios-faciales/patas-de-gallo/",
+            "/diario/problemas-faciales/patas-de-gallo/",
+            "/diario/problemas-faciales/arrugas/"
           ]
         },
         {
@@ -342,7 +652,6 @@
           "titulo": "Inflamación facial: causas frecuentes y señales de alerta",
           "excerpt": "La inflamación facial puede ser algo tan banal como una mala noche o la señal de una condición que merece atención. Aprende a distinguirlas.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Causas habituales y transitorias",
@@ -360,6 +669,11 @@
               "titulo": "Qué no hacer",
               "contenido": "No apliques masajes intensos sobre una zona inflamada, caliente o dolorosa, porque puedes empeorar el proceso. No tomes antihistamínicos ni antiinflamatorios por tu cuenta de forma repetida sin saber la causa. Y no maquilles ni tapes una irritación activa sin resolver primero qué la provoca; pregúntale a un farmacéutico o médico ante la duda."
             }
+          ],
+          "relacionados": [
+            "/diario/problemas-faciales/rostro-hinchado/",
+            "/diario/masajes-faciales/masaje-facial-drenante/",
+            "/diario/problemas-faciales/bolsas-en-los-ojos/"
           ]
         },
         {
@@ -367,7 +681,6 @@
           "titulo": "Rostro hinchado por la mañana: por qué pasa y cómo mejorarlo",
           "excerpt": "Despertarse con la cara hinchada es muy común y casi siempre transitorio. Estas son las causas más frecuentes y los hábitos que de verdad ayudan.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Por qué amanecemos con la cara hinchada",
@@ -379,12 +692,26 @@
             },
             {
               "titulo": "Trucos rápidos para la mañana",
-              "contenido": "Para deshinchar en el momento, el frío es tu aliado: agua fría en la cara, un rodillo facial guardado en la nevera o compresas frías en párpados durante unos minutos. Complementa con un drenaje suave, deslizando los dedos del centro del rostro hacia las orejas y bajando por el cuello. El efecto es temporal pero real."
+              "parrafos": [
+                [
+                  "Para deshinchar en el momento, el frío es tu aliado: agua fría en la cara, un ",
+                  {
+                    "texto": "rodillo facial",
+                    "href": "/diario/rutinas/rutina-con-rodillo-facial/"
+                  },
+                  " guardado en la nevera o compresas frías en párpados durante unos minutos. Complementa con un drenaje suave, deslizando los dedos del centro del rostro hacia las orejas y bajando por el cuello. El efecto es temporal pero real."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo no es solo retención de líquidos",
               "contenido": "Consulta con un médico si la hinchazón es muy marcada cada día, no mejora al avanzar la mañana, aparece de repente o se acompaña de otros síntomas como cansancio, aumento de peso o cambios en la piel. Algunas condiciones médicas se manifiestan con hinchazón facial persistente, y conviene descartarlas en lugar de tratar solo lo estético."
             }
+          ],
+          "relacionados": [
+            "/diario/masajes-faciales/masaje-facial-drenante/",
+            "/diario/problemas-faciales/bolsas-en-los-ojos/",
+            "/diario/problemas-faciales/inflamacion-facial/"
           ]
         },
         {
@@ -392,7 +719,6 @@
           "titulo": "Papada: causas, hábitos y opciones reales",
           "excerpt": "La papada tiene causas variadas: grasa, piel, postura y genética. Entender cuál predomina en tu caso es clave para saber qué puede funcionar.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Las cuatro causas principales",
@@ -410,6 +736,11 @@
               "titulo": "Opciones profesionales y cuándo valorarlas",
               "contenido": "Para papada por grasa localizada o laxitud importante, existen tratamientos médicos con evidencia que un dermatólogo o médico estético puede valorar según tu caso. La consulta te dará un diagnóstico de la causa real y opciones con expectativas honestas. Consulta también si notas un bulto o crecimiento reciente en la zona, para descartar otras causas."
             }
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-para-papada/",
+            "/diario/masajes-faciales/masaje-para-papada/",
+            "/diario/ejercicios-faciales/papada/"
           ]
         },
         {
@@ -417,7 +748,6 @@
           "titulo": "Ojeras: no todas son iguales (y eso cambia el tratamiento)",
           "excerpt": "Hay ojeras por pigmento, por vasos sanguíneos visibles y por sombras de la anatomía. Cada tipo responde a cosas distintas: te ayudamos a identificar la tuya.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Los tres tipos de ojeras",
@@ -425,7 +755,16 @@
             },
             {
               "titulo": "Qué factores las empeoran",
-              "contenido": "Dormir poco y la fatiga empeoran el aspecto de las ojeras, sobre todo las vasculares, aunque rara vez son su única causa. Las alergias y el hábito de frotarse los ojos aumentan la pigmentación y la congestión de la zona. El sol oscurece las ojeras pigmentarias, así que el protector solar y las gafas de sol son prevención real."
+              "parrafos": [
+                [
+                  "Dormir poco y la fatiga empeoran el aspecto de las ojeras, sobre todo las vasculares, aunque rara vez son su única causa. Las alergias y el hábito de frotarse los ojos aumentan la pigmentación y la congestión de la zona. El sol oscurece las ojeras pigmentarias, así que el ",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " y las gafas de sol son prevención real."
+                ]
+              ]
             },
             {
               "titulo": "Qué puede ayudar según el tipo",
@@ -435,6 +774,11 @@
               "titulo": "Cuándo consultar",
               "contenido": "Consulta con un dermatólogo si quieres tratamiento específico, porque el diagnóstico del tipo de ojera cambia por completo el enfoque. También si las ojeras aparecen de forma súbita, son asimétricas o vienen con otros síntomas, para descartar causas médicas. Y ten presente que las ojeras son en gran parte genéticas: mejorarlas es posible, borrarlas del todo, rara vez."
             }
+          ],
+          "relacionados": [
+            "/diario/problemas-faciales/bolsas-en-los-ojos/",
+            "/diario/masajes-faciales/masaje-para-ojeras/",
+            "/diario/ejercicios-faciales/ojeras/"
           ]
         },
         {
@@ -442,7 +786,6 @@
           "titulo": "Bolsas en los ojos: retención de líquidos o grasa, dos problemas distintos",
           "excerpt": "Las bolsas matutinas que se deshinchan no son lo mismo que las bolsas permanentes. Distinguirlas es el primer paso para saber qué puede funcionar.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Dos tipos de bolsas",
@@ -450,7 +793,22 @@
             },
             {
               "titulo": "Qué funciona para las bolsas por líquidos",
-              "contenido": "Reduce la sal en la cena, limita el alcohol nocturno, duerme con la cabeza algo elevada y aplica frío por la mañana (compresas frías, rodillo frío o cucharas frías) junto con un drenaje suave desde el párpado hacia la sien y el cuello. Tratar las alergias también ayuda, porque la congestión favorece la retención en la zona. Estas medidas tienen un efecto real, aunque temporal."
+              "contenido": "Reduce la sal en la cena, limita el alcohol nocturno, duerme con la cabeza algo elevada y aplica frío por la mañana (compresas frías, rodillo frío o cucharas frías) junto con un drenaje suave desde el párpado hacia la sien y el cuello. Tratar las alergias también ayuda, porque la congestión favorece la retención en la zona. Estas medidas tienen un efecto real, aunque temporal.",
+              "parrafos": [
+                [
+                  "La ",
+                  {
+                    "texto": "cafeína",
+                    "href": "/ingredientes/cafeina/"
+                  },
+                  " no tiene un efecto garantizado: en el ",
+                  {
+                    "texto": "ensayo del gel con cafeína al 3 %",
+                    "href": "/estudios/cafeina-gel-bolsas/"
+                  },
+                  " no redujo significativamente más la hinchazón que el gel sin cafeína. Ambos geles mejoraron la hinchazón transitoria; esto no trata las bolsas grasas."
+                ]
+              ]
             },
             {
               "titulo": "Lo que no funciona para las bolsas permanentes",
@@ -460,31 +818,68 @@
               "titulo": "Cuándo consultar",
               "contenido": "Consulta si las bolsas te preocupan y quieres conocer opciones reales, o si la hinchazón de los párpados es nueva, intensa, asimétrica o viene con picor y enrojecimiento, ya que podría tratarse de alergia u otra condición. La hinchazón persistente de ambos párpados también merece revisión médica para descartar causas no estéticas."
             }
-          ]
+          ],
+          "relacionados": [
+            "/diario/masajes-faciales/masaje-para-ojeras/",
+            "/diario/ejercicios-faciales/ojeras/",
+            "/diario/problemas-faciales/ojeras/"
+          ],
+          "actualizado": "2026-12-20"
         },
         {
           "slug": "patas-de-gallo",
           "titulo": "Patas de gallo: prevención realista y opciones con respaldo",
           "excerpt": "Las líneas alrededor de los ojos son de las primeras en aparecer, y también de las más prevenibles. Esto es lo que dice la evidencia.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Por qué aparecen tan pronto",
-              "contenido": "La piel del contorno de ojos es de las más finas del cuerpo y se pliega miles de veces al día al sonreír y entrecerrar los ojos. A eso se suma que es una zona muy expuesta al sol y que a menudo olvidamos proteger. Con la pérdida de colágeno, esos pliegues repetidos acaban marcándose en reposo."
+              "parrafos": [
+                [
+                  "La piel del contorno de ojos es de las más finas del cuerpo y se pliega miles de veces al día al sonreír y entrecerrar los ojos. A eso se suma que es una zona muy expuesta al sol y que a menudo olvidamos proteger. Con la pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  ", esos pliegues repetidos acaban marcándose en reposo."
+                ]
+              ]
             },
             {
               "titulo": "La prevención que sí tiene evidencia",
-              "contenido": "El protector solar diario y las gafas de sol con protección UV son la doble barrera con más sentido: las gafas además reducen el gesto de entrecerrar los ojos. Hidratar bien el contorno mejora el aspecto de las líneas finas, y los retinoides formulados para la zona, usados con tolerancia y constancia, tienen evidencia de mejorar la calidad de esa piel con el tiempo."
+              "parrafos": [
+                [
+                  "El ",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diario y las gafas de sol con protección UV son la doble barrera con más sentido: las gafas además reducen el gesto de entrecerrar los ojos. Hidratar bien el contorno mejora el aspecto de las líneas finas, y los retinoides formulados para la zona, usados con tolerancia y constancia, tienen evidencia de mejorar la calidad de esa piel con el tiempo."
+                ]
+              ]
             },
             {
               "titulo": "Expectativas honestas sobre cremas y masajes",
-              "contenido": "Los contornos de ojos hidratan y pueden suavizar temporalmente las líneas finas, pero ninguno borra patas de gallo establecidas. Los masajes y el yoga facial no tienen evidencia de revertir estas arrugas, y la fricción excesiva en una piel tan fina puede ser contraproducente. Aplica los productos con el dedo anular y sin arrastrar."
+              "parrafos": [
+                [
+                  "Los contornos de ojos hidratan y pueden suavizar temporalmente las líneas finas, pero ninguno borra patas de gallo establecidas. Los masajes y el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " no tienen evidencia de revertir estas arrugas, y la fricción excesiva en una piel tan fina puede ser contraproducente. Aplica los productos con el dedo anular y sin arrastrar."
+                ]
+              ]
             },
             {
               "titulo": "Cuándo considerar opciones médicas",
               "contenido": "Si las patas de gallo te molestan en reposo, las opciones con resultados demostrados son procedimientos médicos que valora un dermatólogo. Consultar te permite conocer qué es realista para tu caso concreto. Y recuerda: estas líneas son también la huella de sonreír, y suavizarlas no significa eliminarlas por completo."
             }
+          ],
+          "relacionados": [
+            "/diario/problemas-faciales/arrugas/",
+            "/diario/guias/mejores-ingredientes-para-arrugas/",
+            "/diario/rutinas/rutina-antiarrugas/"
           ]
         },
         {
@@ -492,38 +887,249 @@
           "titulo": "Piel opaca: cómo recuperar la luminosidad",
           "excerpt": "La piel apagada suele deberse a células muertas acumuladas, deshidratación o falta de sueño. Se recupera, pero hay que saber por dónde empezar.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
-            { "titulo": "Por qué la piel pierde luz", "contenido": "La piel luminosa refleja la luz porque su superficie es lisa y está hidratada. Cuando se acumulan células muertas, la superficie se vuelve irregular y la luz se dispersa: el resultado es ese tono apagado y cansado. Las causas habituales son la renovación celular lenta, la deshidratación, el daño solar acumulado, el tabaco, el mal sueño y, a veces, una rutina demasiado agresiva que deja la piel irritada en lugar de radiante." },
-            { "titulo": "El trío que devuelve el brillo", "contenido": "La combinación con más respaldo es exfoliación química suave, hidratación efectiva y protección solar diaria. Un exfoliante con ácidos suaves una o dos veces por semana retira la capa apagada; los humectantes como el ácido hialurónico y la glicerina rellenan de agua la superficie; y el protector solar evita que el daño siga acumulándose. La vitamina C por la mañana añade luminosidad por su acción antioxidante." },
-            { "titulo": "Lo que apaga la piel sin que lo notes", "contenido": "Dormir poco, fumar, beber poca agua y limpiar en exceso son enemigos silenciosos de la luminosidad. También lo es la sobreexfoliación: una piel exfoliada en exceso se ve tirante y gris, no brillante. Si tu piel se apagó justo cuando empezaste a usar más activos, la respuesta probablemente sea quitar, no añadir." },
-            { "titulo": "Cuándo la opacidad es síntoma de otra cosa", "contenido": "Si la piel apagada viene acompañada de cansancio persistente, palidez o cambios en uñas y pelo, conviene una revisión médica: a veces la piel refleja anemia, problemas de tiroides o déficits nutricionales. La cosmética mejora la superficie, pero la piel también habla de lo que pasa dentro." }
+            {
+              "titulo": "Por qué la piel pierde luz",
+              "contenido": "La piel luminosa refleja la luz porque su superficie es lisa y está hidratada. Cuando se acumulan células muertas, la superficie se vuelve irregular y la luz se dispersa: el resultado es ese tono apagado y cansado. Las causas habituales son la renovación celular lenta, la deshidratación, el daño solar acumulado, el tabaco, el mal sueño y, a veces, una rutina demasiado agresiva que deja la piel irritada en lugar de radiante."
+            },
+            {
+              "titulo": "El trío que devuelve el brillo",
+              "parrafos": [
+                [
+                  "La combinación con más respaldo es exfoliación química suave, hidratación efectiva y ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diaria. Un exfoliante con ácidos suaves una o dos veces por semana retira la capa apagada; los humectantes como el ",
+                  {
+                    "texto": "ácido hialurónico",
+                    "href": "/ingredientes/acido-hialuronico/"
+                  },
+                  " y la ",
+                  {
+                    "texto": "glicerina",
+                    "href": "/ingredientes/glicerina/"
+                  },
+                  " rellenan de agua la superficie; y el protector solar evita que el daño siga acumulándose. La ",
+                  {
+                    "texto": "vitamina C",
+                    "href": "/ingredientes/vitamina-c/"
+                  },
+                  " por la mañana añade luminosidad por su acción antioxidante."
+                ]
+              ]
+            },
+            {
+              "titulo": "Lo que apaga la piel sin que lo notes",
+              "contenido": "Dormir poco, fumar, beber poca agua y limpiar en exceso son enemigos silenciosos de la luminosidad. También lo es la sobreexfoliación: una piel exfoliada en exceso se ve tirante y gris, no brillante. Si tu piel se apagó justo cuando empezaste a usar más activos, la respuesta probablemente sea quitar, no añadir."
+            },
+            {
+              "titulo": "Cuándo la opacidad es síntoma de otra cosa",
+              "contenido": "Si la piel apagada viene acompañada de cansancio persistente, palidez o cambios en uñas y pelo, conviene una revisión médica: a veces la piel refleja anemia, problemas de tiroides o déficits nutricionales. La cosmética mejora la superficie, pero la piel también habla de lo que pasa dentro."
+            }
+          ],
+          "relacionados": [
+            "/diario/guias/retinol-vs-bakuchiol/",
+            "/diario/problemas-faciales/manchas-faciales/",
+            "/diario/guias/vitamina-c-vs-niacinamida/"
           ]
         },
         {
           "slug": "manchas-faciales",
           "titulo": "Manchas faciales: tipos, causas y qué funciona",
-          "excerpt": "Sol, hormonas o marcas de acné: cada mancha tiene su origen y su tratamiento. Lo primero es saber cuál es la tuya.",
+          "excerpt": "Cómo orientarte entre manchas solares, melasma y marcas tras inflamación, qué límites tienen los cosméticos y cuándo consultar.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
-            { "titulo": "Los tres tipos principales", "contenido": "Las manchas solares (lentigos) aparecen en zonas expuestas tras años de sol. El melasma son placas simétricas ligadas a hormonas y sol, más comunes en mujeres. Y la hiperpigmentación postinflamatoria es la marca oscura que deja un grano, una herida o un eccema. Cada una responde a estrategias distintas, y tratar un melasma como si fuera una marca de acné puede empeorarlo." },
-            { "titulo": "Los ingredientes con evidencia", "contenido": "Los despigmentantes tópicos con más datos son la vitamina C, la niacinamida, el ácido azelaico y los retinoides, usados de forma sostenida durante meses. Los exfoliantes suaves ayudan a renovar la superficie. Ninguno borra una mancha en semanas: el plazo realista es de tres a seis meses, y en el melasma, el control es el objetivo más que la desaparición total." },
-            { "titulo": "El paso sin el que nada funciona", "contenido": "Tratar manchas sin protección solar diaria estricta es como fregar con el grifo abierto: la radiación UV estimula la producción de melanina y deshace el progreso. Protector de amplio espectro cada mañana, reaplicado si hay exposición, es la medida que decide si el resto del tratamiento sirve de algo. En melasma, además, los protectores con color añaden defensa frente a la luz visible." },
-            { "titulo": "Cuándo necesitas un dermatólogo", "contenido": "Si una mancha cambia de forma, color o tamaño, sangra o tiene bordes irregulares, la revisión no es opcional: es dermatología, no cosmética. También conviene consultar si el melasma es extenso, si las manchas no responden tras seis meses de rutina constante, o si quieres valorar opciones profesionales como peelings o láser." }
-          ]
+            {
+              "titulo": "Tipos de manchas: qué observar",
+              "parrafos": [
+                [
+                  "Esta tabla orienta, no diagnostica ni permite autodiagnosticarse. Lesiones de causas distintas pueden parecerse; no apliques un despigmentante a una lesión dudosa para ver si desaparece."
+                ]
+              ],
+              "tabla": {
+                "titulo": "Pistas para explicar una mancha en consulta",
+                "encabezados": [
+                  "Posible tipo",
+                  "Qué puedes observar",
+                  "Qué conviene contar en consulta"
+                ],
+                "filas": [
+                  [
+                    [
+                      "Léntigos solares"
+                    ],
+                    [
+                      "Manchas planas en zonas expuestas al sol, a menudo de aparición gradual."
+                    ],
+                    [
+                      "Desde cuándo están, si han cambiado y qué exposición solar has tenido. Su parecido con otras lesiones exige valoración si hay dudas."
+                    ]
+                  ],
+                  [
+                    [
+                      "Melasma"
+                    ],
+                    [
+                      "Áreas de pigmentación que pueden distribuirse de forma simétrica en el rostro."
+                    ],
+                    [
+                      "Cambios hormonales, embarazo, medicación y relación con la exposición solar. La simetría no confirma el diagnóstico."
+                    ]
+                  ],
+                  [
+                    [
+                      "Marcas tras inflamación"
+                    ],
+                    [
+                      "Color oscuro donde hubo un grano, eccema, herida o irritación."
+                    ],
+                    [
+                      "Qué ocurrió antes y si persiste inflamación. Una marca de color y una cicatriz con relieve no son lo mismo."
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "titulo": "Qué respaldo tienen los ingredientes",
+              "parrafos": [
+                [
+                  "La ",
+                  {
+                    "texto": "investigación sobre niacinamida y pigmentación",
+                    "href": "/estudios/niacinamida-pigmentacion/"
+                  },
+                  " incluyó modelos celulares y protocolos clínicos en población japonesa: 18 personas con hiperpigmentación y otro ensayo con 120 participantes. Se estudió niacinamida al 5 % y otro protocolo al 2 % con fotoprotección. Se detectaron diferencias de pigmentación tras cuatro semanas, pero no todos los grupos aislaron la niacinamida. No demuestra que sirva para cualquier mancha ni garantiza ese plazo en tu piel."
+                ],
+                [
+                  "Las fichas de ",
+                  {
+                    "texto": "niacinamida",
+                    "href": "/ingredientes/niacinamida/"
+                  },
+                  " y ",
+                  {
+                    "texto": "vitamina C",
+                    "href": "/ingredientes/vitamina-c/"
+                  },
+                  " explican qué se ha estudiado y con qué fórmulas. Los resultados de un ingrediente no permiten elegir un tratamiento para melasma o una lesión sin diagnóstico. Tampoco hay un plazo único de desaparición que pueda prometerse con los registros de esta biblioteca."
+                ],
+                [
+                  "No añadas varios despigmentantes o exfoliantes a la vez. Si hay acné o eccema activo, conviene valorar también esa inflamación con dermatología, en lugar de centrarse solo en el color que deja."
+                ]
+              ]
+            },
+            {
+              "titulo": "Tonos de piel oscuros: evitar nuevas marcas",
+              "parrafos": [
+                [
+                  "En tonos de piel oscuros, la irritación puede dejar marcas de pigmentación. Más picor o más descamación no significan un mejor resultado: evita frotar, manipular granos o insistir con un producto que molesta."
+                ],
+                [
+                  "Introduce los cambios por separado y vuelve a una ",
+                  {
+                    "texto": "rutina básica",
+                    "href": "/diario/cuidado-facial/rutina-facial-basica/"
+                  },
+                  " si aparece irritación. No hay una pauta universal basada solo en el tono de piel; importan la tolerancia, la causa de la mancha y los antecedentes."
+                ]
+              ]
+            },
+            {
+              "titulo": "Fotoprotección sin promesas absolutas",
+              "parrafos": [
+                [
+                  "Elige un ",
+                  {
+                    "texto": "protector solar de amplio espectro",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " y úsalo según su etiqueta, con reaplicación durante la exposición. Compleméntalo con sombra, sombrero y ropa cuando corresponda: la protección no es total."
+                ],
+                [
+                  "La fotoprotección forma parte del cuidado de las manchas, pero no garantiza que cualquier despigmentante funcione ni sustituye el diagnóstico. Si sospechas melasma, consulta qué fotoprotección y tratamiento encajan en tu caso."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuándo acudir a dermatología",
+              "lista": [
+                [
+                  "Si una lesión cambia de tamaño, forma o color, sangra o no cierra, acude a dermatología. No esperes a terminar un cosmético."
+                ],
+                [
+                  "Consulta también ante una mancha nueva que no reconoces, molestias persistentes o dudas sobre su origen."
+                ],
+                [
+                  "Antes de valorar peelings, láseres o tratamientos despigmentantes, pide una evaluación individual, especialmente si tienes antecedentes de marcas tras irritación."
+                ]
+              ]
+            }
+          ],
+          "relacionados": [
+            "/diario/guias/vitamina-c-vs-niacinamida/",
+            "/diario/problemas-faciales/piel-opaca/",
+            "/diario/guias/retinol-vs-bakuchiol/"
+          ],
+          "actualizado": "2026-12-20",
+          "respuestaInicial": [
+            "Las manchas en la cara pueden tener causas distintas, y su aspecto por sí solo no confirma el diagnóstico. La fotoprotección y una rutina que no irrite son una base razonable. Antes de elegir un despigmentante, observa cómo apareció la marca y consulta si cambia, sangra o no cierra."
+          ],
+          "tituloSEO": "Manchas en la cara: tipos, causas y qué funciona",
+          "descripcionSEO": "Aprende a distinguir léntigos, melasma y marcas de acné, qué ingredientes tienen respaldo y cuándo conviene consultar con dermatología."
         },
         {
           "slug": "poros-dilatados",
           "titulo": "Poros dilatados: qué se puede mejorar y qué no",
           "excerpt": "Los poros no se abren ni se cierran, pero su aspecto sí mejora. La clave está en el sebo, la limpieza y las expectativas.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
-            { "titulo": "Por qué se ven grandes", "contenido": "El tamaño base de los poros es genético. Lo que los hace más visibles es la producción de sebo que los distiende, los tapones de células muertas y sebo oxidado (puntos negros), y la pérdida de firmeza de la piel alrededor con la edad y el sol. Por eso los poros se notan más en la zona T y en pieles grasas, y por eso ningún tónico 'cierra poros' de forma permanente." },
-            { "titulo": "Lo que sí mejora su aspecto", "contenido": "El ácido salicílico es el ingrediente de referencia: al ser liposoluble penetra en el poro y disuelve el tapón. La niacinamida ayuda a regular el sebo con el tiempo. Los retinoides mejoran la textura global y el recambio celular. Y la limpieza suave pero constante evita que el sebo se acumule. El resultado realista es un poro menos visible, no un poro inexistente." },
-            { "titulo": "Los errores que los empeoran", "contenido": "Apretar los puntos negros con los dedos, usar tiras de poros a diario, exfoliar en exceso y limpiar con productos agresivos dilatan e irritan aún más la zona. El agua muy caliente y los aceites pesados en pieles grasas tampoco ayudan. La piel tratada con agresión responde con más sebo: el círculo se autoalimenta." },
-            { "titulo": "Una rutina sensata para poros visibles", "contenido": "Mañana: limpieza suave, niacinamida, hidratante ligera y protector solar. Noche: limpieza, ácido salicílico dos o tres veces por semana, retinoide las demás noches si lo toleras, e hidratación. Arcillas una vez por semana como mucho. En dos o tres meses el aspecto mejora de forma visible; quien prometa poros invisibles en días vende espejismos." }
+            {
+              "titulo": "Por qué se ven grandes",
+              "contenido": "El tamaño base de los poros es genético. Lo que los hace más visibles es la producción de sebo que los distiende, los tapones de células muertas y sebo oxidado (puntos negros), y la pérdida de firmeza de la piel alrededor con la edad y el sol. Por eso los poros se notan más en la zona T y en pieles grasas, y por eso ningún tónico 'cierra poros' de forma permanente."
+            },
+            {
+              "titulo": "Lo que sí mejora su aspecto",
+              "parrafos": [
+                [
+                  "El ",
+                  {
+                    "texto": "ácido salicílico",
+                    "href": "/ingredientes/acido-salicilico/"
+                  },
+                  " es el ingrediente de referencia: al ser liposoluble penetra en el poro y disuelve el tapón. La ",
+                  {
+                    "texto": "niacinamida",
+                    "href": "/ingredientes/niacinamida/"
+                  },
+                  " ayuda a regular el sebo con el tiempo. Los retinoides mejoran la textura global y el recambio celular. Y la limpieza suave pero constante evita que el sebo se acumule. El resultado realista es un poro menos visible, no un poro inexistente."
+                ]
+              ]
+            },
+            {
+              "titulo": "Los errores que los empeoran",
+              "contenido": "Apretar los puntos negros con los dedos, usar tiras de poros a diario, exfoliar en exceso y limpiar con productos agresivos dilatan e irritan aún más la zona. El agua muy caliente y los aceites pesados en pieles grasas tampoco ayudan. La piel tratada con agresión responde con más sebo: el círculo se autoalimenta."
+            },
+            {
+              "titulo": "Una rutina sensata para poros visibles",
+              "parrafos": [
+                [
+                  "Mañana: limpieza suave, niacinamida, hidratante ligera y ",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  ". Noche: limpieza, ácido salicílico dos o tres veces por semana, retinoide las demás noches si lo toleras, e hidratación. Arcillas una vez por semana como mucho. En dos o tres meses el aspecto mejora de forma visible; quien prometa poros invisibles en días vende espejismos."
+                ]
+              ]
+            }
+          ],
+          "relacionados": [
+            "/diario/cuidado-facial/piel-mixta/",
+            "/diario/cuidado-facial/tipos-de-piel/",
+            "/diario/cuidado-facial/piel-grasa/"
           ]
         },
         {
@@ -531,12 +1137,61 @@
           "titulo": "Piel deshidratada: no es lo mismo que piel seca",
           "excerpt": "La deshidratación es falta de agua y le pasa a cualquier tipo de piel, incluso a las grasas. Se arregla en días si aciertas el enfoque.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
-            { "titulo": "Deshidratada no es seca", "contenido": "La piel seca es un tipo de piel que produce poco sebo; la deshidratada es un estado de falta de agua que puede afectar a cualquier tipo, incluidas las grasas. Por eso hay pieles que brillan y tiran a la vez. Las señales de deshidratación son tirantez tras la limpieza, líneas finas que se marcan al pellizcar suavemente y un tono apagado que mejora tras aplicar hidratación." },
-            { "titulo": "Por qué pierde agua la piel", "contenido": "Las causas habituales son limpiadores agresivos, exfoliación excesiva, retinoides mal introducidos, calefacción y aire acondicionado, clima seco y no beber suficiente agua. También el exceso de capas de productos que taponan sin hidratar. La deshidratación suele ser la forma que tiene la barrera de pedir que simplifiques la rutina." },
-            { "titulo": "Cómo rehidratar de verdad", "contenido": "La fórmula es humectar y sellar: primero ingredientes que atraen agua (ácido hialurónico, glicerina, pantenol) sobre la piel ligeramente húmeda, y después una crema con lípidos (ceramidas, escualano) que impida que esa agua se evapore. Humectar sin sellar en clima seco puede incluso empeorar la situación. En una o dos semanas de rutina correcta, la piel deshidratada suele normalizarse." },
-            { "titulo": "Cuándo no es solo deshidratación", "contenido": "Si además de tirantez hay descamación intensa, rojez, picor o grietas, puede haber daño de barrera o una dermatitis que necesita revisión. Y si la piel no mejora con dos semanas de hidratación bien hecha, conviene consultar: algunas condiciones como la dermatitis seborreica o el eccema se disfrazan de simple sequedad." }
+            {
+              "titulo": "Deshidratada no es seca",
+              "parrafos": [
+                [
+                  "La ",
+                  {
+                    "texto": "piel seca",
+                    "href": "/diario/cuidado-facial/piel-seca/"
+                  },
+                  " es un tipo de piel que produce poco sebo; la deshidratada es un estado de falta de agua que puede afectar a cualquier tipo, incluidas las grasas. Por eso hay pieles que brillan y tiran a la vez. Las señales de deshidratación son tirantez tras la limpieza, líneas finas que se marcan al pellizcar suavemente y un tono apagado que mejora tras aplicar hidratación."
+                ]
+              ]
+            },
+            {
+              "titulo": "Por qué pierde agua la piel",
+              "contenido": "Las causas habituales son limpiadores agresivos, exfoliación excesiva, retinoides mal introducidos, calefacción y aire acondicionado, clima seco y no beber suficiente agua. También el exceso de capas de productos que taponan sin hidratar. La deshidratación suele ser la forma que tiene la barrera de pedir que simplifiques la rutina."
+            },
+            {
+              "titulo": "Cómo rehidratar de verdad",
+              "parrafos": [
+                [
+                  "La fórmula es humectar y sellar: primero ingredientes que atraen agua (",
+                  {
+                    "texto": "ácido hialurónico",
+                    "href": "/ingredientes/acido-hialuronico/"
+                  },
+                  ", ",
+                  {
+                    "texto": "glicerina",
+                    "href": "/ingredientes/glicerina/"
+                  },
+                  ", pantenol) sobre la piel ligeramente húmeda, y después una crema con lípidos (",
+                  {
+                    "texto": "ceramidas",
+                    "href": "/ingredientes/ceramidas/"
+                  },
+                  ", ",
+                  {
+                    "texto": "escualano",
+                    "href": "/ingredientes/escualano/"
+                  },
+                  ") que impida que esa agua se evapore. Humectar sin sellar en clima seco puede incluso empeorar la situación. En una o dos semanas de rutina correcta, la piel deshidratada suele normalizarse."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuándo no es solo deshidratación",
+              "contenido": "Si además de tirantez hay descamación intensa, rojez, picor o grietas, puede haber daño de barrera o una dermatitis que necesita revisión. Y si la piel no mejora con dos semanas de hidratación bien hecha, conviene consultar: algunas condiciones como la dermatitis seborreica o el eccema se disfrazan de simple sequedad."
+            }
+          ],
+          "relacionados": [
+            "/diario/guias/acido-hialuronico-vs-colageno/",
+            "/diario/guias/serum-vs-crema/",
+            "/diario/guias/crema-hidratante-vs-crema-antiedad/"
           ]
         },
         {
@@ -544,12 +1199,46 @@
           "titulo": "Tensión mandibular: la cara del estrés",
           "excerpt": "Apretar la mandíbula marca el rostro, duele y sobrecarga. Aprender a soltarla cambia más tu expresión que muchos sérums.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
-            { "titulo": "Qué es y de dónde viene", "contenido": "La tensión mandibular es la contracción sostenida de los músculos de la masticación, casi siempre ligada a estrés, concentración o bruxismo (apretar o rechinar los dientes, a menudo dormido). Con el tiempo puede dar dolor al despertar, dolores de cabeza tensionales, desgaste dental y una línea de mandíbula más ancha por hipertrofia del músculo masetero." },
-            { "titulo": "Señales de que aprietas sin saberlo", "contenido": "Despertar con la mandíbula cansada, dolor de cabeza en las sienes, dientes sensibles sin caries, chasquidos al abrir la boca y dificultad para mantener los labios juntos con los dientes separados son señales típicas. Un test rápido: a lo largo del día, comprueba cuántas veces tienes los dientes en contacto. Deberían tocarse solo al comer o hablar." },
-            { "titulo": "Qué puedes hacer en casa", "contenido": "El masaje del masetero con los nudillos, desde el pómulo hacia la mandíbula, dos minutos por lado, alivia la tensión acumulada. Los estiramientos suaves de apertura y la postura consciente 'labios juntos, dientes separados, lengua en el paladar' reeducan el hábito. El calor local antes de dormir ayuda a soltar. Y gestionar la causa —estrés, pantallas, cafeína tardía— es lo que evita que vuelva." },
-            { "titulo": "Cuándo consultar", "contenido": "Si hay dolor persistente, limitación para abrir la boca, chasquidos dolorosos o desgaste dental visible, la valoración corresponde al dentista o al especialista en articulación temporomandibular. Las férulas de descarga nocturnas y la fisioterapia tienen buena evidencia en bruxismo. El autocuidado alivia, pero el bruxismo establecido necesita manejo profesional." }
+            {
+              "titulo": "Qué es y de dónde viene",
+              "parrafos": [
+                [
+                  "La tensión mandibular es la contracción sostenida de los músculos de la masticación, casi siempre ligada a estrés, concentración o ",
+                  {
+                    "texto": "bruxismo",
+                    "href": "/diario/masajes-faciales/masaje-para-bruxismo/"
+                  },
+                  " (apretar o rechinar los dientes, a menudo dormido). Con el tiempo puede dar dolor al despertar, dolores de cabeza tensionales, desgaste dental y una línea de mandíbula más ancha por hipertrofia del músculo masetero."
+                ]
+              ]
+            },
+            {
+              "titulo": "Señales de que aprietas sin saberlo",
+              "contenido": "Despertar con la mandíbula cansada, dolor de cabeza en las sienes, dientes sensibles sin caries, chasquidos al abrir la boca y dificultad para mantener los labios juntos con los dientes separados son señales típicas. Un test rápido: a lo largo del día, comprueba cuántas veces tienes los dientes en contacto. Deberían tocarse solo al comer o hablar."
+            },
+            {
+              "titulo": "Qué puedes hacer en casa",
+              "parrafos": [
+                [
+                  "El masaje del masetero con los nudillos, desde el pómulo hacia la mandíbula, dos minutos por lado, alivia la tensión acumulada. Los estiramientos suaves de apertura y la postura consciente 'labios juntos, dientes separados, lengua en el paladar' reeducan el hábito. El calor local antes de dormir ayuda a soltar. Y gestionar la causa —estrés, pantallas, ",
+                  {
+                    "texto": "cafeína",
+                    "href": "/ingredientes/cafeina/"
+                  },
+                  " tardía— es lo que evita que vuelva."
+                ]
+              ]
+            },
+            {
+              "titulo": "Cuándo consultar",
+              "contenido": "Si hay dolor persistente, limitación para abrir la boca, chasquidos dolorosos o desgaste dental visible, la valoración corresponde al dentista o al especialista en articulación temporomandibular. Las férulas de descarga nocturnas y la fisioterapia tienen buena evidencia en bruxismo. El autocuidado alivia, pero el bruxismo establecido necesita manejo profesional."
+            }
+          ],
+          "relacionados": [
+            "/diario/masajes-faciales/masaje-para-bruxismo/",
+            "/diario/ejercicios-faciales/cuello/",
+            "/diario/ejercicios-faciales/mandibula/"
           ]
         }
       ]

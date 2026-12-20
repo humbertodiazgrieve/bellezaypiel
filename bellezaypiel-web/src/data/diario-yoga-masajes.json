@@ -10,7 +10,6 @@
           "titulo": "Qué es el yoga facial",
           "excerpt": "Una práctica que combina ejercicios musculares, respiración y relajación del rostro. Te contamos en qué consiste realmente y qué puedes esperar de ella.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "En qué consiste el yoga facial",
@@ -18,7 +17,16 @@
             },
             {
               "titulo": "La lógica detrás de la práctica",
-              "contenido": "La idea central es sencilla: si ejercitamos los músculos del cuerpo, ¿por qué no los de la cara? El rostro tiene más de cuarenta músculos que intervienen en la expresión y que, con el tiempo, pueden perder tono o, por el contrario, acumular tensión. El yoga facial propone trabajar ambos frentes: fortalecer los músculos poco activados y relajar los que mantenemos contraídos sin darnos cuenta, como los de la mandíbula o el entrecejo. Es una lógica razonable, aunque conviene saber que la piel envejece por muchos más factores (genética, sol, colágeno) que el tono muscular."
+              "parrafos": [
+                [
+                  "La idea central es sencilla: si ejercitamos los músculos del cuerpo, ¿por qué no los de la cara? El rostro tiene más de cuarenta músculos que intervienen en la expresión y que, con el tiempo, pueden perder tono o, por el contrario, acumular tensión. El yoga facial propone trabajar ambos frentes: fortalecer los músculos poco activados y relajar los que mantenemos contraídos sin darnos cuenta, como los de la mandíbula o el entrecejo. Es una lógica razonable, aunque conviene saber que la piel envejece por muchos más factores (genética, sol, ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  ") que el tono muscular."
+                ]
+              ]
             },
             {
               "titulo": "Qué dice la evidencia científica",
@@ -26,8 +34,22 @@
             },
             {
               "titulo": "Para quién puede tener sentido",
-              "contenido": "El yoga facial puede ser una práctica interesante si buscas un momento de autocuidado consciente, si tiendes a apretar la mandíbula o fruncir el ceño sin darte cuenta, o si simplemente disfrutas de rutinas relajantes. Es gratuito, seguro en la mayoría de los casos y no exige equipamiento. Lo importante es acercarse a él con expectativas realistas: como un complemento agradable a una buena rutina de cuidado de la piel (limpieza, hidratación y protección solar), no como una solución milagrosa contra el envejecimiento."
+              "parrafos": [
+                [
+                  "El yoga facial puede ser una práctica interesante si buscas un momento de autocuidado consciente, si tiendes a apretar la mandíbula o fruncir el ceño sin darte cuenta, o si simplemente disfrutas de rutinas relajantes. Es gratuito, seguro en la mayoría de los casos y no exige equipamiento. Lo importante es acercarse a él con expectativas realistas: como un complemento agradable a una buena rutina de cuidado de la piel (limpieza, hidratación y ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  "), no como una solución milagrosa contra el envejecimiento."
+                ]
+              ]
             }
+          ],
+          "relacionados": [
+            "/diario/yoga-facial/beneficios-yoga-facial/",
+            "/diario/yoga-facial/yoga-facial-antes-y-despues/",
+            "/diario/yoga-facial/contraindicaciones-yoga-facial/"
           ]
         },
         {
@@ -35,15 +57,37 @@
           "titulo": "Beneficios del yoga facial",
           "excerpt": "Repasamos los beneficios que se atribuyen al yoga facial y los separamos en dos grupos: los que tienen algún respaldo y los que conviene tomar con cautela.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
             {
               "titulo": "Beneficios con algo de respaldo",
-              "contenido": "Entre los efectos más plausibles del yoga facial está la relajación de la musculatura facial. Muchas personas mantienen tensión crónica en la mandíbula, las sienes o el entrecejo, y aprender a soltar esas zonas puede aliviar molestias y suavizar la expresión de cansancio. También es razonable pensar que el masaje y el movimiento estimulan la circulación local, lo que puede traducirse en un aspecto más luminoso justo después de la práctica. Y hay un beneficio menos visible pero real: dedicar unos minutos al día a una rutina tranquila reduce el estrés, y el estrés crónico sí que se refleja en la piel."
+              "parrafos": [
+                [
+                  "Entre los efectos más plausibles del ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " está la relajación de la musculatura facial. Muchas personas mantienen tensión crónica en la mandíbula, las sienes o el entrecejo, y aprender a soltar esas zonas puede aliviar molestias y suavizar la expresión de cansancio. También es razonable pensar que el masaje y el movimiento estimulan la circulación local, lo que puede traducirse en un aspecto más luminoso justo después de la práctica. Y hay un beneficio menos visible pero real: dedicar unos minutos al día a una rutina tranquila reduce el estrés, y el estrés crónico sí que se refleja en la piel."
+                ]
+              ]
             },
             {
               "titulo": "Lo que la evidencia aún no confirma",
-              "contenido": "Las promesas de 'lifting natural', 'borrado de arrugas' o 'redefinición del óvalo facial' que circulan por redes sociales no cuentan con evidencia sólida. Los estudios disponibles son pocos, pequeños y a menudo promovidos por instructoras de la propia disciplina, lo que obliga a leerlos con escepticismo. Las arrugas profundas y la flacidez dependen sobre todo de la pérdida de colágeno, elastina y grasa facial, procesos que ningún ejercicio muscular puede revertir. Si alguien te promete resultados comparables a un tratamiento médico-estético, desconfía."
+              "parrafos": [
+                [
+                  "Las promesas de 'lifting natural', 'borrado de arrugas' o 'redefinición del óvalo facial' que circulan por redes sociales no cuentan con evidencia sólida. Los estudios disponibles son pocos, pequeños y a menudo promovidos por instructoras de la propia disciplina, lo que obliga a leerlos con escepticismo. Las arrugas profundas y la flacidez dependen sobre todo de la pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  ", ",
+                  {
+                    "texto": "elastina",
+                    "href": "/ingredientes/elastina/"
+                  },
+                  " y grasa facial, procesos que ningún ejercicio muscular puede revertir. Si alguien te promete resultados comparables a un tratamiento médico-estético, desconfía."
+                ]
+              ]
             },
             {
               "titulo": "El beneficio subestimado: la conciencia facial",
@@ -53,6 +97,11 @@
               "titulo": "Cómo valorar tus propios resultados",
               "contenido": "Si decides probar el yoga facial, te recomendamos evaluar los cambios con honestidad: hazte fotos con la misma luz y expresión neutra cada cuatro semanas, y no antes. Los cambios, si llegan, son sutiles y lentos, y es fácil autoengañarse con la iluminación o el ángulo. Ten en cuenta que cualquier mejora visible probablemente se deba a una combinación de factores: mejor hidratación, menos tensión, mejor descanso. Celebra el bienestar que notes aunque el espejo no muestre transformaciones dramáticas."
             }
+          ],
+          "relacionados": [
+            "/diario/yoga-facial/yoga-facial-antes-y-despues/",
+            "/diario/yoga-facial/contraindicaciones-yoga-facial/",
+            "/diario/yoga-facial/que-es-yoga-facial/"
           ]
         },
         {
@@ -60,11 +109,19 @@
           "titulo": "Yoga facial para principiantes",
           "excerpt": "Una guía sensata para empezar: cuánto tiempo dedicar, qué ejercicios básicos probar y qué errores evitar desde el primer día.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Antes de empezar: ajusta tus expectativas",
-              "contenido": "Lo primero es lo primero: el yoga facial no es una carrera ni una transformación en 30 días. Si empiezas esperando un rostro 'nuevo', es probable que abandones frustrada. En cambio, si lo enfocas como un ritual breve de autocuidado que puede aportar relajación y, con el tiempo, quizá algo de tono, disfrutarás mucho más el proceso. Ponte delante de un espejo con buena luz, con la cara limpia y las manos también, y reserva entre 5 y 10 minutos. Eso es todo lo que necesitas."
+              "parrafos": [
+                [
+                  "Lo primero es lo primero: el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " no es una carrera ni una transformación en 30 días. Si empiezas esperando un rostro 'nuevo', es probable que abandones frustrada. En cambio, si lo enfocas como un ritual breve de autocuidado que puede aportar relajación y, con el tiempo, quizá algo de tono, disfrutarás mucho más el proceso. Ponte delante de un espejo con buena luz, con la cara limpia y las manos también, y reserva entre 5 y 10 minutos. Eso es todo lo que necesitas."
+                ]
+              ]
             },
             {
               "titulo": "Ejercicios básicos para los primeros días",
@@ -78,6 +135,11 @@
               "titulo": "Señales de que lo estás haciendo bien (y mal)",
               "contenido": "Durante la práctica deberías sentir el músculo trabajando o relajándose, nunca dolor ni tirantez fuerte en la piel. Si notas que te estiras la piel con los dedos con fuerza, estás haciendo justo lo contrario de lo deseable: el estiramiento repetido de la piel no es beneficioso. Los movimientos deben ser suaves, y la presión de los dedos, ligera. Al terminar, es normal notar cierto calor o ligero enrojecimiento por el aumento de circulación, pero si aparece irritación persistente, reduce la intensidad o la frecuencia."
             }
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-para-principiantes/",
+            "/diario/rutinas/rutina-yoga-facial-5-minutos/",
+            "/diario/rutinas/rutina-yoga-facial-10-minutos/"
           ]
         },
         {
@@ -85,11 +147,19 @@
           "titulo": "Yoga facial: antes y después",
           "excerpt": "¿Cuánto tarda en notarse? ¿Qué cambios son realistas? Hablamos con franqueza de los plazos y de cómo interpretar las fotos de 'antes y después'.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Qué cambios puedes esperar (y cuándo)",
-              "contenido": "El efecto más inmediato del yoga facial no es estructural sino circulatorio: tras una sesión, la piel suele verse algo más rosada y despierta por el aumento temporal del flujo sanguíneo. Es un efecto agradable pero pasajero. Los cambios en tono muscular, si ocurren, requieren meses de práctica constante; los pocos estudios disponibles evaluaron periodos de al menos 8 a 20 semanas. Lo que no verás, por mucha constancia que tengas, es la desaparición de arrugas profundas, surcos marcados o flacidez significativa."
+              "parrafos": [
+                [
+                  "El efecto más inmediato del ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  " no es estructural sino circulatorio: tras una sesión, la piel suele verse algo más rosada y despierta por el aumento temporal del flujo sanguíneo. Es un efecto agradable pero pasajero. Los cambios en tono muscular, si ocurren, requieren meses de práctica constante; los pocos estudios disponibles evaluaron periodos de al menos 8 a 20 semanas. Lo que no verás, por mucha constancia que tengas, es la desaparición de arrugas profundas, surcos marcados o flacidez significativa."
+                ]
+              ]
             },
             {
               "titulo": "Cómo leer las fotos de antes y después",
@@ -101,8 +171,27 @@
             },
             {
               "titulo": "Cuándo el yoga facial no es suficiente",
-              "contenido": "Hay preocupaciones estéticas que ningún ejercicio facial puede resolver: manchas, rojeces, poros dilatados, arrugas profundas o pérdida importante de volumen. Para eso existen el cuidado tópico con ingredientes con evidencia (protector solar, retinoides, vitamina C) y, si se desea, la consulta dermatológica o médico-estética. Ver el yoga facial como un complemento dentro de un enfoque más amplio te evitará decepciones y te permitirá disfrutarlo por lo que sí puede ofrecer."
+              "parrafos": [
+                [
+                  "Hay preocupaciones estéticas que ningún ejercicio facial puede resolver: manchas, rojeces, poros dilatados, arrugas profundas o pérdida importante de volumen. Para eso existen el cuidado tópico con ingredientes con evidencia (",
+                  {
+                    "texto": "protector solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  ", retinoides, ",
+                  {
+                    "texto": "vitamina C",
+                    "href": "/ingredientes/vitamina-c/"
+                  },
+                  ") y, si se desea, la consulta dermatológica o médico-estética. Ver el yoga facial como un complemento dentro de un enfoque más amplio te evitará decepciones y te permitirá disfrutarlo por lo que sí puede ofrecer."
+                ]
+              ]
             }
+          ],
+          "relacionados": [
+            "/diario/yoga-facial/contraindicaciones-yoga-facial/",
+            "/diario/yoga-facial/que-es-yoga-facial/",
+            "/diario/yoga-facial/beneficios-yoga-facial/"
           ]
         },
         {
@@ -110,11 +199,19 @@
           "titulo": "Errores comunes del yoga facial",
           "excerpt": "Estirar la piel con fuerza, esperar milagros rápidos o copiar rutinas de 40 ejercicios: repasamos los fallos más habituales y cómo evitarlos.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
             {
               "titulo": "Tirar de la piel en lugar de trabajar el músculo",
-              "contenido": "El error más extendido es confundir el ejercicio muscular con el estiramiento de la piel. Arrastrar los dedos con fuerza sobre la mejilla o estirar la piel del contorno de ojos no tonifica nada: solo somete a la piel a una tracción repetida que no le conviene. En el yoga facial, los dedos sirven para dar un punto de apoyo o resistencia suave mientras el músculo se contrae, no para deformar la piel. Si al terminar ves marcas de tus dedos en la cara, has apretado demasiado."
+              "parrafos": [
+                [
+                  "El error más extendido es confundir el ejercicio muscular con el estiramiento de la piel. Arrastrar los dedos con fuerza sobre la mejilla o estirar la piel del contorno de ojos no tonifica nada: solo somete a la piel a una tracción repetida que no le conviene. En el ",
+                  {
+                    "texto": "yoga facial",
+                    "href": "/diario/yoga-facial/que-es-yoga-facial/"
+                  },
+                  ", los dedos sirven para dar un punto de apoyo o resistencia suave mientras el músculo se contrae, no para deformar la piel. Si al terminar ves marcas de tus dedos en la cara, has apretado demasiado."
+                ]
+              ]
             },
             {
               "titulo": "Hacer demasiado, demasiado pronto",
@@ -122,20 +219,33 @@
             },
             {
               "titulo": "Esperar resultados inmediatos o milagrosos",
-              "contenido": "Abandonar a las dos semanas porque 'no se nota nada' es casi inevitable si empiezas con expectativas infladas. Los cambios estructurales, si llegan, tardan meses y son sutiles. También es un error esperar que el yoga facial compense hábitos que dañan la piel, como no usar protección solar o dormir poco. Ningún ejercicio puede competir con el fotoenvejecimiento. Encaja la práctica dentro de un estilo de vida que cuide tu piel de forma global."
+              "parrafos": [
+                [
+                  "Abandonar a las dos semanas porque 'no se nota nada' es casi inevitable si empiezas con expectativas infladas. Los cambios estructurales, si llegan, tardan meses y son sutiles. También es un error esperar que el yoga facial compense hábitos que dañan la piel, como no usar ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " o dormir poco. Ningún ejercicio puede competir con el fotoenvejecimiento. Encaja la práctica dentro de un estilo de vida que cuide tu piel de forma global."
+                ]
+              ]
             },
             {
               "titulo": "Practicar sobre piel sucia o sin cuidado posterior",
               "contenido": "Tocarse la cara con las manos sin lavar o sobre la piel con restos de maquillaje puede favorecer la aparición de granitos e irritaciones, especialmente en pieles con tendencia acneica. Lávate siempre las manos y el rostro antes de practicar. Después de la sesión, aprovecha para aplicar tu hidratante habitual: la piel ligeramente más irrigada y relajada es un buen lienzo para tu rutina. Y si tienes una lesión activa, dermatitis o acné inflamado en una zona, evita manipularla."
             }
+          ],
+          "relacionados": [
+            "/diario/rutinas/rutina-yoga-facial-manana/",
+            "/diario/rutinas/rutina-yoga-facial-noche/",
+            "/diario/guias/que-usar-antes-y-despues-del-yoga-facial/"
           ]
         },
         {
           "slug": "contraindicaciones-yoga-facial",
           "titulo": "Contraindicaciones del yoga facial",
-          "excerpt": "El yoga facial es seguro para la mayoría, pero hay situaciones en las que conviene pausar o consultar primero: botox reciente, acné activo, problemas de ATM y más.",
+          "excerpt": "Cuándo pausar el yoga facial o consultar antes de practicarlo: tratamientos recientes, brotes, molestias mandibulares y señales para parar.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
             {
               "titulo": "Tratamientos estéticos recientes",
@@ -153,6 +263,11 @@
               "titulo": "Otras situaciones que merecen precaución",
               "contenido": "Tras cirugías faciales recientes, con prótesis o implantes dentales en proceso de integración, o ante cualquier dolor facial sin diagnosticar, consulta antes con un profesional sanitario. Durante el embarazo no hay contraindicación específica para los ejercicios faciales suaves, pero siempre es razonable mencionarlo en tus revisiones si tienes dudas. Y una regla general válida para todos: si un ejercicio produce dolor, mareo, hormigueo o molestia que persiste tras la sesión, no es normal. Este contenido es divulgativo y no sustituye la valoración de un profesional que conozca tu historial."
             }
+          ],
+          "relacionados": [
+            "/diario/yoga-facial/que-es-yoga-facial/",
+            "/diario/yoga-facial/beneficios-yoga-facial/",
+            "/diario/yoga-facial/yoga-facial-antes-y-despues/"
           ]
         }
       ]
@@ -167,7 +282,6 @@
           "titulo": "Masaje facial drenante",
           "excerpt": "El drenaje linfático facial puede ayudar con la hinchazón matinal y la sensación de rostro congestionado. Te explicamos cómo funciona y qué límites tiene.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Qué es el drenaje linfático facial",
@@ -185,6 +299,11 @@
               "titulo": "Precauciones a tener en cuenta",
               "contenido": "El drenaje linfático es una técnica suave, pero no está indicada de forma generalizada en caso de infecciones agudas (como una sinusitis activa o amigdalitis), problemas cardíacos o renales graves, trombosis o cáncer en tratamiento activo sin autorización médica, ya que movilizar líquidos en esas situaciones requiere supervisión profesional. Si tienes acné inflamado, evita arrastrar sobre las lesiones. Y recuerda: la presión debe ser ligera; si te dejas la piel enrojecida, estás apretando demasiado para lo que esta técnica busca."
             }
+          ],
+          "relacionados": [
+            "/diario/problemas-faciales/bolsas-en-los-ojos/",
+            "/diario/problemas-faciales/inflamacion-facial/",
+            "/diario/problemas-faciales/rostro-hinchado/"
           ]
         },
         {
@@ -192,11 +311,24 @@
           "titulo": "Masaje lifting facial",
           "excerpt": "Se promete como alternativa natural al lifting quirúrgico. La realidad es más modesta: puede mejorar el aspecto temporal de la piel, pero no 'eleva' tejidos.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Qué promete y qué es realmente",
-              "contenido": "El llamado masaje lifting engloba técnicas de amasamiento, pellizcos suaves y movimientos ascendentes que buscan, en teoría, 'reafirmar' y 'elevar' el rostro. Conviene ser claros desde el inicio: ningún masaje puede elevar tejidos que han descendido por la pérdida de colágeno, elastina y grasa que acompaña al envejecimiento. El nombre es más una estrategia comercial que una descripción fisiológica. Lo que sí hace es estimular la circulación, relajar la musculatura y dar un aspecto temporalmente más terso y luminoso."
+              "parrafos": [
+                [
+                  "El llamado masaje lifting engloba técnicas de amasamiento, pellizcos suaves y movimientos ascendentes que buscan, en teoría, 'reafirmar' y 'elevar' el rostro. Conviene ser claros desde el inicio: ningún masaje puede elevar tejidos que han descendido por la pérdida de ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  ", ",
+                  {
+                    "texto": "elastina",
+                    "href": "/ingredientes/elastina/"
+                  },
+                  " y grasa que acompaña al envejecimiento. El nombre es más una estrategia comercial que una descripción fisiológica. Lo que sí hace es estimular la circulación, relajar la musculatura y dar un aspecto temporalmente más terso y luminoso."
+                ]
+              ]
             },
             {
               "titulo": "El efecto inmediato: real pero pasajero",
@@ -208,8 +340,22 @@
             },
             {
               "titulo": "Alternativas si buscas firmeza real",
-              "contenido": "Si tu preocupación principal es la flacidez, la evidencia respalda otras vías: la protección solar diaria como medida preventiva número uno, los retinoides tópicos con décadas de investigación detrás, y, en consulta, procedimientos como la radiofrecuencia, el ultrasonido focalizado o los inductores de colágeno, siempre valorados por un dermatólogo o médico estético. El masaje puede convivir con todo esto como ritual agradable y relajante, pero no sustituirlo. Plantearlo así no es desanimar: es darte el mapa real de opciones."
+              "parrafos": [
+                [
+                  "Si tu preocupación principal es la flacidez, la evidencia respalda otras vías: la ",
+                  {
+                    "texto": "protección solar",
+                    "href": "/ingredientes/protector-solar/"
+                  },
+                  " diaria como medida preventiva número uno, los retinoides tópicos con décadas de investigación detrás, y, en consulta, procedimientos como la radiofrecuencia, el ultrasonido focalizado o los inductores de colágeno, siempre valorados por un dermatólogo o médico estético. El masaje puede convivir con todo esto como ritual agradable y relajante, pero no sustituirlo. Plantearlo así no es desanimar: es darte el mapa real de opciones."
+                ]
+              ]
             }
+          ],
+          "relacionados": [
+            "/diario/masajes-faciales/masaje-kobido/",
+            "/diario/guias/como-rejuvenecer-el-rostro-naturalmente/",
+            "/diario/ejercicios-faciales/mejillas/"
           ]
         },
         {
@@ -217,7 +363,6 @@
           "titulo": "Masaje Kobido",
           "excerpt": "El Kobido es una técnica japonesa de masaje facial con siglos de historia y gran popularidad actual. Exploramos su origen, su técnica y sus resultados reales.",
           "fecha": "agosto 2026",
-          "lectura": "9 min",
           "secciones": [
             {
               "titulo": "Origen y filosofía del Kobido",
@@ -229,12 +374,26 @@
             },
             {
               "titulo": "Qué resultados son creíbles",
-              "contenido": "Después de una sesión de Kobido es habitual ver la piel más luminosa, descongestionada y con una sensación de ligereza en el rostro, efectos compatibles con el aumento de circulación, el drenaje de líquidos y la relajación muscular. Son resultados agradables y reales, pero temporales. Las afirmaciones de que el Kobido 'rejuvenece diez años', 'redefine el óvalo' o 'estimula el colágeno de forma demostrada' carecen de respaldo en estudios rigurosos: la investigación científica específica sobre esta técnica es prácticamente inexistente. Su mayor valor documentado es subjetivo, y no es menor: relaja profundamente."
+              "parrafos": [
+                [
+                  "Después de una sesión de Kobido es habitual ver la piel más luminosa, descongestionada y con una sensación de ligereza en el rostro, efectos compatibles con el aumento de circulación, el drenaje de líquidos y la relajación muscular. Son resultados agradables y reales, pero temporales. Las afirmaciones de que el Kobido 'rejuvenece diez años', 'redefine el óvalo' o 'estimula el ",
+                  {
+                    "texto": "colágeno",
+                    "href": "/ingredientes/colageno/"
+                  },
+                  " de forma demostrada' carecen de respaldo en estudios rigurosos: la investigación científica específica sobre esta técnica es prácticamente inexistente. Su mayor valor documentado es subjetivo, y no es menor: relaja profundamente."
+                ]
+              ]
             },
             {
               "titulo": "Frecuencia, precio y para quién",
               "contenido": "Quienes practican Kobido de forma profesional suelen recomendar ciclos iniciales de varias sesiones semanales seguidas de mantenimiento mensual, aunque esta pauta responde más a la tradición comercial que a evidencia científica. Ten en cuenta que es un tratamiento con coste recurrente: valora si la experiencia de relajación y el efecto estético inmediato te compensan frente a otras inversiones en tu piel. Está contraindicado, como casi todo masaje facial, sobre piel con infecciones activas, heridas, acné inflamado severo o tras tratamientos estéticos recientes sin luz verde del profesional."
             }
+          ],
+          "relacionados": [
+            "/diario/guias/como-rejuvenecer-el-rostro-naturalmente/",
+            "/diario/ejercicios-faciales/mejillas/",
+            "/diario/ejercicios-faciales/pomulos/"
           ]
         },
         {
@@ -242,7 +401,6 @@
           "titulo": "Masaje para el bruxismo",
           "excerpt": "Apretar la mandíbula tensa el masetero y puede doler, mucho. El masaje puede aliviar la musculatura, aunque no cura el bruxismo en sí.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Qué le pasa a tu cara cuando aprietas la mandíbula",
@@ -260,6 +418,11 @@
               "titulo": "Cuándo consultar a un profesional",
               "contenido": "Si el dolor mandibular es frecuente, notas chasquidos al abrir la boca, tienes limitación para abrirla del todo o el dolor se irradia al oído o la cabeza, es momento de consultar: primero al dentista y, si procede, a un fisioterapeuta especializado en ATM. El automasaje es un buen complemento, pero hay disfunciones que requieren tratamiento específico, y automedicarse con presión intensa sobre una articulación ya irritada puede empeorar las cosas. Este contenido es divulgativo: tu caso concreto merece una valoración individual."
             }
+          ],
+          "relacionados": [
+            "/diario/ejercicios-faciales/cuello/",
+            "/diario/ejercicios-faciales/mandibula/",
+            "/diario/problemas-faciales/tension-mandibular/"
           ]
         },
         {
@@ -267,7 +430,6 @@
           "titulo": "Masaje para las ojeras",
           "excerpt": "El masaje puede ayudar cuando la ojera es por retención de líquidos, pero no borra la pigmentación ni rellena el surco. Te explicamos cómo distinguir tu caso.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "No todas las ojeras son iguales",
@@ -275,7 +437,16 @@
             },
             {
               "titulo": "Qué puede lograr el masaje en esta zona",
-              "contenido": "El masaje suave del contorno de ojos, combinado idealmente con frío (una herramienta refrigerada o una cucharilla fría), puede drenar el líquido acumulado durante la noche y reducir visiblemente la hinchazón matutina. Es un efecto real, apreciable en minutos, pero temporal. También puede aliviar la sensación de pesadez de párpados tras muchas horas de pantalla. Lo que no hará, por muy viral que sea el vídeo de turno, es eliminar ojeras oscuras permanentes, rellenar surcos ni 'rejuvenecer' la mirada de forma estructural."
+              "parrafos": [
+                [
+                  "El masaje suave del contorno de ojos, combinado idealmente con frío (una herramienta refrigerada o una cucharilla fría), puede drenar el líquido acumulado durante la noche y reducir visiblemente la hinchazón matutina. Es un efecto real, apreciable en minutos, pero temporal. También puede aliviar la sensación de pesadez de párpados tras muchas horas de pantalla. Lo que no hará, por muy viral que sea el vídeo de turno, es eliminar ",
+                  {
+                    "texto": "ojeras",
+                    "href": "/diario/problemas-faciales/ojeras/"
+                  },
+                  " oscuras permanentes, rellenar surcos ni 'rejuvenecer' la mirada de forma estructural."
+                ]
+              ]
             },
             {
               "titulo": "Técnica suave para el contorno de ojos",
@@ -285,6 +456,11 @@
               "titulo": "Qué más ayuda (además del masaje)",
               "contenido": "Dormir lo suficiente y con la cabeza ligeramente elevada, reducir el exceso de sal por la noche y proteger la zona del sol (el fotoenvejecimiento adelgaza aún más esa piel) tienen probablemente más impacto que cualquier masaje. Para la pigmentación, existen ingredientes tópicos con evidencia moderada, y para el surco marcado o las bolsas estructurales, la consulta con dermatología o medicina estética es la vía honesta. El masaje es un complemento agradable dentro de esa caja de herramientas, no la solución completa."
             }
+          ],
+          "relacionados": [
+            "/diario/ejercicios-faciales/ojeras/",
+            "/diario/problemas-faciales/ojeras/",
+            "/diario/problemas-faciales/bolsas-en-los-ojos/"
           ]
         },
         {
@@ -292,11 +468,19 @@
           "titulo": "Masaje para la papada",
           "excerpt": "El masaje puede descongestionar la zona, pero no elimina la grasa submentoniana. Hablamos de qué funciona, qué no y qué factores sí importan.",
           "fecha": "agosto 2026",
-          "lectura": "7 min",
           "secciones": [
             {
               "titulo": "Por qué aparece la papada (y por qué importa saberlo)",
-              "contenido": "La papada o doble mentón puede deberse a varios factores que se combinan: acumulación de grasa submentoniana, laxitud de la piel, genética, postura (sí, las horas mirando el móvil cuentan) y cambios de peso. Esta distinción es clave porque el masaje solo puede influir en uno de esos factores de forma marginal: la retención de líquidos y la tensión de los tejidos blandos. La grasa localizada no se elimina con masaje, y la flacidez cutánea tampoco se reafirma de forma duradera con las manos."
+              "parrafos": [
+                [
+                  "La ",
+                  {
+                    "texto": "papada",
+                    "href": "/diario/problemas-faciales/papada/"
+                  },
+                  " o doble mentón puede deberse a varios factores que se combinan: acumulación de grasa submentoniana, laxitud de la piel, genética, postura (sí, las horas mirando el móvil cuentan) y cambios de peso. Esta distinción es clave porque el masaje solo puede influir en uno de esos factores de forma marginal: la retención de líquidos y la tensión de los tejidos blandos. La grasa localizada no se elimina con masaje, y la flacidez cutánea tampoco se reafirma de forma duradera con las manos."
+                ]
+              ]
             },
             {
               "titulo": "Qué puede aportar el masaje en esta zona",
@@ -310,6 +494,11 @@
               "titulo": "Opciones cuando buscas un cambio mayor",
               "contenido": "Si la papada es principalmente grasa localizada o laxitud importante, las opciones con respaldo pasan por la consulta profesional: tratamientos de reducción de grasa localizada, radiofrecuencia, ultrasonido o, en casos seleccionados, cirugía. Mantener un peso estable, cuidar la postura y proteger el cuello del sol (zona olvidada que envejece mucho) son medidas con impacto real. El masaje puede acompañar todo esto como ritual de cuidado, pero esperar de él una reducción visible de la papada lleva casi siempre a la frustración."
             }
+          ],
+          "relacionados": [
+            "/diario/ejercicios-faciales/papada/",
+            "/diario/problemas-faciales/papada/",
+            "/diario/rutinas/rutina-para-papada/"
           ]
         },
         {
@@ -317,15 +506,32 @@
           "titulo": "Masaje facial con aceite",
           "excerpt": "El aceite facilita el deslizamiento y suma hidratación, pero no todos valen para todas las pieles. Guía práctica para elegir bien y masajear mejor.",
           "fecha": "agosto 2026",
-          "lectura": "8 min",
           "secciones": [
             {
               "titulo": "Por qué masajear con aceite (y no en seco)",
-              "contenido": "Masajear la piel en seco genera fricción y tirantez, justo lo que queremos evitar. Unas gotas de aceite crean la capa deslizante que permite trabajar los músculos sin arrastrar la piel, y de paso aportan lípidos que refuerzan la barrera cutánea, especialmente en pieles secas. Además, el tacto del aceite convierte el masaje en una experiencia más sensorial y relajante, lo cual no es trivial: parte del beneficio de estos rituales está en el momento de calma que generan."
+              "parrafos": [
+                [
+                  "Masajear la piel en seco genera fricción y tirantez, justo lo que queremos evitar. Unas gotas de aceite crean la capa deslizante que permite trabajar los músculos sin arrastrar la piel, y de paso aportan lípidos que refuerzan la ",
+                  {
+                    "texto": "barrera cutánea",
+                    "href": "/diario/cuidado-facial/barrera-cutanea/"
+                  },
+                  ", especialmente en pieles secas. Además, el tacto del aceite convierte el masaje en una experiencia más sensorial y relajante, lo cual no es trivial: parte del beneficio de estos rituales está en el momento de calma que generan."
+                ]
+              ]
             },
             {
               "titulo": "Cómo elegir el aceite según tu piel",
-              "contenido": "No todos los aceites son iguales ni le sientan bien a todo el mundo. Para pieles secas o maduras, los aceites más ricos como el de rosa mosqueta o el de aguacate suelen funcionar bien. Para pieles mixtas o con tendencia grasa, conviene opciones ligeras como el aceite de jojoba (técnicamente una cera líquida muy similar al sebo humano) o el de escualano. Si tu piel es acneica, sé prudente: algunos aceites vegetales densos, como el de coco, tienen fama de obstruir poros en pieles susceptibles. Introduce cualquier aceite nuevo poco a poco y observa cómo responde tu piel durante un par de semanas."
+              "parrafos": [
+                [
+                  "No todos los aceites son iguales ni le sientan bien a todo el mundo. Para pieles secas o maduras, los aceites más ricos como el de rosa mosqueta o el de aguacate suelen funcionar bien. Para pieles mixtas o con tendencia grasa, conviene opciones ligeras como el aceite de jojoba (técnicamente una cera líquida muy similar al sebo humano) o el de ",
+                  {
+                    "texto": "escualano",
+                    "href": "/ingredientes/escualano/"
+                  },
+                  ". Si tu piel es acneica, sé prudente: algunos aceites vegetales densos, como el de coco, tienen fama de obstruir poros en pieles susceptibles. Introduce cualquier aceite nuevo poco a poco y observa cómo responde tu piel durante un par de semanas."
+                ]
+              ]
             },
             {
               "titulo": "Cómo hacer el masaje con aceite",
@@ -335,6 +541,11 @@
               "titulo": "Precauciones y errores frecuentes",
               "contenido": "Más aceite no es mejor: con unas gotas es suficiente, y el exceso solo garantiza poros saturados y funda de almohada manchada. Evita los aceites esenciales puros directos sobre la piel; son irritantes y fotosensibilizantes en muchos casos, y el marketing de lo 'natural' no los hace inofensivos. No uses aceites vegetales cocinados o de dudosa procedencia. Y si notas brotes de granitos, picor o enrojecimiento tras unas sesiones, suspende y reconsidera el aceite elegido. Como siempre, si tienes una condición cutánea diagnosticada, consulta con tu dermatólogo antes de incorporar aceites nuevos a tu rutina."
             }
+          ],
+          "relacionados": [
+            "/diario/guias/yoga-facial-vs-gua-sha/",
+            "/diario/guias/gua-sha-vs-rodillo-facial/",
+            "/diario/rutinas/rutina-con-rodillo-facial/"
           ]
         }
       ]

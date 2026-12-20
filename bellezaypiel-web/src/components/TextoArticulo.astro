@@ -1,0 +1,10 @@
+---
+import type { TextoArticulo } from '../data/diario';
+interface Props { fragmentos: TextoArticulo }
+const { fragmentos } = Astro.props;
+---
+{fragmentos.map((fragmento) => typeof fragmento === 'string' ? fragmento : (
+  fragmento.href.startsWith('/') && !fragmento.href.startsWith('//')
+    ? <a href={fragmento.href}>{fragmento.texto}</a>
+    : fragmento.texto
+))}

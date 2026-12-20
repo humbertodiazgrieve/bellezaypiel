@@ -1,0 +1,81 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import type { CategoriaConProductos } from '../data/productos-categorias';
+import ingredientesData from '../data/ingredientes.json';
+import { getAllArticulos, getTiempoLectura } from '../data/diario';
+
+interface Props { categoria: CategoriaConProductos }
+const { categoria } = Astro.props;
+const aliasIngrediente: Record<string, string> = {
+  'filtros-uv': 'protector-solar',
+  'filtros-uv-minerales': 'protector-solar',
+  centella: 'centella-asiatica',
+};
+const activos = new Set(categoria.productos.flatMap((producto) => producto.activos.map((activo) => aliasIngrediente[activo] ?? activo)));
+const ingredientes = ingredientesData.ingredientes.filter((ingrediente) => activos.has(ingrediente.slug));
+const normalizar = (texto: string) => texto.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const temaCategoria = normalizar(categoria.nombre).replace(/s\b/g, '');
+const articulos = getAllArticulos().filter(({ articulo }) =>
+  normalizar(articulo.titulo).includes(temaCategoria) || ingredientes.some((ingrediente) =>
+    normalizar(articulo.titulo).includes(normalizar(ingrediente.nombre)),
+  ),
+).slice(0, 4);
+const breadcrumbs = [{ nombre: 'Inicio', url: '/' }, { nombre: 'Productos', url: '/productos/' }, { nombre: categoria.nombre }];
+---
+
+<Layout title={`${categoria.nombre} — Bellezaypiel`} description={categoria.descripcion} breadcrumbs={breadcrumbs}>
+  <Header active="productos" />
+  <main class="category-wrap">
+    <nav class="crumb" aria-label="Ruta de navegación">
+      <a href="/">Inicio</a><span aria-hidden="true">/</span>
+      <a href="/productos/">Productos</a><span aria-hidden="true">/</span>
+      <span aria-current="page">{categoria.nombre}</span>
+    </nav>
+    <h1>{categoria.nombre}</h1>
+    <p class="description">{categoria.descripcion}</p>
+    <p class="note">Consulta la fórmula, las fuentes y el estado documental en cada ficha. La evidencia de un ingrediente no demuestra por sí sola el resultado del producto.</p>
+    <section aria-label="Productos de la categoría" class="product-grid">
+      {categoria.productos.map((producto) => (
+        <a class="product-card" href={`/productos/${producto.slug}/`}>
+          <span class="brand">{producto.marca}</span>
+          <h2>{producto.nombre}</h2>
+          <span>Consultar ficha →</span>
+        </a>
+      ))}
+    </section>
+    {ingredientes.length > 0 && <section class="related">
+      <h2>Ingredientes declarados en estos productos</h2>
+      <ul>{ingredientes.map((ingrediente) => <li><a href={`/ingredientes/${ingrediente.slug}/`}>{ingrediente.nombre}</a></li>)}</ul>
+    </section>}
+    {articulos.length > 0 && <section class="related">
+      <h2>Lecturas relacionadas</h2>
+      <div class="article-grid">{articulos.map(({ categoria: cat, articulo }) => (
+        <a class="article-card" href={`/diario/${cat.slug}/${articulo.slug}/`}><h3>{articulo.titulo}</h3><span>{getTiempoLectura(articulo)} de lectura</span></a>
+      ))}</div>
+    </section>}
+  </main>
+  <Footer />
+</Layout>
+
+<style>
+  .category-wrap { max-width:1280px; padding:52px 56px 64px; margin:auto; }
+  .crumb { display:flex; flex-wrap:wrap; gap:8px; font-size:13.5px; color:var(--color-neutral-700); margin-bottom:20px; }
+  .crumb a { color:inherit; }
+  h1 { font-size:52px; line-height:1.08; letter-spacing:-.028em; margin:0; max-width:20ch; }
+  .description { font-size:17px; line-height:1.7; max-width:58ch; margin:22px 0 0; }
+  .note { color:var(--color-neutral-700); max-width:70ch; margin:20px 0 0; }
+  .product-grid, .article-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; margin-top:36px; }
+  .product-card, .article-card { display:flex; flex-direction:column; gap:12px; padding:28px; background:var(--color-neutral-100); color:var(--color-text); border-radius:26px; min-width:0; }
+  .product-card:nth-child(even) { background:var(--color-accent2-100); }
+  .brand { color:var(--color-accent-700); font-weight:600; }
+  .product-card h2, .article-card h3 { font-size:22px; margin:0; overflow-wrap:anywhere; }
+  .product-card>span:last-child, .article-card>span { font-size:14px; margin-top:auto; }
+  .related { margin-top:48px; }
+  .related>h2 { font-size:28px; }
+  .related ul { display:flex; flex-wrap:wrap; gap:12px 28px; padding-left:20px; }
+  a:focus-visible { outline:3px solid var(--color-accent-700); outline-offset:4px; }
+  @media(max-width:960px) { .product-grid, .article-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media(max-width:700px) { .category-wrap { padding:36px 20px 48px; } h1 { font-size:38px; } .product-grid, .article-grid { grid-template-columns:1fr; } }
+</style>

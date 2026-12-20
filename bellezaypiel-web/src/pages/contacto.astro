@@ -4,7 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 ---
 
-<Layout title="Contacto — Bellezaypiel" description="Preguntas, correcciones y sugerencias de temas. Te leemos y respondemos en el diario.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Contacto' }]} title="Contacto — Bellezaypiel" description="Preguntas, correcciones y sugerencias de temas. Te leemos y respondemos en el diario.">
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header />
 

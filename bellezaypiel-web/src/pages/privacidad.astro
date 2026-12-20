@@ -4,7 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 ---
 
-<Layout title="Privacidad — Bellezaypiel" description="Qué datos recogemos, para qué y qué no hacemos con ellos.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Privacidad' }]} title="Privacidad — Bellezaypiel" description="Qué datos recogemos, para qué y qué no hacemos con ellos.">
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header />
 

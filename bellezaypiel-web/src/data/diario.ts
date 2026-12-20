@@ -3,9 +3,22 @@ import ejerciciosCuidado from './diario-ejercicios-cuidado.json';
 import rutinasProblemas from './diario-rutinas-problemas.json';
 import guias from './diario-guias.json';
 
+export type FragmentoArticulo = string | { texto: string; href: `/${string}` };
+export type TextoArticulo = FragmentoArticulo[];
+
+export interface TablaArticulo {
+  titulo: string;
+  encabezados: string[];
+  filas: TextoArticulo[][];
+}
+
 export interface SeccionArticulo {
   titulo: string;
-  contenido: string;
+  contenido?: string;
+  parrafos?: TextoArticulo[];
+  lista?: TextoArticulo[];
+  pasos?: TextoArticulo[];
+  tabla?: TablaArticulo;
 }
 
 export interface Articulo {
@@ -13,7 +26,11 @@ export interface Articulo {
   titulo: string;
   excerpt: string;
   fecha: string;
-  lectura: string;
+  actualizado?: string;
+  respuestaInicial?: TextoArticulo;
+  tituloSEO?: string;
+  descripcionSEO?: string;
+  relacionados?: string[];
   secciones: SeccionArticulo[];
 }
 
@@ -46,4 +63,44 @@ export function getAllArticulos() {
   return categoriasDiario.flatMap((c) =>
     c.articulos.map((a) => ({ categoria: c, articulo: a }))
   );
+}
+
+export const avisoArticulo = 'esto es información divulgativa, no un consejo médico individual. Si tienes una lesión que cambia, sangra o no mejora, la siguiente parada es dermatología.';
+
+export function textoArticulo(fragmentos: TextoArticulo = []): string {
+  return fragmentos.map((f) => typeof f === 'string' ? f : f.texto).join('');
+}
+
+// Lista explícita de campos renderizados: nunca href, slugs ni metadatos SEO.
+export function textoSeccion(seccion: SeccionArticulo): string {
+  return [
+    seccion.titulo, seccion.contenido ?? '',
+    ...(seccion.parrafos ?? []).map(textoArticulo),
+    ...(seccion.lista ?? []).map(textoArticulo),
+    ...(seccion.pasos ?? []).map(textoArticulo),
+    seccion.tabla?.titulo ?? '', ...(seccion.tabla?.encabezados ?? []),
+    ...(seccion.tabla?.filas ?? []).flatMap((fila) => fila.map(textoArticulo)),
+  ].join(' ');
+}
+
+export function getRelacionados(articulo: Articulo) {
+  const todos = getAllArticulos();
+  return (articulo.relacionados ?? []).flatMap((url) => {
+    const relacionado = todos.find(({ categoria, articulo: a }) => `/diario/${categoria.slug}/${a.slug}/` === url);
+    return relacionado ? [relacionado] : [];
+  });
+}
+
+export function getArticulosPorIngrediente(slug: string) {
+  const destino = `/ingredientes/${slug}/`;
+  const enlaza = (texto: TextoArticulo = []) => texto.some((f) => typeof f !== 'string' && f.href === destino);
+  return getAllArticulos().filter(({ articulo }) => enlaza(articulo.respuestaInicial) || articulo.secciones.some((s) =>
+    [...(s.parrafos ?? []), ...(s.lista ?? []), ...(s.pasos ?? []), ...(s.tabla?.filas ?? []).flat()].some(enlaza)
+  ));
+}
+
+export function getTiempoLectura(articulo: Articulo): string {
+  const texto = [articulo.titulo, articulo.excerpt, textoArticulo(articulo.respuestaInicial), ...articulo.secciones.map(textoSeccion), `Recuerda: ${avisoArticulo}`].join(' ');
+  const palabras = texto.trim().split(/\s+/u).filter(Boolean).length;
+  return `${Math.max(1, Math.ceil(palabras / 200))} min`;
 }

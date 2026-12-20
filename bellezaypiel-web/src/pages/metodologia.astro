@@ -4,7 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 ---
 
-<Layout title="Metodología — Bellezaypiel" description="Cómo clasificamos la evidencia, qué hacemos cuando un estudio nos contradice y por qué decimos las fechas de revisión.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Metodología' }]} title="Metodología — Bellezaypiel" description="Cómo clasificamos la evidencia, qué hacemos cuando un estudio nos contradice y por qué decimos las fechas de revisión.">
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header />
 

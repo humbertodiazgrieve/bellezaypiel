@@ -110,3 +110,67 @@ Directorio: `docs/revision-final-capturas/`
 - Listado: `diario-{360,1280}.png` y `diario-{360,1280}-imagenes-cargadas.png`.
 - Categorías: `diario-yoga-facial-{360,1280}.png` y `diario-masajes-faciales-{360,1280}.png`.
 - Artículos: capturas `{ruta-normalizada}-{360,1280}.png` para los cuatro artículos enumerados.
+
+## Apéndice — 2026-12-20: Bloque 1 de base técnica SEO
+
+Revisión independiente acotada a los cambios 1 a 7 de `docs/instrucciones-seo-diario.md`. El historial anterior se conserva. No se ejecutaron los bloques 2 y 3, ni se modificaron datos o afirmaciones de creadores.
+
+**Dictamen de interfaz: APROBADO para el alcance revisado.**
+
+Se sirvió `dist/` localmente y se utilizó Chromium 1234 en modo headless mediante CDP, sin instalar dependencias. Se revisaron estas 13 rutas en 360, 768 y 1280 px:
+
+| Ruta | 360 px | 768 px | 1280 px |
+| --- | --- | --- | --- |
+| `/404.html` | Correcto | Correcto | Correcto |
+| `/productos/` | Correcto | Correcto | Correcto |
+| `/productos/tonicos-faciales/` | Correcto | Correcto | Correcto |
+| `/productos/esencias-faciales/` | Correcto | Correcto | Correcto |
+| `/productos/serums-faciales/` | Correcto | Correcto | Correcto |
+| `/productos/cremas-hidratantes/` | Correcto | Correcto | Correcto |
+| `/productos/cremas-antiedad/` | Correcto | Correcto | Correcto |
+| `/productos/cremas-reafirmantes/` | Correcto | Correcto | Correcto |
+| `/productos/protectores-solares-faciales/` | Correcto | Correcto | Correcto |
+| `/productos/skinceuticals-ce-ferulic/` | Correcto | Correcto | Correcto |
+| `/diario/` | Correcto | Correcto | Correcto |
+| `/diario/guias/` | Correcto | Correcto | Correcto |
+| `/diario/guias/retinol-vs-bakuchiol/` | Correcto | Correcto | Correcto |
+
+En las 39 combinaciones se comprobó `scrollWidth <= clientWidth`: ningún desbordamiento horizontal del documento. La primera pasada comprobó también las imágenes cargadas, sin recursos rotos. Una segunda pasada completa esperó `document.fonts.ready` en cada navegación y confirmó las 39 mediciones sin desbordamiento tras cargar las tipografías.
+
+Se inspeccionaron visualmente muestras de la categoría de sérums a 360 px y del artículo a 768 px: cabecera, tarjetas, márgenes, jerarquía y autoría resultan legibles. Se mantiene la «y» de color del logotipo y la autoría enlaza a Metodología.
+
+Capturas conservadas de la primera pasada (las mediciones posteriores esperaron las fuentes):
+
+- [Categoría de sérums, 360 px](revision-final-capturas/bloque1-productos-serums-360.png).
+- [Retinol vs bakuchiol, 768 px](revision-final-capturas/bloque1-diario-retinol-bakuchiol-768.png).
+
+La revisión de código y HTML detectó la miga «Metodolog?a» y la falta de relacionados en protectores solares; coordinación corrigió la etiqueta y añadió la relación entre filtros UV y la ficha de protector solar antes del build actualizado. También incorporó una relación por tema para cremas antiedad. Las comprobaciones integrales de sitemap, enlaces, canonical y JSON-LD se registran en la entrega técnica de coordinación.
+
+Límites: esta aprobación se refiere a la interfaz local y al alcance indicado. El servidor temporal utilizado no reproduce las reglas del alojamiento; el código HTTP 404 real queda pendiente de comprobar tras desplegar. No se realizó despliegue, commit ni push. La revisión no certifica contenido sanitario ni sustituye la identificación de autor y revisor reales por el propietario.
+
+
+## Bloque 3 de SEO — revisión independiente — 2026-12-20
+
+Dictamen: **APROBADO** en diseño y funcionamiento para el alcance revisado. No constituye revisión sanitaria del contenido.
+
+Se revisaron los seis artículos ampliados sobre retinol/bakuchiol, manchas faciales, rutina nocturna, rutina básica, vitamina C/niacinamida y ejercicios para papada en el HTML compilado, servido localmente. No se modificaron contenido, imágenes, componentes ni estilos durante esta revisión.
+
+| Ruta | 360 px | 768 px | 1280 px |
+| --- | --- | --- | --- |
+| /diario/guias/retinol-vs-bakuchiol/ | Correcto | Correcto | Correcto |
+| /diario/problemas-faciales/manchas-faciales/ | Correcto | Correcto | Correcto |
+| /diario/cuidado-facial/rutina-facial-de-noche/ | Correcto | Correcto | Correcto |
+| /diario/cuidado-facial/rutina-facial-basica/ | Correcto | Correcto | Correcto |
+| /diario/guias/vitamina-c-vs-niacinamida/ | Correcto | Correcto | Correcto |
+| /diario/ejercicios-faciales/papada/ | Correcto | Correcto | Correcto |
+
+- Las 18 combinaciones tienen scrollWidth igual a clientWidth del documento. Las tablas móviles se desplazan dentro de su propia región (318 px visibles para 576 px de contenido), sin ensanchar la página.
+- Las cinco tablas conservan caption, encabezados de columna y fila con scope, región nombrada y tabindex=0. El foco es visible (contorno sólido de 3 px) y ArrowRight desplaza 40 px el contenido móvil. En los tamaños donde cabe la tabla no se produce desplazamiento horizontal.
+- Fuentes cargadas en las 18 visitas. Imágenes cargadas y con dimensiones naturales después de recorrer cada página hasta el pie; sin errores JavaScript. Pasos con numeración decimal visible; ningún href="#".
+- Los 39 destinos internos únicos encontrados en las seis páginas respondieron HTTP 200, incluidos los estudios enlazados y las otras tres páginas de papada.
+- Se inspeccionaron las capturas de los 18 casos y las tablas móviles. La jerarquía, tipografía, colores y espaciado se conservan; aside y suscripción se apilan en móvil y tableta, y recuperan las columnas del diseño en escritorio. Se revisaron también los finales de las seis páginas móviles: tarjetas, formulario y pie legibles, sin recortes del documento.
+- No se detectaron hallazgos visuales ni funcionales que requieran cambios. El recorte horizontal inicial de columnas en tablas móviles es intencional y su acceso mediante teclado quedó probado.
+
+Evidencia: [métricas y enlaces](../outputs/bloque3-ui-resultados.json), [script reproducible](../outputs/bloque3-ui.cjs), capturas completas docs/revision-final-capturas/bloque3-{retinol,manchas,noche,basica,vitamina,papada}-{360,768,1280}.png y capturas específicas de las cinco tablas. Láminas de inspección en outputs/bloque3-contacto-{360,768,1280}.png y outputs/bloque3-contacto-360-finales.png.
+
+Pendiente: revisión sanitaria por una persona cualificada; no se atribuye esta validación visual como revisión clínica.

@@ -78,10 +78,10 @@
     "semantic_hash": "a68008b4efd37afa501dc010784e7f2f"
   },
   "bellezaypiel-web/package.json": {
-    "mtime": 1791505593.6922755,
-    "seen": 1792881263.7848804,
-    "ast_hash": "008c1203b14b616327db6043e867f3b3",
-    "semantic_hash": "008c1203b14b616327db6043e867f3b3"
+    "mtime": 1793775576.5823076,
+    "seen": 1797770230.0927734,
+    "ast_hash": "8d50e7c36b7b04b6f41b498db00026eb",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/run-build.sh": {
     "mtime": 1787215348.6235676,
@@ -258,46 +258,46 @@
     "semantic_hash": "a39ddf542585c949b9b33b011fffb966"
   },
   "bellezaypiel-web/src/components/Footer.astro": {
-    "mtime": 1791177409.070509,
-    "seen": 1792881263.7848978,
-    "ast_hash": "70b780dbcc6d5ae95febb837b88442c2",
-    "semantic_hash": "70b780dbcc6d5ae95febb837b88442c2"
+    "mtime": 1797768008.7962925,
+    "seen": 1797770230.0928042,
+    "ast_hash": "6d2b33b2ff806abe72a782ebf3e04740",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/components/Header.astro": {
-    "mtime": 1791177409.0695066,
-    "seen": 1792881263.7848985,
-    "ast_hash": "3d680eb551e83027b80033897062884a",
-    "semantic_hash": "3d680eb551e83027b80033897062884a"
+    "mtime": 1797768008.7952857,
+    "seen": 1797770230.092805,
+    "ast_hash": "07951e259f20a5d410e985bebbd975cd",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-ejercicios-cuidado.json": {
-    "mtime": 1788025400.3987248,
-    "seen": 1792881263.784899,
-    "ast_hash": "d62a688b89215f2775486a303115f8e0",
-    "semantic_hash": "d62a688b89215f2775486a303115f8e0"
+    "mtime": 1797769850.4327214,
+    "seen": 1797770230.0928092,
+    "ast_hash": "0ac5540812642aaf5547187a06a1c688",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-guias.json": {
-    "mtime": 1788025526.659972,
-    "seen": 1792881263.7848995,
-    "ast_hash": "7acb940314d2469ac519e3e3bf840c2b",
-    "semantic_hash": "7acb940314d2469ac519e3e3bf840c2b"
+    "mtime": 1797769850.433721,
+    "seen": 1797770230.0928102,
+    "ast_hash": "9b3b800e5bed4c8c3f9e9d0387777f70",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-rutinas-problemas.json": {
-    "mtime": 1788076702.5808797,
-    "seen": 1792881263.7849002,
-    "ast_hash": "e03b8262a8fb8d37d96db57a65d520f6",
-    "semantic_hash": "e03b8262a8fb8d37d96db57a65d520f6"
+    "mtime": 1797769850.4347212,
+    "seen": 1797770230.0928109,
+    "ast_hash": "6717169862aa4478d86da3756b211002",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario-yoga-masajes.json": {
-    "mtime": 1788021002.1358888,
-    "seen": 1792881263.7849007,
-    "ast_hash": "ac98cbc980b463a07753102e2bb642cf",
-    "semantic_hash": "ac98cbc980b463a07753102e2bb642cf"
+    "mtime": 1797769850.4347212,
+    "seen": 1797770230.0928118,
+    "ast_hash": "12c153ab106947c4d3446246ce4f537c",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/diario.ts": {
-    "mtime": 1788020802.6555147,
-    "seen": 1792881263.7849011,
-    "ast_hash": "ef91dbdb5c728fe59f2fdc15f108af8d",
-    "semantic_hash": "ef91dbdb5c728fe59f2fdc15f108af8d"
+    "mtime": 1797768804.352075,
+    "seen": 1797770230.0928123,
+    "ast_hash": "d9da6aa68e189699c3391b720942fc8c",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/estudios.json": {
     "mtime": 1791502595.500576,
@@ -312,10 +312,10 @@
     "semantic_hash": "0007c5121ca421ba391789a6f88cf598"
   },
   "bellezaypiel-web/src/data/imagenes.json": {
-    "mtime": 1791506989.817563,
-    "seen": 1792881263.7849028,
-    "ast_hash": "3afa942980b2c514233d8f6462d24901",
-    "semantic_hash": "3afa942980b2c514233d8f6462d24901"
+    "mtime": 1797768984.5133903,
+    "seen": 1797770230.0928152,
+    "ast_hash": "4e962fca5fb8ac6ef09842f48f210264",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/data/imagenes.ts": {
     "mtime": 1791505982.2150495,
@@ -360,58 +360,58 @@
     "semantic_hash": "a34c63603f2fc704c29af63d4a960109"
   },
   "bellezaypiel-web/src/layouts/Layout.astro": {
-    "mtime": 1788020750.6202948,
-    "seen": 1792881263.784907,
-    "ast_hash": "ab502e40eaf0c0c621ace02b12f12e7c",
-    "semantic_hash": "ab502e40eaf0c0c621ace02b12f12e7c"
+    "mtime": 1797767956.0769868,
+    "seen": 1797770230.0928233,
+    "ast_hash": "3b8ce49daec50cf338d3d5e9309aadfa",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/catalogo.astro": {
-    "mtime": 1791502726.0989692,
-    "seen": 1792881263.7849076,
-    "ast_hash": "b8c0e6938255f09c52b4ab4f9cc6835b",
-    "semantic_hash": "b8c0e6938255f09c52b4ab4f9cc6835b"
+    "mtime": 1797768008.8045616,
+    "seen": 1797770230.0928245,
+    "ast_hash": "6d2e59f77b85b277617673ba98368486",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/comparador.astro": {
-    "mtime": 1791502726.0989692,
-    "seen": 1792881263.784908,
-    "ast_hash": "81f3eaa6f4f877e1fe6ddaf449a5331a",
-    "semantic_hash": "81f3eaa6f4f877e1fe6ddaf449a5331a"
+    "mtime": 1797768261.5099516,
+    "seen": 1797770230.0928257,
+    "ast_hash": "0424f622ae24aafd36727a3d6b2006f0",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/contacto.astro": {
-    "mtime": 1788077428.7608325,
-    "seen": 1792881263.7849085,
-    "ast_hash": "0ab0b65d7cbb8f85db0e7f2e669c9335",
-    "semantic_hash": "0ab0b65d7cbb8f85db0e7f2e669c9335"
+    "mtime": 1797768008.80649,
+    "seen": 1797770230.0928261,
+    "ast_hash": "c1f106cb4051fed15700e3464e06fe9e",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/diario.astro": {
-    "mtime": 1791507345.3756187,
-    "seen": 1792881263.784909,
-    "ast_hash": "a12be30fa0f62e46398064bcb99305a1",
-    "semantic_hash": "a12be30fa0f62e46398064bcb99305a1"
+    "mtime": 1797768008.8004477,
+    "seen": 1797770230.092829,
+    "ast_hash": "c3239d203991617e553204c5b6bc7248",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/diario/[categoria]/[slug].astro": {
-    "mtime": 1791507345.3756187,
-    "seen": 1792881263.7849095,
-    "ast_hash": "41c331091e3a540262965232ea6115c9",
-    "semantic_hash": "41c331091e3a540262965232ea6115c9"
+    "mtime": 1797769301.2207556,
+    "seen": 1797770230.0928297,
+    "ast_hash": "e9c3bb8e6529f5d77c247fea18370006",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/diario/[categoria]/index.astro": {
-    "mtime": 1791507345.3756187,
-    "seen": 1792881263.78491,
-    "ast_hash": "527f10c7a221d0c0b5b9be3be61365a4",
-    "semantic_hash": "527f10c7a221d0c0b5b9be3be61365a4"
+    "mtime": 1797768008.8004477,
+    "seen": 1797770230.0928302,
+    "ast_hash": "2609172651c140c36061e25a46be37da",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/estudios.astro": {
-    "mtime": 1791414615.2753623,
-    "seen": 1792881263.7849107,
-    "ast_hash": "2eab2f11939dfc82df86133ed841a5dc",
-    "semantic_hash": "2eab2f11939dfc82df86133ed841a5dc"
+    "mtime": 1797768008.802563,
+    "seen": 1797770230.092831,
+    "ast_hash": "07574a6be573ef692592e10d188da27e",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/estudios/[slug].astro": {
-    "mtime": 1791414665.1776075,
-    "seen": 1792881263.7849112,
-    "ast_hash": "4a20147bc33a4d3f68459089124a3ff3",
-    "semantic_hash": "4a20147bc33a4d3f68459089124a3ff3"
+    "mtime": 1797768008.802563,
+    "seen": 1797770230.0928314,
+    "ast_hash": "706a8453bbfc8a911d63b9872125b5dd",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/index.astro": {
     "mtime": 1791502840.6867886,
@@ -420,52 +420,52 @@
     "semantic_hash": "1f356c8b0a9e48b3b3518daf736549d2"
   },
   "bellezaypiel-web/src/pages/ingredientes.astro": {
-    "mtime": 1791414789.3469317,
-    "seen": 1792881263.784912,
-    "ast_hash": "e1eec537f3e5f3739798b2c2c18beecf",
-    "semantic_hash": "e1eec537f3e5f3739798b2c2c18beecf"
+    "mtime": 1797768008.8015547,
+    "seen": 1797770230.0928333,
+    "ast_hash": "27a97510e900886906c896aee6d757c1",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/ingredientes/[slug].astro": {
-    "mtime": 1791414665.1776075,
-    "seen": 1792881263.7849128,
-    "ast_hash": "450a7d38ed869337435f6d9798ab7d49",
-    "semantic_hash": "450a7d38ed869337435f6d9798ab7d49"
+    "mtime": 1797768807.9029465,
+    "seen": 1797770230.092834,
+    "ast_hash": "01bfff255bd095dd61d2a3d1fc4d0682",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/instrumento/[slug].astro": {
-    "mtime": 1788021025.1377935,
-    "seen": 1792881263.7849133,
-    "ast_hash": "2700fd14673c9bde8d347b69c94336fa",
-    "semantic_hash": "2700fd14673c9bde8d347b69c94336fa"
+    "mtime": 1797768008.8086295,
+    "seen": 1797770230.0928347,
+    "ast_hash": "3eed101d1e392cb08bbed678d4a31e0d",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/instrumento/index.astro": {
-    "mtime": 1788020972.710567,
-    "seen": 1792881263.784914,
-    "ast_hash": "ee21dae237e5a005ceae8228dd653921",
-    "semantic_hash": "ee21dae237e5a005ceae8228dd653921"
+    "mtime": 1797768008.807622,
+    "seen": 1797770230.0928357,
+    "ast_hash": "9d93891569bc7b283e2bf74b8ec5845c",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/inventario-productos.astro": {
-    "mtime": 1791145877.5115085,
-    "seen": 1792881263.7849147,
-    "ast_hash": "538e1c9dff312aae89f1d34924d86fe8",
-    "semantic_hash": "538e1c9dff312aae89f1d34924d86fe8"
+    "mtime": 1797768008.8045616,
+    "seen": 1797770230.0928366,
+    "ast_hash": "e0e3f19fc08d98cd4cdc5fafc5bd68df",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/mapa-de-sitio.astro": {
-    "mtime": 1788077486.471841,
-    "seen": 1792881263.7849152,
-    "ast_hash": "18d2e61c6e447f177339aaee829ebf2b",
-    "semantic_hash": "18d2e61c6e447f177339aaee829ebf2b"
+    "mtime": 1797768008.807622,
+    "seen": 1797770230.0928376,
+    "ast_hash": "a46bf884b9aab4b64013322ae7c432f3",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/metodologia.astro": {
-    "mtime": 1788077381.4054012,
-    "seen": 1792881263.7849157,
-    "ast_hash": "c6f3331bc463243ac2e3fa26cca84693",
-    "semantic_hash": "c6f3331bc463243ac2e3fa26cca84693"
+    "mtime": 1797768093.8749905,
+    "seen": 1797770230.092838,
+    "ast_hash": "bce05bba8a9b4b42e3a4235d7d24facf",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/privacidad.astro": {
-    "mtime": 1788077453.8666935,
-    "seen": 1792881263.7849162,
-    "ast_hash": "898e57c6a3213a81929176ec3010f94d",
-    "semantic_hash": "898e57c6a3213a81929176ec3010f94d"
+    "mtime": 1797768008.80649,
+    "seen": 1797770230.092839,
+    "ast_hash": "fe9889cd42405449204eb1bbdbd8fa34",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/producto.astro": {
     "mtime": 1791143853.7905128,
@@ -480,40 +480,40 @@
     "semantic_hash": "86ef9448c7cf136aa2644bfe874676df"
   },
   "bellezaypiel-web/src/pages/productos/[slug].astro": {
-    "mtime": 1791414403.3766885,
-    "seen": 1792881263.7849183,
-    "ast_hash": "db3796898f87a1494b82655a040e266a",
-    "semantic_hash": "db3796898f87a1494b82655a040e266a"
+    "mtime": 1797768094.777295,
+    "seen": 1797770230.0928411,
+    "ast_hash": "1ffeee5b45a357642c8d47cebd25f76d",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/productos/index.astro": {
-    "mtime": 1788077270.5119762,
-    "seen": 1792881263.7849188,
-    "ast_hash": "b92a1fd08d59ef5d53657c9497842d82",
-    "semantic_hash": "b92a1fd08d59ef5d53657c9497842d82"
+    "mtime": 1797768259.2832913,
+    "seen": 1797770230.092842,
+    "ast_hash": "b235f2aa5a5cda8830eec35148d7eed6",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/rutina.astro": {
-    "mtime": 1791502758.8254707,
-    "seen": 1792881263.7849193,
-    "ast_hash": "0574aa69ab8767724a16f099a66df450",
-    "semantic_hash": "0574aa69ab8767724a16f099a66df450"
+    "mtime": 1797768008.8045616,
+    "seen": 1797770230.0928428,
+    "ast_hash": "754014931445ad0cb517f6c8102b1a7d",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/sitemap.xml.ts": {
-    "mtime": 1791145881.1850307,
-    "seen": 1792881263.78492,
-    "ast_hash": "4f8fc716bad08ed20afc6de68e007cb5",
-    "semantic_hash": "4f8fc716bad08ed20afc6de68e007cb5"
+    "mtime": 1797768808.8054223,
+    "seen": 1797770230.0928435,
+    "ast_hash": "b7d4508e9c5930142bc39e9364ca77d5",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/tecnicas-faciales/[slug].astro": {
-    "mtime": 1788077011.6606417,
-    "seen": 1792881263.784921,
-    "ast_hash": "fdd0a15ec45d0f107e61e01f34ceef48",
-    "semantic_hash": "fdd0a15ec45d0f107e61e01f34ceef48"
+    "mtime": 1797768008.8086295,
+    "seen": 1797770230.0928442,
+    "ast_hash": "23c05ad012de3eb6923490f228ecd464",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/src/pages/tecnicas-faciales/index.astro": {
-    "mtime": 1788077011.588059,
-    "seen": 1792881263.7849214,
-    "ast_hash": "125575d768e23b30b9d17c8749d3e9ef",
-    "semantic_hash": "125575d768e23b30b9d17c8749d3e9ef"
+    "mtime": 1797768008.8086295,
+    "seen": 1797770230.0928452,
+    "ast_hash": "0d8f0ac1c7da432c9ecfd9437502f02b",
+    "semantic_hash": ""
   },
   "bellezaypiel-web/tsconfig.json": {
     "mtime": 1787150239.0,
@@ -556,5 +556,1577 @@
     "seen": 1792881263.784926,
     "ast_hash": "951ae391b8ae72ef12e671c2fad23353",
     "semantic_hash": "951ae391b8ae72ef12e671c2fad23353"
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/resultados.json": {
+    "mtime": 1793776074.3008504,
+    "seen": 1797770230.0927374,
+    "ast_hash": "2fa1af06e1a041afc20b6156be7014c8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/resultados.json": {
+    "mtime": 1792881528.5148108,
+    "seen": 1797770230.0927422,
+    "ast_hash": "b522cc2a40b23b6442ac9282c3174821",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-diario-antes.json": {
+    "mtime": 1797768651.738852,
+    "seen": 1797770230.0927467,
+    "ast_hash": "5447b7ecd92eb74c4cacf69595996b94",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-antes.json": {
+    "mtime": 1797768676.9694824,
+    "seen": 1797770230.0927474,
+    "ast_hash": "dd389add69279680d75cfa98140d1838",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-textos-modificados.json": {
+    "mtime": 1797768984.512261,
+    "seen": 1797770230.0927486,
+    "ast_hash": "489731d82b169fd3b3cc6cf9a9ba5f0d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-ui-resultados.json": {
+    "mtime": 1797769314.257685,
+    "seen": 1797770230.0927494,
+    "ast_hash": "ec28acc4bede6f6e0a5e98195e8402e3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-verificacion-datos.json": {
+    "mtime": 1797769466.9090166,
+    "seen": 1797770230.0927498,
+    "ast_hash": "1f5741c3f3cb88ed1a7c3bbaac57128e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-verificar.mjs": {
+    "mtime": 1797769146.1538086,
+    "seen": 1797770230.092751,
+    "ast_hash": "6501d277c57ff44ac3f13d206901231e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-ampliar.mjs": {
+    "mtime": 1797769849.274011,
+    "seen": 1797770230.0927515,
+    "ast_hash": "238b5dd4b20266d2bfc4aabff3ca34d7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-diario-antes.json": {
+    "mtime": 1797769829.0340822,
+    "seen": 1797770230.0927525,
+    "ast_hash": "f3b6cecf33b866ccef297c95dda0f639",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-hashes-antes.json": {
+    "mtime": 1797769829.0441656,
+    "seen": 1797770230.0927532,
+    "ast_hash": "0d120f4efa64179b119d59a7f5eccaac",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-ui-resultados.json": {
+    "mtime": 1797770039.5313296,
+    "seen": 1797770230.0927536,
+    "ast_hash": "d5c8d743e9c764e139412edbf145c632",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-ui.cjs": {
+    "mtime": 1797770012.8834906,
+    "seen": 1797770230.0927544,
+    "ast_hash": "c0502c668ada8934e165c6a1bed37772",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-verificacion-datos.json": {
+    "mtime": 1797770100.0991502,
+    "seen": 1797770230.0927553,
+    "ast_hash": "24432b5d80fe468856a8890b29dc672e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-verificar.mjs": {
+    "mtime": 1797770097.0920987,
+    "seen": 1797770230.0927558,
+    "ast_hash": "d86a27f00951a9065f68411f11450679",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_caribe.json": {
+    "mtime": 1793776187.0464516,
+    "seen": 1797770230.0927565,
+    "ast_hash": "76e2d5581c541e8b41ec7c6828e8a147",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_directory_portraits.json": {
+    "mtime": 1793775544.2699685,
+    "seen": 1797770230.0927572,
+    "ast_hash": "d582324592c31eb23279bd862f33f39c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_download_manifest.json": {
+    "mtime": 1793775862.383467,
+    "seen": 1797770230.0927577,
+    "ast_hash": "ffbaea90c8c35e6980649f13ccaf44b8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_editorial_updates.json": {
+    "mtime": 1793775822.287602,
+    "seen": 1797770230.0927584,
+    "ast_hash": "ae5e95e8cfc9e0c55c112c2277aed382",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_extra_images.json": {
+    "mtime": 1793775616.4899888,
+    "seen": 1797770230.0927591,
+    "ast_hash": "5b8005d68b6f11b6ab2eb9c586f062c0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_gondola.json": {
+    "mtime": 1793776205.9550393,
+    "seen": 1797770230.0927598,
+    "ast_hash": "936d4cfef29073a241893f0e25167d42",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_image_research.json": {
+    "mtime": 1793775515.2827609,
+    "seen": 1797770230.0927603,
+    "ast_hash": "c1371f752c89effa400a2ec49d5bf249",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino_remaining_og.json": {
+    "mtime": 1793776109.879387,
+    "seen": 1797770230.0927608,
+    "ast_hash": "fa4defe5b34166f74315264ad36250f6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/build_sur.py": {
+    "mtime": 1793775980.8095307,
+    "seen": 1797770230.0927615,
+    "ast_hash": "33b8ff06d29eb76063552a417a0c7575",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/centro.json": {
+    "mtime": 1793776195.8006403,
+    "seen": 1797770230.092762,
+    "ast_hash": "274f346129d36f71c0820cfe6925cd4b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/centro_extra_images.json": {
+    "mtime": 1793775851.6587305,
+    "seen": 1797770230.0927627,
+    "ast_hash": "39cc6acd37ce2703188905492e15c868",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/centro_image_candidates.json": {
+    "mtime": 1793775582.342307,
+    "seen": 1797770230.0927632,
+    "ast_hash": "ddc6999d673334fe6b77d4abf9c51aeb",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/centro_image_results.json": {
+    "mtime": 1793775634.270391,
+    "seen": 1797770230.092764,
+    "ast_hash": "946e66f9844ca32d571e1d32136651c2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/martin-catalogne-image.json": {
+    "mtime": 1793776039.2344265,
+    "seen": 1797770230.0927644,
+    "ast_hash": "77a083a10102af53e63ca236b6d04e00",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/pendientes-integracion.json": {
+    "mtime": 1793776186.5092177,
+    "seen": 1797770230.092765,
+    "ast_hash": "c05b1f728e077a235e30bbde4b7e87eb",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/piloto-original.json": {
+    "mtime": 1792881382.5257995,
+    "seen": 1797770230.0927658,
+    "ast_hash": "278b7f3c0e542d3585b388c98602cf0f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/redactar_centro.py": {
+    "mtime": 1793776174.2075467,
+    "seen": 1797770230.0927663,
+    "ast_hash": "426857a3d9820c5bbc7a95a965626c18",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/retratos_sur.py": {
+    "mtime": 1793775645.6555777,
+    "seen": 1797770230.092767,
+    "ast_hash": "1757f5e0f1d3dab40a31166c416d2769",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur.json": {
+    "mtime": 1793775907.557496,
+    "seen": 1797770230.0927675,
+    "ast_hash": "8c23622ab237992af0ad00ff281b110f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_editorial.json": {
+    "mtime": 1793775906.2948408,
+    "seen": 1797770230.0927682,
+    "ast_hash": "49cd2c77d26af807dd78890cdac8d377",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_editorial_brasil.json": {
+    "mtime": 1793775980.8095307,
+    "seen": 1797770230.092769,
+    "ast_hash": "79a3fd12a866b1476853613fe0231c86",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_editorial_chile.json": {
+    "mtime": 1793776062.218223,
+    "seen": 1797770230.0927696,
+    "ast_hash": "421edb2d2de49b8786ff6e1312084cb4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_editorial_paraguay.json": {
+    "mtime": 1793776276.600235,
+    "seen": 1797770230.09277,
+    "ast_hash": "8d48dc5de5c9a1c5209b36e0f4797102",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_fetch_status.json": {
+    "mtime": 1793775722.544027,
+    "seen": 1797770230.0927708,
+    "ast_hash": "d7042ec94d24d4f1544bc3960046fc67",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_images.json": {
+    "mtime": 1793775722.544027,
+    "seen": 1797770230.0927713,
+    "ast_hash": "c5e1f8ec09f55799a157644919198d3e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_sources.json": {
+    "mtime": 1793775617.037994,
+    "seen": 1797770230.0927718,
+    "ast_hash": "d572625e1e86e721985c9d42256117c3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/influencers_latam_20261024/research_ampliado.json": {
+    "mtime": 1792867574.9548576,
+    "seen": 1797770230.0927727,
+    "ast_hash": "e2307d0bcaa9f686045292bedc587fa1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/auditar-creadores.mjs": {
+    "mtime": 1793775859.9976482,
+    "seen": 1797770230.0927753,
+    "ast_hash": "035824e03609518553dfa32fae1cb069",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/auditar-seo-base.mjs": {
+    "mtime": 1797769303.0092194,
+    "seen": 1797770230.092779,
+    "ast_hash": "3aba7ea14a1c20ac7d6e2e5366d32771",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/integrar-creadores.mjs": {
+    "mtime": 1793775576.5823076,
+    "seen": 1797770230.0927913,
+    "ast_hash": "a0b40b404c88b10a2ae6f978ae266c00",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/scripts/qa-creadores.cjs": {
+    "mtime": 1793775640.1873055,
+    "seen": 1797770230.0927947,
+    "ast_hash": "ca95b920539a028f5eae884b18f20a3d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/components/CategoriaProducto.astro": {
+    "mtime": 1797768258.416247,
+    "seen": 1797770230.0928025,
+    "ast_hash": "80e85a13669f549e79aaf3da1626cff6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/components/FichaProducto.astro": {
+    "mtime": 1797768008.8096218,
+    "seen": 1797770230.092803,
+    "ast_hash": "c7a895e4132c43388c078c933084ed7a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/components/SeccionArticulo.astro": {
+    "mtime": 1797770292.8006604,
+    "seen": 1797770311.6274922,
+    "ast_hash": "a479e6cd2670b657aac999ed07db933b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/components/TextoArticulo.astro": {
+    "mtime": 1797768805.2486637,
+    "seen": 1797770230.092806,
+    "ast_hash": "9e225e96bd9f5c0ac6b8abcf876acb88",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/components/creadores/Card.astro": {
+    "mtime": 1793775443.7469673,
+    "seen": 1797770230.0928068,
+    "ast_hash": "658156a8ea94d053c4de7148506dd1d9",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/components/creadores/Directory.astro": {
+    "mtime": 1793775443.7469673,
+    "seen": 1797770230.0928075,
+    "ast_hash": "a76d85796e279206f5488a45c5f385a6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/data/creadores-utils.ts": {
+    "mtime": 1793775443.7469673,
+    "seen": 1797770230.092808,
+    "ast_hash": "3eeaab2400f8aabbe2b92d26acfd2d7d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/data/creadores.json": {
+    "mtime": 1793776186.5082183,
+    "seen": 1797770230.0928087,
+    "ast_hash": "ec7544afccc899e3f3ec8b0c72c8a936",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/data/productos-categorias.ts": {
+    "mtime": 1797767910.4111848,
+    "seen": 1797770230.0928202,
+    "ast_hash": "651fefbf1a8c9a684fba3e310b7eea55",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/data/seo.ts": {
+    "mtime": 1797767909.5120277,
+    "seen": 1797770230.0928218,
+    "ast_hash": "2781c64464c81f394c25347bde6f36ba",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/pages/404.astro": {
+    "mtime": 1797767912.1557841,
+    "seen": 1797770230.0928237,
+    "ast_hash": "23ce6227c67f31fa69ef4b9b14e5cb65",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/pages/creadores/[pais]/[creador].astro": {
+    "mtime": 1797768008.80649,
+    "seen": 1797770230.0928268,
+    "ast_hash": "6e5c2cad2c5cbbcf92972a16a4f7fd1f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/pages/creadores/[pais]/index.astro": {
+    "mtime": 1797768008.8061001,
+    "seen": 1797770230.0928276,
+    "ast_hash": "dd63cba15808146366482258043ed361",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/src/pages/creadores/index.astro": {
+    "mtime": 1797768008.8055594,
+    "seen": 1797770230.0928283,
+    "ast_hash": "70ed91dca26c11126e68f0dc379246c7",
+    "semantic_hash": ""
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1792881117.3465526,
+    "seen": 1797770230.0928526,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1792881117.3477426,
+    "seen": 1797770230.0928533,
+    "ast_hash": "8a6643a420fdad6bfb583523bc6cef16",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/AGENTS.md": {
+    "mtime": 1793775491.2203298,
+    "seen": 1797770230.0928538,
+    "ast_hash": "62ad1e56625be33806e1b6c8ba799b7e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/CLAUDE.md": {
+    "mtime": 1793775491.2203298,
+    "seen": 1797770230.0928545,
+    "ast_hash": "62ad1e56625be33806e1b6c8ba799b7e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/README.md": {
+    "mtime": 1787208902.6190572,
+    "seen": 1797770230.0928552,
+    "ast_hash": "2b1930198ce302fcdf2d29f674dbfb99",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/README.md": {
+    "mtime": 1792881437.9246578,
+    "seen": 1797770230.0928557,
+    "ast_hash": "3d87a3afa208685b91f233c8169960b8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/cientifico-estudios.md": {
+    "mtime": 1792126696.5464747,
+    "seen": 1797770230.0928564,
+    "ast_hash": "37c93aa1bb80c2ef6e5740f96155d114",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/curador-creadores.md": {
+    "mtime": 1792881414.4544873,
+    "seen": 1797770230.092857,
+    "ast_hash": "bf84acd22ef98f1087711e04dc37ca92",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/imagenes-editoriales-luna.md": {
+    "mtime": 1792126696.5464747,
+    "seen": 1797770230.0928574,
+    "ast_hash": "36e61e9bf81c52f01970f6434fb0c737",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/imagenes-productos-luna.md": {
+    "mtime": 1792126696.5464747,
+    "seen": 1797770230.092858,
+    "ast_hash": "ee1e8907651f3eab225e6cc0f1b53215",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/implementador-luna.md": {
+    "mtime": 1792126696.5464747,
+    "seen": 1797770230.0928586,
+    "ast_hash": "c8d6fe5205d4f4283efb201d76024f98",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/investigador-productos-luna.md": {
+    "mtime": 1791389719.8870194,
+    "seen": 1797770230.092859,
+    "ast_hash": "0bb778b67cf13eca480d900939fea369",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/relaciones-producto-estudio.md": {
+    "mtime": 1791389719.8890176,
+    "seen": 1797770230.0928597,
+    "ast_hash": "940c5efb12c4bc996e2d541c3df5abad",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/agentes/validador-diseno-sol.md": {
+    "mtime": 1792126696.5464747,
+    "seen": 1797770230.0928602,
+    "ast_hash": "dd483d7b64e51d77af911fc3ea45835e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/auditoria-fichas.md": {
+    "mtime": 1797770273.6378386,
+    "seen": 1797770280.0108984,
+    "ast_hash": "9e20e1ccf566ed3c07af3e89387e6743",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/auditoria-imagenes.md": {
+    "mtime": 1797770274.6997285,
+    "seen": 1797770280.0108995,
+    "ast_hash": "9ea51e12007591fa4bab48e7e8b589cf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/auditoria-ingredientes.md": {
+    "mtime": 1797770274.1616702,
+    "seen": 1797770280.0109003,
+    "ast_hash": "54a07f1b7e6b4c6d3bb22d07126f8bd9",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion.md": {
+    "mtime": 1793776105.8490222,
+    "seen": 1797770230.0928626,
+    "ast_hash": "090b9a6152c6457d55f623627e9e5c25",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-integracion.md": {
+    "mtime": 1792881437.927512,
+    "seen": 1797770230.0928645,
+    "ast_hash": "83179736c6b7780dac82a53fc332eae1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/implementacion-interacciones.md": {
+    "mtime": 1797770098.8972182,
+    "seen": 1797770230.0928652,
+    "ast_hash": "e59b5427a3bbf368a2d2c3c79dae04e6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/informe-bloque2-seo-diario.md": {
+    "mtime": 1797769438.6741986,
+    "seen": 1797770230.0928657,
+    "ast_hash": "dfc37ff2960f31f75104a1aa4ec217fd",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/informe-bloque3-seo-diario.md": {
+    "mtime": 1797770097.9894073,
+    "seen": 1797770230.0928667,
+    "ast_hash": "6eb2f37493ab4a00ebdbb06f2f24f011",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/instrucciones-seo-diario.md": {
+    "mtime": 1797767672.0276423,
+    "seen": 1797770230.0928674,
+    "ast_hash": "0d18e8ba789d66b9c59aad22109414cc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/inventario-imagenes.md": {
+    "mtime": 1791502793.9251645,
+    "seen": 1797770230.0928679,
+    "ast_hash": "e0d1202dc9a47e22e45bd2ad51cbf884",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/investigacion-cientifica.md": {
+    "mtime": 1791147196.3649542,
+    "seen": 1797770230.0928686,
+    "ast_hash": "bdf52fea00de32748d1a4dac008ce8ff",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/investigacion-ingredientes.md": {
+    "mtime": 1791502595.5103366,
+    "seen": 1797770230.092869,
+    "ast_hash": "e9d5167589616e70f05724b8e931da13",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/investigacion-productos.md": {
+    "mtime": 1791147601.334546,
+    "seen": 1797770230.0928695,
+    "ast_hash": "5a595983dd8b42b1b2f3afc5cc2829ef",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/matriz-producto-estudio.md": {
+    "mtime": 1791147264.0193403,
+    "seen": 1797770230.0928705,
+    "ast_hash": "449836f5f2dfe81fe39faf37b629c8cb",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/pauta-validacion-diseno.md": {
+    "mtime": 1791147728.4811702,
+    "seen": 1797770230.092871,
+    "ast_hash": "53c097c80f8fcc6f61ef85dd224ab0d2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/plan-imagenes-interacciones-ingredientes.md": {
+    "mtime": 1791505982.217052,
+    "seen": 1797770230.0928717,
+    "ast_hash": "24d9c88b65fdb7aca4ef263c454e5fc1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/plan-productos-estudios.md": {
+    "mtime": 1791143458.6004972,
+    "seen": 1797770230.0928721,
+    "ast_hash": "7a789f69242a6e92ac197b4185c3b4d1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/plan-restauracion-fichas-y-evidencia.md": {
+    "mtime": 1791147753.1764638,
+    "seen": 1797770230.0928729,
+    "ast_hash": "e14db99d2358574e9a2232cfea312a9e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores.md": {
+    "mtime": 1792881544.9228175,
+    "seen": 1797770230.0928736,
+    "ast_hash": "87c3e1ff017404a0833db465acfd2989",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-diseno.md": {
+    "mtime": 1791178106.0188978,
+    "seen": 1797770230.092874,
+    "ast_hash": "17f87522b4413fd3a8dbc877b4485809",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-sol.md": {
+    "mtime": 1797770178.982935,
+    "seen": 1797770230.0928745,
+    "ast_hash": "98930babad8b1327f66f15f81272588e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-sol.md": {
+    "mtime": 1791502812.9612358,
+    "seen": 1797770230.092875,
+    "ast_hash": "12ec98e1494c390f8fb66f818eb5b6d3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/deborah-ruiz-newhtml.txt": {
+    "mtime": 1793776223.3205884,
+    "seen": 1797770230.0928757,
+    "ast_hash": "5360980bad11bf9723da89687501effc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/karli-danelli-html.txt": {
+    "mtime": 1793776124.021377,
+    "seen": 1797770230.0928762,
+    "ast_hash": "f45a528141f31d45756ca26b5a5bdac3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/kelvy-newhtml.txt": {
+    "mtime": 1793776222.4868915,
+    "seen": 1797770230.092877,
+    "ast_hash": "f9e25d37791b6439627f3cfee7eaf1c3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/mariale-marrero-html.txt": {
+    "mtime": 1793776123.4513128,
+    "seen": 1797770230.0928774,
+    "ast_hash": "e43bfdb94292048a8a2e59fe0d5d58b7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/mariale-marrero-newhtml.txt": {
+    "mtime": 1793776223.963938,
+    "seen": 1797770230.0928779,
+    "ast_hash": "2c7d646f7bef80c10282ca9e6a0f1fa8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/priscilla-rendon-html.txt": {
+    "mtime": 1793776123.6064553,
+    "seen": 1797770230.0928786,
+    "ast_hash": "e55d408969993bc32ad0445fca27ab62",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/yulbert-zambrano-html.txt": {
+    "mtime": 1793776123.5533514,
+    "seen": 1797770230.092879,
+    "ast_hash": "11c66f410927474b81fc6118c79509bb",
+    "semantic_hash": ""
+  },
+  "diseno/Bellzaypiel.dc.html": {
+    "mtime": 1787207462.0,
+    "seen": 1797770230.0928795,
+    "ast_hash": "865b8d3633023899b02de2bf59b4e798",
+    "semantic_hash": ""
+  },
+  "diseno/_ds/organic-e3d6ce9c-a5a8-41b8-847f-85a3c978af73/readme.md": {
+    "mtime": 1787207462.0,
+    "seen": 1797770230.0928805,
+    "ast_hash": "ac579dd98d9062b819837502f34d46cc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/directorio-1280.png": {
+    "mtime": 1793776073.432369,
+    "seen": 1797770230.0928812,
+    "ast_hash": "3cf5d59f570ccbefe402a2d0d6fe6be5",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/directorio-360.png": {
+    "mtime": 1793776072.661082,
+    "seen": 1797770230.092882,
+    "ast_hash": "5814dd823c781a9cb1fc255cb78c6ffe",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/directorio-768.png": {
+    "mtime": 1793776073.0211897,
+    "seen": 1797770230.0928824,
+    "ast_hash": "8cec0c74c12d571e26e93c10c4f088cf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/ficha-doralys-britto.png": {
+    "mtime": 1793775649.7961166,
+    "seen": 1797770230.0928829,
+    "ast_hash": "df052d6867f4c9e33c234347cec7d322",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/ficha-jonathan-di-giunta.png": {
+    "mtime": 1793776073.8268926,
+    "seen": 1797770230.0928833,
+    "ast_hash": "eb22e92dbbd23bd33bc120c3a5ad97f8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/ficha-nanu-schwarzkopf.png": {
+    "mtime": 1793776074.0255,
+    "seen": 1797770230.0928843,
+    "ast_hash": "50dbfe0e7599774869be9fbd63f6248d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/creadores-ampliacion-capturas/ficha-nicolle-chang.png": {
+    "mtime": 1793776074.3008504,
+    "seen": 1797770230.0928848,
+    "ast_hash": "5fb87431566965712d4d87d4dae93f1e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/directorio-1280.png": {
+    "mtime": 1792881523.6849997,
+    "seen": 1797770230.0928853,
+    "ast_hash": "a02a9c46822ecf8d478b039f83124ed8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/directorio-360.png": {
+    "mtime": 1792881522.3037367,
+    "seen": 1797770230.0928857,
+    "ast_hash": "9b8d7a7750df636417addd7eab27d746",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/directorio-768.png": {
+    "mtime": 1792881522.9993458,
+    "seen": 1797770230.0928864,
+    "ast_hash": "aa0c4c96718bfbb1042a962ed376e776",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/doralys-britto-1280.png": {
+    "mtime": 1792881527.8455043,
+    "seen": 1797770230.092887,
+    "ast_hash": "b7c3f0c87805f488b6cb36c50bb44184",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/filtros-combinados-1280.png": {
+    "mtime": 1792881521.4633362,
+    "seen": 1797770230.0928876,
+    "ast_hash": "e69070cb985794fcad8af129a1e79238",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/filtros-sin-resultados-1280.png": {
+    "mtime": 1792881521.5261467,
+    "seen": 1797770230.0928884,
+    "ast_hash": "73c807becb6e1a2d215df73f5c690701",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/gabriel-aedo-1280.png": {
+    "mtime": 1792881525.0796432,
+    "seen": 1797770230.0928886,
+    "ast_hash": "5e92017886da8949d114dd8985303447",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/nicolle-chang-1280.png": {
+    "mtime": 1792881524.384666,
+    "seen": 1797770230.0928893,
+    "ast_hash": "e544138db98e8e71a6a499560f6016bf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/nicolle-chang-360.png": {
+    "mtime": 1792881528.5138102,
+    "seen": 1797770230.09289,
+    "ast_hash": "932632a87e2a1b084f84105f982ea8db",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/roccibella-1280.png": {
+    "mtime": 1792881526.4674098,
+    "seen": 1797770230.0928907,
+    "ast_hash": "ce20ae970b7c63b2c8ca87f7eead5bf3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-creadores-capturas/rosy-mcmichael-1280.png": {
+    "mtime": 1792881525.7843523,
+    "seen": 1797770230.0928912,
+    "ast_hash": "2a97d2d1131465c8702c1d8ef65ea2a7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque1-diario-retinol-bakuchiol-768.png": {
+    "mtime": 1797768281.3882184,
+    "seen": 1797770230.092892,
+    "ast_hash": "4e1da0f33e98084a99da8f51fe59b048",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque1-productos-serums-360.png": {
+    "mtime": 1797768280.2431355,
+    "seen": 1797770230.0928924,
+    "ast_hash": "fe23e1efc28c6dd0e3d5e8fb6ffcee62",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque2-articulo-768.png": {
+    "mtime": 1797769313.186156,
+    "seen": 1797770230.092893,
+    "ast_hash": "1ce29cccd75d04e6c75a70500e3d65d8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque2-formatos-360.png": {
+    "mtime": 1797769312.8812463,
+    "seen": 1797770230.0928934,
+    "ast_hash": "cff7db31253671d2ca6801dbe5f1e804",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque2-ingrediente-1280.png": {
+    "mtime": 1797769313.6332152,
+    "seen": 1797770230.0928938,
+    "ast_hash": "f7e5f8b203509d329d7bd0819c6f514e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-basica-1280.png": {
+    "mtime": 1797770032.9815545,
+    "seen": 1797770230.0928948,
+    "ast_hash": "db3064e44410c8513687d117f22d2fe0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-basica-360.png": {
+    "mtime": 1797770030.3978174,
+    "seen": 1797770230.0928953,
+    "ast_hash": "eef1eb7adf89b68953b4dc826624154a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-basica-768.png": {
+    "mtime": 1797770031.6613421,
+    "seen": 1797770230.0928957,
+    "ast_hash": "067a5d0c32a77653a4a56e08a3842b69",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-basica-tabla-1280.png": {
+    "mtime": 1797770033.0516937,
+    "seen": 1797770230.0928965,
+    "ast_hash": "d184459299ebd967834ca2f958279d75",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-basica-tabla-360.png": {
+    "mtime": 1797770030.4669926,
+    "seen": 1797770230.092897,
+    "ast_hash": "32f47925a3ed57b6960c55638e8ddd95",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-basica-tabla-768.png": {
+    "mtime": 1797770031.734091,
+    "seen": 1797770230.0928977,
+    "ast_hash": "13c0cc407dcdaf56eb2a1ebea14fd0f7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-manchas-1280.png": {
+    "mtime": 1797770025.3269553,
+    "seen": 1797770230.0928981,
+    "ast_hash": "895920e817ca465fc87313be9daeb663",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-manchas-360.png": {
+    "mtime": 1797770022.7330992,
+    "seen": 1797770230.0928986,
+    "ast_hash": "dbf14899d662c0c309b7565ef8560cca",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-manchas-768.png": {
+    "mtime": 1797770024.0079453,
+    "seen": 1797770230.092899,
+    "ast_hash": "2fc5bd01ef2af0f1d3c1851d2c59bdb0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-manchas-tabla-1280.png": {
+    "mtime": 1797770025.4033656,
+    "seen": 1797770230.0928998,
+    "ast_hash": "7eb7ff15ab6189c8c52f0394aa9d2399",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-manchas-tabla-360.png": {
+    "mtime": 1797770022.8009703,
+    "seen": 1797770230.0929005,
+    "ast_hash": "da80094d8da48b8b02c778a6856a3ee6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-manchas-tabla-768.png": {
+    "mtime": 1797770024.0879457,
+    "seen": 1797770230.0929012,
+    "ast_hash": "c581dfe8410639ceb7bf7f821d27ba4e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-noche-1280.png": {
+    "mtime": 1797770029.1541405,
+    "seen": 1797770230.0929017,
+    "ast_hash": "8a4cea89a419a9ef917afa39265a9888",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-noche-360.png": {
+    "mtime": 1797770026.5646343,
+    "seen": 1797770230.0929024,
+    "ast_hash": "9e2242b62d962e9e138f233596e1a5b1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-noche-768.png": {
+    "mtime": 1797770027.8120668,
+    "seen": 1797770230.092903,
+    "ast_hash": "0408b185a451e9b55a6b5cb2eedb0e16",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-noche-tabla-1280.png": {
+    "mtime": 1797770029.22105,
+    "seen": 1797770230.0929034,
+    "ast_hash": "e79fd6b4d714014a9e4d6fa70df36195",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-noche-tabla-360.png": {
+    "mtime": 1797770026.635061,
+    "seen": 1797770230.092904,
+    "ast_hash": "82f76acb150428c5b3c78381b4280e34",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-noche-tabla-768.png": {
+    "mtime": 1797770027.8872821,
+    "seen": 1797770230.0929048,
+    "ast_hash": "12aa628f295896cae5f1ebfef18fad03",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-papada-1280.png": {
+    "mtime": 1797770039.4005606,
+    "seen": 1797770230.0929053,
+    "ast_hash": "47712adcbe9d63c1275c9e6385fae669",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-papada-360.png": {
+    "mtime": 1797770037.662395,
+    "seen": 1797770230.0929058,
+    "ast_hash": "f15e485d75c5c96635436808e6c810cc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-papada-768.png": {
+    "mtime": 1797770038.5017345,
+    "seen": 1797770230.0929065,
+    "ast_hash": "1dc8dd44b5b3c1e5e1764cebe475ed01",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-retinol-1280.png": {
+    "mtime": 1797770021.4843657,
+    "seen": 1797770230.092907,
+    "ast_hash": "e1f3418a1de021dd2ed6e6e17828dd26",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-retinol-360.png": {
+    "mtime": 1797770018.9156332,
+    "seen": 1797770230.0929074,
+    "ast_hash": "f3a07b9c46461d8b28c6cdeb3561fc53",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-retinol-768.png": {
+    "mtime": 1797770020.1778286,
+    "seen": 1797770230.0929081,
+    "ast_hash": "576e5224d8b856ee3913b8cb7641ae01",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-retinol-tabla-1280.png": {
+    "mtime": 1797770021.5582128,
+    "seen": 1797770230.0929089,
+    "ast_hash": "ec6fce45f995513c930e364625d69d24",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-retinol-tabla-360.png": {
+    "mtime": 1797770018.9853053,
+    "seen": 1797770230.0929096,
+    "ast_hash": "9e8b4a39efbf37d4f3f95044ed55a88e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-retinol-tabla-768.png": {
+    "mtime": 1797770020.2561598,
+    "seen": 1797770230.09291,
+    "ast_hash": "1da5bd0efc02f3f39877423670e22eaf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-vitamina-1280.png": {
+    "mtime": 1797770036.769035,
+    "seen": 1797770230.0929105,
+    "ast_hash": "74d67e921f15c67254d41c689b68cf2d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-vitamina-360.png": {
+    "mtime": 1797770034.2668917,
+    "seen": 1797770230.0929112,
+    "ast_hash": "c26474f84cefd80ebc01d09e6ab77029",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-vitamina-768.png": {
+    "mtime": 1797770035.496132,
+    "seen": 1797770230.092912,
+    "ast_hash": "e2e41e97228b58c089afff787888f45c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-vitamina-tabla-1280.png": {
+    "mtime": 1797770036.8384488,
+    "seen": 1797770230.0929124,
+    "ast_hash": "0e2a590ac168fd2f34bd94b699944dd6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-vitamina-tabla-360.png": {
+    "mtime": 1797770034.3343172,
+    "seen": 1797770230.0929132,
+    "ast_hash": "9aedec8e07e23f917136e073058dcfd1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/bloque3-vitamina-tabla-768.png": {
+    "mtime": 1797770035.5717926,
+    "seen": 1797770230.0929136,
+    "ast_hash": "2881e6db6cc934caae8589cb0dc4ea41",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-1280-corregido.png": {
+    "mtime": 1791507389.3652308,
+    "seen": 1797770230.092914,
+    "ast_hash": "b6d5c66befc021a8f74b5d8c706f4994",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-1280-imagenes-cargadas.png": {
+    "mtime": 1791507125.345966,
+    "seen": 1797770230.092915,
+    "ast_hash": "b6d5c66befc021a8f74b5d8c706f4994",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-1280.png": {
+    "mtime": 1791507036.9061656,
+    "seen": 1797770230.0929155,
+    "ast_hash": "aaeccda6195f08e9191fdeac00e00d39",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-360-corregido.png": {
+    "mtime": 1791507381.700554,
+    "seen": 1797770230.092916,
+    "ast_hash": "7fd064b2957312aa1b35d3800ebf135b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-360-imagenes-cargadas.png": {
+    "mtime": 1791507123.0202217,
+    "seen": 1797770230.0929165,
+    "ast_hash": "bbbe47e5974d6d74ba191630231c737d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-360.png": {
+    "mtime": 1791507031.7160358,
+    "seen": 1797770230.092917,
+    "ast_hash": "42887d54dd3354cdca27149b9fa435bd",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-1280-corregido.png": {
+    "mtime": 1791507392.1495345,
+    "seen": 1797770230.0929177,
+    "ast_hash": "be0d01256b138744c5ed7a1ebef44fc7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-1280.png": {
+    "mtime": 1791507038.4001694,
+    "seen": 1797770230.0929182,
+    "ast_hash": "be0d01256b138744c5ed7a1ebef44fc7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-360-corregido.png": {
+    "mtime": 1791507384.6537588,
+    "seen": 1797770230.0929189,
+    "ast_hash": "5df10ce73965bbe3aecb310e68b9dc28",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-360.png": {
+    "mtime": 1791507033.0418785,
+    "seen": 1797770230.0929196,
+    "ast_hash": "6ffd2f3ef691c3817e7b0b7e6c7d024a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-masaje-facial-drenante-1280-corregido.png": {
+    "mtime": 1791507395.1307948,
+    "seen": 1797770230.09292,
+    "ast_hash": "7f2908facf36baeb211438f75e89c276",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-masaje-facial-drenante-1280.png": {
+    "mtime": 1791507040.649883,
+    "seen": 1797770230.0929205,
+    "ast_hash": "7f2908facf36baeb211438f75e89c276",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-masaje-facial-drenante-360-corregido.png": {
+    "mtime": 1791507387.538616,
+    "seen": 1797770230.0929213,
+    "ast_hash": "ce839a2d0b540da3f3b676acb8b53a48",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-masaje-facial-drenante-360.png": {
+    "mtime": 1791507035.0740018,
+    "seen": 1797770230.092922,
+    "ast_hash": "40d1d25b7fa49c7fc0b31ff0601ccf03",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-masaje-lifting-facial-1280.png": {
+    "mtime": 1791507041.3819425,
+    "seen": 1797770230.0929224,
+    "ast_hash": "e26c701ef060a1cf223eda1614dc45cf",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-masajes-faciales-masaje-lifting-facial-360.png": {
+    "mtime": 1791507035.7610557,
+    "seen": 1797770230.092923,
+    "ast_hash": "26fa89e8bd8e6dcd0d4ab513cc986a25",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-1280-corregido.png": {
+    "mtime": 1791507390.7463465,
+    "seen": 1797770230.0929236,
+    "ast_hash": "1bec67dd59f8c23a43354defeefe08ed",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-1280.png": {
+    "mtime": 1791507037.646669,
+    "seen": 1797770230.092924,
+    "ast_hash": "1bec67dd59f8c23a43354defeefe08ed",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-360-corregido.png": {
+    "mtime": 1791507383.189363,
+    "seen": 1797770230.0929246,
+    "ast_hash": "eecd1775cb8bea036be97f2d910a2363",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-360.png": {
+    "mtime": 1791507032.3942363,
+    "seen": 1797770230.0929255,
+    "ast_hash": "4fb7da6460567669807d4857cbbc69c8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-beneficios-yoga-facial-1280.png": {
+    "mtime": 1791507039.8966658,
+    "seen": 1797770230.092926,
+    "ast_hash": "4864b1f2b79a516632cb897c741a743b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-beneficios-yoga-facial-360.png": {
+    "mtime": 1791507034.4040835,
+    "seen": 1797770230.0929265,
+    "ast_hash": "fc35c8fc13bacf63730e207e0c3d971e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-que-es-yoga-facial-1280-corregido.png": {
+    "mtime": 1791507393.6602328,
+    "seen": 1797770230.0929272,
+    "ast_hash": "1409bd62099081d036a8d7eb177fcaab",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-que-es-yoga-facial-1280.png": {
+    "mtime": 1791507039.1616387,
+    "seen": 1797770230.0929277,
+    "ast_hash": "ee3a72dede797d165f72254cbae08c69",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-que-es-yoga-facial-360-corregido.png": {
+    "mtime": 1791507386.1096969,
+    "seen": 1797770230.0929282,
+    "ast_hash": "090105375e5874d27b9561658d1f549a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-final-capturas/diario-yoga-facial-que-es-yoga-facial-360.png": {
+    "mtime": 1791507033.7309315,
+    "seen": 1797770230.0929291,
+    "ast_hash": "65c685c9c0549d49ba313308dcad633c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-01.png": {
+    "mtime": 1791506124.156,
+    "seen": 1797770230.0929296,
+    "ast_hash": "df77bd869c681b361fb5d62add85e434",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-02-10.png": {
+    "mtime": 1791506413.775,
+    "seen": 1797770230.09293,
+    "ast_hash": "e77e986e4834114be52431423f568306",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-02.png": {
+    "mtime": 1791506124.563,
+    "seen": 1797770230.0929308,
+    "ast_hash": "347122940c26469970db75e28d2bb4db",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-03-10-v2.png": {
+    "mtime": 1791506534.523,
+    "seen": 1797770230.092931,
+    "ast_hash": "067fec83827163b15b3ed3b9368a07c2",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-03-10.png": {
+    "mtime": 1791506488.516,
+    "seen": 1797770230.0929317,
+    "ast_hash": "804847c8cdbeb39e6bee8258b91e3ff6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-03.png": {
+    "mtime": 1791506124.934,
+    "seen": 1797770230.0929327,
+    "ast_hash": "23a4b82310ef7838cbd05be66be0760a",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-04-10.png": {
+    "mtime": 1791506637.434,
+    "seen": 1797770230.0929332,
+    "ast_hash": "0d8f05be0feb30d59ec97788aa8ddb4e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-04.png": {
+    "mtime": 1791506125.167,
+    "seen": 1797770230.0929337,
+    "ast_hash": "64ed9aac32592cf599c9997a1e6f809f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-05-10.png": {
+    "mtime": 1791506718.628,
+    "seen": 1797770230.0929341,
+    "ast_hash": "a24ee2beb218768c5212282ece79c851",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-06-10.png": {
+    "mtime": 1791506827.227,
+    "seen": 1797770230.0929346,
+    "ast_hash": "fbadc6c4515cb608c069070964cb169f",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-07-10.png": {
+    "mtime": 1791506959.633,
+    "seen": 1797770230.092935,
+    "ast_hash": "a4c56174e6e86e0e912ef287108a2ebc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-piloto-10-v2.png": {
+    "mtime": 1791506314.948,
+    "seen": 1797770230.0929356,
+    "ast_hash": "1447c24bf8cb94f433cb58d997e3cfd1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-piloto-10-v3.png": {
+    "mtime": 1791506381.134,
+    "seen": 1797770230.0929365,
+    "ast_hash": "c0a8b5f5897e5d12e99fe966d4340435",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-imagenes-diario/lote-piloto-10.png": {
+    "mtime": 1791506133.788,
+    "seen": 1797770230.0929372,
+    "ast_hash": "a4fb8f79573fae72abaaa3973aa733d1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/catalogo-1280-final.png": {
+    "mtime": 1791414805.4372404,
+    "seen": 1797770230.0929377,
+    "ast_hash": "f37e0bde92f393c8ec7b7d659e545fda",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/catalogo-1280.png": {
+    "mtime": 1791414738.1629288,
+    "seen": 1797770230.0929382,
+    "ast_hash": "d5b19734a49bad3b5966322e74c6b6c1",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/catalogo-360-final.png": {
+    "mtime": 1791414798.6584,
+    "seen": 1797770230.092939,
+    "ast_hash": "7e2389bac94d4ebb2e089c34b80c1c02",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/catalogo-360.png": {
+    "mtime": 1791414731.4790046,
+    "seen": 1797770230.0929396,
+    "ast_hash": "39685f0e610072288394767659585464",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/catalogo-768-final.png": {
+    "mtime": 1791414802.0644484,
+    "seen": 1797770230.09294,
+    "ast_hash": "63da1c50038ca880f26828d5d2e354dc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/catalogo-768.png": {
+    "mtime": 1791414734.8749144,
+    "seen": 1797770230.0929408,
+    "ast_hash": "9fdf057adbd001f794ccd1b35342ac90",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-1280-2-productos-final.png": {
+    "mtime": 1791502800.754071,
+    "seen": 1797770230.0929413,
+    "ast_hash": "05c02564b055962736c2c5176bdedd36",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-1280-4-productos-final.png": {
+    "mtime": 1791502802.3082714,
+    "seen": 1797770230.0929418,
+    "ast_hash": "cef06e800936b997d6f775791894a033",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-1280-final.png": {
+    "mtime": 1791414806.0126495,
+    "seen": 1797770230.0929422,
+    "ast_hash": "91c9135f109ddef19e1fd859874ff262",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-1280.png": {
+    "mtime": 1791414738.7316039,
+    "seen": 1797770230.0929432,
+    "ast_hash": "1b345741bdc88ce78798c656b9b51ff7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-360-2-productos-final.png": {
+    "mtime": 1791502797.6075876,
+    "seen": 1797770230.0929437,
+    "ast_hash": "1ed6288a936e3034febc429b49366eb8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-360-4-productos-final.png": {
+    "mtime": 1791502799.2238505,
+    "seen": 1797770230.0929441,
+    "ast_hash": "2e6d593998f62698006e1556d50a3c75",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-360-final.png": {
+    "mtime": 1791414799.2560894,
+    "seen": 1797770230.0929449,
+    "ast_hash": "d076775825c1a15460ee4108203040d3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-360.png": {
+    "mtime": 1791414732.0916293,
+    "seen": 1797770230.0929453,
+    "ast_hash": "d8d65c5d349569a63c39508400436460",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-768-final.png": {
+    "mtime": 1791414802.642197,
+    "seen": 1797770230.0929458,
+    "ast_hash": "06718eacd3223c51586bf99c0d5cd4d4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/comparador-768.png": {
+    "mtime": 1791414735.4434276,
+    "seen": 1797770230.0929468,
+    "ast_hash": "33a4428f2239c02dc1f9507fb5f285c3",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-1280-final.png": {
+    "mtime": 1791502616.2636125,
+    "seen": 1797770230.0929472,
+    "ast_hash": "12fde5e352393ddb9a31151d2e0f87fc",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-360-final.png": {
+    "mtime": 1791502609.0288641,
+    "seen": 1797770230.0929477,
+    "ast_hash": "454e848c4233a663a868685a8468f6dd",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-768-final.png": {
+    "mtime": 1791502612.605433,
+    "seen": 1797770230.0929484,
+    "ast_hash": "f50c126d78b8e9682657ad98ea54af47",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-elastina-oral-1280-final.png": {
+    "mtime": 1791502618.1351416,
+    "seen": 1797770230.092949,
+    "ast_hash": "f68212b97fe529593a4053986dc7e52e",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-elastina-oral-360-final.png": {
+    "mtime": 1791502610.874637,
+    "seen": 1797770230.0929494,
+    "ast_hash": "a29e5e2df79fb301f1b1e7543e1c363c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-elastina-oral-768-final.png": {
+    "mtime": 1791502614.4754696,
+    "seen": 1797770230.0929503,
+    "ast_hash": "832f7293d7dca26c3d14b19bd1272c7c",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-retinol-envejecimiento-1280-final.png": {
+    "mtime": 1791502618.733522,
+    "seen": 1797770230.0929508,
+    "ast_hash": "d044960b4a928fa59a282198f3c99fed",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-retinol-envejecimiento-360-final.png": {
+    "mtime": 1791502611.471777,
+    "seen": 1797770230.0929513,
+    "ast_hash": "413be7471abb9f7f220af9c430915b10",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/estudios-retinol-envejecimiento-768-final.png": {
+    "mtime": 1791502615.074633,
+    "seen": 1797770230.0929518,
+    "ast_hash": "82708c67debd092d5b8541d1eaad983b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-1280-final.png": {
+    "mtime": 1791414807.2662263,
+    "seen": 1797770230.0929525,
+    "ast_hash": "40726851ac7844f81874946708c49501",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-1280.png": {
+    "mtime": 1791414739.9836903,
+    "seen": 1797770230.0929532,
+    "ast_hash": "12a8f88f910145ae14a3cef8df065e96",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-360-final.png": {
+    "mtime": 1791414800.557063,
+    "seen": 1797770230.0929537,
+    "ast_hash": "341aad93c25dfbf955408c336322b825",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-360.png": {
+    "mtime": 1791414733.3810596,
+    "seen": 1797770230.0929544,
+    "ast_hash": "9a819f3a43943650138d544f6d1c9698",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-768-final.png": {
+    "mtime": 1791414803.9214425,
+    "seen": 1797770230.0929549,
+    "ast_hash": "2420753dfeaf3e4683e910f2d01f0183",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-768.png": {
+    "mtime": 1791414736.6915767,
+    "seen": 1797770230.0929554,
+    "ast_hash": "9d564fc1eec96b30d2eb7461340227e5",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-elastina-1280-final.png": {
+    "mtime": 1791502617.5270758,
+    "seen": 1797770230.0929558,
+    "ast_hash": "73aafe349bfad7f71d377520ef2b4fa9",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-elastina-360-final.png": {
+    "mtime": 1791502610.2676005,
+    "seen": 1797770230.0929563,
+    "ast_hash": "9431e5e6ec929779aed9301a2a340743",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-elastina-768-final.png": {
+    "mtime": 1791502613.8754315,
+    "seen": 1797770230.0929573,
+    "ast_hash": "a65373e7aef9a3b589a74efb8e71fd1d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-retinol-1280-final.png": {
+    "mtime": 1791502616.9065542,
+    "seen": 1797770230.0929577,
+    "ast_hash": "8a56d79fdb3667e9f8f49ab0c689c304",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-retinol-360-final.png": {
+    "mtime": 1791502609.6597044,
+    "seen": 1797770230.0929582,
+    "ast_hash": "29c9d766f74c84e4d65e0cd21aa9f299",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/ingredientes-retinol-768-final.png": {
+    "mtime": 1791502613.2543368,
+    "seen": 1797770230.092959,
+    "ast_hash": "e248c04588608106af44a4730d182762",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-1280-final.png": {
+    "mtime": 1791414806.6022887,
+    "seen": 1797770230.0929594,
+    "ast_hash": "a9860e8a8511c333ee3352c4f5c8fd10",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-1280.png": {
+    "mtime": 1791414739.3212981,
+    "seen": 1797770230.09296,
+    "ast_hash": "ffb4df959c2b62a8dcf00b2f40a146f8",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-360-final.png": {
+    "mtime": 1791414799.8607652,
+    "seen": 1797770230.0929606,
+    "ast_hash": "7eb6c3ad62d5ec544dc877fced933051",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-360-minima-final.png": {
+    "mtime": 1791502771.343615,
+    "seen": 1797770230.092961,
+    "ast_hash": "f8953d7f641c3fbbe2995b5d490f9036",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-360-resultado-final.png": {
+    "mtime": 1791502774.0127785,
+    "seen": 1797770230.0929615,
+    "ast_hash": "a7441b6655f5b0f347e48f15d01f7cb0",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-360-simple-final.png": {
+    "mtime": 1791502772.675429,
+    "seen": 1797770230.0929623,
+    "ast_hash": "1264838772a73f69450b5a713e8ae94b",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-360.png": {
+    "mtime": 1791414732.6949453,
+    "seen": 1797770230.0929627,
+    "ast_hash": "eeaf2751d1f1869c4f59e73864620caa",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-768-final.png": {
+    "mtime": 1791414803.248921,
+    "seen": 1797770230.0929632,
+    "ast_hash": "ce640e1766b0a3c494ae09ec29eb6ac9",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/docs/revision-interacciones-capturas/rutina-768.png": {
+    "mtime": 1791414736.0322895,
+    "seen": 1797770230.092964,
+    "ast_hash": "c7bb537a31b07988ff7a75a1345265e7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-1.jpg": {
+    "mtime": 1797768678.291,
+    "seen": 1797770230.0929646,
+    "ast_hash": "8de7c7b1c846b2277eac793d9915c9c7",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-11.jpg": {
+    "mtime": 1797768678.43,
+    "seen": 1797770230.0929651,
+    "ast_hash": "f59d742c9fbbf858b2809e50046aa782",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-21.jpg": {
+    "mtime": 1797768678.571,
+    "seen": 1797770230.0929682,
+    "ast_hash": "74ebc34fe31b42491331d6003f28d6fb",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-31.jpg": {
+    "mtime": 1797768678.722,
+    "seen": 1797770230.0929687,
+    "ast_hash": "5f0eddcf970f8305a189ff32ea2c2f8d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-41.jpg": {
+    "mtime": 1797768678.851,
+    "seen": 1797770230.0929692,
+    "ast_hash": "44a2ceffaea006c9abcee392fb4b9dd4",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-51.jpg": {
+    "mtime": 1797768678.989,
+    "seen": 1797770230.09297,
+    "ast_hash": "e97b297c73960f8d23f33a02713572db",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque2-imagenes-61.jpg": {
+    "mtime": 1797768679.115,
+    "seen": 1797770230.0929706,
+    "ast_hash": "64914c74c0a391ac385d712e437250c6",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-contacto-1280.png": {
+    "mtime": 1797770044.658,
+    "seen": 1797770230.092971,
+    "ast_hash": "9156d28f09e9fc2bfba6c8f149b61787",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-contacto-360-finales.png": {
+    "mtime": 1797770091.237,
+    "seen": 1797770230.0929718,
+    "ast_hash": "9b67dd44b66bd5a96ec6baf5dbaeb117",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-contacto-360.png": {
+    "mtime": 1797770044.107,
+    "seen": 1797770230.0929723,
+    "ast_hash": "adfb0be1a0542c95adbc88d7b696900d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/bloque3-contacto-768.png": {
+    "mtime": 1797770044.37,
+    "seen": 1797770230.0929728,
+    "ast_hash": "78d5280a0f6fd4c33f0681b6ad01af18",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/andino-contact.jpg": {
+    "mtime": 1793776053.419438,
+    "seen": 1797770230.0929732,
+    "ast_hash": "7ee91f149f0d714ff8995e8ea9cfc72d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/centro_contact_sheet.jpg": {
+    "mtime": 1793775647.6388204,
+    "seen": 1797770230.0929742,
+    "ast_hash": "2296c00cd0220066bad26c4d468e1d75",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/centro_extra_sheet.jpg": {
+    "mtime": 1793776208.6384635,
+    "seen": 1797770230.0929747,
+    "ast_hash": "1e3300b8a112c4303b845ed2979cd92d",
+    "semantic_hash": ""
+  },
+  "bellezaypiel-web/outputs/creadores_ampliacion_20261104/sur_contact.jpg": {
+    "mtime": 1793775775.2616978,
+    "seen": 1797770230.0929751,
+    "ast_hash": "63f6ee6716ed5411d5f420bb33876938",
+    "semantic_hash": ""
   }
 }

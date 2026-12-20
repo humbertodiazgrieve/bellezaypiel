@@ -1,0 +1,40 @@
+---
+import type { SeccionArticulo } from '../data/diario';
+import TextoArticulo from './TextoArticulo.astro';
+interface Props { seccion: SeccionArticulo; indice: number }
+const { seccion: sec, indice } = Astro.props;
+const captionId = `tabla-articulo-${indice}`;
+---
+<section class="article-section">
+  <h2>{sec.titulo}</h2>
+  {sec.contenido && <p>{sec.contenido}</p>}
+  {sec.parrafos?.map((fragmentos) => <p><TextoArticulo fragmentos={fragmentos} /></p>)}
+  {sec.lista && <ul>{sec.lista.map((fragmentos) => <li><TextoArticulo fragmentos={fragmentos} /></li>)}</ul>}
+  {sec.pasos && <ol>{sec.pasos.map((fragmentos) => <li><TextoArticulo fragmentos={fragmentos} /></li>)}</ol>}
+  {sec.tabla && <div class="article-table-hint"></div>}
+  {sec.tabla && <div class="article-table" tabindex="0" role="region" aria-labelledby={captionId}>
+    <table>
+      <caption id={captionId}>{sec.tabla.titulo}</caption>
+      <thead><tr>{sec.tabla.encabezados.map((encabezado) => <th scope="col">{encabezado}</th>)}</tr></thead>
+      <tbody>{sec.tabla.filas.map((fila) => <tr>{fila.map((fragmentos, columna) => columna === 0
+        ? <th scope="row"><TextoArticulo fragmentos={fragmentos} /></th>
+        : <td><TextoArticulo fragmentos={fragmentos} /></td>)}</tr>)}</tbody>
+    </table>
+  </div>}
+</section>
+<style>
+  .article-section { margin-bottom:36px; min-width:0; }
+  h2 { font-family:var(--font-heading);font-size:28px;line-height:1.2;letter-spacing:-.02em;margin:0 0 14px; }
+  p,li { font-size:16.5px;line-height:1.8;color:#3a3733;overflow-wrap:anywhere; }
+  p { margin:0; } p+p { margin-top:16px; }
+  ul,ol { padding-inline-start:24px; } ul { list-style-type:disc; } ol { list-style-type:decimal; } li+li { margin-top:10px; }
+  .article-table { overflow:auto;max-inline-size:100%;max-block-size:70vh;margin-top:20px;border:1px solid var(--color-divider);border-radius:16px; }
+  table { border-collapse:separate;border-spacing:0;min-inline-size:36rem;inline-size:100%;font-size:15px;line-height:1.6; }
+  caption { text-align:start;padding:16px;font-weight:600; }
+  th,td { text-align:start;vertical-align:top;padding:14px 16px;border-block-start:1px solid var(--color-divider); }
+  thead { position:sticky;inset-block-start:0;z-index:2; } thead th:first-child { position:sticky;inset-inline-start:0;z-index:3; }
+  th { background:var(--color-neutral-100); } tbody th { position:sticky;inset-inline-start:0;z-index:1; }
+  .article-table:focus-visible { outline:3px solid var(--color-accent2-600);outline-offset:4px; }
+  .article-table-hint { display:none;margin-top:20px;font-size:14px;line-height:1.5;color:#3a3733; } .article-table-hint::before { content:"Desliza la tabla hacia los lados para ver todas las columnas."; } .article-table-hint+.article-table { margin-top:8px; }
+  @media(max-width:700px) { .article-table-hint { display:block; } table { min-inline-size:0;inline-size:max-content; } th,td { box-sizing:border-box;padding:12px;inline-size:190px;min-inline-size:190px;max-inline-size:190px; } th:first-child { inline-size:108px;min-inline-size:108px;max-inline-size:108px;overflow-wrap:break-word; } h2 {font-size:26px;} p,li {font-size:16px;} }
+</style>

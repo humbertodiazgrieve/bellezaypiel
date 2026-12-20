@@ -7,7 +7,7 @@ import '../../styles/creadores.css';
 import creators from '../../data/creadores.json';
 const countries = new Set(creators.map(c => c.countrySlug));
 ---
-<Layout title="Creadores de belleza — Bellezaypiel" canonical="https://bellezaypiel.com/creadores/" description="Una selección editorial de creadores latinoamericanos de maquillaje y cuidado de la piel, con enlaces directos a sus redes.">
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: 'Creadores' }]} title="Creadores de belleza — Bellezaypiel" canonical="https://bellezaypiel.com/creadores/" description="Una selección editorial de creadores latinoamericanos de maquillaje y cuidado de la piel, con enlaces directos a sus redes.">
  <Header active="creadores" />
  <main class="creators-wrap" id="contenido">
   <nav class="creator-breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a><span>/</span><span>Creadores</span></nav>

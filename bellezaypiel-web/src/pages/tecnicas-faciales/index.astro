@@ -14,7 +14,7 @@ const tagStyle = (evidencia: string) =>
       : 'background:var(--color-accent-100);color:var(--color-accent-800);';
 ---
 
-<Layout title={`${col.nombre} — Bellezaypiel`} description={col.descripcion}>
+<Layout breadcrumbs={[{ nombre: 'Inicio', url: '/' }, { nombre: col.nombre }]} title={`${col.nombre} — Bellezaypiel`} description={col.descripcion}>
   <div style="background:var(--color-bg);min-height:100vh;">
     <Header active="productos" />
 

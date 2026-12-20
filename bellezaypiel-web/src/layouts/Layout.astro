@@ -1,13 +1,56 @@
 ---
 import '../styles/global.css';
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { serializarJsonLd, type Miga } from '../data/seo';
 
 interface Props {
   title: string;
   description?: string;
   canonical?: string;
+  noindex?: boolean;
+  image?: string | null;
+  ogType?: 'website' | 'article';
+  breadcrumbs?: Miga[];
+  article?: {
+    titulo: string;
+    actualizado?: string;
+  };
 }
 
-const { title, description = "Skincare leído despacio. Cada mes revisamos lo que se publica sobre ingredientes, barrera cutánea y fotoprotección." } = Astro.props;
+const {
+  title,
+  description = "Skincare leído despacio. Cada mes revisamos lo que se publica sobre ingredientes, barrera cutánea y fotoprotección.",
+  noindex = false, image, ogType = 'website', breadcrumbs = [], article,
+} = Astro.props;
+const pageUrl = new URL(Astro.url.pathname, Astro.site!);
+const canonical = new URL(Astro.props.canonical ?? pageUrl.href, Astro.site!);
+// Las imágenes sociales se publican solo si existe el recurso local y no es SVG.
+const candidate = image ? new URL(image, Astro.site!) : undefined;
+const socialImage = candidate && candidate.origin === Astro.site!.origin
+  && /\.(png|jpe?g|webp|gif)$/i.test(candidate.pathname)
+  && existsSync(resolve('public', `.${decodeURI(candidate.pathname)}`))
+  ? candidate.href : undefined;
+const organization = {
+  '@type': 'Organization',
+  '@id': new URL('/#organizacion', Astro.site!).href,
+  name: 'Bellezaypiel',
+  url: new URL('/', Astro.site!).href,
+};
+const graph: Record<string, unknown>[] = [organization];
+if (breadcrumbs.length) graph.push({
+  '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbs.map((miga, index) => ({
+    '@type': 'ListItem', position: index + 1, name: miga.nombre,
+    item: new URL(miga.url ?? pageUrl.href, Astro.site!).href,
+  })),
+});
+if (article) graph.push({
+  '@type': 'Article', headline: article.titulo, description,
+  image: socialImage, url: canonical.href,
+  author: organization, publisher: organization,
+  dateModified: article.actualizado,
+});
 ---
 
 <!DOCTYPE html>
@@ -18,7 +61,16 @@ const { title, description = "Skincare leído despacio. Cada mes revisamos lo qu
   <meta name="google-site-verification" content="HddHVGGwcpjgadCqUnpKIRmhtYevWMUFMY8avcmvFwQ" />
   <title>{title}</title>
   <meta name="description" content={description} />
-  {Astro.props.canonical && <link rel="canonical" href={Astro.props.canonical} />}
+  {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical.href} />}
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical.href} />
+  <meta property="og:type" content={ogType} />
+  <meta property="og:site_name" content="Bellezaypiel" />
+  <meta property="og:locale" content="es_ES" />
+  {socialImage && <meta property="og:image" content={socialImage} />}
+  <meta name="twitter:card" content={socialImage ? 'summary_large_image' : 'summary'} />
+  <script type="application/ld+json" set:html={serializarJsonLd({ '@context': 'https://schema.org', '@graph': graph })} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
